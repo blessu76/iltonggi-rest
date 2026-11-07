@@ -53,8 +53,8 @@ def check(slug, sitemap_text):
             bad.append("%s: canonical mismatch" % url)
         if len(re.findall(r"<h1[ >]", h)) != 1:
             bad.append("%s: h1 count != 1" % url)
-        if len(re.findall(r'<link rel="alternate" hreflang="', h)) != 12:
-            bad.append("%s: hreflang count != 12" % url)
+        if len(re.findall(r'<link rel="alternate" hreflang="', h)) != len(LANGS) + 1:
+            bad.append("%s: hreflang count != %d" % (url, len(LANGS) + 1))
         if "<loc>%s</loc>" % url not in sitemap_text:
             bad.append("%s: not in live sitemap" % url)
         ok = False
