@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "build": "1.0.0+86",
+   "at": "2026-11-12 20:43",
+   "ko": [
+    "앱 언어가 12개로 늘었어요. 태국어·튀르키예어·번체 중국어가 새로 들어왔어요.",
+    "사진 접근 안내 문구도 12개 언어로 보여요.",
+    "게임 규칙은 그대로예요."
+   ],
+   "en": [
+    "The app now speaks 12 languages: 한국어, English, 日本語, 繁體中文, Español, Português (BR), Français, Deutsch, Bahasa Indonesia, ไทย, Tiếng Việt and Türkçe. New: Thai, Turkish and Traditional Chinese.",
+    "The photo-access prompt is now shown in all 12 languages too.",
+    "Game rules are unchanged."
+   ]
+  },
+  {
    "build": "1.0.0+35",
    "at": "2026-10-29 19:22",
    "ko": [
