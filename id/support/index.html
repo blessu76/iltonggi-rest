@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=53895628">
+<link rel="stylesheet" href="/assets/site.css?v=8b7a28f4">
 <script>(function(){if(/[?&]app=1(&|$)/.test(location.search))return;var GA_ID='G-XG4BH800J0';var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('js',new Date());window.gtag('config',GA_ID);function track(e){if(e.type==='auxclick'&&e.button!==1)return;var a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a)return;var h=a.hostname;if(h==='ipe.rest'||/\.ipe\.rest$/.test(h))return;window.gtag('event','outbound_click',{link_url:a.href,link_domain:h,transport_type:'beacon'})}document.addEventListener('click',track);document.addEventListener('auxclick',track)})();</script>
 </head>
 <body>
@@ -105,8 +105,12 @@
       <a href="/id/support/">Dukungan</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="Bahasa"><a href="/en/support/" hreflang="en" lang="en">English</a><a href="/ko/support/" hreflang="ko" lang="ko">한국어</a><a href="/ja/support/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/support/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/support/" hreflang="es" lang="es">Español</a><a href="/pt-BR/support/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/support/" hreflang="fr" lang="fr">Français</a><a href="/de/support/" hreflang="de" lang="de">Deutsch</a><a href="/id/support/" aria-current="true" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/support/" hreflang="th" lang="th">ไทย</a><a href="/vi/support/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/support/" hreflang="tr" lang="tr">Türkçe</a></nav>
+  <nav class="foot-langs container" aria-label="Bahasa">
+    <label class="sr-only" for="foot-lang">Bahasa</label>
+    <select id="foot-lang" class="foot-langs__select"><option value="/en/support/" lang="en">English</option><option value="/ko/support/" lang="ko">한국어</option><option value="/ja/support/" lang="ja">日本語</option><option value="/zh-Hant/support/" lang="zh-Hant">繁體中文</option><option value="/es/support/" lang="es">Español</option><option value="/pt-BR/support/" lang="pt-BR">Português (Brasil)</option><option value="/fr/support/" lang="fr">Français</option><option value="/de/support/" lang="de">Deutsch</option><option value="/id/support/" lang="id" selected>Bahasa Indonesia</option><option value="/th/support/" lang="th">ไทย</option><option value="/vi/support/" lang="vi">Tiếng Việt</option><option value="/tr/support/" lang="tr">Türkçe</option></select>
+    <noscript><div class="foot-langs__list"><a href="/en/support/" hreflang="en" lang="en">English</a><a href="/ko/support/" hreflang="ko" lang="ko">한국어</a><a href="/ja/support/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/support/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/support/" hreflang="es" lang="es">Español</a><a href="/pt-BR/support/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/support/" hreflang="fr" lang="fr">Français</a><a href="/de/support/" hreflang="de" lang="de">Deutsch</a><a href="/id/support/" aria-current="true" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/support/" hreflang="th" lang="th">ไทย</a><a href="/vi/support/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/support/" hreflang="tr" lang="tr">Türkçe</a></div></noscript>
+  </nav>
 </footer>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.foot-langs a[hreflang]');if(a)try{localStorage.setItem("iltonggi-lang",a.getAttribute('hreflang'))}catch(x){}});</script>
+<script>(function(){var s=document.getElementById('foot-lang');if(!s)return;s.addEventListener('change',function(){var o=s.options[s.selectedIndex];try{localStorage.setItem("iltonggi-lang",o.lang)}catch(x){}location.href=s.value;});})();</script>
 </body>
 </html>

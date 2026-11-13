@@ -162,7 +162,7 @@ class Built(unittest.TestCase):
         for rel, text in self.files.items():
             if rel.endswith(".html") and rel.split("/")[0] != bs.LEGACY_PT:  # /pt/ stubs only redirect
                 with self.subTest(rel):
-                    self.assertEqual(text.count(".foot-langs a[hreflang]"), 1)
+                    self.assertEqual(text.count("getElementById('foot-lang')"), 1)
                     self.assertIn("localStorage.setItem(\"iltonggi-lang\"", text)
 
     def test_seo_tags_untouched(self):

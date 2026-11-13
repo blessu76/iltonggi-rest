@@ -170,11 +170,13 @@ def header(t, lang, root):
 
 def footer(t, lang, page, root):
     p = prefix(lang, root)
+    targets = [((PATH[page] if root and l == "en" else "/" + l + PATH[page]), l) for l in LANGS]
+    options = "".join(
+        '<option value="%s" lang="%s"%s>%s</option>' % (esc(href), l, " selected" if l == lang else "", esc(NATIVE[l]))
+        for href, l in targets)
     langs = "".join(
-        '<a href="%s"%s hreflang="%s" lang="%s">%s</a>' % (
-            (PATH[page] if root and l == "en" else "/" + l + PATH[page]),
-            ' aria-current="true"' if l == lang else "", l, l, NATIVE[l])
-        for l in LANGS)
+        '<a href="%s"%s hreflang="%s" lang="%s">%s</a>' % (esc(href), ' aria-current="true"' if l == lang else "", l, l, esc(NATIVE[l]))
+        for href, l in targets)
     return f'''
 <footer class="site-footer">
   <div class="site-footer__inner container">
@@ -190,7 +192,11 @@ def footer(t, lang, page, root):
       <a href="{p}/support/">{esc(t['nav_support'])}</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="{esc(t['lang_aria'])}">{langs}</nav>
+  <nav class="foot-langs container" aria-label="{esc(t['lang_aria'])}">
+    <label class="sr-only" for="foot-lang">{esc(t['lang_aria'])}</label>
+    <select id="foot-lang" class="foot-langs__select">{options}</select>
+    <noscript><div class="foot-langs__list">{langs}</div></noscript>
+  </nav>
 </footer>
 {FOOT_LANG_SCRIPT % json.dumps(LANG_KEY)}'''
 
@@ -226,10 +232,10 @@ def add_lang_script(files):
     return files
 
 
-# Every page: choosing a language in the footer menu remembers it.
+# Every page: choosing a language in the footer select remembers it, then goes to the same page in that language.
 FOOT_LANG_SCRIPT = (
-    "<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.foot-langs a[hreflang]');"
-    "if(a)try{localStorage.setItem(%s,a.getAttribute('hreflang'))}catch(x){}});</script>\n")
+    "<script>(function(){var s=document.getElementById('foot-lang');if(!s)return;s.addEventListener('change',function(){"
+    "var o=s.options[s.selectedIndex];try{localStorage.setItem(%s,o.lang)}catch(x){}location.href=s.value;});})();</script>\n")
 
 
 def home(t, lang, root):

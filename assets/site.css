@@ -257,6 +257,11 @@ html:lang(de) .h1, html:lang(vi) .h1 { overflow-wrap: anywhere; }
 .nf-list .msg { color: var(--ipe-muted); margin-inline-end: 0.4rem; }
 .nf-list a { display: inline-flex; align-items: center; min-height: 44px; }
 .foot-langs { display: flex; flex-wrap: wrap; gap: 0 var(--space-4); margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid rgba(251,250,244,0.14); font-size: var(--text-xs); }
+.foot-langs__select { width: 16rem; max-width: 100%; min-height: 44px; padding: 0 var(--space-3); border: 1px solid rgba(251,250,244,0.3); border-radius: 6px; background: transparent; color: inherit; font: inherit; }
+.foot-langs__select option { background: var(--ipe-footer); color: var(--ipe-footer-text); }
+.foot-langs__select:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.foot-langs__list { display: flex; flex-wrap: wrap; gap: 0 var(--space-4); width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .foot-langs a { min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; opacity: 0.72; }
 .foot-langs a:hover, .foot-langs a[aria-current] { opacity: 1; text-decoration: underline; }
 .site-footer__credit { margin-top: var(--space-2); font-family: var(--font-mono); font-size: var(--text-xs); opacity: 0.78; }
