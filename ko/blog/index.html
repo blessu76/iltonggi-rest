@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=d21cf38d">
+<link rel="stylesheet" href="/assets/site.css?v=37bfe85d">
 <link rel="alternate" type="application/rss+xml" title="일통기 제작과정" href="/blog/feed.xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "일통기 제작과정", "description": "일통기를 만들어 가는 과정을 하루에 한 편씩 기록합니다.", "inLanguage": "ko", "url": "https://iltonggi.ipe.rest/ko/blog/", "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "blogPost": []}</script>
 </head>
@@ -86,7 +86,21 @@
       <a href="/ko/support/">고객지원</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="언어"><a href="/en/blog/" hreflang="en" lang="en">English</a><a href="/ko/blog/" aria-current="true" hreflang="ko" lang="ko">한국어</a><a href="/ja/blog/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/blog/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/blog/" hreflang="es" lang="es">Español</a><a href="/pt-BR/blog/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/blog/" hreflang="fr" lang="fr">Français</a><a href="/de/blog/" hreflang="de" lang="de">Deutsch</a><a href="/id/blog/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/blog/" hreflang="th" lang="th">ไทย</a><a href="/vi/blog/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/blog/" hreflang="tr" lang="tr">Türkçe</a></nav>
+  <nav class="foot-langs container" aria-label="언어">
+    <label class="sr-only" for="foot-lang">언어</label>
+    <select id="foot-lang" class="foot-langs__select"><option value="/en/blog/" lang="en">English</option><option value="/ko/blog/" lang="ko" selected>한국어</option><option value="/ja/blog/" lang="ja">日本語</option><option value="/zh-Hant/blog/" lang="zh-Hant">繁體中文</option><option value="/es/blog/" lang="es">Español</option><option value="/pt-BR/blog/" lang="pt-BR">Português (Brasil)</option><option value="/fr/blog/" lang="fr">Français</option><option value="/de/blog/" lang="de">Deutsch</option><option value="/id/blog/" lang="id">Bahasa Indonesia</option><option value="/th/blog/" lang="th">ไทย</option><option value="/vi/blog/" lang="vi">Tiếng Việt</option><option value="/tr/blog/" lang="tr">Türkçe</option></select>
+    <noscript><div class="foot-langs__list"><a href="/en/blog/" hreflang="en" lang="en">English</a><a href="/ko/blog/" aria-current="true" hreflang="ko" lang="ko">한국어</a><a href="/ja/blog/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/blog/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/blog/" hreflang="es" lang="es">Español</a><a href="/pt-BR/blog/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/blog/" hreflang="fr" lang="fr">Français</a><a href="/de/blog/" hreflang="de" lang="de">Deutsch</a><a href="/id/blog/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/blog/" hreflang="th" lang="th">ไทย</a><a href="/vi/blog/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/blog/" hreflang="tr" lang="tr">Türkçe</a></div></noscript>
+    <script>
+    (function () {
+      var s = document.getElementById('foot-lang'); if (!s) return;
+      s.addEventListener('change', function () {
+        var o = s.options[s.selectedIndex];
+        try { localStorage.setItem('iltonggi-lang', o.lang); } catch (e) {}
+        location.href = s.value;
+      });
+    })();
+    </script>
+  </nav>
 </footer>
 </body>
 </html>

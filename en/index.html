@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=d21cf38d">
+<link rel="stylesheet" href="/assets/site.css?v=37bfe85d">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Iltonggi", "alternateName": ["Iltonggi", "일통기", "一統記"], "description": "A short, fast classic territory-conquest strategy mobile game set in Korea's Three Kingdoms era.", "url": "https://iltonggi.ipe.rest/en/", "image": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "inLanguage": "en", "gamePlatform": "iOS", "publisher": {"@type": "Organization", "name": "ipe Studio", "url": "https://ipe.rest/"}}</script>
 </head>
 <body>
@@ -139,7 +139,21 @@
       <a href="/en/support/">Support</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="Language"><a href="/en/" aria-current="true" hreflang="en" lang="en">English</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></nav>
+  <nav class="foot-langs container" aria-label="Language">
+    <label class="sr-only" for="foot-lang">Language</label>
+    <select id="foot-lang" class="foot-langs__select"><option value="/en/" lang="en" selected>English</option><option value="/ko/" lang="ko">한국어</option><option value="/ja/" lang="ja">日本語</option><option value="/zh-Hant/" lang="zh-Hant">繁體中文</option><option value="/es/" lang="es">Español</option><option value="/pt-BR/" lang="pt-BR">Português (Brasil)</option><option value="/fr/" lang="fr">Français</option><option value="/de/" lang="de">Deutsch</option><option value="/id/" lang="id">Bahasa Indonesia</option><option value="/th/" lang="th">ไทย</option><option value="/vi/" lang="vi">Tiếng Việt</option><option value="/tr/" lang="tr">Türkçe</option></select>
+    <noscript><div class="foot-langs__list"><a href="/en/" aria-current="true" hreflang="en" lang="en">English</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/" hreflang="th" lang="th">ไทย</a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></div></noscript>
+    <script>
+    (function () {
+      var s = document.getElementById('foot-lang'); if (!s) return;
+      s.addEventListener('change', function () {
+        var o = s.options[s.selectedIndex];
+        try { localStorage.setItem('iltonggi-lang', o.lang); } catch (e) {}
+        location.href = s.value;
+      });
+    })();
+    </script>
+  </nav>
 </footer>
 </body>
 </html>

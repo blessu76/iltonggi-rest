@@ -29,6 +29,7 @@ RETIRED = ("zh-Hans", "ru")  # 지원 종료 — 경로·파일은 그대로 두
 PAGE_TAGS = LANGS + list(RETIRED)
 DIR = {"zh-Hans": "zh"}  # 옛 경로 유지
 NAMES = languages.NAMES
+RETIRED_NAMES = {"zh-Hans": "简体中文", "ru": "Русский"}  # 선택기에서 빠진 언어 — 옛 페이지에서만 현재 언어 옵션으로 쓴다
 OG = {"en": "en_US", "ko": "ko_KR", "ja": "ja_JP", "zh-Hant": "zh_TW", "es": "es_ES", "pt-BR": "pt_BR",
       "fr": "fr_FR", "de": "de_DE", "id": "id_ID", "th": "th_TH", "vi": "vi_VN", "tr": "tr_TR",
       "zh-Hans": "zh_CN", "ru": "ru_RU"}
@@ -150,11 +151,17 @@ def header(t, lang, root):
 
 def footer(t, lang, page, root):
     p = prefix(lang, root)
-    langs = "".join(
+    targets = [((PATH[page] if root and l == "en" else "/" + dirname(l) + PATH[page]), l) for l in LANGS]
+    options = "".join(
+        '<option value="%s" lang="%s"%s>%s</option>' % (esc(href), l, " selected" if l == lang else "", esc(NAMES[l]))
+        for href, l in targets)
+    if lang not in LANGS:
+        options = '<option value="%s" lang="%s" selected>%s</option>' % (
+            esc("/" + dirname(lang) + PATH[page]), lang, esc(RETIRED_NAMES[lang])) + options
+    links = "".join(
         '<a href="%s"%s hreflang="%s" lang="%s">%s</a>' % (
-            (PATH[page] if root and l == "en" else "/" + dirname(l) + PATH[page]),
-            ' aria-current="true"' if l == lang else "", l, l, NAMES[l])
-        for l in LANGS)
+            esc(href), ' aria-current="true"' if l == lang else "", l, l, esc(NAMES[l]))
+        for href, l in targets)
     return f'''
 <footer class="site-footer">
   <div class="site-footer__inner container">
@@ -171,7 +178,21 @@ def footer(t, lang, page, root):
       <a href="{p}/support/">{esc(t['nav_support'])}</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="{esc(t['lang_aria'])}">{langs}</nav>
+  <nav class="foot-langs container" aria-label="{esc(t['lang_aria'])}">
+    <label class="sr-only" for="foot-lang">{esc(t['lang_aria'])}</label>
+    <select id="foot-lang" class="foot-langs__select">{options}</select>
+    <noscript><div class="foot-langs__list">{links}</div></noscript>
+    <script>
+    (function () {{
+      var s = document.getElementById('foot-lang'); if (!s) return;
+      s.addEventListener('change', function () {{
+        var o = s.options[s.selectedIndex];
+        try {{ localStorage.setItem('iltonggi-lang', o.lang); }} catch (e) {{}}
+        location.href = s.value;
+      }});
+    }})();
+    </script>
+  </nav>
 </footer>
 '''
 

@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=d21cf38d">
+<link rel="stylesheet" href="/assets/site.css?v=37bfe85d">
 </head>
 <body>
 <a class="skip-link" href="#content">本文へスキップ</a>
@@ -104,7 +104,21 @@
       <a href="/ja/support/">サポート</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="言語"><a href="/en/terms/" hreflang="en" lang="en">English</a><a href="/ko/terms/" hreflang="ko" lang="ko">한국어</a><a href="/ja/terms/" aria-current="true" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/terms/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/terms/" hreflang="es" lang="es">Español</a><a href="/pt-BR/terms/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/terms/" hreflang="fr" lang="fr">Français</a><a href="/de/terms/" hreflang="de" lang="de">Deutsch</a><a href="/id/terms/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/terms/" hreflang="th" lang="th">ไทย</a><a href="/vi/terms/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/terms/" hreflang="tr" lang="tr">Türkçe</a></nav>
+  <nav class="foot-langs container" aria-label="言語">
+    <label class="sr-only" for="foot-lang">言語</label>
+    <select id="foot-lang" class="foot-langs__select"><option value="/en/terms/" lang="en">English</option><option value="/ko/terms/" lang="ko">한국어</option><option value="/ja/terms/" lang="ja" selected>日本語</option><option value="/zh-Hant/terms/" lang="zh-Hant">繁體中文</option><option value="/es/terms/" lang="es">Español</option><option value="/pt-BR/terms/" lang="pt-BR">Português (Brasil)</option><option value="/fr/terms/" lang="fr">Français</option><option value="/de/terms/" lang="de">Deutsch</option><option value="/id/terms/" lang="id">Bahasa Indonesia</option><option value="/th/terms/" lang="th">ไทย</option><option value="/vi/terms/" lang="vi">Tiếng Việt</option><option value="/tr/terms/" lang="tr">Türkçe</option></select>
+    <noscript><div class="foot-langs__list"><a href="/en/terms/" hreflang="en" lang="en">English</a><a href="/ko/terms/" hreflang="ko" lang="ko">한국어</a><a href="/ja/terms/" aria-current="true" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/terms/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/terms/" hreflang="es" lang="es">Español</a><a href="/pt-BR/terms/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/terms/" hreflang="fr" lang="fr">Français</a><a href="/de/terms/" hreflang="de" lang="de">Deutsch</a><a href="/id/terms/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/terms/" hreflang="th" lang="th">ไทย</a><a href="/vi/terms/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/terms/" hreflang="tr" lang="tr">Türkçe</a></div></noscript>
+    <script>
+    (function () {
+      var s = document.getElementById('foot-lang'); if (!s) return;
+      s.addEventListener('change', function () {
+        var o = s.options[s.selectedIndex];
+        try { localStorage.setItem('iltonggi-lang', o.lang); } catch (e) {}
+        location.href = s.value;
+      });
+    })();
+    </script>
+  </nav>
 </footer>
 </body>
 </html>
