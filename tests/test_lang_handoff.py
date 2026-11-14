@@ -21,12 +21,16 @@ PREFIXED = set(bs.LANGS) | {bs.LEGACY_PT}  # language folders + the legacy /pt/ 
 HARNESS = r"""
 const vm = require('vm');
 const {code, search, hash, stored, languages, throwStorage, pathname} = JSON.parse(process.env.LANG_CASE);
-const out = {replaced: null, saved: null, history: null};
+const out = {replaced: null, saved: {}, history: null};
 const sandbox = {
   location: {search, hash, pathname, replace: (u) => { out.replaced = u; }},
   localStorage: {
-    getItem: (k) => { if (throwStorage) throw new Error('blocked'); return stored; },
-    setItem: (k, v) => { if (throwStorage) throw new Error('blocked'); out.saved = [k, v]; },
+    getItem: (k) => {
+      if (throwStorage) throw new Error('blocked');
+      if (stored && typeof stored === 'object') return k in stored ? stored[k] : null;
+      return stored;
+    },
+    setItem: (k, v) => { if (throwStorage) throw new Error('blocked'); out.saved[k] = v; },
   },
   navigator: {languages, language: languages && languages[0]},
   history: {replaceState: (a, b, u) => { out.history = u; }},
@@ -47,7 +51,13 @@ def run_root(search="", hash="", stored=None, languages=("en-US",), throw=False,
     arg = json.dumps({"code": code, "search": search, "hash": hash, "stored": stored, "pathname": pathname,
                       "languages": list(languages), "throwStorage": throw})
     r = subprocess.run([NODE, "-e", HARNESS], capture_output=True, text=True, check=True, env={**os.environ, "LANG_CASE": arg})
-    return json.loads(r.stdout)
+    out = json.loads(r.stdout)
+    out["saved"] = out["saved"] or None
+    return out
+
+
+def both(lang):
+    return {"iltonggi-lang": lang, "ipe_lang": lang}
 
 
 @unittest.skipUnless(NODE, "node not installed")
@@ -55,12 +65,12 @@ class RootLang(unittest.TestCase):
     def test_lang_param_goes_to_the_language_and_is_saved(self):
         r = run_root(search="?lang=ko")
         self.assertEqual(r["replaced"], "/ko/")
-        self.assertEqual(r["saved"], ["iltonggi-lang", "ko"])
+        self.assertEqual(r["saved"], both("ko"))
 
     def test_lang_param_beats_saved_and_browser(self):
         r = run_root(search="?lang=ja", stored="de", languages=["ko-KR"])
         self.assertEqual(r["replaced"], "/ja/")
-        self.assertEqual(r["saved"], ["iltonggi-lang", "ja"])
+        self.assertEqual(r["saved"], both("ja"))
 
     def test_lang_param_regional_code_is_normalised(self):
         self.assertEqual(run_root(search="?lang=zh-TW")["replaced"], "/zh-Hant/")
@@ -69,7 +79,7 @@ class RootLang(unittest.TestCase):
     def test_legacy_indonesian_code_in_means_id(self):
         r = run_root(search="?lang=in")
         self.assertEqual(r["replaced"], "/id/")
-        self.assertEqual(r["saved"], ["iltonggi-lang", "id"])
+        self.assertEqual(r["saved"], both("id"))
         self.assertEqual(run_root(search="?lang=in-ID")["replaced"], "/id/")
         self.assertEqual(run_root(languages=["in-ID", "en"])["replaced"], "/id/")
         self.assertEqual(run_root(stored="in")["replaced"], "/id/")
@@ -78,7 +88,7 @@ class RootLang(unittest.TestCase):
     def test_lang_en_stays_on_root_saves_and_drops_the_query(self):
         r = run_root(search="?lang=en", stored="ko", languages=["ko-KR"])
         self.assertIsNone(r["replaced"])
-        self.assertEqual(r["saved"], ["iltonggi-lang", "en"])
+        self.assertEqual(r["saved"], both("en"))
         self.assertEqual(r["history"], "/")
 
     def test_other_query_and_hash_survive(self):
@@ -129,6 +139,14 @@ class RootLang(unittest.TestCase):
         self.assertIsNone(run_root(languages=["he-IL", "ar"])["replaced"])
         self.assertIsNone(run_root(languages=[])["replaced"])
 
+    def test_ipe_lang_is_read_first_and_the_old_key_still_works(self):
+        self.assertEqual(run_root(stored={"ipe_lang": "ja", "iltonggi-lang": "de"})["replaced"], "/ja/")
+        self.assertEqual(run_root(stored={"iltonggi-lang": "de"})["replaced"], "/de/")
+        self.assertEqual(run_root(stored={"ipe_lang": "en", "iltonggi-lang": "de"})["replaced"], None)
+
+    def test_a_choice_saves_both_keys(self):
+        self.assertEqual(run_root(search="?lang=th")["saved"], both("th"))
+
     def test_blocked_storage_does_not_break_the_redirect(self):
         r = run_root(search="?lang=ko", throw=True)
         self.assertEqual(r["replaced"], "/ko/")
@@ -162,8 +180,11 @@ class Built(unittest.TestCase):
         for rel, text in self.files.items():
             if rel.endswith(".html") and rel.split("/")[0] != bs.LEGACY_PT:  # /pt/ stubs only redirect
                 with self.subTest(rel):
-                    self.assertEqual(text.count(".foot-langs a[hreflang]"), 1)
-                    self.assertIn("localStorage.setItem(\"iltonggi-lang\"", text)
+                    self.assertEqual(text.count('<select class="lang-select"'), 1)
+                    self.assertEqual(text.count("<option value="), 12)
+                    self.assertIn("localStorage.setItem(\"iltonggi-lang\",l)", text)
+                    self.assertIn("localStorage.setItem(\"ipe_lang\",l)", text)
+                    self.assertNotIn("foot-langs", text)
 
     def test_seo_tags_untouched(self):
         page = self.files["index.html"]
@@ -208,7 +229,7 @@ class EveryPage(unittest.TestCase):
                 text = self.files[rel]
                 self.assertEqual(text.count("function ltResolve"), 1)
                 self.assertIn("function ltResolve", text.split("</head>")[0])
-                self.assertIn('KEY="iltonggi-lang"', text)
+                self.assertIn('KEY="iltonggi-lang",CK="ipe_lang"', text)
 
     def test_language_pages_and_404_do_not_have_it(self):
         for rel, text in self.files.items():
@@ -329,7 +350,7 @@ class InnerPageBehaviour(unittest.TestCase):
     def test_query_and_hash_survive_and_lang_param_is_dropped(self):
         r = run_root(search="?utm=x&lang=fr&app=1", hash="#faq", rel="support/index.html", pathname="/support/", code=self.code("support/index.html"))
         self.assertEqual(r["replaced"], "/fr/support/?utm=x&app=1#faq")
-        self.assertEqual(r["saved"], ["iltonggi-lang", "fr"])
+        self.assertEqual(r["saved"], both("fr"))
         r = run_root(search="?utm=x", hash="#faq", stored="de", rel="support/index.html", pathname="/support/", code=self.code("support/index.html"))
         self.assertEqual(r["replaced"], "/de/support/?utm=x#faq")
 
@@ -349,7 +370,7 @@ class InnerPageBehaviour(unittest.TestCase):
         self.assertIsNone(r["replaced"])  # the first supported language decides: ko, which this page lacks; no fallback to ja
         r = run_root(search="?lang=ko", rel="blog/index.html", pathname="/blog/", code=code)
         self.assertIsNone(r["replaced"])
-        self.assertEqual(r["saved"], ["iltonggi-lang", "ko"])
+        self.assertEqual(r["saved"], both("ko"))
         self.assertEqual(r["history"], "/blog/")
         self.assertEqual(run_root(languages=["ja"], rel="blog/index.html", pathname="/blog/", code=code)["replaced"], "/ja/blog/")
 

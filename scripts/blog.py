@@ -435,7 +435,7 @@ def list_page(bs, t, ui, lang, root_, pre, chunk, n, pages, has_posts, legacy=Fa
         older = '<a rel="next" href="%s%s">%s %s</a>' % (pre, list_path(n + 1), esc(ui["older"]), bs.next_arrow(lang)) if n < pages else ""
         pager = '      <nav class="pager" aria-label="%s">%s<span class="pager__now">%d / %d</span>%s</nav>\n' % (
             esc(ui["page"]), newer, n, pages, older)
-    out = (bs.head(t, lang, key, root_, title, ui["lead"], extra, robots="noindex,follow") if legacy else bs.head(t, lang, key, root_, title, ui["lead"], extra)) + bs.header(t, lang, root_)
+    out = (bs.head(t, lang, key, root_, title, ui["lead"], extra, robots="noindex,follow") if legacy else bs.head(t, lang, key, root_, title, ui["lead"], extra)) + bs.header(t, lang, root_, bs.PATH[key])
     out += f'''<main id="content">
   <section class="doc">
     <div class="container doc__body">
@@ -493,7 +493,7 @@ def post_page(bs, data, t, ui, lang, root_, pre, p, posts_all):
     out = out.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">')
     out = re.sub(r'<meta property="og:image:alt" content="[^"]*">', '<meta property="og:image:alt" content="%s">' % esc(meta["title"]), out, count=1)
     out = out.replace('<meta name="twitter:image" content=', '<meta name="twitter:image:alt" content="%s">\n<meta name="twitter:image" content=' % esc(meta["title"]), 1)
-    out += bs.header(t, lang, root_)
+    out += bs.header(t, lang, root_, bs.PATH[key])
     out += f'''<main id="content">
   <article class="doc">
     <div class="container doc__body post">

@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=53895628">
+<link rel="stylesheet" href="/assets/site.css?v=11291fe5">
 <link rel="alternate" type="application/rss+xml" title="Proses pembuatan Iltonggi (RSS)" href="/blog/feed.xml">
 <link rel="alternate" type="application/atom+xml" title="Proses pembuatan Iltonggi (Atom)" href="/blog/atom.xml">
 <meta property="article:published_time" content="2026-11-01T12:00:00+09:00">
@@ -67,6 +67,7 @@
       <a href="/id/journal/">Jurnal</a>
       <a href="/id/support/">Dukungan</a>
     </nav>
+    <select class="lang-select" aria-label="Bahasa"><option value="/en/blog/han-river-551-history-check/" data-lang="en" lang="en">English</option><option value="/ko/blog/han-river-551-history-check/" data-lang="ko" lang="ko">한국어</option><option value="/ja/blog/han-river-551-history-check/" data-lang="ja" lang="ja">日本語</option><option value="/zh-Hant/blog/han-river-551-history-check/" data-lang="zh-Hant" lang="zh-Hant">繁體中文</option><option value="/es/blog/han-river-551-history-check/" data-lang="es" lang="es">Español</option><option value="/pt-BR/blog/han-river-551-history-check/" data-lang="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr/blog/han-river-551-history-check/" data-lang="fr" lang="fr">Français</option><option value="/de/blog/han-river-551-history-check/" data-lang="de" lang="de">Deutsch</option><option value="/id/blog/han-river-551-history-check/" data-lang="id" lang="id" selected>Bahasa Indonesia</option><option value="/th/blog/han-river-551-history-check/" data-lang="th" lang="th">ไทย</option><option value="/vi/blog/han-river-551-history-check/" data-lang="vi" lang="vi">Tiếng Việt</option><option value="/tr/blog/han-river-551-history-check/" data-lang="tr" lang="tr">Türkçe</option></select>
   </div>
 </header>
 
@@ -148,8 +149,7 @@
       <a href="/id/support/">Dukungan</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="Bahasa"><a href="/en/blog/han-river-551-history-check/" hreflang="en" lang="en">English</a><a href="/ko/blog/han-river-551-history-check/" hreflang="ko" lang="ko">한국어</a><a href="/ja/blog/han-river-551-history-check/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/blog/han-river-551-history-check/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/blog/han-river-551-history-check/" hreflang="es" lang="es">Español</a><a href="/pt-BR/blog/han-river-551-history-check/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/blog/han-river-551-history-check/" hreflang="fr" lang="fr">Français</a><a href="/de/blog/han-river-551-history-check/" hreflang="de" lang="de">Deutsch</a><a href="/id/blog/han-river-551-history-check/" aria-current="true" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/blog/han-river-551-history-check/" hreflang="th" lang="th">ไทย</a><a href="/vi/blog/han-river-551-history-check/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/blog/han-river-551-history-check/" hreflang="tr" lang="tr">Türkçe</a></nav>
 </footer>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.foot-langs a[hreflang]');if(a)try{localStorage.setItem("iltonggi-lang",a.getAttribute('hreflang'))}catch(x){}});</script>
+<script>(function(){var s=document.querySelector('select.lang-select');if(!s)return;s.addEventListener('change',function(){var l=s.options[s.selectedIndex].getAttribute('data-lang');try{localStorage.setItem("iltonggi-lang",l);localStorage.setItem("ipe_lang",l)}catch(x){}location.href=s.value;});})();</script>
 </body>
 </html>

@@ -6,7 +6,7 @@
 
 Sources: content/<tag>.json (all copy), CSS in assets/site.css. The language list, order and names come from ipe_web_kit.languages (vendor/, locked).
 Layout follows still.ipe.rest: root (/) = English = x-default, plus /<tag>/ for every language
-(en included, own canonical); hreflang + x-default on every page; language links in the footer;
+(en included, own canonical); hreflang + x-default on every page; language select in the header;
 every page that opens without a language prefix picks the language itself (?lang= > saved choice > browser language > English, see scripts/lang_resolve.js). Stdlib only, Python 3.8+.
 """
 import hashlib
@@ -146,8 +146,16 @@ def head(t, lang, page, root, title, desc, extra="", robots="index,follow", cano
 '''
 
 
-def header(t, lang, root):
+def lang_target(l, path, root):
+    return path if root and l == "en" else "/" + l + path
+
+
+def header(t, lang, root, path):
     p = prefix(lang, root)
+    options = "".join(
+        '<option value="%s" data-lang="%s" lang="%s"%s>%s</option>' % (
+            lang_target(l, path, root), l, l, " selected" if l == lang else "", NATIVE[l])
+        for l in LANGS)
     return f'''<a class="skip-link" href="#content">{esc(t['skip'])}</a>
 <header class="site-header">
   <div class="site-header__inner container">
@@ -162,6 +170,7 @@ def header(t, lang, root):
       <a href="{p}{blog.list_path(1)}">{esc(blog.ui_all()[blog_code(lang)]['nav'])}</a>
       <a href="{p}/support/">{esc(t['nav_support'])}</a>
     </nav>
+    <select class="lang-select" aria-label="{esc(t['lang_aria'])}">{options}</select>
   </div>
 </header>
 
@@ -170,11 +179,6 @@ def header(t, lang, root):
 
 def footer(t, lang, page, root):
     p = prefix(lang, root)
-    langs = "".join(
-        '<a href="%s"%s hreflang="%s" lang="%s">%s</a>' % (
-            (PATH[page] if root and l == "en" else "/" + l + PATH[page]),
-            ' aria-current="true"' if l == lang else "", l, l, NATIVE[l])
-        for l in LANGS)
     return f'''
 <footer class="site-footer">
   <div class="site-footer__inner container">
@@ -190,12 +194,12 @@ def footer(t, lang, page, root):
       <a href="{p}/support/">{esc(t['nav_support'])}</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="{esc(t['lang_aria'])}">{langs}</nav>
 </footer>
-{FOOT_LANG_SCRIPT % json.dumps(LANG_KEY)}'''
+{FOOT_LANG_SCRIPT % (json.dumps(LANG_KEY), json.dumps(COMMON_LANG_KEY))}'''
 
 
 LANG_KEY = "iltonggi-lang"
+COMMON_LANG_KEY = "ipe_lang"  # shared by the ipe sites: the language choice is remembered under both keys, ipe_lang read first
 LANG_JS = (ROOT / "scripts" / "lang_resolve.js").read_text(encoding="utf-8").split("*/", 1)[1].strip()
 # Every page that opens WITHOUT a language prefix (/, /privacy/, /terms/, /support/, /blog/..., not 404.html): inline in <head>, runs
 # before first paint. Saves the language on ?lang=xx, then leaves for the same page under /xx/ (replace, so Back works) -- but only when that
@@ -205,11 +209,11 @@ LANG_JS = (ROOT / "scripts" / "lang_resolve.js").read_text(encoding="utf-8").spl
 LANG_MARK = "<!--LANG-REDIRECT-->\n"  # head() puts it on a prefix-less page; build() swaps it for the script
 PAGE_LANG_SCRIPT = (
     "<script>(function(){" + LANG_JS + "\n"
-    "var SUP=%s,AV=%s,KEY=%s,st=null,pm=/^\\/([A-Za-z]{2,3}(?:-[A-Za-z]{2,4})?)\\//.exec(location.pathname);\n"
+    "var SUP=%s,AV=%s,KEY=%s,CK=%s,st=null,pm=/^\\/([A-Za-z]{2,3}(?:-[A-Za-z]{2,4})?)\\//.exec(location.pathname);\n"
     "if(pm&&SUP.indexOf(pm[1])>=0)return;\n"
-    "try{st=localStorage.getItem(KEY)}catch(e){}\n"
+    "try{st=localStorage.getItem(CK)||localStorage.getItem(KEY)}catch(e){}\n"
     "var r=ltResolve({search:location.search,stored:st,languages:navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language],supported:SUP});\n"
-    "if(r.from==='url'){try{localStorage.setItem(KEY,r.lang)}catch(e){}}\n"
+    "if(r.from==='url'){try{localStorage.setItem(KEY,r.lang);localStorage.setItem(CK,r.lang)}catch(e){}}\n"
     "var q=ltStrip(location.search);\n"
     "if(r.lang!=='en'&&AV.indexOf(r.lang)>=0){location.replace('/'+r.lang+location.pathname+q+location.hash)}\n"
     "else if(/[?&]lang=/.test(location.search)&&history.replaceState){history.replaceState(null,'',location.pathname+q+location.hash)}\n"
@@ -222,14 +226,15 @@ def add_lang_script(files):
         if LANG_MARK not in text:
             continue
         have = [l for l in LANGS if l != "en" and "%s/%s" % (l, rel) in files]
-        files[rel] = text.replace(LANG_MARK, PAGE_LANG_SCRIPT % (json.dumps(LANGS), json.dumps(have), json.dumps(LANG_KEY)), 1)
+        files[rel] = text.replace(LANG_MARK, PAGE_LANG_SCRIPT % (json.dumps(LANGS), json.dumps(have), json.dumps(LANG_KEY), json.dumps(COMMON_LANG_KEY)), 1)
     return files
 
 
-# Every page: choosing a language in the footer menu remembers it.
+# Every page: choosing a language in the header select remembers it under both keys, then goes to that language's page.
 FOOT_LANG_SCRIPT = (
-    "<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.foot-langs a[hreflang]');"
-    "if(a)try{localStorage.setItem(%s,a.getAttribute('hreflang'))}catch(x){}});</script>\n")
+    "<script>(function(){var s=document.querySelector('select.lang-select');if(!s)return;"
+    "s.addEventListener('change',function(){var l=s.options[s.selectedIndex].getAttribute('data-lang');"
+    "try{localStorage.setItem(%s,l);localStorage.setItem(%s,l)}catch(x){}location.href=s.value;});})();</script>\n")
 
 
 def home(t, lang, root):
@@ -254,7 +259,7 @@ def home(t, lang, root):
         "inLanguage": lang, "gamePlatform": "iOS", "publisher": {"@type": "Organization", "name": "ipe Studio", "url": "https://ipe.rest/"},
     }, ensure_ascii=False)
     extra = '<script type="application/ld+json">%s</script>\n' % ld
-    out = head(t, lang, "home", root, t["home_title"], t["desc"], extra) + header(t, lang, root)
+    out = head(t, lang, "home", root, t["home_title"], t["desc"], extra) + header(t, lang, root, PATH["home"])
     out += f'''<main id="content">
   <section class="hero section">
     <div class="hero__grid container-wide">
@@ -343,7 +348,7 @@ def doc(t, lang, page, root):
         meta = '      <p class="meta">%s</p>\n' % esc(t["privacy_meta_line"] if page == "privacy" else t["meta_line"])
     # [[privacy]] placeholder is raw-escaped by esc(); restore it
     body = body.replace("[[privacy]]", '<a href="%s/privacy/">%s</a>' % (p, esc(t["privacy_link"])))
-    out = head(t, lang, page, root, "%s — %s" % (d["title"], t["name"]), d["desc"]) + header(t, lang, root)
+    out = head(t, lang, page, root, "%s — %s" % (d["title"], t["name"]), d["desc"]) + header(t, lang, root, PATH[page])
     out += f'''<main id="content">
   <section class="doc">
     <div class="container doc__body">
@@ -366,7 +371,7 @@ def not_found(data):
             "/" + l if l != "en" else "", esc(data[l]["nav_support"]))
         for l in LANGS)
     out = head(t, "en", "home", True, t["nf"]["title"] + " — " + t["name"], t["nf"]["desc"],
-               robots="noindex, follow", canonical=SITE + "/404.html", alt=False) + header(t, "en", True)
+               robots="noindex, follow", canonical=SITE + "/404.html", alt=False) + header(t, "en", True, PATH["home"])
     out += f'''<main id="content">
   <section class="doc">
     <div class="container doc__body">
@@ -379,7 +384,7 @@ def not_found(data):
   </section>
 </main>
 '''
-    return out + footer(t, "en", "home", True).replace('<nav class="foot-langs', '<nav hidden class="foot-langs', 1) + "</body>\n</html>\n"
+    return out + footer(t, "en", "home", True) + "</body>\n</html>\n"
 
 
 def redirect_page(target):

@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=53895628">
+<link rel="stylesheet" href="/assets/site.css?v=11291fe5">
 <link rel="prev" href="https://iltonggi.ipe.rest/id/journal/">
 <link rel="alternate" type="application/rss+xml" title="Proses pembuatan Iltonggi (RSS)" href="/blog/feed.xml">
 <link rel="alternate" type="application/atom+xml" title="Proses pembuatan Iltonggi (Atom)" href="/blog/atom.xml">
@@ -64,6 +64,7 @@
       <a href="/id/journal/">Jurnal</a>
       <a href="/id/support/">Dukungan</a>
     </nav>
+    <select class="lang-select" aria-label="Bahasa"><option value="/en/journal/page/2/" data-lang="en" lang="en">English</option><option value="/ko/journal/page/2/" data-lang="ko" lang="ko">한국어</option><option value="/ja/journal/page/2/" data-lang="ja" lang="ja">日本語</option><option value="/zh-Hant/journal/page/2/" data-lang="zh-Hant" lang="zh-Hant">繁體中文</option><option value="/es/journal/page/2/" data-lang="es" lang="es">Español</option><option value="/pt-BR/journal/page/2/" data-lang="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr/journal/page/2/" data-lang="fr" lang="fr">Français</option><option value="/de/journal/page/2/" data-lang="de" lang="de">Deutsch</option><option value="/id/journal/page/2/" data-lang="id" lang="id" selected>Bahasa Indonesia</option><option value="/th/journal/page/2/" data-lang="th" lang="th">ไทย</option><option value="/vi/journal/page/2/" data-lang="vi" lang="vi">Tiếng Việt</option><option value="/tr/journal/page/2/" data-lang="tr" lang="tr">Türkçe</option></select>
   </div>
 </header>
 
@@ -157,8 +158,7 @@
       <a href="/id/support/">Dukungan</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="Bahasa"><a href="/en/journal/page/2/" hreflang="en" lang="en">English</a><a href="/ko/journal/page/2/" hreflang="ko" lang="ko">한국어</a><a href="/ja/journal/page/2/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/journal/page/2/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/journal/page/2/" hreflang="es" lang="es">Español</a><a href="/pt-BR/journal/page/2/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/journal/page/2/" hreflang="fr" lang="fr">Français</a><a href="/de/journal/page/2/" hreflang="de" lang="de">Deutsch</a><a href="/id/journal/page/2/" aria-current="true" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/journal/page/2/" hreflang="th" lang="th">ไทย</a><a href="/vi/journal/page/2/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/journal/page/2/" hreflang="tr" lang="tr">Türkçe</a></nav>
 </footer>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.foot-langs a[hreflang]');if(a)try{localStorage.setItem("iltonggi-lang",a.getAttribute('hreflang'))}catch(x){}});</script>
+<script>(function(){var s=document.querySelector('select.lang-select');if(!s)return;s.addEventListener('change',function(){var l=s.options[s.selectedIndex].getAttribute('data-lang');try{localStorage.setItem("iltonggi-lang",l);localStorage.setItem("ipe_lang",l)}catch(x){}location.href=s.value;});})();</script>
 </body>
 </html>

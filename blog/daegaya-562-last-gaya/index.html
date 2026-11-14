@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=53895628">
+<link rel="stylesheet" href="/assets/site.css?v=11291fe5">
 <script>(function(){function ltNorm(code, supported) {
   /* code (en, ko-KR, zh_TW, pt, in ...) -> the supported tag it means (zh-Hant, pt-BR ...) or null. Same rules as ipe_web_kit.languages.resolve:
      zh -> zh-Hant only for Hant/TW/HK/MO (Simplified is not supported), pt* -> pt-BR, in -> id. */
@@ -80,11 +80,11 @@ function ltResolve(o) {
   for (var i = 0; i < list.length; i++) { v = ltNorm(list[i], s); if (v) return { lang: v, from: 'browser' }; }
   return { lang: 'en', from: 'default' };
 }
-var SUP=["en", "ko", "ja", "zh-Hant", "es", "pt-BR", "fr", "de", "id", "th", "vi", "tr"],AV=["ko", "ja", "zh-Hant", "es", "pt-BR", "fr", "de", "id", "th", "vi", "tr"],KEY="iltonggi-lang",st=null,pm=/^\/([A-Za-z]{2,3}(?:-[A-Za-z]{2,4})?)\//.exec(location.pathname);
+var SUP=["en", "ko", "ja", "zh-Hant", "es", "pt-BR", "fr", "de", "id", "th", "vi", "tr"],AV=["ko", "ja", "zh-Hant", "es", "pt-BR", "fr", "de", "id", "th", "vi", "tr"],KEY="iltonggi-lang",CK="ipe_lang",st=null,pm=/^\/([A-Za-z]{2,3}(?:-[A-Za-z]{2,4})?)\//.exec(location.pathname);
 if(pm&&SUP.indexOf(pm[1])>=0)return;
-try{st=localStorage.getItem(KEY)}catch(e){}
+try{st=localStorage.getItem(CK)||localStorage.getItem(KEY)}catch(e){}
 var r=ltResolve({search:location.search,stored:st,languages:navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language],supported:SUP});
-if(r.from==='url'){try{localStorage.setItem(KEY,r.lang)}catch(e){}}
+if(r.from==='url'){try{localStorage.setItem(KEY,r.lang);localStorage.setItem(CK,r.lang)}catch(e){}}
 var q=ltStrip(location.search);
 if(r.lang!=='en'&&AV.indexOf(r.lang)>=0){location.replace('/'+r.lang+location.pathname+q+location.hash)}
 else if(/[?&]lang=/.test(location.search)&&history.replaceState){history.replaceState(null,'',location.pathname+q+location.hash)}
@@ -112,6 +112,7 @@ else if(/[?&]lang=/.test(location.search)&&history.replaceState){history.replace
       <a href="/journal/">Journal</a>
       <a href="/support/">Support</a>
     </nav>
+    <select class="lang-select" aria-label="Language"><option value="/blog/daegaya-562-last-gaya/" data-lang="en" lang="en" selected>English</option><option value="/ko/blog/daegaya-562-last-gaya/" data-lang="ko" lang="ko">한국어</option><option value="/ja/blog/daegaya-562-last-gaya/" data-lang="ja" lang="ja">日本語</option><option value="/zh-Hant/blog/daegaya-562-last-gaya/" data-lang="zh-Hant" lang="zh-Hant">繁體中文</option><option value="/es/blog/daegaya-562-last-gaya/" data-lang="es" lang="es">Español</option><option value="/pt-BR/blog/daegaya-562-last-gaya/" data-lang="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr/blog/daegaya-562-last-gaya/" data-lang="fr" lang="fr">Français</option><option value="/de/blog/daegaya-562-last-gaya/" data-lang="de" lang="de">Deutsch</option><option value="/id/blog/daegaya-562-last-gaya/" data-lang="id" lang="id">Bahasa Indonesia</option><option value="/th/blog/daegaya-562-last-gaya/" data-lang="th" lang="th">ไทย</option><option value="/vi/blog/daegaya-562-last-gaya/" data-lang="vi" lang="vi">Tiếng Việt</option><option value="/tr/blog/daegaya-562-last-gaya/" data-lang="tr" lang="tr">Türkçe</option></select>
   </div>
 </header>
 
@@ -189,8 +190,7 @@ else if(/[?&]lang=/.test(location.search)&&history.replaceState){history.replace
       <a href="/support/">Support</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="Language"><a href="/blog/daegaya-562-last-gaya/" aria-current="true" hreflang="en" lang="en">English</a><a href="/ko/blog/daegaya-562-last-gaya/" hreflang="ko" lang="ko">한국어</a><a href="/ja/blog/daegaya-562-last-gaya/" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/blog/daegaya-562-last-gaya/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/blog/daegaya-562-last-gaya/" hreflang="es" lang="es">Español</a><a href="/pt-BR/blog/daegaya-562-last-gaya/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/blog/daegaya-562-last-gaya/" hreflang="fr" lang="fr">Français</a><a href="/de/blog/daegaya-562-last-gaya/" hreflang="de" lang="de">Deutsch</a><a href="/id/blog/daegaya-562-last-gaya/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/blog/daegaya-562-last-gaya/" hreflang="th" lang="th">ไทย</a><a href="/vi/blog/daegaya-562-last-gaya/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/blog/daegaya-562-last-gaya/" hreflang="tr" lang="tr">Türkçe</a></nav>
 </footer>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.foot-langs a[hreflang]');if(a)try{localStorage.setItem("iltonggi-lang",a.getAttribute('hreflang'))}catch(x){}});</script>
+<script>(function(){var s=document.querySelector('select.lang-select');if(!s)return;s.addEventListener('change',function(){var l=s.options[s.selectedIndex].getAttribute('data-lang');try{localStorage.setItem("iltonggi-lang",l);localStorage.setItem("ipe_lang",l)}catch(x){}location.href=s.value;});})();</script>
 </body>
 </html>

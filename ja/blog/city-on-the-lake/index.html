@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=53895628">
+<link rel="stylesheet" href="/assets/site.css?v=11291fe5">
 <link rel="alternate" type="application/rss+xml" title="一統記の制作過程 (RSS)" href="/blog/feed.xml">
 <link rel="alternate" type="application/atom+xml" title="一統記の制作過程 (Atom)" href="/blog/atom.xml">
 <meta property="article:published_time" content="2026-11-10T12:00:00+09:00">
@@ -67,6 +67,7 @@
       <a href="/ja/journal/">ジャーナル</a>
       <a href="/ja/support/">サポート</a>
     </nav>
+    <select class="lang-select" aria-label="言語"><option value="/en/blog/city-on-the-lake/" data-lang="en" lang="en">English</option><option value="/ko/blog/city-on-the-lake/" data-lang="ko" lang="ko">한국어</option><option value="/ja/blog/city-on-the-lake/" data-lang="ja" lang="ja" selected>日本語</option><option value="/zh-Hant/blog/city-on-the-lake/" data-lang="zh-Hant" lang="zh-Hant">繁體中文</option><option value="/es/blog/city-on-the-lake/" data-lang="es" lang="es">Español</option><option value="/pt-BR/blog/city-on-the-lake/" data-lang="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr/blog/city-on-the-lake/" data-lang="fr" lang="fr">Français</option><option value="/de/blog/city-on-the-lake/" data-lang="de" lang="de">Deutsch</option><option value="/id/blog/city-on-the-lake/" data-lang="id" lang="id">Bahasa Indonesia</option><option value="/th/blog/city-on-the-lake/" data-lang="th" lang="th">ไทย</option><option value="/vi/blog/city-on-the-lake/" data-lang="vi" lang="vi">Tiếng Việt</option><option value="/tr/blog/city-on-the-lake/" data-lang="tr" lang="tr">Türkçe</option></select>
   </div>
 </header>
 
@@ -146,8 +147,7 @@
       <a href="/ja/support/">サポート</a>
     </nav>
   </div>
-  <nav class="foot-langs container" aria-label="言語"><a href="/en/blog/city-on-the-lake/" hreflang="en" lang="en">English</a><a href="/ko/blog/city-on-the-lake/" hreflang="ko" lang="ko">한국어</a><a href="/ja/blog/city-on-the-lake/" aria-current="true" hreflang="ja" lang="ja">日本語</a><a href="/zh-Hant/blog/city-on-the-lake/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="/es/blog/city-on-the-lake/" hreflang="es" lang="es">Español</a><a href="/pt-BR/blog/city-on-the-lake/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/blog/city-on-the-lake/" hreflang="fr" lang="fr">Français</a><a href="/de/blog/city-on-the-lake/" hreflang="de" lang="de">Deutsch</a><a href="/id/blog/city-on-the-lake/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/th/blog/city-on-the-lake/" hreflang="th" lang="th">ไทย</a><a href="/vi/blog/city-on-the-lake/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/tr/blog/city-on-the-lake/" hreflang="tr" lang="tr">Türkçe</a></nav>
 </footer>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.foot-langs a[hreflang]');if(a)try{localStorage.setItem("iltonggi-lang",a.getAttribute('hreflang'))}catch(x){}});</script>
+<script>(function(){var s=document.querySelector('select.lang-select');if(!s)return;s.addEventListener('change',function(){var l=s.options[s.selectedIndex].getAttribute('data-lang');try{localStorage.setItem("iltonggi-lang",l);localStorage.setItem("ipe_lang",l)}catch(x){}location.href=s.value;});})();</script>
 </body>
 </html>
