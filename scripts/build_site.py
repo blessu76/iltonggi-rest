@@ -90,8 +90,15 @@ def url(lang, page, root):
     return SITE + prefix(lang, root) + PATH[page]
 
 
-def head(t, lang, page, root, title, desc, extra="", robots="index,follow", canonical=None, alt=True):
+def head(t, lang, page, root, title, desc, extra="", robots="index,follow", canonical=None, alt=True, image=None):
+    """image = absolute URL of the og/twitter picture (a post's hero); None = the site icon, no twitter card."""
     can = canonical or url(lang, page, root)
+    if image:
+        img_meta = ('<meta property="og:image" content="%s">\n<meta property="og:image:width" content="%d">\n'
+                    '<meta property="og:image:height" content="%d">\n<meta name="twitter:card" content="summary_large_image">\n'
+                    '<meta name="twitter:image" content="%s">\n') % (image, blog.HERO_SIZE[0], blog.HERO_SIZE[1], image)
+    else:
+        img_meta = '<meta property="og:image" content="%s%s">\n' % (SITE, asset("icon-512.png"))
     alts = ""
     if alt:
         alts = "".join('<link rel="alternate" hreflang="%s" href="%s">\n' % (l, url(l, page, False)) for l in LANGS)
@@ -115,8 +122,7 @@ def head(t, lang, page, root, title, desc, extra="", robots="index,follow", cano
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{can}">
-<meta property="og:image" content="{SITE}{asset('icon-512.png')}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+{img_meta}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONT}">
 <link rel="stylesheet" href="{asset('site.css')}">

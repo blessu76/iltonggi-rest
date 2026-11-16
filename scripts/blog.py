@@ -262,6 +262,26 @@ def post_path(slug):
     return "/blog/%s/" % slug
 
 
+# Hero picture per post (rule on the slug, which is the same in all 11 languages). First match wins; no match -> hero-general.
+HERO_RULES = [
+    (r"hangang|han-river|551", "hero-hangang-551.webp"),
+    (r"gwansanseong|kwansan|554", "hero-gwansanseong-554.webp"),
+    (r"daegaya|gaya|562", "hero-daegaya-562.webp"),
+    (r"map|strategy|battle|command|color|colour|land-grab|territory|border", "hero-map-strategy.webp"),
+    (r"sound|music|audio|bgm|sfx", "hero-sound.webp"),
+]
+HERO_DEFAULT = "hero-general.webp"
+HERO_SIZE = (1200, 630)
+
+
+def hero_file(slug):
+    """-> file name under assets/blog/ for the post's hero picture."""
+    for pat, name in HERO_RULES:
+        if re.search(pat, slug):
+            return name
+    return HERO_DEFAULT
+
+
 def time_tag(iso):
     return '<time datetime="%s" data-ipe-time>%s KST</time>' % (iso, iso[:10] + " " + iso[11:16])
 
@@ -387,7 +407,9 @@ def post_page(bs, data, t, ui, tag, root_, pre, p, posts_all):
         orig = bs.url(o, key, False)
         ai = '      <p class="meta ai-note">%s <a href="%s" hreflang="%s">%s</a></p>\n' % (
             esc(ui["ai_note"]), orig.replace(bs.SITE, ""), o, esc(ui["ai_orig"]))
-    out = bs.head(t, tag, key, root_, "%s — %s" % (meta["title"], t["name"]), meta["description"], extra)
+    hero = bs.asset("blog/" + hero_file(p["slug"]))
+    out = bs.head(t, tag, key, root_, "%s — %s" % (meta["title"], t["name"]), meta["description"], extra,
+                  image=bs.SITE + hero)
     out = out.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">')
     out += bs.header(t, tag, root_)
     out += f'''<main id="content">
@@ -396,7 +418,8 @@ def post_page(bs, data, t, ui, tag, root_, pre, p, posts_all):
       <p class="kicker">// blog · No. {p['no']}</p>
       <h1>{esc(meta['title'])}</h1>
       <p class="meta">{time_tag(iso)}</p>
-{ai}      <div class="post__body">
+{ai}      <figure class="post__hero"><img src="{hero}" alt="{esc(meta['title'])}" width="{HERO_SIZE[0]}" height="{HERO_SIZE[1]}" loading="eager" decoding="async" fetchpriority="high"></figure>
+      <div class="post__body">
 {render_body(body)}
       </div>
 {more_links(p, posts_all, lang, pre, ui)}      <div class="doc__links"><a href="{pre}/blog/">← {esc(ui['back'])}</a></div>
