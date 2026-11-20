@@ -17,8 +17,19 @@ class Ga4(unittest.TestCase):
     def setUpClass(cls):
         cls.files = bs.build()
         # the legacy /pt/ stubs only redirect to /pt-BR/ (no GA, no content)
-        cls.pages = {k: v for k, v in cls.files.items() if k.endswith(".html") and k.split("/")[0] != bs.LEGACY_PT}
+        # the 404 page is not an analytics page (no GA snippet, see test_404_has_no_ga)
+        cls.pages = {k: v for k, v in cls.files.items()
+                     if k.endswith(".html") and k.split("/")[0] != bs.LEGACY_PT and k != "404.html"}
         cls.data = bs.DATA
+
+    def test_404_has_no_ga(self):
+        self.assertNotIn(GA_ID, self.files["404.html"])
+        self.assertNotIn("googletagmanager", self.files["404.html"])
+
+    def test_snippet_skips_local_and_file_pages(self):
+        for needle in ("location.protocol==='file:'", "h==='localhost'", "h==='127.0.0.1'", "h==='::1'"):
+            self.assertIn(needle, bs.GA_SNIPPET)
+        self.assertLess(bs.GA_SNIPPET.index("var h=location.hostname"), bs.GA_SNIPPET.index("googletagmanager"))
 
     def test_constant_is_the_ipe_rest_property(self):
         self.assertEqual(bs.GA_MEASUREMENT_ID, GA_ID)
@@ -34,7 +45,7 @@ class Ga4(unittest.TestCase):
 
     def test_page_types_are_covered(self):
         for rel in ("index.html", "ko/index.html", "privacy/index.html", "terms/index.html", "support/index.html",
-                    "th/privacy/index.html", "de/privacy/index.html", "404.html", "blog/index.html"):
+                    "th/privacy/index.html", "de/privacy/index.html", "blog/index.html"):
             self.assertIn(rel, self.pages)
         self.assertTrue([k for k in self.pages if re.match(r"blog/[^/]+/index\.html$", k) and "page/" not in k])
         self.assertTrue([k for k in self.pages if re.match(r"ja/blog/[^/]+/index\.html$", k)])

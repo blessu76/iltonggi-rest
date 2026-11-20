@@ -61,6 +61,7 @@ FONT = ("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600"
 GA_MEASUREMENT_ID = "G-XG4BH800J0"
 GA_SNIPPET = (
     "<script>(function(){if(/[?&]app=1(&|$)/.test(location.search))return;var GA_ID='%s';"
+    "var h=location.hostname;if(location.protocol==='file:'||h==='localhost'||h==='127.0.0.1'||h==='0.0.0.0'||h==='::1'||h==='[::1]')return;"
     "var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);"
     "window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};"
     "window.gtag('js',new Date());window.gtag('config',GA_ID);"
@@ -103,7 +104,7 @@ def url(lang, page, root):
     return SITE + prefix(lang, root) + PATH[page]
 
 
-def head(t, lang, page, root, title, desc, extra="", robots="index,follow", canonical=None, alt=True):
+def head(t, lang, page, root, title, desc, extra="", robots="index,follow", canonical=None, alt=True, ga=True):
     can = canonical or url(lang, page, root)
     alts = ""
     if alt:
@@ -141,7 +142,7 @@ def head(t, lang, page, root, title, desc, extra="", robots="index,follow", cano
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONT}">
 <link rel="stylesheet" href="{asset('site.css')}">
-{LANG_MARK if root and canonical is None else ""}{extra}{GA_SNIPPET}</head>
+{LANG_MARK if root and canonical is None else ""}{extra}{GA_SNIPPET if ga else ""}</head>
 <body>
 '''
 
@@ -369,7 +370,7 @@ def not_found(data):
             "/" + l if l != "en" else "", esc(data[l]["nav_support"]))
         for l in LANGS)
     out = head(t, "en", "home", True, t["nf"]["title"] + " — " + t["name"], t["nf"]["desc"],
-               robots="noindex, follow", canonical=SITE + "/404.html", alt=False) + header(t, "en", True, home=True)
+               robots="noindex, follow", canonical=SITE + "/404.html", alt=False, ga=False) + header(t, "en", True, home=True)
     out += f'''<main id="content">
   <section class="doc">
     <div class="container doc__body">
