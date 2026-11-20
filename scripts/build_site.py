@@ -78,6 +78,26 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+def jsonld(obj):
+    """One JSON-LD block: ensure_ascii off (native scripts stay readable), and no "</" that could end the <script> early."""
+    return '<script type="application/ld+json">%s</script>\n' % json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+
+
+def faq_plain(t, a):
+    """The FAQ answer exactly as the page shows it (same placeholders as doc()/rich(), no markup)."""
+    return (a.replace("[[privacy]]", t["privacy_link"]).replace("{privacy}", "")
+            .replace("{mail}", MAIL).replace("{gaoptout}", "tools.google.com/dlpage/gaoptout"))
+
+
+def faq_ld(t, lang, root):
+    """FAQPage for the support page: the same questions and answers, in the same order, as the visible FAQ."""
+    return jsonld({
+        "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "url": url(lang, "support", root),
+        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": faq_plain(t, a)}}
+                       for q, a in t["support"]["faq"]],
+    })
+
+
 def asset(name):
     """/assets/<name>?v=<8 hex of the file bytes> — cache busting that changes only when the file does."""
     v = hashlib.sha256((ROOT / "assets" / name).read_bytes()).hexdigest()[:8]
@@ -252,12 +272,15 @@ def home(t, lang, root):
             <span style="background:var(--color-gaya)"></span>
           </div>''' if i == 2 else "")
         for i, f in enumerate(t["features"]))
-    ld = json.dumps({
+    # no price, rating, release date or store link: the game is not out yet
+    extra = jsonld({
+        "@context": "https://schema.org", "@type": "WebSite", "name": t["name"], "url": url(lang, "home", root), "inLanguage": lang,
+    }) + jsonld({
         "@context": "https://schema.org", "@type": "VideoGame", "name": t["name"], "alternateName": ["Iltonggi", "일통기", "一統記"],
-        "description": t["ld_desc"], "url": url(lang, "home", root), "image": SITE + asset("icon-512.png"),
-        "inLanguage": lang, "gamePlatform": "iOS", "publisher": {"@type": "Organization", "name": "ipe Studio", "url": "https://ipe.rest/"},
-    }, ensure_ascii=False)
-    extra = '<script type="application/ld+json">%s</script>\n' % ld
+        "description": t["ld_desc"], "genre": "Strategy", "url": url(lang, "home", root), "image": SITE + asset("icon-512.png"),
+        "inLanguage": lang, "gamePlatform": "iOS", "operatingSystem": "iOS",
+        "publisher": {"@type": "Organization", "name": "ipe Studio", "url": "https://ipe.rest/"},
+    })
     out = head(t, lang, "home", root, t["home_title"], t["desc"], extra) + header(t, lang, root)
     out += f'''<main id="content">
   <section class="hero section">
@@ -347,7 +370,8 @@ def doc(t, lang, page, root):
         meta = '      <p class="meta">%s</p>\n' % esc(t["privacy_meta_line"] if page == "privacy" else t["meta_line"])
     # [[privacy]] placeholder is raw-escaped by esc(); restore it
     body = body.replace("[[privacy]]", '<a href="%s/privacy/">%s</a>' % (p, esc(t["privacy_link"])))
-    out = head(t, lang, page, root, "%s — %s" % (d["title"], t["name"]), d["desc"]) + header(t, lang, root)
+    extra = faq_ld(t, lang, root) if page == "support" else ""
+    out = head(t, lang, page, root, "%s — %s" % (d["title"], t["name"]), d["desc"], extra) + header(t, lang, root)
     out += f'''<main id="content">
   <section class="doc">
     <div class="container doc__body">
