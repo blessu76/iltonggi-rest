@@ -7,7 +7,8 @@
     python3 scripts/publish_blog.py --slug my-slug  # a specific queued post instead of the first one
     python3 scripts/publish_blog.py --force         # allow a 2nd post on the same KST day
 
-The queue is `content/blog/queue/<NNN>-<slug>/` (NNN = order). All 12 files must pass the structure check and safety lint.
+The queue is `content/blog/queue/<NNN>-<slug>/` (NNN = order). All 12 files must carry `copy_review`
+and pass the structure check and safety lint.
 If a post was already published today the script exits 0 without doing anything. Under the slot gate, an empty queue
 without a post for today is a failure so the wrapper alerts and the gate retries.
 Any failure after files moved rolls the working tree back (it must be clean when the script starts) and exits 1.
@@ -64,6 +65,9 @@ def validate(d, slug, root):
     errs = ["%s" % e for lang, (meta, body) in files.items() for e in blog.body_errors(meta, body, lang)]
     if errs:
         raise blog.BlogError("body too short: " + "; ".join(errs))
+    unreviewed = [lang + ".md" for lang, (meta, _) in files.items() if not meta.get("copy_review")]
+    if unreviewed:
+        raise blog.BlogError("missing `copy_review`: " + ", ".join(unreviewed))
     for lang, (meta, body) in files.items():
         for w in blog.warnings(meta, body, lang) + blog.geo_warnings(body, lang):
             print("publish_blog: WARN " + w)
@@ -111,18 +115,8 @@ def main(argv=None):
         print(message, file=sys.stderr if scheduled else sys.stdout)
         return 1 if scheduled else 0
     d = queue[0]
-    try:
-        slug = queue_slug(d)
-        validate(d, slug, root)
-    except blog.BlogError as ex:
-        print("publish_blog: %s is not publishable: %s" % (d.name, ex), file=sys.stderr)
-        return 1  # non-zero -> the launchd wrapper raises the alert (never a silent skip)
-    if a.dry_run:
-        print("publish_blog: DRY RUN - would publish %s (%s) at %s" % (d.name, slug, when.isoformat()))
-        return 0
-
     git = not a.no_git
-    if git:
+    if git and not a.dry_run:
         if subprocess.run(["git", "status", "--porcelain"], cwd=str(root), capture_output=True, text=True).stdout.strip():
             print("publish_blog: working tree is not clean - refusing", file=sys.stderr)
             return 1
@@ -133,6 +127,16 @@ def main(argv=None):
         if not d.is_dir():
             print("publish_blog: %s disappeared after pull" % d.name, file=sys.stderr)
             return 1 if scheduled else 0
+    try:
+        slug = queue_slug(d)
+        validate(d, slug, root)
+    except blog.BlogError as ex:
+        print("publish_blog: %s is not publishable: %s" % (d.name, ex), file=sys.stderr)
+        return 1  # non-zero -> the launchd wrapper raises the alert (never a silent skip)
+    if a.dry_run:
+        print("publish_blog: DRY RUN - would publish %s (%s) at %s" % (d.name, slug, when.isoformat()))
+        return 0
+
     dest = root / "content" / "blog" / "posts" / slug
     try:
         shutil.move(str(d), str(dest))

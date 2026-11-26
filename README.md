@@ -27,7 +27,7 @@ translation_of: en        # en·ko 원문에는 쓰지 않음
 2. `python3 scripts/blog.py`로 12개 파일, front matter, 본문 문법, 안전 린트를 검사한 뒤 커밋한다.
 3. 대기열 폴더는 **발행 스크립트만 비운다**(사람은 더하기만). 이미 올라간 글을 고치려면 `content/blog/posts/<slug>/` 파일을 직접 고치고(`updated: …+09:00` 추가) 빌드.
 
-**발행**은 `python3 scripts/publish_blog.py`로 실행한다. 대기열 첫 글을 `posts/`로 옮기고 KST `date`와 `published`를 붙인 뒤 빌드, 검사, 테스트, 커밋, `pull --rebase`, `push origin HEAD:main` 순서로 진행한다. `--dry-run`으로 미리 확인할 수 있고 `--no-push`, `--slug`, 같은 날 추가 발행용 `--force`를 지원한다.
+**발행**은 `python3 scripts/publish_blog.py`로 실행한다. 대기열 첫 글의 12개 언어에 Iris 검수를 기록한 `copy_review`가 있어야 한다. 한 언어라도 기록이 비어 있으면 해당 파일명을 알리고 그 슬롯의 발행을 보류한다. 통과하면 글을 `posts/`로 옮기고 KST `date`와 `published`를 붙인 뒤 빌드, 검사, 테스트, 커밋, `pull --rebase`, `push origin HEAD:main` 순서로 진행한다. `--dry-run`으로 미리 확인할 수 있고 `--no-push`, `--slug`, 같은 날 추가 발행용 `--force`를 지원한다.
 
 **자동 실행**은 맥미니 launchd가 KST 12:00~17:59 중 하루 한 슬롯을 고르고, 실패하면 18:45까지 15분 단위로 재시도한다. 당일자 글이 아직 없고 대기열이 비어 있으면 알림을 보낸다. 설치·확인은 `scripts/launchd/README.md`를 참고한다.
 

@@ -26,7 +26,7 @@ def write_post(base, folder, slug, published=None, bad=None, pad=310):
         if bad and l == "de":
             body += "\n" + bad + "\n"
         (d / (l + ".md")).write_text(
-            "---\ntitle: T %s\ndescription: D %s\ndate: 2026-10-29\nslug: %s\nlang: %s\n%s%s---\n\n%s" % (l, l, slug, l, tr, pub, body),
+            "---\ntitle: T %s\ndescription: D %s\ndate: 2026-10-29\nslug: %s\nlang: %s\ncopy_review: iris\n%s%s---\n\n%s" % (l, l, slug, l, tr, pub, body),
             encoding="utf-8")
     return d
 
@@ -113,6 +113,7 @@ class Blog(unittest.TestCase):
             for l in blog.LANGS:
                 m, _ = blog.parse((posts / "first" / (l + ".md")).read_text(encoding="utf-8"))
                 self.assertEqual((m["date"], m["published"]), ("2026-11-26", "2026-11-26T12:00:00+09:00"))
+                self.assertEqual(m["copy_review"], "iris")
             first, = blog.load_posts(tmp)
             self.assertEqual(set(first["files"]), set(blog.LANGS))
             with patch.dict(bs.PATH):
@@ -159,6 +160,23 @@ class Blog(unittest.TestCase):
             sg.save_state(state, {"date": "2026-11-26", "time": "16:00", "published": False})
             self.assertEqual(tick("16:45"), 0)
             self.assertTrue(sg.load_state(state)["published"])
+
+    def test_publish_refuses_unreviewed_languages(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            queue = Path(tmp) / "content" / "blog" / "queue"
+            post = write_post(queue, "001-first", "first")
+            for lang, replacement in (("ko", ""), ("zh-Hant", "copy_review: \n")):
+                path = post / (lang + ".md")
+                path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris\n", replacement), encoding="utf-8")
+            write_post(queue, "002-second", "second")
+            with self.assertRaisesRegex(blog.BlogError, r"missing `copy_review`: ko\.md, zh-Hant\.md"):
+                pb.validate(post, "first", tmp)
+            args = ["--root", tmp, "--no-git", "--at", "2026-11-27T13:00:00+09:00"]
+            self.assertEqual(pb.main(args + ["--dry-run"]), 1)
+            self.assertEqual(pb.main(args + ["--slug", "first", "--force"]), 1)
+            self.assertEqual(pb.main(args), 1)
+            self.assertTrue(post.is_dir())
+            self.assertFalse((queue.parent / "posts").exists())
 
     def test_publish_refuses_bad(self):
         tmp = Path(tempfile.mkdtemp())
