@@ -46,9 +46,8 @@ def next_arrow(lang):
 
 
 def blog_code(tag):
-    """The blog posts and blog UI strings exist for the 9 older languages (pt = pt-BR); zh-Hant, th and tr show the English post."""
-    c = languages.legacy_code(tag)
-    return c if c in blog.LANGS else "en"
+    """Look up the journal's shared UI strings (pt = pt-BR)."""
+    return languages.legacy_code(tag)
 
 
 PAGES = ("home", "support")

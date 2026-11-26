@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish the next queued blog post (daily 12:00 KST, run by launchd on the Mac mini — see scripts/launchd/README.md).
+"""Publish the next queued blog post (daily KST slot, run by launchd — see scripts/launchd/README.md).
 
     python3 scripts/publish_blog.py                 # next post in content/blog/queue/ -> posts/, build, test, commit, push main
     python3 scripts/publish_blog.py --dry-run       # validate + say what would happen; writes nothing
@@ -7,13 +7,14 @@
     python3 scripts/publish_blog.py --slug my-slug  # a specific queued post instead of the first one
     python3 scripts/publish_blog.py --force         # allow a 2nd post on the same KST day
 
-The queue is `content/blog/queue/<NNN>-<slug>/{en,ko,ja,zh,es,pt,id,ru,vi,fr,de}.md` (NNN = order; this script is the only writer of
-posts/, humans only add reviewed folders to the queue). Nothing is published unless all 11 files pass the structure check + the safety lint
-(scripts/blog.py). One post per KST day: if a post was already published today the script exits 0 without doing anything.
+The queue is `content/blog/queue/<NNN>-<slug>/` (NNN = order). All 12 files must pass the structure check and safety lint.
+If a post was already published today the script exits 0 without doing anything. Under the slot gate, an empty queue
+without a post for today is a failure so the wrapper alerts and the gate retries.
 Any failure after files moved rolls the working tree back (it must be clean when the script starts) and exits 1.
 """
 import argparse
 import datetime as dt
+import os
 import re
 import shutil
 import subprocess
@@ -96,16 +97,19 @@ def main(argv=None):
     when = now.astimezone(KST).replace(second=0, microsecond=0)
     today = when.date().isoformat()
 
-    queue = queue_dirs(root)
-    if a.slug:
-        queue = [d for d in queue if queue_slug(d) == a.slug]
-    if not queue:
-        print("publish_blog: queue is empty - nothing to publish (%s)" % today)
-        return 0
+    # The installed slot gate already sets this when it invokes the wrapper.
+    scheduled = os.environ.get("ILTONGGI_BLOG_ANYTIME") == "1" and not a.dry_run
     dup = published_today(root, today)
     if dup and not a.force:
         print("publish_blog: %s was already published today (%s) - skipping" % (dup, today))
         return 0
+    queue = queue_dirs(root)
+    if a.slug:
+        queue = [d for d in queue if queue_slug(d) == a.slug]
+    if not queue:
+        message = "publish_blog: queue is empty - nothing to publish (%s)" % today
+        print(message, file=sys.stderr if scheduled else sys.stdout)
+        return 1 if scheduled else 0
     d = queue[0]
     try:
         slug = queue_slug(d)
@@ -124,8 +128,11 @@ def main(argv=None):
             return 1
         run(["git", "pull", "--ff-only", "--quiet"], root)
         base = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(root), capture_output=True, text=True, check=True).stdout.strip()
-        if not d.is_dir():  # the pull removed it (another run published it first)
-            return 0
+        if published_today(root, today) and not a.force:
+            return 0  # another run published while this process pulled
+        if not d.is_dir():
+            print("publish_blog: %s disappeared after pull" % d.name, file=sys.stderr)
+            return 1 if scheduled else 0
     dest = root / "content" / "blog" / "posts" / slug
     try:
         shutil.move(str(d), str(dest))

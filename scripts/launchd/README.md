@@ -5,7 +5,7 @@
 `{"date","time","prev_date","prev_time","published"}` 를 읽어: 오늘이 아니면 오늘 `time` 을 뽑고 어제 값을 `prev_*` 로 옮긴다 → `지금>=time` 이고 `published=false` 일 때만 `scripts/launchd/iltonggi_blog_publish.sh`(래퍼)를 `ILTONGGI_BLOG_ANYTIME=1` 로 실행(18시대 재시도가 래퍼의 12~17시 가드에 막히지 않게 — 시간창은 게이트가 지킨다) → 종료코드 0 이면 `published=true`. 실패하면 false 로 두어 다음 15분 틱이 재시도, 알림은 래퍼가 낸다. 이미 발행됐으면 무시.
 테스트: `tests/test_slot_gate.py`(어제와 같은 시 제외·날짜 넘김·이미 발행 무시·실패 재시도).
 래퍼는 전용 클론 `~/.ipe/iltonggi-rest-publish` 를 `origin/main` 에 맞춘 뒤 `scripts/publish_blog.py` 를 돌린다: 대기열의 첫 글 → `content/blog/posts/` 로 옮기고 `date`·`published` 도장 → 빌드 → `--check` → 테스트 → 커밋 → `pull --rebase` → `push origin HEAD:main`. push 하면 GitHub Actions 가 배포한다(push 로 배포되므로 Actions `schedule` 지연과 무관). 실패하면 작업 트리를 되돌리고 종료코드 1, 대기열 글은 그대로 남는다.
-실패(종료코드≠0, 린트 오류 포함)하면 맥 알림 + `~/.ipe/logs/iltonggi-blog-publish.ALERT` 파일 + (선택) `ILTONGGI_BLOG_ALERT_CMD "<메시지>"` 훅. 원문(en/ko) 본문이 300단어(CJK 500자) 미만이면 오류로 발행 중단, 400단어(800자) 미만이면 경고. 로그: `~/.ipe/logs/iltonggi-blog-publish.log`. 대기열이 비어 있으면 "queue is empty" 만 남기고 끝낸다.
+실패(종료코드≠0, 린트 오류 포함)하면 맥 알림 + `~/.ipe/logs/iltonggi-blog-publish.ALERT` 파일 + (선택) `ILTONGGI_BLOG_ALERT_CMD "<메시지>"` 훅. 원문(en/ko) 본문이 300단어(CJK 500자) 미만이면 오류로 발행 중단, 400단어(800자) 미만이면 경고. 로그는 `~/.ipe/logs/iltonggi-blog-publish.log`에 남는다. 당일 글까지 확인한 뒤 대기열이 비어 있으면 자동 발행은 종료코드 1로 알리고 다음 틱에 다시 시도한다. 수동 확인과 `--dry-run`에서는 빈 대기열도 종료코드 0이다.
 
 ## 설치 (레포 밖 파일 — 이 폴더는 템플릿 사본)
 ```
