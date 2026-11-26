@@ -5,12 +5,15 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / "ops"))
 import blog  # noqa: E402
 import build_site as bs  # noqa: E402
 import publish_blog as pb  # noqa: E402
+import slot_gate as sg  # noqa: E402
 
 
 def write_post(base, folder, slug, published=None, bad=None, pad=310):
@@ -102,24 +105,60 @@ class Blog(unittest.TestCase):
             write_post(q, "002-second", "second")
             write_post(q, "001-first", "first")
             args = ["--root", str(tmp), "--no-git"]
-            self.assertEqual(pb.main(args + ["--dry-run", "--at", "2026-10-30T12:00:00+09:00"]), 0)
+            self.assertEqual(pb.main(args + ["--dry-run", "--at", "2026-11-26T12:00:00+09:00"]), 0)
             self.assertTrue((q / "001-first").exists())
-            self.assertEqual(pb.main(args + ["--at", "2026-10-30T12:00:00+09:00"]), 0)
+            self.assertEqual(pb.main(args + ["--at", "2026-11-26T12:00:00+09:00"]), 0)
             posts = tmp / "content" / "blog" / "posts"
             self.assertFalse((q / "001-first").exists())
             for l in blog.LANGS:
                 m, _ = blog.parse((posts / "first" / (l + ".md")).read_text(encoding="utf-8"))
-                self.assertEqual((m["date"], m["published"]), ("2026-10-30", "2026-10-30T12:00:00+09:00"))
-            self.assertEqual(len(blog.load_posts(tmp)), 1)
+                self.assertEqual((m["date"], m["published"]), ("2026-11-26", "2026-11-26T12:00:00+09:00"))
+            first, = blog.load_posts(tmp)
+            self.assertEqual(set(first["files"]), set(blog.LANGS))
+            with patch.dict(bs.PATH):
+                files, _ = blog.build(bs, bs.load(), tmp)
+            for lang in ("zh-Hant", "th", "tr"):
+                self.assertIn(f"<h1>T {lang}</h1>", files[f"{lang}/blog/first/index.html"])
+                self.assertIn(f'T {lang}</a>', files[f"{lang}/journal/index.html"])
+                self.assertIn(f'"inLanguage": "{lang}"', files[f"{lang}/blog/first/index.html"])
             # same KST day -> skipped; next day -> second
-            self.assertEqual(pb.main(args + ["--at", "2026-10-30T15:00:00+09:00"]), 0)
+            self.assertEqual(pb.main(args + ["--at", "2026-11-26T15:00:00+09:00"]), 0)
             self.assertTrue((q / "002-second").exists())
-            self.assertEqual(pb.main(args + ["--at", "2026-10-31T12:00:00+09:00"]), 0)
+            self.assertEqual(pb.main(args + ["--at", "2026-11-27T12:00:00+09:00"]), 0)
             got = blog.load_posts(tmp)
             self.assertEqual([(p["slug"], p["no"]) for p in got], [("second", 2), ("first", 1)])
-            self.assertEqual(pb.main(args + ["--at", "2026-11-01T12:00:00+09:00"]), 0)  # empty queue
+            with patch.dict("os.environ", {"ILTONGGI_BLOG_ANYTIME": "0"}):
+                self.assertEqual(pb.main(args + ["--at", "2026-11-28T12:00:00+09:00"]), 0)  # manual empty queue
         finally:
             shutil.rmtree(tmp)
+
+    def test_scheduled_empty_queue_retries_until_a_post_exists(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict("os.environ", {"ILTONGGI_BLOG_ANYTIME": "1"}):
+            state = Path(tmp) / "slot.json"
+            sg.save_state(state, {"date": "2026-11-26", "time": "16:00", "published": False})
+            args = ["--root", tmp, "--no-git"]
+
+            def tick(time, dry_run=False):
+                now = sg.dt.datetime.fromisoformat("2026-11-26T%s:00+09:00" % time)
+
+                def publisher(_wrapper, dry):
+                    return pb.main(args + ["--at", now.isoformat()] + (["--dry-run"] if dry else []))
+
+                return sg.run(now, state, publisher=publisher, dry_run=dry_run)
+
+            self.assertEqual(tick("16:00", dry_run=True), 0)
+            self.assertFalse(sg.load_state(state)["published"])
+            self.assertEqual(tick("16:00"), 1)
+            self.assertFalse(sg.load_state(state)["published"])
+            write_post(Path(tmp) / "content" / "blog" / "queue", "001-first", "first")
+            self.assertEqual(tick("16:15"), 0)
+            self.assertTrue(sg.load_state(state)["published"])
+            self.assertEqual(pb.queue_dirs(tmp), [])
+            self.assertEqual(tick("16:30"), 0)
+            # A state file recovered after publication can also complete with an empty queue.
+            sg.save_state(state, {"date": "2026-11-26", "time": "16:00", "published": False})
+            self.assertEqual(tick("16:45"), 0)
+            self.assertTrue(sg.load_state(state)["published"])
 
     def test_publish_refuses_bad(self):
         tmp = Path(tempfile.mkdtemp())
@@ -130,7 +169,7 @@ class Blog(unittest.TestCase):
             self.assertTrue((q / "001-leaky").exists())
             shutil.rmtree(q / "001-leaky")
             d = write_post(q, "001-short", "short")
-            (d / "ja.md").unlink()
+            (d / "th.md").unlink()
             self.assertEqual(pb.main(["--root", str(tmp), "--no-git"]), 1)
         finally:
             shutil.rmtree(tmp)
@@ -148,6 +187,7 @@ class Blog(unittest.TestCase):
             self.assertIn("journal/page/2/index.html", files)
             self.assertNotIn("ko/journal/page/11/index.html", files)
             self.assertIn("ko/blog/p11/index.html", files)  # post URLs stay under /blog/<slug>/
+            self.assertIn("<h1>T en</h1>", files["th/blog/p11/index.html"])  # legacy article fallback
             self.assertIn("blog/feed.xml", files)
             page = files["ja/blog/p00/index.html"]
             self.assertEqual(page.count('<link rel="alternate" hreflang="'), 12 + 1)  # 12 langs + x-default
