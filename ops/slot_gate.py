@@ -4,8 +4,9 @@
 launchd calls this every 15 minutes from 12:00 to 18:45 KST (ops/rest.ipe.iltonggi-blog-publish.plist). State: ~/.ipe/queue/iltonggi/slot.json
     {"date": "YYYY-MM-DD", "time": "HH:MM", "prev_date": ..., "prev_time": ..., "published": bool}
 On a new KST day it draws today's `time` in 12:00-17:59 (hour != yesterday's hour) and moves the old values to prev_*. Once now >= time and
-published is false it runs the publish wrapper (~/.ipe/bin/iltonggi_blog_publish.sh -> scripts/publish_blog.py) and sets published=true on exit 0.
-A failure leaves published=false, so the next 15-minute tick retries; the wrapper raises the ALERT itself.
+published is false it runs the publish wrapper (~/.ipe/bin/iltonggi_blog_publish.sh -> scripts/publish_blog.py). The gate sets published=true
+when the wrapper exits 0 and the publisher confirms a push or an existing post for today. An empty queue or a failure stays eligible for the
+next 15-minute tick; the wrapper raises the ALERT on failures.
 
     python3 ops/slot_gate.py [--dry-run] [--now 2026-11-13T14:10:00+09:00] [--state PATH] [--wrapper PATH]
 """
@@ -14,6 +15,7 @@ import datetime as dt
 import json
 import os
 import random
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -23,6 +25,9 @@ STATE = Path.home() / ".ipe" / "queue" / "iltonggi" / "slot.json"
 WRAPPER = Path.home() / ".ipe" / "bin" / "iltonggi_blog_publish.sh"
 FIRST_HOUR, LAST_HOUR = 12, 17            # the drawn time lies in 12:00-17:59
 WINDOW_END = (18, 45)                      # the last tick launchd makes
+# The wrapper passes these publisher lines through. A local-only publish has a " (not pushed)" suffix.
+PUSHED = re.compile(r"publish_blog: published \S+ at (\d{4}-\d{2}-\d{2})T\d{2}:\d{2}:\d{2}\+09:00")
+ALREADY_PUBLISHED = re.compile(r"publish_blog: \S+ was already published today \((\d{4}-\d{2}-\d{2})\) - skipping")
 
 
 def load_state(path):
@@ -68,7 +73,15 @@ def publish(wrapper, dry_run=False):
     env = dict(os.environ, ILTONGGI_BLOG_ANYTIME="1")  # the gate owns the time window; the wrapper's 12-17h guard would block 18:00-18:45 retries
     cmd = ["/bin/bash", str(wrapper)] + (["--dry-run"] if dry_run else [])
     print("$ " + " ".join(cmd), flush=True)
-    return subprocess.run(cmd, env=env).returncode
+    published_date = None
+    with subprocess.Popen(cmd, env=env, stdout=subprocess.PIPE, text=True, errors="replace") as proc:
+        for line in proc.stdout:
+            print(line, end="", flush=True)
+            message = line.rstrip("\n")
+            match = PUSHED.fullmatch(message) or ALREADY_PUBLISHED.fullmatch(message)
+            if match:
+                published_date = match[1]
+        return proc.wait(), published_date
 
 
 def run(now, state_path=STATE, wrapper=WRAPPER, dry_run=False, rng=random, publisher=publish):
@@ -86,13 +99,15 @@ def run(now, state_path=STATE, wrapper=WRAPPER, dry_run=False, rng=random, publi
     if not due(state, now):
         print("slot_gate: today's slot is %s - not yet (%s)" % (state["time"], now.strftime("%H:%M")))
         return 0
-    rc = publisher(wrapper, dry_run)
-    if rc == 0 and not dry_run:
+    rc, published_date = publisher(wrapper, dry_run)
+    if rc != 0:
+        print("slot_gate: publish failed (exit %d) - retrying on the next tick" % rc, file=sys.stderr)
+    elif not dry_run and published_date == today:
         state["published"] = True
         save_state(state_path, state)
         print("slot_gate: published for %s (slot %s)" % (today, state["time"]))
-    elif rc != 0:
-        print("slot_gate: publish failed (exit %d) - retrying on the next tick" % rc, file=sys.stderr)
+    elif not dry_run:
+        print("slot_gate: no publication confirmed for %s - retrying on the next tick" % today)
     return rc
 
 

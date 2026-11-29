@@ -1,12 +1,18 @@
 import datetime as dt
+import io
 import json
 import random
+import shlex
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "ops"))
+from test_blog import write_post
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "ops"))
 import slot_gate as sg  # noqa: E402
 
 KST = sg.KST
@@ -18,14 +24,16 @@ def at(s):
 
 class SlotGate(unittest.TestCase):
     def setUp(self):
-        self.tmp = Path(tempfile.mkdtemp())
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.tmp = Path(tmp.name)
         self.state = self.tmp / "q" / "slot.json"
         self.calls = []
 
     def publisher(self, rc=0):
         def f(wrapper, dry):
             self.calls.append(wrapper)
-            return rc
+            return rc, "2026-11-14"
         return f
 
     def tick(self, now, rc=0):
@@ -76,6 +84,49 @@ class SlotGate(unittest.TestCase):
         self.assertFalse(self.read()["published"])
         self.tick("2026-11-14T14:30:00+09:00")
         self.assertEqual(len(self.calls), 2)
+
+    def test_empty_queue_then_invalid_post_then_publish_at_last_tick(self):
+        self.write(date="2026-11-14", time="17:59", published=False)
+        queue = self.tmp / "content" / "blog" / "queue"
+        git = self.tmp / "git"
+        git.write_text("#!/bin/sh\nprintf '%s\\n' \"$*\" >> git-calls\n", encoding="utf-8")
+        git.chmod(0o700)
+        wrapper = self.tmp / "test-wrapper.sh"
+        cmd = [sys.executable, str(ROOT / "scripts" / "publish_blog.py"),
+               "--root", str(self.tmp), "--at", "2026-11-14T18:45:00+09:00"]
+        wrapper.write_text("PATH=%s:\"$PATH\" exec %s \"$@\"\n" % (shlex.quote(str(self.tmp)), shlex.join(cmd)),
+                           encoding="utf-8")
+        output = io.StringIO()
+        with redirect_stdout(output):
+            self.assertEqual(sg.run(at("2026-11-14T18:15:00+09:00"), self.state, wrapper), 0)
+        self.assertIn("queue is empty - nothing to publish (2026-11-14)", output.getvalue())
+        self.assertFalse(self.read()["published"])
+        self.assertFalse((self.tmp / "git-calls").exists())
+
+        post = write_post(queue, "001-first", "first", pad=100)
+        self.assertEqual(sg.run(at("2026-11-14T18:30:00+09:00"), self.state, wrapper), 1)
+        self.assertFalse(self.read()["published"])
+        self.assertTrue(post.is_dir())
+
+        write_post(queue, post.name, "first")
+        self.assertEqual(sg.run(at("2026-11-14T18:45:00+09:00"), self.state, wrapper), 0)
+        self.assertTrue(self.read()["published"])
+        self.assertTrue((self.tmp / "content" / "blog" / "posts" / "first" / "en.md").is_file())
+        self.assertIn("push --quiet origin HEAD:main", (self.tmp / "git-calls").read_text().splitlines())
+
+    def test_success_exit_needs_confirmation_for_today(self):
+        wrapper = self.tmp / "test-wrapper.sh"
+        for message, expected in (
+            ("publish_blog.py is not on main yet - nothing to do", False),
+            ("publish_blog: published first at 2026-11-13T14:15:00+09:00", False),
+            ("publish_blog: published first at 2026-11-14T14:15:00+09:00 (not pushed)", False),
+            ("publish_blog: first was already published today (2026-11-14) - skipping", True),
+        ):
+            with self.subTest(message=message):
+                self.write(date="2026-11-14", time="14:10", published=False)
+                wrapper.write_text("printf '%%s\\n' %s\n" % shlex.quote(message), encoding="utf-8")
+                self.assertEqual(sg.run(at("2026-11-14T14:15:00+09:00"), self.state, wrapper), 0)
+                self.assertIs(self.read()["published"], expected)
 
     def test_missing_state_creates_today_and_outside_window_is_idle(self):
         self.tick("2026-11-14T11:45:00+09:00")
