@@ -48,6 +48,14 @@ def published_today(root, today):
     return None
 
 
+def skip_if_published_today(root, today):
+    slug = published_today(root, today)
+    if not slug:
+        return False
+    print("publish_blog: %s was already published today (%s) - skipping" % (slug, today))
+    return True
+
+
 def validate(d, slug, root):
     if not blog.SLUG_RE.match(slug) or slug in blog.RESERVED:
         raise blog.BlogError("bad slug %r (kebab-case English, not a language code/feed/page)" % slug)
@@ -96,15 +104,13 @@ def main(argv=None):
     when = now.astimezone(KST).replace(second=0, microsecond=0)
     today = when.date().isoformat()
 
+    if not a.force and skip_if_published_today(root, today):
+        return 0
     queue = queue_dirs(root)
     if a.slug:
         queue = [d for d in queue if queue_slug(d) == a.slug]
     if not queue:
         print("publish_blog: queue is empty - nothing to publish (%s)" % today)
-        return 0
-    dup = published_today(root, today)
-    if dup and not a.force:
-        print("publish_blog: %s was already published today (%s) - skipping" % (dup, today))
         return 0
     d = queue[0]
     try:
@@ -123,9 +129,11 @@ def main(argv=None):
             print("publish_blog: working tree is not clean - refusing", file=sys.stderr)
             return 1
         run(["git", "pull", "--ff-only", "--quiet"], root)
-        base = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(root), capture_output=True, text=True, check=True).stdout.strip()
-        if not d.is_dir():  # the pull removed it (another run published it first)
+        if not a.force and skip_if_published_today(root, today):
             return 0
+        if not d.is_dir():  # the pull removed this entry
+            return 0
+        base = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(root), capture_output=True, text=True, check=True).stdout.strip()
     dest = root / "content" / "blog" / "posts" / slug
     try:
         shutil.move(str(d), str(dest))

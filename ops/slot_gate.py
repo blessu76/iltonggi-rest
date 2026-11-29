@@ -5,8 +5,8 @@ launchd calls this every 15 minutes from 12:00 to 18:45 KST (ops/rest.ipe.iltong
     {"date": "YYYY-MM-DD", "time": "HH:MM", "prev_date": ..., "prev_time": ..., "published": bool}
 On a new KST day it draws today's `time` in 12:00-17:59 (hour != yesterday's hour) and moves the old values to prev_*. Once now >= time and
 published is false it runs the publish wrapper (~/.ipe/bin/iltonggi_blog_publish.sh -> scripts/publish_blog.py). The gate sets published=true
-when the wrapper exits 0 and the publisher confirms a push or an existing post for today. An empty queue or a failure stays eligible for the
-next 15-minute tick; the wrapper raises the ALERT on failures.
+when the wrapper exits 0 and the publisher confirms a push or an existing post for today. An empty queue logs STOCK and stays eligible for
+the next 15-minute tick. The wrapper raises the ALERT on failures, which also stay eligible for retry.
 
     python3 ops/slot_gate.py [--dry-run] [--now 2026-11-13T14:10:00+09:00] [--state PATH] [--wrapper PATH]
 """
@@ -28,6 +28,7 @@ WINDOW_END = (18, 45)                      # the last tick launchd makes
 # The wrapper passes these publisher lines through. A local-only publish has a " (not pushed)" suffix.
 PUSHED = re.compile(r"publish_blog: published \S+ at (\d{4}-\d{2}-\d{2})T\d{2}:\d{2}:\d{2}\+09:00")
 ALREADY_PUBLISHED = re.compile(r"publish_blog: \S+ was already published today \((\d{4}-\d{2}-\d{2})\) - skipping")
+EMPTY_QUEUE = re.compile(r"publish_blog: queue is empty - nothing to publish \((\d{4}-\d{2}-\d{2})\)")
 
 
 def load_state(path):
@@ -74,6 +75,7 @@ def publish(wrapper, dry_run=False):
     cmd = ["/bin/bash", str(wrapper)] + (["--dry-run"] if dry_run else [])
     print("$ " + " ".join(cmd), flush=True)
     published_date = None
+    empty_queue_date = None
     with subprocess.Popen(cmd, env=env, stdout=subprocess.PIPE, text=True, errors="replace") as proc:
         for line in proc.stdout:
             print(line, end="", flush=True)
@@ -81,7 +83,10 @@ def publish(wrapper, dry_run=False):
             match = PUSHED.fullmatch(message) or ALREADY_PUBLISHED.fullmatch(message)
             if match:
                 published_date = match[1]
-        return proc.wait(), published_date
+            empty = EMPTY_QUEUE.fullmatch(message)
+            if empty:
+                empty_queue_date = empty[1]
+        return proc.wait(), published_date, empty_queue_date
 
 
 def run(now, state_path=STATE, wrapper=WRAPPER, dry_run=False, rng=random, publisher=publish):
@@ -99,9 +104,11 @@ def run(now, state_path=STATE, wrapper=WRAPPER, dry_run=False, rng=random, publi
     if not due(state, now):
         print("slot_gate: today's slot is %s - not yet (%s)" % (state["time"], now.strftime("%H:%M")))
         return 0
-    rc, published_date = publisher(wrapper, dry_run)
+    rc, published_date, empty_queue_date = publisher(wrapper, dry_run)
     if rc != 0:
         print("slot_gate: publish failed (exit %d) - retrying on the next tick" % rc, file=sys.stderr)
+    elif not dry_run and empty_queue_date == today:
+        print("STOCK iltonggi blog queue is empty (%s) - refill the queue for the next tick" % today)
     elif not dry_run and published_date == today:
         state["published"] = True
         save_state(state_path, state)
