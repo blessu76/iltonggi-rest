@@ -1,29 +1,32 @@
-import json
+import io
 import re
 import shutil
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stderr
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import blog  # noqa: E402
 import build_site as bs  # noqa: E402
+import check_blog_live as live  # noqa: E402
 import publish_blog as pb  # noqa: E402
 
 
-def write_post(base, folder, slug, published=None, bad=None, pad=310):
+def write_post(base, folder, slug, published=None, bad=None, pad=310, langs=blog.LANGS):
     d = Path(base) / folder
     d.mkdir(parents=True, exist_ok=True)
-    for l in blog.LANGS:
+    for l in langs:
         tr = "" if l in blog.ORIGINALS else "translation_of: en\n"
         pub = "published: %s\n" % published if published else ""
         body = "Hello **world** and [home](/).\n\n## Part\n\n- a\n- b\n\n" + "word " * pad
         if bad and l == "de":
             body += "\n" + bad + "\n"
         (d / (l + ".md")).write_text(
-            "---\ntitle: T %s\ndescription: D %s\ndate: 2026-10-29\nslug: %s\nlang: %s\n%s%s---\n\n%s" % (l, l, slug, l, tr, pub, body),
+            "---\ntitle: T %s\ndescription: D %s\ndate: 2026-10-29\nslug: %s\nlang: %s\ncopy_review: iris\n%s%s---\n\n%s" % (l, l, slug, l, tr, pub, body),
             encoding="utf-8")
     return d
 
@@ -102,24 +105,75 @@ class Blog(unittest.TestCase):
             write_post(q, "002-second", "second")
             write_post(q, "001-first", "first")
             args = ["--root", str(tmp), "--no-git"]
-            self.assertEqual(pb.main(args + ["--dry-run", "--at", "2026-10-30T12:00:00+09:00"]), 0)
+            self.assertEqual(pb.main(args + ["--dry-run", "--at", "2026-11-26T12:00:00+09:00"]), 0)
             self.assertTrue((q / "001-first").exists())
-            self.assertEqual(pb.main(args + ["--at", "2026-10-30T12:00:00+09:00"]), 0)
+            self.assertEqual(pb.main(args + ["--at", "2026-11-26T12:00:00+09:00"]), 0)
             posts = tmp / "content" / "blog" / "posts"
             self.assertFalse((q / "001-first").exists())
             for l in blog.LANGS:
                 m, _ = blog.parse((posts / "first" / (l + ".md")).read_text(encoding="utf-8"))
-                self.assertEqual((m["date"], m["published"]), ("2026-10-30", "2026-10-30T12:00:00+09:00"))
-            self.assertEqual(len(blog.load_posts(tmp)), 1)
+                self.assertEqual((m["date"], m["published"]), ("2026-11-26", "2026-11-26T12:00:00+09:00"))
+                self.assertEqual(m["copy_review"], "iris")
+            first, = blog.load_posts(tmp)
+            self.assertEqual(set(first["files"]), set(blog.LANGS))
+            with patch.dict(bs.PATH):
+                files, _ = blog.build(bs, bs.load(), tmp)
+            for lang in ("zh-Hant", "th", "tr"):
+                self.assertIn(f"<h1>T {lang}</h1>", files[f"{lang}/blog/first/index.html"])
+                self.assertIn(f'T {lang}</a>', files[f"{lang}/journal/index.html"])
+                self.assertIn(f'"inLanguage": "{lang}"', files[f"{lang}/blog/first/index.html"])
             # same KST day -> skipped; next day -> second
-            self.assertEqual(pb.main(args + ["--at", "2026-10-30T15:00:00+09:00"]), 0)
+            self.assertEqual(pb.main(args + ["--at", "2026-11-26T15:00:00+09:00"]), 0)
             self.assertTrue((q / "002-second").exists())
-            self.assertEqual(pb.main(args + ["--at", "2026-10-31T12:00:00+09:00"]), 0)
+            self.assertEqual(pb.main(args + ["--at", "2026-11-27T12:00:00+09:00"]), 0)
             got = blog.load_posts(tmp)
             self.assertEqual([(p["slug"], p["no"]) for p in got], [("second", 2), ("first", 1)])
-            self.assertEqual(pb.main(args + ["--at", "2026-11-01T12:00:00+09:00"]), 0)  # empty queue
+            self.assertEqual(pb.main(args + ["--at", "2026-11-28T12:00:00+09:00"]), 0)  # empty queue
         finally:
             shutil.rmtree(tmp)
+
+    def test_settings_waits_for_missing_translations_and_reviews(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            slug = "finding-your-way-around-settings"
+            queue = Path(tmp) / "content" / "blog" / "queue"
+            folder = "029-" + slug
+            for missing_files in (True, False):
+                with self.subTest(missing_files=missing_files):
+                    if missing_files:
+                        post = write_post(queue, folder, slug, langs=blog.LEGACY_LANGS)
+                    else:
+                        post = write_post(queue, folder, slug, langs=blog.EXTRA_LANGS)
+                        for lang in blog.EXTRA_LANGS:
+                            path = post / (lang + ".md")
+                            path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris\n", ""), encoding="utf-8")
+                    original = {p.name: p.read_bytes() for p in post.iterdir()}
+                    args = ["--root", tmp, "--no-git", "--at", "2026-12-03T13:00:00+09:00"]
+                    for mode in (["--dry-run"], []):
+                        output = io.StringIO()
+                        with redirect_stderr(output):
+                            self.assertEqual(pb.main(args + mode), 1)
+                        for lang in blog.EXTRA_LANGS:
+                            self.assertIn(lang + ".md", output.getvalue())
+                        self.assertIn(": missing" if missing_files else "missing `copy_review`", output.getvalue())
+                        self.assertEqual({p.name: p.read_bytes() for p in post.iterdir()}, original)
+                        self.assertFalse((queue.parent / "posts").exists())
+
+    def test_publish_refuses_unreviewed_languages(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            queue = Path(tmp) / "content" / "blog" / "queue"
+            post = write_post(queue, "001-first", "first")
+            for lang, replacement in (("ko", ""), ("zh-Hant", 'copy_review: " "\n')):
+                path = post / (lang + ".md")
+                path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris\n", replacement), encoding="utf-8")
+            write_post(queue, "002-second", "second")
+            with self.assertRaisesRegex(blog.BlogError, r"missing `copy_review`: ko\.md, zh-Hant\.md"):
+                pb.validate(post, "first", tmp)
+            args = ["--root", tmp, "--no-git", "--at", "2026-11-27T13:00:00+09:00"]
+            self.assertEqual(pb.main(args + ["--dry-run"]), 1)
+            self.assertEqual(pb.main(args + ["--slug", "first", "--force"]), 1)
+            self.assertEqual(pb.main(args), 1)
+            self.assertTrue(post.is_dir())
+            self.assertFalse((queue.parent / "posts").exists())
 
     def test_publish_refuses_bad(self):
         tmp = Path(tempfile.mkdtemp())
@@ -130,7 +184,7 @@ class Blog(unittest.TestCase):
             self.assertTrue((q / "001-leaky").exists())
             shutil.rmtree(q / "001-leaky")
             d = write_post(q, "001-short", "short")
-            (d / "ja.md").unlink()
+            (d / "th.md").unlink()
             self.assertEqual(pb.main(["--root", str(tmp), "--no-git"]), 1)
         finally:
             shutil.rmtree(tmp)
@@ -139,15 +193,29 @@ class Blog(unittest.TestCase):
         tmp = Path(tempfile.mkdtemp())
         try:
             for i in range(12):
-                write_post(tmp / "content" / "blog" / "posts", "p%02d" % i, "p%02d" % i, published="2026-10-%02dT12:00:00+09:00" % (i + 1))
-                for l in blog.LANGS:  # date must match published day
-                    f = tmp / "content" / "blog" / "posts" / ("p%02d" % i) / (l + ".md")
-                    f.write_text(f.read_text(encoding="utf-8").replace("date: 2026-10-29", "date: 2026-10-%02d" % (i + 1)), encoding="utf-8")
+                langs = blog.LEGACY_LANGS + (["zh-Hant"] if i == 11 else [])
+                post = write_post(tmp / "content" / "blog" / "posts", "p%02d" % i, "p%02d" % i,
+                                  published="2026-10-%02dT12:00:00+09:00" % (i + 1), langs=langs)
+                for lang in langs:
+                    f = post / (lang + ".md")
+                    text = f.read_text(encoding="utf-8").replace("date: 2026-10-29", "date: 2026-10-%02d" % (i + 1))
+                    if lang == "zh-Hant":
+                        text = re.sub(r"^(translation_of|published):.*\n", "", text, flags=re.M).replace("Hello", "Translated")
+                    f.write_text(text, encoding="utf-8")
             files, extra = blog.build(bs, bs.load(), tmp)
             self.assertIn("journal/index.html", files)
             self.assertIn("journal/page/2/index.html", files)
             self.assertNotIn("ko/journal/page/11/index.html", files)
             self.assertIn("ko/blog/p11/index.html", files)  # post URLs stay under /blog/<slug>/
+            translated = files["zh-Hant/blog/p11/index.html"]
+            self.assertIn("<h1>T zh-Hant</h1>", translated)
+            self.assertIn("Translated <strong>world</strong>", translated)
+            self.assertIn('"inLanguage": "zh-Hant"', translated)
+            self.assertIn("T zh-Hant</a>", files["zh-Hant/journal/index.html"])
+            fallback = files["th/blog/p11/index.html"]
+            self.assertIn("<h1>T en</h1>", fallback)
+            self.assertIn("Hello <strong>world</strong>", fallback)
+            self.assertIn('"inLanguage": "en"', fallback)
             self.assertIn("blog/feed.xml", files)
             page = files["ja/blog/p00/index.html"]
             self.assertEqual(page.count('<link rel="alternate" hreflang="'), 12 + 1)  # 12 langs + x-default
@@ -181,6 +249,38 @@ class Blog(unittest.TestCase):
             bs.PATH.clear()
             bs.PATH.update({"home": "/", "privacy": "/privacy/", "terms": "/terms/", "support": "/support/"})
             shutil.rmtree(tmp)
+
+    def test_new_published_post_requires_all_translations(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            post = write_post(tmp, "new", "new", published="2026-11-26T12:00:00+09:00", langs=blog.LEGACY_LANGS)
+            for path in post.glob("*.md"):
+                path.write_text(path.read_text(encoding="utf-8").replace("date: 2026-10-29", "date: 2026-11-26"), encoding="utf-8")
+            with self.assertRaisesRegex(blog.BlogError, r"zh-Hant\.md: missing; th\.md: missing; tr\.md: missing"):
+                blog.check_post_files(post, "new")
+
+    def test_live_check_uses_generated_alternates_and_article_language(self):
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+
+        def generated(url):
+            path = url[len(live.SITE) + 1:]
+            return 200, (ROOT / path / "index.html").read_text(encoding="utf-8")
+
+        with patch.object(live, "get", side_effect=generated):
+            self.assertEqual(live.check("a-name-and-a-record", sitemap), [])
+            self.assertEqual(live.check("why-a-phone-game-looks-cheap", sitemap), [])
+
+        def with_bad_tags(url):
+            status, page = generated(url)
+            if "/th/" in url:
+                page = page.replace('hreflang="x-default"', 'hreflang="en"')
+                page = page.replace('"inLanguage": "th"', '"inLanguage": "en"')
+            return status, page
+
+        with patch.object(live, "get", side_effect=with_bad_tags):
+            errors = live.check("a-name-and-a-record", sitemap)
+        self.assertEqual(len(errors), 2, errors)
+        self.assertIn("hreflang mismatch", errors[0])
+        self.assertIn("inLanguage 'en' != 'th'", errors[1])
 
 
 if __name__ == "__main__":

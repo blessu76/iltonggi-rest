@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Save File That Survives Being Broken — Iltonggi</title>
-<meta name="description" content="How Iltonggi protects your progress if a save file is cut off mid-write, and how we tested it without breaking a real phone.">
+<title>Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası — Iltonggi</title>
+<meta name="description" content="Iltonggi, kayıt dosyası yazılırken yarıda kesilirse ilerlemenizi nasıl korur ve bunu gerçek bir telefonu bozmadan nasıl test ettik.">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#24312b">
 <link rel="canonical" href="https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/">
@@ -27,29 +27,29 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Iltonggi">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="A Save File That Survives Being Broken — Iltonggi">
-<meta property="og:description" content="How Iltonggi protects your progress if a save file is cut off mid-write, and how we tested it without breaking a real phone.">
+<meta property="og:title" content="Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası — Iltonggi">
+<meta property="og:description" content="Iltonggi, kayıt dosyası yazılırken yarıda kesilirse ilerlemenizi nasıl korur ve bunu gerçek bir telefonu bozmadan nasıl test ettik.">
 <meta property="og:url" content="https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/">
 <meta property="og:image" content="https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f">
 <meta property="og:image:type" content="image/webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A Save File That Survives Being Broken">
+<meta property="og:image:alt" content="Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="A Save File That Survives Being Broken — Iltonggi">
-<meta name="twitter:description" content="How Iltonggi protects your progress if a save file is cut off mid-write, and how we tested it without breaking a real phone.">
-<meta name="twitter:image:alt" content="A Save File That Survives Being Broken">
+<meta name="twitter:title" content="Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası — Iltonggi">
+<meta name="twitter:description" content="Iltonggi, kayıt dosyası yazılırken yarıda kesilirse ilerlemenizi nasıl korur ve bunu gerçek bir telefonu bozmadan nasıl test ettik.">
+<meta name="twitter:image:alt" content="Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası">
 <meta name="twitter:image" content="https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/assets/site.css?v=fa93c549">
-<link rel="alternate" type="application/rss+xml" title="Making of Iltonggi (RSS)" href="/blog/feed.xml">
-<link rel="alternate" type="application/atom+xml" title="Making of Iltonggi (Atom)" href="/blog/atom.xml">
+<link rel="alternate" type="application/rss+xml" title="Iltonggi Nasıl Yapılıyor? (RSS)" href="/blog/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Iltonggi Nasıl Yapılıyor? (Atom)" href="/blog/atom.xml">
 <meta property="article:published_time" content="2026-11-15T14:00:00+09:00">
 <meta property="article:modified_time" content="2026-11-15T14:00:00+09:00">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "@id": "https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/#post", "headline": "A Save File That Survives Being Broken", "description": "How Iltonggi protects your progress if a save file is cut off mid-write, and how we tested it without breaking a real phone.", "datePublished": "2026-11-15T14:00:00+09:00", "dateModified": "2026-11-15T14:00:00+09:00", "inLanguage": "en", "url": "https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/"}, "image": [{"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f", "width": 1200, "height": 630}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"}, "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "isPartOf": {"@type": "Blog", "name": "Making of Iltonggi", "url": "https://iltonggi.ipe.rest/tr/journal/"}, "about": {"@type": "VideoGame", "name": "Iltonggi", "alternateName": ["Iltonggi", "일통기", "一統記"], "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game", "url": "https://iltonggi.ipe.rest/tr/", "publisher": {"@id": "https://ipe.rest/#organization"}}, "articleSection": "Journal", "wordCount": 420}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Iltonggi", "item": "https://iltonggi.ipe.rest/tr/"}, {"@type": "ListItem", "position": 2, "name": "Journal", "item": "https://iltonggi.ipe.rest/tr/journal/"}, {"@type": "ListItem", "position": 3, "name": "A Save File That Survives Being Broken", "item": "https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "@id": "https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/#post", "headline": "Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası", "description": "Iltonggi, kayıt dosyası yazılırken yarıda kesilirse ilerlemenizi nasıl korur ve bunu gerçek bir telefonu bozmadan nasıl test ettik.", "datePublished": "2026-11-15T14:00:00+09:00", "dateModified": "2026-11-15T14:00:00+09:00", "inLanguage": "tr", "url": "https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/"}, "image": [{"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f", "width": 1200, "height": 630}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"}, "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "isPartOf": {"@type": "Blog", "name": "Iltonggi Nasıl Yapılıyor?", "url": "https://iltonggi.ipe.rest/tr/journal/"}, "about": {"@type": "VideoGame", "name": "Iltonggi", "alternateName": ["Iltonggi", "일통기", "一統記"], "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game", "url": "https://iltonggi.ipe.rest/tr/", "publisher": {"@id": "https://ipe.rest/#organization"}}, "articleSection": "Geliştirme Günlüğü", "wordCount": 314}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Iltonggi", "item": "https://iltonggi.ipe.rest/tr/"}, {"@type": "ListItem", "position": 2, "name": "Geliştirme Günlüğü", "item": "https://iltonggi.ipe.rest/tr/journal/"}, {"@type": "ListItem", "position": 3, "name": "Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası", "item": "https://iltonggi.ipe.rest/tr/blog/a-save-that-survives/"}]}</script>
 <script>(function(){if(/[?&]app=1(&|$)/.test(location.search))return;var GA_ID='G-XG4BH800J0';var h=location.hostname;if(location.protocol==='file:'||h==='localhost'||h==='127.0.0.1'||h==='0.0.0.0'||h==='::1'||h==='[::1]')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('js',new Date());window.gtag('config',GA_ID);function track(e){if(e.type==='auxclick'&&e.button!==1)return;var a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a)return;var h=a.hostname;if(h==='ipe.rest'||/\.ipe\.rest$/.test(h))return;window.gtag('event','outbound_click',{link_url:a.href,link_domain:h,transport_type:'beacon'})}document.addEventListener('click',track);document.addEventListener('auxclick',track)})();</script>
 </head>
 <body>
@@ -64,7 +64,7 @@
       </span>
     </a>
     <nav class="nav" aria-label="Ana bağlantılar">
-      <a href="/tr/journal/">Journal</a>
+      <a href="/tr/journal/">Geliştirme Günlüğü</a>
       <a href="/tr/support/">Destek</a>
     </nav>
     <select class="lang-select" aria-label="Dil" data-cur="/tr"><option value="/en" lang="en">English</option><option value="/ko" lang="ko">한국어</option><option value="/ja" lang="ja">日本語</option><option value="/zh-Hant" lang="zh-Hant">繁體中文</option><option value="/es" lang="es">Español</option><option value="/pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr" lang="fr">Français</option><option value="/de" lang="de">Deutsch</option><option value="/id" lang="id">Bahasa Indonesia</option><option value="/th" lang="th">ไทย</option><option value="/vi" lang="vi">Tiếng Việt</option><option value="/tr" lang="tr" selected>Türkçe</option></select>
@@ -76,37 +76,37 @@
   <article class="doc">
     <div class="container doc__body post">
       <p class="kicker">// blog · No. 18</p>
-      <h1>A Save File That Survives Being Broken</h1>
+      <h1>Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası</h1>
       <p class="meta"><time datetime="2026-11-15T14:00:00+09:00" data-ipe-time>2026-11-15 14:00 KST</time></p>
-      <figure class="post__hero"><img src="/assets/blog/hero-general.webp?v=74f04d8f" alt="A Save File That Survives Being Broken" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></figure>
+      <figure class="post__hero"><img src="/assets/blog/hero-general.webp?v=74f04d8f" alt="Bozulsa Bile Hayatta Kalan Bir Kayıt Dosyası" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></figure>
       <div class="post__body">
-<p>Nothing ruins a long game faster than opening it and finding your progress gone. A phone can run out of battery, or the app can be closed in the middle of writing a file, and then half a file is left on disk. We wanted Iltonggi to survive that. The game is still in development, and this is a note on how far the protection goes today.</p>
-<h2>We already had most of it</h2>
-<p>When we sat down to add a safety net, we found that the main save already had one. We had forgotten. It works in four steps.</p>
+<p>Uzun bir oyunu açıp ilerlemenizin yok olduğunu görmek kadar can sıkıcı bir şey yok. Telefonun şarjı bitebilir ya da uygulama bir dosya yazılırken kapatılabilir; o zaman diskte yarım bir dosya kalır. Iltonggi&#x27;nin buna dayanmasını istedik. Oyun hâlâ geliştirme aşamasında ve bu yazı, korumanın bugün nereye kadar gittiğinin notudur.</p>
+<h2>Zaten büyük kısmı vardı</h2>
+<p>Bir güvenlik ağı eklemek için oturduğumuzda, ana kayıtta zaten bir tane olduğunu gördük. Unutmuşuz. Dört adımda çalışıyor.</p>
 <ol>
-<li>Write the new save to a temporary file first, then swap it in. A cut-off write leaves the old save untouched.</li>
-<li>Keep one backup generation of the previous save.</li>
-<li>When loading, check that the file reads correctly.</li>
-<li>If it is broken, restore the backup. If the backup is broken too, start a fresh game instead of crashing.</li>
+<li>Yeni kaydı önce geçici bir dosyaya yaz, sonra yerine koy. Yarıda kesilen bir yazma eski kayda dokunmaz.</li>
+<li>Önceki kaydın bir yedek nesli tut.</li>
+<li>Yüklerken dosyanın doğru okunduğunu kontrol et.</li>
+<li>Bozuksa yedeği geri yükle. Yedek de bozuksa çökmek yerine yeni bir oyun başlat.</li>
 </ol>
-<p>The gap was that only the main save had it. Everything else, such as the three save slots, settings, the acts you have cleared, quests, the shop, owned items, and your nickname and records, was written plainly.</p>
-<h2>Widening it, but not to everything</h2>
-<p>We turned the backup on for every file that would hurt to lose. We left it off for logs, tips, weather and history, because losing those costs you nothing that matters. Keeping the list short means fewer extra files on the phone and fewer things to reason about. File names and contents stayed the same, so existing saves keep working. The only addition is the backup copy.</p>
-<h2>Testing without breaking a phone</h2>
-<p>You cannot ask a player to cut power in the middle of a write, so we reproduced four situations in tests, for each file that now has a backup:</p>
+<p>Eksik olan, bunun yalnızca ana kayıtta olmasıydı. Üç kayıt yuvası, ayarlar, tamamladığınız perdeler, görevler, mağaza, sahip olunan eşyalar, takma adınız ve kayıtlarınız gibi geri kalan her şey düz biçimde yazılıyordu.</p>
+<h2>Genişlettik ama her şeye değil</h2>
+<p>Yedeği, kaybı canımızı yakacak her dosya için açtık. Günlükler, ipuçları, hava durumu ve geçmiş için kapalı bıraktık; çünkü bunları kaybetmek önemli bir şeye mal olmuyor. Listeyi kısa tutmak, telefonda daha az ek dosya ve düşünülecek daha az şey demek. Dosya adları ve içerikleri aynı kaldı, dolayısıyla mevcut kayıtlar çalışmaya devam ediyor. Tek ekleme yedek kopyadır.</p>
+<h2>Telefonu bozmadan test etmek</h2>
+<p>Bir oyuncudan yazma sırasında fişi çekmesini isteyemeyiz; bu yüzden artık yedeği olan her dosya için testlerde dört durumu yeniden ürettik:</p>
 <ul>
-<li>Broken text in the save: the backup is restored.</li>
-<li>An empty file: the backup is restored.</li>
-<li>Broken and no backup: the game starts fresh without crashing.</li>
-<li>Only a half-written temporary file: the previous save is still there.</li>
+<li>Kayıtta bozuk metin var: yedek geri yüklenir.</li>
+<li>Dosya boş: yedek geri yüklenir.</li>
+<li>Bozuk ve yedek yok: oyun çökmeden yeniden başlar.</li>
+<li>Yalnızca yarım yazılmış geçici dosya var: önceki kayıt yerinde durur.</li>
 </ul>
-<h2>What we have not verified</h2>
-<p>These are tests on a computer. We have not yet deliberately corrupted a file on a real device and watched it recover, so that part is unverified. Also, when something other than the main save is restored, the player sees no message. It simply comes back quietly. We think that is right for settings, but we may revisit it.</p>
-<p>// A good save system is one you only notice when it saves you.</p>
+<h2>Doğrulamadıklarımız</h2>
+<p>Bunlar bilgisayarda yapılan testler. Gerçek bir cihazda bir dosyayı bilerek bozup kurtarılmasını henüz izlemedik; bu kısım doğrulanmamış durumda. Ayrıca ana kayıt dışında bir şey geri yüklendiğinde oyuncu hiçbir mesaj görmüyor. Sessizce geri geliyor. Ayarlar için bunun doğru olduğunu düşünüyoruz, ama yeniden ele alabiliriz.</p>
+<p>// İyi bir kayıt sistemi, yalnızca sizi kurtardığında fark ettiğiniz sistemdir.</p>
       </div>
-      <nav class="post-nav" aria-label="More posts"><ul><li>← Previous post: <a href="/tr/blog/checking-our-own-pictures/">Checking Our Own Pictures Against the Past</a></li><li>Next post →: <a href="/tr/blog/continuing-on-another-device/">Picking Up Where You Left Off on Another Device</a></li></ul></nav>
-      <section class="post-more"><h2>More posts</h2><ul><li><a href="/tr/blog/why-a-phone-game-looks-cheap/">Why a Phone Game Looks Cheap: Too Much Decoration, Not Too Little</a></li><li><a href="/tr/blog/two-name-tags-on-the-map/">Two Name Tags on the Map: Ink for Ours, Paper for the Rest</a></li><li><a href="/tr/blog/stop-engine-when-hidden/">Stop the Engine When No One Is Looking</a></li></ul></section>
-      <div class="doc__links"><a href="/tr/journal/">← Back to the journal</a></div>
+      <nav class="post-nav" aria-label="Diğer yazılar"><ul><li>← Önceki yazı: <a href="/tr/blog/checking-our-own-pictures/">Kendi Resimlerimizi Geçmişle Karşılaştırdık</a></li><li>Sonraki yazı →: <a href="/tr/blog/continuing-on-another-device/">Başka Bir Cihazda Kaldığınız Yerden Devam Etmek</a></li></ul></nav>
+      <section class="post-more"><h2>Diğer yazılar</h2><ul><li><a href="/tr/blog/why-a-phone-game-looks-cheap/">Why a Phone Game Looks Cheap: Too Much Decoration, Not Too Little</a></li><li><a href="/tr/blog/two-name-tags-on-the-map/">Two Name Tags on the Map: Ink for Ours, Paper for the Rest</a></li><li><a href="/tr/blog/stop-engine-when-hidden/">Stop the Engine When No One Is Looking</a></li></ul></section>
+      <div class="doc__links"><a href="/tr/journal/">← Günlüğe dön</a></div>
     </div>
   </article>
 </main>
@@ -153,7 +153,7 @@
     <nav class="footer-links" aria-label="Yasal bağlantılar">
       <a href="https://ipe.rest/legal/privacy/">Gizlilik Politikası</a>
       <a href="https://ipe.rest/legal/terms/">Kullanım Koşulları</a>
-      <a href="/tr/journal/">Journal</a>
+      <a href="/tr/journal/">Geliştirme Günlüğü</a>
       <a href="/tr/support/">Destek</a>
     </nav>
   </div>

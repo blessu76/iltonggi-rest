@@ -42,6 +42,13 @@ def newest_slug():
 
 def check(slug, sitemap_text):
     bad = []
+    blog = build_site.blog
+    source = ROOT / "content" / "blog" / "posts" / slug
+    files = blog.check_post_files(source, slug)
+    expected_alternates = sorted(
+        [(lang, "%s/%s/blog/%s/" % (SITE, lang, slug)) for lang in LANGS]
+        + [("x-default", "%s/blog/%s/" % (SITE, slug))]
+    )
     for l in LANGS:
         url = "%s/%s/blog/%s/" % (SITE, l, slug)
         try:
@@ -56,10 +63,12 @@ def check(slug, sitemap_text):
             bad.append("%s: canonical mismatch" % url)
         if len(re.findall(r"<h1[ >]", h)) != 1:
             bad.append("%s: h1 count != 1" % url)
-        if len(re.findall(r'<link rel="alternate" hreflang="', h)) != 12:
-            bad.append("%s: hreflang count != 12" % url)
+        alternates = re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', h)
+        if sorted(alternates) != expected_alternates:
+            bad.append("%s: hreflang mismatch (expected 12 site languages and x-default)" % url)
         if "<loc>%s</loc>" % url not in sitemap_text:
             bad.append("%s: not in live sitemap" % url)
+        expected_language = blog.post_language(l, files)
         ok = False
         for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', h, flags=re.S):
             try:
@@ -69,6 +78,8 @@ def check(slug, sitemap_text):
                 continue
             if j.get("@type") == "BlogPosting":
                 ok = all(j.get(k) for k in ("datePublished", "dateModified", "inLanguage", "headline"))
+                if ok and j["inLanguage"] != expected_language:
+                    bad.append("%s: BlogPosting inLanguage %r != %r" % (url, j["inLanguage"], expected_language))
         if not ok:
             bad.append("%s: BlogPosting JSON-LD incomplete" % url)
     return bad

@@ -4,7 +4,7 @@
 맥미니 launchd 는 **12:00~18:45 사이 15분마다** `ops/slot_gate.py`(설치본 `~/.ipe/bin/iltonggi_slot_gate.py`)를 부른다. 게이트는 `~/.ipe/queue/iltonggi/slot.json`
 `{"date","time","prev_date","prev_time","published"}` 를 읽어: 오늘이 아니면 오늘 `time` 을 뽑고 어제 값을 `prev_*` 로 옮긴다 → `지금>=time` 이고 `published=false` 일 때만 `scripts/launchd/iltonggi_blog_publish.sh`(래퍼)를 `ILTONGGI_BLOG_ANYTIME=1` 로 실행(18시대 재시도가 래퍼의 12~17시 가드에 막히지 않게 — 시간창은 게이트가 지킨다). 래퍼가 종료코드 0을 반환하고 발행 로그가 오늘의 푸시 성공 또는 기존 발행을 확인하면 `published=true`로 기록한다. 큐가 비거나 실패하면 다음 15분 틱에 재시도한다. 실패 알림은 래퍼가 낸다. 이미 완료된 슬롯은 건너뛴다.
 테스트는 `tests/test_slot_gate.py`에서 어제와 같은 시 제외, 날짜 넘김, 빈 큐와 실패 후 재시도, 당일 한 편 완료를 확인한다.
-래퍼는 전용 클론 `~/.ipe/iltonggi-rest-publish` 를 `origin/main` 에 맞춘 뒤 `scripts/publish_blog.py` 를 돌린다: 대기열의 첫 글 → `content/blog/posts/` 로 옮기고 `date`·`published` 도장 → 빌드 → `--check` → 테스트 → 커밋 → `pull --rebase` → `push origin HEAD:main`. push 하면 GitHub Actions 가 배포한다(push 로 배포되므로 Actions `schedule` 지연과 무관). 실패하면 작업 트리를 되돌리고 종료코드 1, 대기열 글은 그대로 남는다.
+래퍼는 진행 중인 병합·리베이스를 확인하고 전용 클론 `~/.ipe/iltonggi-rest-publish` 를 `origin/main` 에 맞춘다. `scripts/publish_blog.py` 는 `pull --ff-only` 뒤 대기열의 첫 글을 검사하고 `content/blog/posts/` 로 옮겨 `date`·`published` 를 기록한다. 빌드·`--check`·테스트·커밋이 끝나면 `push origin HEAD:main` 으로 GitHub Actions 배포가 시작된다. 원격이 앞서 push 가 거절되면 발행 커밋을 되돌리고 종료코드 1을 반환한다. 다음 슬롯에서 최신 원고를 다시 검사한다.
 실패(종료코드≠0, 린트 오류 포함)하면 맥 알림 + `~/.ipe/logs/iltonggi-blog-publish.ALERT` 파일 + (선택) `ILTONGGI_BLOG_ALERT_CMD "<메시지>"` 훅. 원문(en/ko) 본문이 300단어(CJK 500자) 미만이면 오류로 발행 중단, 400단어(800자) 미만이면 경고. 로그: `~/.ipe/logs/iltonggi-blog-publish.log`. 대기열이 비어 있으면 "queue is empty" 만 남기고 끝낸다.
 
 ## 설치 (레포 밖 파일 — 이 폴더는 템플릿 사본)

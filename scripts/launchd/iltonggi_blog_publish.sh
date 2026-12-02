@@ -21,6 +21,11 @@ echo "=== $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M:%S') KST blog publish tick"
 if [ ! -d "$CLONE/.git" ]; then
   git clone --quiet "$REMOTE" "$CLONE" || { echo "ERROR clone failed"; alert 1 "clone failed"; exit 1; }
 fi
+for operation in MERGE_HEAD rebase-merge rebase-apply; do
+  if [ -e "$CLONE/.git/$operation" ]; then
+    echo "ERROR merge or rebase in progress"; alert 1 "clone merge or rebase in progress"; exit 1
+  fi
+done
 git -C "$CLONE" fetch --quiet origin main && git -C "$CLONE" checkout --quiet main && git -C "$CLONE" reset --hard --quiet origin/main \
   || { echo "ERROR could not sync clone to origin/main"; alert 1 "clone sync to origin/main failed"; exit 1; }
 [ -f "$CLONE/scripts/publish_blog.py" ] || { echo "publish_blog.py is not on main yet - nothing to do"; exit 0; }

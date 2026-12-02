@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish the next queued blog post (daily 12:00 KST, run by launchd on the Mac mini — see scripts/launchd/README.md).
+"""Publish the next queued journal post (daily KST slot, run by launchd — see scripts/launchd/README.md).
 
     python3 scripts/publish_blog.py                 # next post in content/blog/queue/ -> posts/, build, test, commit, push main
     python3 scripts/publish_blog.py --dry-run       # validate + say what would happen; writes nothing
@@ -7,9 +7,8 @@
     python3 scripts/publish_blog.py --slug my-slug  # a specific queued post instead of the first one
     python3 scripts/publish_blog.py --force         # allow a 2nd post on the same KST day
 
-The queue is `content/blog/queue/<NNN>-<slug>/{en,ko,ja,zh,es,pt,id,ru,vi,fr,de}.md` (NNN = order; this script is the only writer of
-posts/, humans only add reviewed folders to the queue). Nothing is published unless all 11 files pass the structure check + the safety lint
-(scripts/blog.py). One post per KST day: if a post was already published today the script exits 0 without doing anything.
+The queue is `content/blog/queue/<NNN>-<slug>/` (NNN = order). Every required language file must carry `copy_review`
+and pass the structure check and safety lint. One post per KST day: if a post was already published today, the script exits 0.
 Any failure after files moved rolls the working tree back (it must be clean when the script starts) and exits 1.
 """
 import argparse
@@ -63,7 +62,7 @@ def validate(d, slug, root):
         raise blog.BlogError("slug %r is already published" % slug)
     files = blog.check_post_files(d, slug, published=False)
     problems = []
-    for lang in blog.LANGS:
+    for lang in files:
         for prob in blog.lint((d / (lang + ".md")).read_text(encoding="utf-8")):
             problems.append("%s.md: %s" % (lang, prob))
     if problems:
@@ -71,6 +70,9 @@ def validate(d, slug, root):
     errs = ["%s" % e for lang, (meta, body) in files.items() for e in blog.body_errors(meta, body, lang)]
     if errs:
         raise blog.BlogError("body too short: " + "; ".join(errs))
+    unreviewed = [lang + ".md" for lang, (meta, _) in files.items() if not meta.get("copy_review", "").strip()]
+    if unreviewed:
+        raise blog.BlogError("missing `copy_review`: " + ", ".join(unreviewed))
     for lang, (meta, body) in files.items():
         for w in blog.warnings(meta, body, lang) + blog.geo_warnings(body, lang):
             print("publish_blog: WARN " + w)
@@ -84,9 +86,22 @@ def stamp(text, when):
     return "---\n" + head + "\n---" + rest
 
 
-def run(cmd, root, check=True):
+def run(cmd, root):
     print("$ " + " ".join(cmd), flush=True)
-    return subprocess.run(cmd, cwd=str(root), check=check)
+    return subprocess.run(cmd, cwd=str(root), check=True)
+
+
+def git_output(root, *args):
+    return subprocess.run(
+        ["git", *args], cwd=str(root), capture_output=True, text=True, check=True,
+    ).stdout.strip()
+
+
+def working_branch(root):
+    git_dir = Path(git_output(root, "rev-parse", "--absolute-git-dir"))
+    if any((git_dir / name).exists() for name in ("MERGE_HEAD", "rebase-merge", "rebase-apply")):
+        raise RuntimeError("merge or rebase in progress")
+    return git_output(root, "symbolic-ref", "--quiet", "HEAD")
 
 
 def main(argv=None):
@@ -113,31 +128,35 @@ def main(argv=None):
         print("publish_blog: queue is empty - nothing to publish (%s)" % today)
         return 0
     d = queue[0]
+    git = not a.no_git
+    if git and not a.dry_run:
+        try:
+            branch = working_branch(root)
+            if git_output(root, "status", "--porcelain"):
+                raise RuntimeError("working tree is not clean")
+            run(["git", "pull", "--ff-only", "--quiet"], root)
+            base = git_output(root, "rev-parse", "HEAD")
+        except (RuntimeError, subprocess.CalledProcessError) as ex:
+            print("publish_blog: cannot prepare working tree: %s" % ex, file=sys.stderr)
+            return 1
+        if not a.force and skip_if_published_today(root, today):
+            return 0
+        if not d.is_dir():  # the pull removed this entry
+            return 0
     try:
         slug = queue_slug(d)
-        validate(d, slug, root)
+        files = validate(d, slug, root)
     except blog.BlogError as ex:
         print("publish_blog: %s is not publishable: %s" % (d.name, ex), file=sys.stderr)
         return 1  # non-zero -> the launchd wrapper raises the alert (never a silent skip)
     if a.dry_run:
         print("publish_blog: DRY RUN - would publish %s (%s) at %s" % (d.name, slug, when.isoformat()))
         return 0
-
-    git = not a.no_git
-    if git:
-        if subprocess.run(["git", "status", "--porcelain"], cwd=str(root), capture_output=True, text=True).stdout.strip():
-            print("publish_blog: working tree is not clean - refusing", file=sys.stderr)
-            return 1
-        run(["git", "pull", "--ff-only", "--quiet"], root)
-        if not a.force and skip_if_published_today(root, today):
-            return 0
-        if not d.is_dir():  # the pull removed this entry
-            return 0
-        base = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(root), capture_output=True, text=True, check=True).stdout.strip()
     dest = root / "content" / "blog" / "posts" / slug
+    attempt = None
     try:
         shutil.move(str(d), str(dest))
-        for lang in blog.LANGS:
+        for lang in files:
             f = dest / (lang + ".md")
             f.write_text(stamp(f.read_text(encoding="utf-8"), when), encoding="utf-8")
         if (root / "scripts" / "build_site.py").is_file():
@@ -151,13 +170,22 @@ def main(argv=None):
                 raise RuntimeError("unexpected deleted files outside the queue:\n" + stat)
             run(["git", "commit", "-q", "-m", "blog: %s (%s)" % (slug, when.date().isoformat())], root)
             if not a.no_push:
-                run(["git", "pull", "--rebase", "--quiet"], root)
+                attempt = git_output(root, "rev-parse", "HEAD")
                 run(["git", "push", "--quiet", "origin", "HEAD:main"], root)
     except Exception as ex:  # noqa: BLE001 - roll back everything, then report
         print("publish_blog: FAILED (%s) - rolling back" % ex, file=sys.stderr)
         if git:
-            run(["git", "reset", "--hard", "-q", base], root, check=False)
-            run(["git", "clean", "-fdq"], root, check=False)
+            try:
+                if working_branch(root) != branch or git_output(root, "rev-parse", "HEAD") != (attempt or base):
+                    raise RuntimeError("working ref changed during publish")
+                if attempt:
+                    # The committed attempt owns the moved post and generated files.
+                    run(["git", "reset", "--keep", "-q", base], root)
+                else:
+                    run(["git", "reset", "--hard", "-q", base], root)
+                    run(["git", "clean", "-fdq"], root)
+            except (RuntimeError, subprocess.CalledProcessError) as rollback_error:
+                print("publish_blog: rollback stopped: %s" % rollback_error, file=sys.stderr)
         elif dest.exists() and not d.exists():
             shutil.move(str(dest), str(d))
         return 1

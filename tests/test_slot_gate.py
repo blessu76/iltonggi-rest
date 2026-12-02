@@ -1,8 +1,10 @@
 import datetime as dt
 import io
 import json
+import os
 import random
 import shlex
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -16,6 +18,7 @@ sys.path.insert(0, str(ROOT / "ops"))
 import slot_gate as sg  # noqa: E402
 
 KST = sg.KST
+PREFLIGHT = ["rev-parse --absolute-git-dir", "symbolic-ref --quiet HEAD", "status --porcelain", "pull --ff-only --quiet"]
 
 
 def at(s):
@@ -43,6 +46,11 @@ class SlotGate(unittest.TestCase):
         git = self.tmp / "git"
         git.write_text(
             "#!/bin/sh\nprintf '%s\\n' \"$*\" >> git-calls\n"
+            "case \"$*\" in\n"
+            "  'rev-parse --absolute-git-dir') printf '%s\\n' \"$PWD/.git\" ;;\n"
+            "  'symbolic-ref --quiet HEAD') printf '%s\\n' refs/heads/main ;;\n"
+            "  'rev-parse HEAD') printf '%s\\n' fixture-head ;;\n"
+            "esac\n"
             "if [ \"$*\" = 'pull --ff-only --quiet' ]; then\n" + on_pull + "\nfi\n",
             encoding="utf-8",
         )
@@ -167,8 +175,7 @@ class SlotGate(unittest.TestCase):
                 self.assertEqual("first was already published today" in output.getvalue(), expected)
                 self.assertNotIn("STOCK ", output.getvalue())
                 self.posts.rename(self.tmp / ("pulled-" + remote_day))
-        self.assertEqual(self.git_calls.read_text().splitlines(),
-                         ["status --porcelain", "pull --ff-only --quiet"] * 2)
+        self.assertEqual(self.git_calls.read_text().splitlines(), (PREFLIGHT + ["rev-parse HEAD"]) * 2)
 
     def test_force_preserves_empty_message_and_can_publish_second_post(self):
         write_post(self.posts, "first", "first", published="2026-11-14T12:00:00+09:00")
@@ -184,6 +191,122 @@ class SlotGate(unittest.TestCase):
         self.assertEqual(sg.run(now, self.state, wrapper), 0)
         self.assertTrue(self.read()["published"])
         self.assertTrue((self.posts / "second" / "en.md").is_file())
+
+    def test_review_removed_by_pull_keeps_post_queued_for_retry(self):
+        post = write_post(self.queue, "001-first", "first")
+        unreviewed = self.tmp / "unreviewed.md"
+        translation = (post / "th.md").read_text(encoding="utf-8")
+        unreviewed.write_text(translation.replace("copy_review: iris\n", ""), encoding="utf-8")
+        wrapper = self.publisher_wrapper(on_pull="mv unreviewed.md content/blog/queue/001-first/th.md")
+        self.write(date="2026-11-14", time="17:59", published=False)
+        self.assertEqual(sg.run(at("2026-11-14T18:45:00+09:00"), self.state, wrapper), 1)
+        self.assertFalse(self.read()["published"])
+        self.assertTrue(post.is_dir())
+        self.assertFalse(self.posts.exists())
+        self.assertEqual(self.git_calls.read_text().splitlines(), PREFLIGHT + ["rev-parse HEAD"])
+
+    def git(self, repo, *args, check=True):
+        return subprocess.run(
+            ["git", *args], cwd=repo, capture_output=True, text=True, check=check,
+        )
+
+    def init_git(self, repo):
+        self.git(repo, "config", "--local", "user.name", "Fixture")
+        self.git(repo, "config", "--local", "user.email", "fixture@example.invalid")
+        self.git(repo, "config", "--local", "commit.gpgsign", "false")
+        self.git(repo, "config", "--local", "core.hooksPath", ".git/hooks")
+
+    def test_rejected_push_rolls_back_and_next_tick_publishes_latest_queue(self):
+        remote = self.tmp / "remote.git"
+        publisher = self.tmp / "publisher"
+        peer = self.tmp / "peer"
+        self.git(self.tmp, "init", "--bare", "--initial-branch=main", str(remote))
+        self.git(self.tmp, "clone", str(remote), str(publisher))
+        self.init_git(publisher)
+        post = write_post(publisher / "content/blog/queue", "001-first", "first")
+        original = (post / "en.md").read_bytes()
+        self.git(publisher, "add", "-A")
+        self.git(publisher, "commit", "-m", "seed queue")
+        self.git(publisher, "push", "origin", "main")
+        base = self.git(publisher, "rev-parse", "HEAD").stdout
+
+        self.git(self.tmp, "clone", str(remote), str(peer))
+        self.init_git(peer)
+        edited = peer / post.relative_to(publisher) / "en.md"
+        new_body = b"\n\nNotes from the new upstream revision.\n"
+        edited.write_bytes(original + new_body)
+        self.git(peer, "commit", "-am", "revise the queued post upstream")
+        upstream = self.git(peer, "rev-parse", "HEAD").stdout
+        hook = publisher / ".git/hooks/pre-push"
+        hook.write_text("#!/bin/sh\nexec " + shlex.join(["git", "-C", str(peer), "push", "--quiet", "origin", "main"]) + "\n")
+        hook.chmod(0o700)
+
+        wrapper = self.tmp / "real-publisher.sh"
+        self.write(date="2026-11-14", time="17:59", published=False)
+        for slot, expected in (("18:30", 1), ("18:45", 0)):
+            timestamp = "2026-11-14T" + slot + ":00+09:00"
+            command = [sys.executable, str(ROOT / "scripts/publish_blog.py"), "--root", str(publisher), "--at", timestamp]
+            wrapper.write_text("exec " + shlex.join(command) + "\n")
+            with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+                self.assertEqual(sg.run(at(timestamp), self.state, wrapper), expected)
+            self.assertEqual(self.git(publisher, "symbolic-ref", "HEAD").stdout.strip(), "refs/heads/main")
+            self.assertEqual(self.git(publisher, "status", "--porcelain").stdout, "")
+            for operation in ("rebase-merge", "rebase-apply", "MERGE_HEAD"):
+                self.assertFalse((publisher / ".git" / operation).exists())
+            if expected:
+                self.assertFalse(self.read()["published"])
+                self.assertEqual(self.git(publisher, "rev-parse", "HEAD").stdout, base)
+                self.assertEqual(self.git(remote, "rev-parse", "main").stdout, upstream)
+                self.assertEqual((post / "en.md").read_bytes(), original)
+            else:
+                self.assertTrue(self.read()["published"])
+                self.assertEqual(self.git(publisher, "rev-parse", "HEAD^").stdout, upstream)
+                self.assertEqual(self.git(publisher, "rev-parse", "HEAD").stdout, self.git(remote, "rev-parse", "main").stdout)
+                self.assertFalse(post.exists())
+                published = publisher / "content/blog/posts/first/en.md"
+                self.assertTrue(published.read_bytes().endswith(new_body))
+                self.assertIn(("published: " + timestamp).encode(), published.read_bytes())
+
+    def test_publisher_and_wrapper_leave_manual_git_operations_alone(self):
+        for operation in ("MERGE_HEAD", "rebase-merge"):
+            with self.subTest(operation=operation):
+                repo = self.tmp / operation
+                repo.mkdir()
+                self.git(repo, "init", "--initial-branch=main")
+                self.init_git(repo)
+                post = write_post(repo / "content/blog/queue", "001-first", "first")
+                self.git(repo, "add", "-A")
+                self.git(repo, "commit", "-m", "seed queue")
+                self.git(repo, "checkout", "-b", "manual")
+                if operation == "MERGE_HEAD":
+                    self.git(repo, "commit", "--allow-empty", "-m", "manual merge")
+                    self.git(repo, "checkout", "main")
+                    self.git(repo, "merge", "--no-ff", "--no-commit", "manual")
+                else:
+                    (post / "en.md").write_text("manual branch\n")
+                    self.git(repo, "commit", "-am", "manual branch")
+                    self.git(repo, "checkout", "main")
+                    (post / "en.md").write_text("main branch\n")
+                    self.git(repo, "commit", "-am", "main branch")
+                    self.git(repo, "checkout", "manual")
+                    rebase = self.git(repo, "rebase", "--merge", "main", check=False)
+                    self.assertEqual(rebase.returncode, 1, rebase.stderr)
+                marker = repo / ".git" / operation
+                self.assertTrue(marker.exists())
+                head = (repo / ".git/HEAD").read_bytes()
+                status = self.git(repo, "status", "--porcelain").stdout
+                commands = [
+                    [sys.executable, str(ROOT / "scripts/publish_blog.py"), "--root", str(repo)],
+                    ["bash", str(ROOT / "scripts/launchd/iltonggi_blog_publish.sh"), "--dry-run"],
+                ]
+                for command in commands:
+                    env = dict(os.environ, ILTONGGI_BLOG_ANYTIME="1", ILTONGGI_BLOG_CLONE=str(repo))
+                    refused = subprocess.run(command, capture_output=True, text=True, env=env)
+                    self.assertEqual(refused.returncode, 1, refused.stderr)
+                    self.assertIn("merge or rebase in progress", refused.stdout + refused.stderr)
+                    self.assertTrue(marker.exists())
+                    self.assertEqual((repo / ".git/HEAD").read_bytes(), head)
+                    self.assertEqual(self.git(repo, "status", "--porcelain").stdout, status)
 
     def test_success_exit_needs_confirmation_for_today(self):
         wrapper = self.tmp / "test-wrapper.sh"

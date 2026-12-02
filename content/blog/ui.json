@@ -142,5 +142,53 @@
     "prev_post": "Vorheriger Beitrag",
     "next_post": "Nächster Beitrag",
     "related": "Weitere Beiträge"
+  },
+  "zh-Hant": {
+    "nav": "開發日誌",
+    "title": "一統記開發日誌",
+    "lead": "每天一篇短文，記錄一統記的開發過程。",
+    "empty": "第一篇日誌正在準備中。",
+    "ai_note": "本文由 AI 翻譯。",
+    "ai_orig": "閱讀原文",
+    "newer": "較新的文章",
+    "older": "較早的文章",
+    "page": "頁",
+    "back": "返回開發日誌",
+    "feed": "訂閱",
+    "prev_post": "上一篇",
+    "next_post": "下一篇",
+    "related": "更多文章"
+  },
+  "th": {
+    "nav": "บันทึกการพัฒนา",
+    "title": "เบื้องหลังการสร้าง Iltonggi",
+    "lead": "บันทึกสั้น ๆ วันละเรื่องเกี่ยวกับการสร้าง Iltonggi",
+    "empty": "กำลังเตรียมบันทึกเรื่องแรก",
+    "ai_note": "บทความนี้แปลโดย AI",
+    "ai_orig": "อ่านต้นฉบับ",
+    "newer": "บทความใหม่กว่า",
+    "older": "บทความเก่ากว่า",
+    "page": "หน้า",
+    "back": "กลับไปยังบันทึกการพัฒนา",
+    "feed": "ฟีด",
+    "prev_post": "บทความก่อนหน้า",
+    "next_post": "บทความถัดไป",
+    "related": "บทความอื่น ๆ"
+  },
+  "tr": {
+    "nav": "Geliştirme Günlüğü",
+    "title": "Iltonggi Nasıl Yapılıyor?",
+    "lead": "Iltonggi’nin yapımından her gün kısa bir not.",
+    "empty": "İlk yazı yakında yayımlanacak.",
+    "ai_note": "Bu yazı yapay zekâ ile çevrilmiştir.",
+    "ai_orig": "Özgün metni oku",
+    "newer": "Daha yeni yazılar",
+    "older": "Daha eski yazılar",
+    "page": "Sayfa",
+    "back": "Günlüğe dön",
+    "feed": "Akış",
+    "prev_post": "Önceki yazı",
+    "next_post": "Sonraki yazı",
+    "related": "Diğer yazılar"
   }
 }

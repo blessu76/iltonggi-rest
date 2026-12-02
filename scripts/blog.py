@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Making-of blog for iltonggi.ipe.rest: /blog/ list, /blog/<slug>/ posts, 12 site languages (9 post languages), RSS. Stdlib only, Python 3.8+.
+"""Making-of blog for iltonggi.ipe.rest: /journal/ list, /blog/<slug>/ posts, 12 languages, RSS. Stdlib only, Python 3.8+.
 
 Imported by build_site.py (never run on its own; `python3 scripts/blog.py` just lints the queue + posts).
 
 Layout of the sources (see README.md "블로그"):
-    content/blog/ui.json                      UI strings, 9 languages (en ko ja es pt id vi fr de)
+    content/blog/ui.json                      UI strings, 12 languages
     content/blog/queue/<NNN>-<slug>/<lang>.md reviewed posts waiting for the daily publish (only publish_blog.py writes here; never built)
     content/blog/posts/<slug>/<lang>.md       published posts (built into the site)
 
-A post = 9 markdown files (en ko ja es pt id vi fr de), same slug. en + ko are originals; the other seven carry
-`translation_of: en|ko` and are shown with the AI-translation note. Front matter (all keys on one line, `key: value`):
+New posts have 12 markdown files with the same slug. en + ko are originals; translations carry `translation_of: en|ko`
+and are shown with the AI-translation note. Older posts fall back to English for missing translations. Front matter (`key: value`):
 
     title, description, slug (= folder name), lang (= file name), date (KST day), [translation_of], [updated: ISO +09:00]
-    published: ISO time with +09:00 offset (stamped by publish_blog.py; same in all 9 files, same KST day as `date`)
+    published: ISO time with +09:00 offset (stamped by publish_blog.py; same in every file, same KST day as `date`)
 
 Body markdown subset: paragraphs, `## h2`, `### h3`, `- ` lists, `1. ` lists, `> ` quotes, `**bold**`, `*em*`,
 `[text](/same-site/path)` links and `![alt](/assets/blog/file.webp)` images. Anything else is escaped text.
@@ -27,11 +27,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "vendor"))
 try:
-    from ipe_web_kit import localtime as kit_localtime  # noqa: E402  web kit (private, installed from vendor/ipe_web_kit.lock by scripts/kit_lock.py): the company-wide ipe-localtime module
+    from ipe_web_kit import languages, localtime as kit_localtime  # noqa: E402
 except ImportError:
     sys.exit("ipe_web_kit is not installed (private, not in this repo). Run: python3 scripts/kit_lock.py sync --kit <local ipe_web_kit clone>")
 BLOG = ROOT / "content" / "blog"
-LANGS = ["en", "ko", "ja", "es", "pt", "id", "vi", "fr", "de"]  # post languages; zh-Hant / th / tr show the English post (build_site.blog_code)
+LEGACY_LANGS = ["en", "ko", "ja", "es", "pt", "id", "vi", "fr", "de"]
+EXTRA_LANGS = ["zh-Hant", "th", "tr"]
+LANGS = LEGACY_LANGS + EXTRA_LANGS
+FULL_TRANSLATIONS_FROM = "2026-11-26"
 SITE_TAGS = ["en", "ko", "ja", "zh-Hant", "es", "pt-BR", "fr", "de", "id", "th", "vi", "tr"]
 ORIGINALS = ("en", "ko")
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -97,20 +100,28 @@ def parse(text, where="?"):
     return meta, body.lstrip("\n")
 
 
-def check_post_files(d, slug, published=True):
-    """Validate one post folder (9 files). -> {lang: (meta, body)}. Raises BlogError listing every problem."""
+def check_post_files(d, slug, published=True, *, allow_incomplete_queue=False):
+    """Validate post files. Queue lint may check drafts before all translations are ready."""
     errors, out = [], {}
     d = Path(d)
+    require_all = not published and not allow_incomplete_queue
     for lang in LANGS:
         f = d / (lang + ".md")
         if not f.is_file():
-            errors.append("%s: missing" % f.name)
+            if require_all or lang in LEGACY_LANGS:
+                errors.append("%s: missing" % f.name)
             continue
         try:
             meta, body = parse(f.read_text(encoding="utf-8"), f.name)
         except BlogError as ex:
             errors.append(str(ex))
             continue
+        if lang == "en" and published:
+            require_all = meta.get("date", "") >= FULL_TRANSLATIONS_FROM
+        legacy_translation = published and not require_all and lang in EXTRA_LANGS
+        if legacy_translation and "published" not in meta and "en" in out:
+            # These translations were added after the English post had been stamped.
+            meta["published"] = out["en"][0].get("published", "")
         out[lang] = (meta, body)
         w = f.name
         for k in ("title", "description", "slug", "lang", "date"):
@@ -123,7 +134,8 @@ def check_post_files(d, slug, published=True):
         if lang in ORIGINALS and meta.get("translation_of"):
             errors.append("%s: originals (en, ko) must not have translation_of" % w)
         if lang not in ORIGINALS and meta.get("translation_of") not in ORIGINALS:
-            errors.append("%s: needs `translation_of: en` or `ko`" % w)
+            if not legacy_translation or "translation_of" in meta:
+                errors.append("%s: needs `translation_of: en` or `ko`" % w)
         if meta.get("date") and not re.match(r"^\d{4}-\d\d-\d\d$", meta["date"]):
             errors.append("%s: date must be YYYY-MM-DD" % w)
         if meta.get("updated") and not ISO_RE.match(meta["updated"]):
@@ -140,13 +152,17 @@ def check_post_files(d, slug, published=True):
             render_body(body)
         except BlogError as ex:
             errors.append("%s: %s" % (w, ex))
-    if len(out) == len(LANGS):
-        for k in ("published", "date"):
-            if len({m.get(k) for m, _ in out.values()}) > 1:
-                errors.append("`%s` differs between languages" % k)
+    for k in ("published", "date"):
+        if len({m.get(k) for m, _ in out.values()}) > 1:
+            errors.append("`%s` differs between languages" % k)
     if errors:
         raise BlogError("; ".join(errors))
     return out
+
+
+def post_language(tag, files):
+    code = languages.legacy_code(tag)
+    return code if code in files else "en"
 
 
 def load_posts(root=ROOT):
@@ -258,7 +274,7 @@ def about_game(bs, t, lang, root_):
 
 def body_size(body, lang):
     """-> (count, unit): CJK = characters without whitespace, others = words (SEO guide v1 conversion: 400 words ~ 800 chars, 300 words ~ 500 chars)."""
-    if lang in ("ja", "zh", "ko"):
+    if lang in ("ja", "zh", "zh-Hant", "ko"):
         return len(re.sub(r"\s", "", body)), "chars"
     return len(re.findall(r"\w+", body)), "words"
 
@@ -276,7 +292,7 @@ def body_errors(meta, body, lang):
 
 def warnings(meta, body, lang):
     """SEO guide v1 (P0-9, P1-3) soft limits -> [warning]; never blocks a publish (body below the error floor is body_errors)."""
-    cjk = lang in ("ja", "zh", "ko")
+    cjk = lang in ("ja", "zh", "zh-Hant", "ko")
     out = []
     if lang in ORIGINALS:
         n, unit = body_size(body, lang)
@@ -432,7 +448,7 @@ def list_page(bs, t, ui, lang, root_, pre, chunk, n, pages, has_posts, legacy=Fa
     ld = json.dumps({
         "@context": "https://schema.org", "@type": "Blog", "name": ui["title"], "description": ui["lead"], "inLanguage": lang,
         "url": bs.url(lang, key, root_), "publisher": org(bs),
-        "blogPost": [{"@type": "BlogPosting", "headline": p["files"][bs.blog_code(lang)][0]["title"], "url": bs.url(lang, "blog:" + p["slug"], root_),
+        "blogPost": [{"@type": "BlogPosting", "headline": p["files"][post_language(lang, p["files"])][0]["title"], "url": bs.url(lang, "blog:" + p["slug"], root_),
                       "datePublished": p["published"].isoformat(timespec="seconds"), "dateModified": p["modified"].isoformat(timespec="seconds")}
                      for p in chunk],
     }, ensure_ascii=False)
@@ -443,7 +459,7 @@ def list_page(bs, t, ui, lang, root_, pre, chunk, n, pages, has_posts, legacy=Fa
         extra = '<link rel="next" href="%s">\n' % bs.url(lang, "blog:p%d" % (n + 1), root_) + extra
     cards = ""
     for p in chunk:
-        m = p["files"][bs.blog_code(lang)][0]
+        m = p["files"][post_language(lang, p["files"])][0]
         cards += f'''      <article class="post-card">
         <p class="post-card__meta">No. {p['no']} · {time_tag(p['published'].isoformat(timespec='seconds'))}</p>
         <h2 class="post-card__title"><a href="{pre}{post_path(p['slug'])}">{esc(m['title'])}</a></h2>
@@ -477,11 +493,11 @@ def list_page(bs, t, ui, lang, root_, pre, chunk, n, pages, has_posts, legacy=Fa
 
 def post_page(bs, data, t, ui, lang, root_, pre, p, posts_all):
     key = "blog:" + p["slug"]
-    meta, body = p["files"][bs.blog_code(lang)]
+    content_lang = post_language(lang, p["files"])
+    meta, body = p["files"][content_lang]
     iso = p["published"].isoformat(timespec="seconds")
     modified = p["modified"].isoformat(timespec="seconds")
     can = bs.url(lang, key, root_)
-    content_lang = bs.blog_code(lang)
     n_words, _unit = body_size(body, content_lang)
     hero = bs.asset("blog/" + hero_file(p["slug"]))
     posting = {
@@ -546,7 +562,8 @@ def more_links(bs, p, posts_all, lang, pre, ui):
     older = posts_all[i + 1] if i + 1 < len(posts_all) else None
 
     def a(q):
-        return '<a href="%s%s">%s</a>' % (pre, post_path(q["slug"]), esc(q["files"][bs.blog_code(lang)][0]["title"]))
+        meta, _ = q["files"][post_language(lang, q["files"])]
+        return '<a href="%s%s">%s</a>' % (pre, post_path(q["slug"]), esc(meta["title"]))
     pn = ""
     if older:
         pn += '<li>%s %s: %s</li>' % (bs.back_arrow(lang), esc(ui["prev_post"]), a(older))
@@ -567,7 +584,7 @@ def llms_txt(bs, data, UI, posts):
              "> A Three Kingdoms strategy game for iOS by ipe Studio, in %d languages. This site has the game page and a making-of blog (one short note a day)." % len(bs.LANGS), "",
              "## Pages", "- [Home](%s/): what the game is" % bs.SITE,
              "- [Support](%s/support/)" % bs.SITE, "- [Privacy](%s/privacy/)" % bs.SITE, "- [Terms](%s/terms/)" % bs.SITE, "",
-             "## Journal (every post exists in %s)" % ", ".join(LANGS), "- [Journal index](%s/journal/)" % bs.SITE]
+             "## Journal", "- [Journal index](%s/journal/)" % bs.SITE]
     lines.append("- [RSS feed](%s/blog/feed.xml)" % bs.SITE)
     lines.append("- [Atom feed](%s/blog/atom.xml)" % bs.SITE)
     if posts:
@@ -619,7 +636,7 @@ def main(argv=None):
         for d in sorted(p for p in (BLOG / kind).glob("*") if p.is_dir()):
             slug = re.sub(r"^\d+-", "", d.name) if kind == "queue" else d.name
             try:
-                files = check_post_files(d, slug, published=published)
+                files = check_post_files(d, slug, published=published, allow_incomplete_queue=not published)
                 for lang, (meta, body) in files.items():
                     for prob in lint((d / (lang + ".md")).read_text(encoding="utf-8")):
                         raise BlogError("%s.md: %s" % (lang, prob))

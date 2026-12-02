@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How Big Is Too Big for a Phone Game? — 一統記</title>
-<meta name="description" content="Why we put a size budget on Iltonggi&#x27;s art, sound and fonts, and the guard that fails the build when we go over.">
+<title>手機遊戲多大才算太大？ — 一統記</title>
+<meta name="description" content="說明我們為什麼替 Iltonggi 的美術、音效與字型訂下容量預算，以及超出時讓建置失敗的把關機制。">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#24312b">
 <link rel="canonical" href="https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/">
@@ -27,29 +27,29 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="一統記">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="How Big Is Too Big for a Phone Game? — 一統記">
-<meta property="og:description" content="Why we put a size budget on Iltonggi&#x27;s art, sound and fonts, and the guard that fails the build when we go over.">
+<meta property="og:title" content="手機遊戲多大才算太大？ — 一統記">
+<meta property="og:description" content="說明我們為什麼替 Iltonggi 的美術、音效與字型訂下容量預算，以及超出時讓建置失敗的把關機制。">
 <meta property="og:url" content="https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/">
 <meta property="og:image" content="https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f">
 <meta property="og:image:type" content="image/webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="How Big Is Too Big for a Phone Game?">
+<meta property="og:image:alt" content="手機遊戲多大才算太大？">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How Big Is Too Big for a Phone Game? — 一統記">
-<meta name="twitter:description" content="Why we put a size budget on Iltonggi&#x27;s art, sound and fonts, and the guard that fails the build when we go over.">
-<meta name="twitter:image:alt" content="How Big Is Too Big for a Phone Game?">
+<meta name="twitter:title" content="手機遊戲多大才算太大？ — 一統記">
+<meta name="twitter:description" content="說明我們為什麼替 Iltonggi 的美術、音效與字型訂下容量預算，以及超出時讓建置失敗的把關機制。">
+<meta name="twitter:image:alt" content="手機遊戲多大才算太大？">
 <meta name="twitter:image" content="https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/assets/site.css?v=fa93c549">
-<link rel="alternate" type="application/rss+xml" title="Making of Iltonggi (RSS)" href="/blog/feed.xml">
-<link rel="alternate" type="application/atom+xml" title="Making of Iltonggi (Atom)" href="/blog/atom.xml">
+<link rel="alternate" type="application/rss+xml" title="一統記開發日誌 (RSS)" href="/blog/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="一統記開發日誌 (Atom)" href="/blog/atom.xml">
 <meta property="article:published_time" content="2026-11-17T15:30:00+09:00">
 <meta property="article:modified_time" content="2026-11-17T15:30:00+09:00">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/#post", "headline": "How Big Is Too Big for a Phone Game?", "description": "Why we put a size budget on Iltonggi's art, sound and fonts, and the guard that fails the build when we go over.", "datePublished": "2026-11-17T15:30:00+09:00", "dateModified": "2026-11-17T15:30:00+09:00", "inLanguage": "en", "url": "https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/"}, "image": [{"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f", "width": 1200, "height": 630}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"}, "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "isPartOf": {"@type": "Blog", "name": "Making of Iltonggi", "url": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, "about": {"@type": "VideoGame", "name": "一統記", "alternateName": ["Iltonggi", "일통기", "一統記"], "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game", "url": "https://iltonggi.ipe.rest/zh-Hant/", "publisher": {"@id": "https://ipe.rest/#organization"}}, "articleSection": "Journal", "wordCount": 374}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "一統記", "item": "https://iltonggi.ipe.rest/zh-Hant/"}, {"@type": "ListItem", "position": 2, "name": "Journal", "item": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, {"@type": "ListItem", "position": 3, "name": "How Big Is Too Big for a Phone Game?", "item": "https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/#post", "headline": "手機遊戲多大才算太大？", "description": "說明我們為什麼替 Iltonggi 的美術、音效與字型訂下容量預算，以及超出時讓建置失敗的把關機制。", "datePublished": "2026-11-17T15:30:00+09:00", "dateModified": "2026-11-17T15:30:00+09:00", "inLanguage": "zh-Hant", "url": "https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/"}, "image": [{"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f", "width": 1200, "height": 630}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"}, "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "isPartOf": {"@type": "Blog", "name": "一統記開發日誌", "url": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, "about": {"@type": "VideoGame", "name": "一統記", "alternateName": ["Iltonggi", "일통기", "一統記"], "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game", "url": "https://iltonggi.ipe.rest/zh-Hant/", "publisher": {"@id": "https://ipe.rest/#organization"}}, "articleSection": "開發日誌", "wordCount": 743}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "一統記", "item": "https://iltonggi.ipe.rest/zh-Hant/"}, {"@type": "ListItem", "position": 2, "name": "開發日誌", "item": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, {"@type": "ListItem", "position": 3, "name": "手機遊戲多大才算太大？", "item": "https://iltonggi.ipe.rest/zh-Hant/blog/how-big-is-too-big/"}]}</script>
 <script>(function(){if(/[?&]app=1(&|$)/.test(location.search))return;var GA_ID='G-XG4BH800J0';var h=location.hostname;if(location.protocol==='file:'||h==='localhost'||h==='127.0.0.1'||h==='0.0.0.0'||h==='::1'||h==='[::1]')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('js',new Date());window.gtag('config',GA_ID);function track(e){if(e.type==='auxclick'&&e.button!==1)return;var a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a)return;var h=a.hostname;if(h==='ipe.rest'||/\.ipe\.rest$/.test(h))return;window.gtag('event','outbound_click',{link_url:a.href,link_domain:h,transport_type:'beacon'})}document.addEventListener('click',track);document.addEventListener('auxclick',track)})();</script>
 </head>
 <body>
@@ -64,7 +64,7 @@
       </span>
     </a>
     <nav class="nav" aria-label="主要連結">
-      <a href="/zh-Hant/journal/">Journal</a>
+      <a href="/zh-Hant/journal/">開發日誌</a>
       <a href="/zh-Hant/support/">支援</a>
     </nav>
     <select class="lang-select" aria-label="語言" data-cur="/zh-Hant"><option value="/en" lang="en">English</option><option value="/ko" lang="ko">한국어</option><option value="/ja" lang="ja">日本語</option><option value="/zh-Hant" lang="zh-Hant" selected>繁體中文</option><option value="/es" lang="es">Español</option><option value="/pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr" lang="fr">Français</option><option value="/de" lang="de">Deutsch</option><option value="/id" lang="id">Bahasa Indonesia</option><option value="/th" lang="th">ไทย</option><option value="/vi" lang="vi">Tiếng Việt</option><option value="/tr" lang="tr">Türkçe</option></select>
@@ -76,34 +76,34 @@
   <article class="doc">
     <div class="container doc__body post">
       <p class="kicker">// blog · No. 20</p>
-      <h1>How Big Is Too Big for a Phone Game?</h1>
+      <h1>手機遊戲多大才算太大？</h1>
       <p class="meta"><time datetime="2026-11-17T15:30:00+09:00" data-ipe-time>2026-11-17 15:30 KST</time></p>
-      <figure class="post__hero"><img src="/assets/blog/hero-general.webp?v=74f04d8f" alt="How Big Is Too Big for a Phone Game?" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></figure>
+      <figure class="post__hero"><img src="/assets/blog/hero-general.webp?v=74f04d8f" alt="手機遊戲多大才算太大？" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></figure>
       <div class="post__body">
-<p>A game that takes a long time to download, or a long time to show its first screen, loses people before they play. Iltonggi carries a lot: old-style fonts, paintings, music and sound effects, and text in many languages. If nobody watches, it only ever grows. So we set a budget, and made the computer enforce it. The game is still in development.</p>
-<h2>What we measure</h2>
-<p>We count only the files the app actually bundles, not everything in the project. On November 5 the numbers were:</p>
-<p>| Item | Measured | Limit |<br>
+<p>一款下載很久、或是很久才顯示第一個畫面的遊戲，在玩家開始玩之前就會失去他們。Iltonggi 的內容不少：古風字型、繪畫、音樂與音效，還有多種語言的文字。如果沒人盯著，它只會一直變大。所以我們訂了預算，並讓電腦來執行。遊戲仍在開發中。</p>
+<h2>我們量測什麼</h2>
+<p>我們只計算應用程式實際打包進去的檔案，而不是整個專案的所有檔案。11 月 5 日的數字如下：</p>
+<p>| 項目 | 實測 | 上限 |<br>
 |---|---|---|<br>
-| All bundled assets (74 files) | 9.83 MiB | 12,000,000 bytes |<br>
-| Largest single file (the serif font, compressed) | 1.29 MB | 1.5 MB |<br>
-| Audio | 4.27 MB | 5 MB |<br>
-| Photos (23) | 3.55 MB | 4.2 MB |<br>
-| Read before the first frame | 1.48 MB | 1.7 MB |</p>
-<p>Every limit leaves roughly 13 to 16 percent of room. We also ban formats that should never ship, such as uncompressed audio and layered image files.</p>
-<h2>A guard, not a promise</h2>
-<p>A rule that only lives in a document gets forgotten. So the size check runs inside the same gate as formatting, analysis and tests. If a limit is crossed, the build fails. Raising a limit is allowed, but only on purpose: you must change the number in the script and in the table together.</p>
-<h2>The font that stayed out</h2>
-<p>The serif font is 3.18 MB as an original file, which is a lot for a phone. We ship it compressed at 1.29 MB, and the original stays in the repository only. If someone adds it to the app by mistake, the banned-format rule and the total both catch it.</p>
-<h2>Start-up time</h2>
-<p>On a Mac, unpacking the font takes about 6 milliseconds, and loading the opening picture about 14. We did not set a time limit, because numbers from a Mac say little about a real phone on a cold start.</p>
-<h2>Not yet known</h2>
-<p>We do not yet know the final size of the installable package, since compression, code and the engine are added only when you build. We plan to record that number next to this table once we have it.</p>
-<p>// A budget works because it can say no.</p>
+| 所有打包資源（74 個檔案） | 9.83 MiB | 12,000,000 位元組 |<br>
+| 最大的單一檔案（襯線字型，已壓縮） | 1.29 MB | 1.5 MB |<br>
+| 音訊 | 4.27 MB | 5 MB |<br>
+| 照片（23 張） | 3.55 MB | 4.2 MB |<br>
+| 第一個畫面之前讀取的資料 | 1.48 MB | 1.7 MB |</p>
+<p>每個上限都留有大約 13% 到 16% 的餘裕。我們也禁止不該出貨的格式，例如未壓縮的音訊與分層的圖像檔。</p>
+<h2>是把關，不是承諾</h2>
+<p>只存在於文件裡的規則，終究會被遺忘。所以容量檢查和格式化、分析、測試跑在同一道關卡裡。一旦超過上限，建置就會失敗。調高上限是允許的，但必須是刻意為之：你得同時修改腳本裡的數字與表格裡的數字。</p>
+<h2>被擋在外面的字型</h2>
+<p>襯線字型的原始檔是 3.18 MB，對手機來說相當大。我們以壓縮後的 1.29 MB 出貨，原始檔只留在程式庫裡。如果有人不小心把它加進應用程式，禁用格式規則與總量上限都會攔下來。</p>
+<h2>啟動時間</h2>
+<p>在 Mac 上，解開字型大約需要 6 毫秒，載入開場畫面大約需要 14 毫秒。我們沒有訂時間上限，因為 Mac 上量到的數字，對真實手機冷啟動的情況參考價值不大。</p>
+<h2>目前還不知道的事</h2>
+<p>我們還不知道可安裝套件的最終大小，因為壓縮、程式碼與引擎要到建置時才會加進去。等我們拿到這個數字，打算把它記在這張表格旁邊。</p>
+<p>// 預算之所以有用，是因為它能說「不」。</p>
       </div>
-      <nav class="post-nav" aria-label="More posts"><ul><li>← Previous post: <a href="/zh-Hant/blog/continuing-on-another-device/">Picking Up Where You Left Off on Another Device</a></li><li>Next post →: <a href="/zh-Hant/blog/three-difficulties-in-numbers/">Three Difficulties, Held in Place by Numbers</a></li></ul></nav>
-      <section class="post-more"><h2>More posts</h2><ul><li><a href="/zh-Hant/blog/why-a-phone-game-looks-cheap/">Why a Phone Game Looks Cheap: Too Much Decoration, Not Too Little</a></li><li><a href="/zh-Hant/blog/two-name-tags-on-the-map/">Two Name Tags on the Map: Ink for Ours, Paper for the Rest</a></li><li><a href="/zh-Hant/blog/stop-engine-when-hidden/">Stop the Engine When No One Is Looking</a></li></ul></section>
-      <div class="doc__links"><a href="/zh-Hant/journal/">← Back to the journal</a></div>
+      <nav class="post-nav" aria-label="更多文章"><ul><li>← 上一篇: <a href="/zh-Hant/blog/continuing-on-another-device/">在另一台裝置上接續上次的進度</a></li><li>下一篇 →: <a href="/zh-Hant/blog/three-difficulties-in-numbers/">用數字守住的三種難度</a></li></ul></nav>
+      <section class="post-more"><h2>更多文章</h2><ul><li><a href="/zh-Hant/blog/why-a-phone-game-looks-cheap/">Why a Phone Game Looks Cheap: Too Much Decoration, Not Too Little</a></li><li><a href="/zh-Hant/blog/two-name-tags-on-the-map/">Two Name Tags on the Map: Ink for Ours, Paper for the Rest</a></li><li><a href="/zh-Hant/blog/stop-engine-when-hidden/">Stop the Engine When No One Is Looking</a></li></ul></section>
+      <div class="doc__links"><a href="/zh-Hant/journal/">← 返回開發日誌</a></div>
     </div>
   </article>
 </main>
@@ -150,7 +150,7 @@
     <nav class="footer-links" aria-label="法律資訊連結">
       <a href="https://ipe.rest/legal/privacy/">隱私權政策</a>
       <a href="https://ipe.rest/legal/terms/">使用條款</a>
-      <a href="/zh-Hant/journal/">Journal</a>
+      <a href="/zh-Hant/journal/">開發日誌</a>
       <a href="/zh-Hant/support/">支援</a>
     </nav>
   </div>

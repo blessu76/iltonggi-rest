@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keeping Direct Command From Becoming a Cheat: Balancing It by Computer — 一統記</title>
-<meta name="description" content="How we keep Direct Command in Iltonggi from becoming a cheat by balancing it with simulated battles, why its rules stay simple, and what is still left to do.">
+<title>別讓親自指揮變成作弊：用電腦調整平衡 — 一統記</title>
+<meta name="description" content="我們如何以模擬戰鬥調整 Iltonggi 的親自指揮，避免它變成作弊、為什麼它的規則保持簡單，以及還有哪些要做。">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#24312b">
 <link rel="canonical" href="https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/">
@@ -27,29 +27,29 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="一統記">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="Keeping Direct Command From Becoming a Cheat: Balancing It by Computer — 一統記">
-<meta property="og:description" content="How we keep Direct Command in Iltonggi from becoming a cheat by balancing it with simulated battles, why its rules stay simple, and what is still left to do.">
+<meta property="og:title" content="別讓親自指揮變成作弊：用電腦調整平衡 — 一統記">
+<meta property="og:description" content="我們如何以模擬戰鬥調整 Iltonggi 的親自指揮，避免它變成作弊、為什麼它的規則保持簡單，以及還有哪些要做。">
 <meta property="og:url" content="https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/">
 <meta property="og:image" content="https://iltonggi.ipe.rest/assets/blog/hero-tactics.webp?v=12655d78">
 <meta property="og:image:type" content="image/webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Keeping Direct Command From Becoming a Cheat: Balancing It by Computer">
+<meta property="og:image:alt" content="別讓親自指揮變成作弊：用電腦調整平衡">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Keeping Direct Command From Becoming a Cheat: Balancing It by Computer — 一統記">
-<meta name="twitter:description" content="How we keep Direct Command in Iltonggi from becoming a cheat by balancing it with simulated battles, why its rules stay simple, and what is still left to do.">
-<meta name="twitter:image:alt" content="Keeping Direct Command From Becoming a Cheat: Balancing It by Computer">
+<meta name="twitter:title" content="別讓親自指揮變成作弊：用電腦調整平衡 — 一統記">
+<meta name="twitter:description" content="我們如何以模擬戰鬥調整 Iltonggi 的親自指揮，避免它變成作弊、為什麼它的規則保持簡單，以及還有哪些要做。">
+<meta name="twitter:image:alt" content="別讓親自指揮變成作弊：用電腦調整平衡">
 <meta name="twitter:image" content="https://iltonggi.ipe.rest/assets/blog/hero-tactics.webp?v=12655d78">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/assets/site.css?v=fa93c549">
-<link rel="alternate" type="application/rss+xml" title="Making of Iltonggi (RSS)" href="/blog/feed.xml">
-<link rel="alternate" type="application/atom+xml" title="Making of Iltonggi (Atom)" href="/blog/atom.xml">
+<link rel="alternate" type="application/rss+xml" title="一統記開發日誌 (RSS)" href="/blog/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="一統記開發日誌 (Atom)" href="/blog/atom.xml">
 <meta property="article:published_time" content="2026-11-02T12:00:00+09:00">
 <meta property="article:modified_time" content="2026-11-02T12:00:00+09:00">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/#post", "headline": "Keeping Direct Command From Becoming a Cheat: Balancing It by Computer", "description": "How we keep Direct Command in Iltonggi from becoming a cheat by balancing it with simulated battles, why its rules stay simple, and what is still left to do.", "datePublished": "2026-11-02T12:00:00+09:00", "dateModified": "2026-11-02T12:00:00+09:00", "inLanguage": "en", "url": "https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/"}, "image": [{"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/blog/hero-tactics.webp?v=12655d78", "width": 1200, "height": 630}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"}, "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "isPartOf": {"@type": "Blog", "name": "Making of Iltonggi", "url": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, "about": {"@type": "VideoGame", "name": "一統記", "alternateName": ["Iltonggi", "일통기", "一統記"], "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game", "url": "https://iltonggi.ipe.rest/zh-Hant/", "publisher": {"@id": "https://ipe.rest/#organization"}}, "articleSection": "Journal", "wordCount": 683}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "一統記", "item": "https://iltonggi.ipe.rest/zh-Hant/"}, {"@type": "ListItem", "position": 2, "name": "Journal", "item": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, {"@type": "ListItem", "position": 3, "name": "Keeping Direct Command From Becoming a Cheat: Balancing It by Computer", "item": "https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/#post", "headline": "別讓親自指揮變成作弊：用電腦調整平衡", "description": "我們如何以模擬戰鬥調整 Iltonggi 的親自指揮，避免它變成作弊、為什麼它的規則保持簡單，以及還有哪些要做。", "datePublished": "2026-11-02T12:00:00+09:00", "dateModified": "2026-11-02T12:00:00+09:00", "inLanguage": "zh-Hant", "url": "https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/"}, "image": [{"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/blog/hero-tactics.webp?v=12655d78", "width": 1200, "height": 630}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"}, "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "isPartOf": {"@type": "Blog", "name": "一統記開發日誌", "url": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, "about": {"@type": "VideoGame", "name": "一統記", "alternateName": ["Iltonggi", "일통기", "一統記"], "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game", "url": "https://iltonggi.ipe.rest/zh-Hant/", "publisher": {"@id": "https://ipe.rest/#organization"}}, "articleSection": "開發日誌", "wordCount": 1151}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "一統記", "item": "https://iltonggi.ipe.rest/zh-Hant/"}, {"@type": "ListItem", "position": 2, "name": "開發日誌", "item": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, {"@type": "ListItem", "position": 3, "name": "別讓親自指揮變成作弊：用電腦調整平衡", "item": "https://iltonggi.ipe.rest/zh-Hant/blog/direct-command-in-battle/"}]}</script>
 <script>(function(){if(/[?&]app=1(&|$)/.test(location.search))return;var GA_ID='G-XG4BH800J0';var h=location.hostname;if(location.protocol==='file:'||h==='localhost'||h==='127.0.0.1'||h==='0.0.0.0'||h==='::1'||h==='[::1]')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('js',new Date());window.gtag('config',GA_ID);function track(e){if(e.type==='auxclick'&&e.button!==1)return;var a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a)return;var h=a.hostname;if(h==='ipe.rest'||/\.ipe\.rest$/.test(h))return;window.gtag('event','outbound_click',{link_url:a.href,link_domain:h,transport_type:'beacon'})}document.addEventListener('click',track);document.addEventListener('auxclick',track)})();</script>
 </head>
 <body>
@@ -64,7 +64,7 @@
       </span>
     </a>
     <nav class="nav" aria-label="主要連結">
-      <a href="/zh-Hant/journal/">Journal</a>
+      <a href="/zh-Hant/journal/">開發日誌</a>
       <a href="/zh-Hant/support/">支援</a>
     </nav>
     <select class="lang-select" aria-label="語言" data-cur="/zh-Hant"><option value="/en" lang="en">English</option><option value="/ko" lang="ko">한국어</option><option value="/ja" lang="ja">日本語</option><option value="/zh-Hant" lang="zh-Hant" selected>繁體中文</option><option value="/es" lang="es">Español</option><option value="/pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr" lang="fr">Français</option><option value="/de" lang="de">Deutsch</option><option value="/id" lang="id">Bahasa Indonesia</option><option value="/th" lang="th">ไทย</option><option value="/vi" lang="vi">Tiếng Việt</option><option value="/tr" lang="tr">Türkçe</option></select>
@@ -76,29 +76,29 @@
   <article class="doc">
     <div class="container doc__body post">
       <p class="kicker">// blog · No. 4</p>
-      <h1>Keeping Direct Command From Becoming a Cheat: Balancing It by Computer</h1>
+      <h1>別讓親自指揮變成作弊：用電腦調整平衡</h1>
       <p class="meta"><time datetime="2026-11-02T12:00:00+09:00" data-ipe-time>2026-11-02 12:00 KST</time></p>
-      <figure class="post__hero"><img src="/assets/blog/hero-tactics.webp?v=12655d78" alt="Keeping Direct Command From Becoming a Cheat: Balancing It by Computer" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></figure>
+      <figure class="post__hero"><img src="/assets/blog/hero-tactics.webp?v=12655d78" alt="別讓親自指揮變成作弊：用電腦調整平衡" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></figure>
       <div class="post__body">
-<p>Battles in Iltonggi are automatic by default, so on busy days you can just look at the result. But from the start we also wanted a way to take charge and direct the fight yourself, so we added Direct Command to the window before an attack. It took its first shape in build 33 on October 29. For now it works only when you attack. Direct Command for defense isn&#x27;t built yet.</p>
-<h2>Rock-paper-scissors in three beats</h2>
-<p>Direct Command lets you pick one of three stances over three beats: formation, charge, or flank. Formation beats charge, charge beats flank, and flank beats formation. If you send out scouts, you can catch a glimpse of what the enemy will play, and enemies inside a castle often choose formation. If you&#x27;re being pushed back, you can retreat and save half your troops.</p>
-<p>We kept the rules as simple as rock-paper-scissors. In a round of 5 to 10 minutes, having to learn long rules would turn Direct Command into a burden. Instead we added clues, such as scouts and the habits of defenders in a castle, to give it the pleasure of reading your opponent. Just as spies let you peek at land in the fog, scouts let you peek at the enemy&#x27;s move. The idea that gathering information is power carries over into battle too. We added retreat for the same reason. Holding out until you lose everything is worse than saving half to try again, and a commander needs that option to feel like one.</p>
-<h2>It must not become a cheat</h2>
-<p>If Direct Command is too strong, everyone ends up using it, and the light, quick nature of a round breaks down. If it&#x27;s too weak, nobody uses it. If it can turn a heavily lopsided fight around, it&#x27;s not command but a cheat. Generals&#x27; abilities, troop strength and weather are calculated exactly as in automatic battles, and we decided to keep the gain from command small. Someone who reads well should have a slight edge, but a side badly short on troops must never win on command alone.</p>
-<h2>Compare with everything else held equal</h2>
-<p>To see only the effect of command, every other condition has to be identical. So we pitted the same generals, the same troops and the same weather against each other, changing only the way of command, and compared win rates. Automatic battle is the baseline, and we look at how far Direct Command strays from it. If the gap is too large or too small, we rework the rules.</p>
-<h2>6,000 fights by computer</h2>
-<p>According to our development records, to check this we had the computer fight 6,000 battles commanded in various ways. Choosing at random, or repeating a single order, kept the win rate within 1 percentage point of automatic battle. Reading the scout report and responding raised wins by about 3 percentage points, and the records show no case of turning a badly lopsided fight around.</p>
-<p>A person can&#x27;t play 6,000 battles by hand, so this kind of checking is left to the computer. This time too, we built the engine and simulation tests first and attached the screen afterward. It&#x27;s a sequence of balancing with numbers first, then dressing it in something you can touch. The screen and the text in eleven languages came after that.</p>
-<p>This isn&#x27;t the first time we&#x27;ve balanced by computer. According to our development records, in the preceding build 32 we measured the same way how win rates varied widely between kingdoms on Easy difficulty, and narrowed them. The thinking was that whichever kingdom you pick, Easy should be equally Easy.</p>
-<h2>What remains after the numbers</h2>
-<p>Good numbers don&#x27;t guarantee good feel. A computer can measure win rates, but it can&#x27;t tell you whether command is fun. So we keep refining it by playing by hand. Direct Command on defense, and a check across a whole playthrough, are still ahead of us.</p>
-<p>// Read well and you get a slight edge. Cheats don&#x27;t work here.</p>
+<p>Iltonggi 的戰鬥預設是自動進行的，所以在忙碌的日子裡，你只要看結果就好。但從一開始，我們也想要有一種方式，讓你可以接手、親自指揮戰鬥，所以我們在攻擊前的視窗加入了親自指揮。它在 10 月 29 日的第 33 版有了第一個雛形。目前它只在你進攻時有效，防守時的親自指揮還沒有做。</p>
+<h2>三拍的剪刀石頭布</h2>
+<p>親自指揮讓你在三拍之中，各選擇三種姿態之一：陣形、衝鋒或側擊。陣形勝衝鋒，衝鋒勝側擊，側擊勝陣形。如果你派出斥候，就能瞥見敵人會出什麼，而城內的敵人往往會選擇陣形。如果被逼退，你可以撤退，保住一半的兵力。</p>
+<p>我們讓規則像剪刀石頭布一樣簡單。在一場 5 到 10 分鐘的對局裡，如果必須學習冗長的規則，親自指揮就會變成負擔。我們改為加入線索，例如斥候與城內守軍的習慣，帶來解讀對手的樂趣。就像間諜讓你偷看迷霧中的土地，斥候讓你偷看敵人的出招。「蒐集情報就是力量」這個想法，也延續到戰鬥之中。我們加入撤退也是出於同樣的原因。撐到一無所有，不如保住一半再試一次，而一位指揮官需要這個選項，才有指揮官的感覺。</p>
+<h2>它不能變成作弊</h2>
+<p>如果親自指揮太強，大家都會去用，對局輕快的特質就會瓦解。如果太弱，就沒有人用。如果它能扭轉嚴重一面倒的戰鬥，那就不是指揮，而是作弊。武將的能力、兵力強弱與天氣，都與自動戰鬥完全一樣地計算，我們決定讓指揮帶來的增益保持很小。擅長解讀的人應該略占優勢，但兵力嚴重不足的一方，絕不能單靠指揮就獲勝。</p>
+<h2>其他條件相同，才能比較</h2>
+<p>要只看指揮的效果，其他所有條件都必須相同。所以我們讓相同的武將、相同的兵力與相同的天氣彼此對戰，只改變指揮的方式，然後比較勝率。自動戰鬥是基準，我們看親自指揮偏離它多少。如果差距太大或太小，我們就重新調整規則。</p>
+<h2>讓電腦打 6,000 場</h2>
+<p>根據我們的開發記錄，為了檢驗這一點，我們讓電腦以各種方式指揮，打了 6,000 場戰鬥。隨機選擇，或是重複單一指令，勝率與自動戰鬥相差在 1 個百分點以內。閱讀斥候報告並加以回應，勝利會增加約 3 個百分點，而記錄中沒有任何扭轉嚴重一面倒戰鬥的案例。</p>
+<p>人沒辦法親手打 6,000 場戰鬥，所以這類檢查就交給電腦。這次我們同樣是先做引擎與模擬測試，之後才接上畫面。這是一個先用數字調整平衡、再替它穿上摸得到的外衣的順序。畫面與十一種語言的文字，是在那之後才加上的。</p>
+<p>這不是我們第一次用電腦調整平衡。根據我們的開發記錄，在先前的第 32 版中，我們以同樣的方式量測了簡單難度下各王國之間勝率差異很大的情形，並加以縮小。想法是，不論你選哪個王國，簡單難度都應該同樣簡單。</p>
+<h2>數字之後還剩下什麼</h2>
+<p>好的數字並不保證好的手感。電腦能量測勝率，卻無法告訴你指揮好不好玩。所以我們繼續靠親手遊玩來打磨。防守時的親自指揮，以及整場遊玩的檢驗，都還在前面。</p>
+<p>// 讀得準，就能略占優勢。作弊在這裡行不通。</p>
       </div>
-      <nav class="post-nav" aria-label="More posts"><ul><li>← Previous post: <a href="/zh-Hant/blog/han-river-551-history-check/">The 551 Han River Contest: Unnamed Generals Become &quot;General ○○&quot;</a></li><li>Next post →: <a href="/zh-Hant/blog/gwansanseong-554-alliance-ends/">Gwansanseong, 554: Where an Alliance Ended</a></li></ul></nav>
-      <section class="post-more"><h2>More posts</h2><ul><li><a href="/zh-Hant/blog/why-a-phone-game-looks-cheap/">Why a Phone Game Looks Cheap: Too Much Decoration, Not Too Little</a></li><li><a href="/zh-Hant/blog/two-name-tags-on-the-map/">Two Name Tags on the Map: Ink for Ours, Paper for the Rest</a></li><li><a href="/zh-Hant/blog/stop-engine-when-hidden/">Stop the Engine When No One Is Looking</a></li></ul></section>
-      <div class="doc__links"><a href="/zh-Hant/journal/">← Back to the journal</a></div>
+      <nav class="post-nav" aria-label="更多文章"><ul><li>← 上一篇: <a href="/zh-Hant/blog/han-river-551-history-check/">551 年漢江之爭：無名武將成為「○○將軍」</a></li><li>下一篇 →: <a href="/zh-Hant/blog/gwansanseong-554-alliance-ends/">管山城，554 年：同盟結束之地</a></li></ul></nav>
+      <section class="post-more"><h2>更多文章</h2><ul><li><a href="/zh-Hant/blog/why-a-phone-game-looks-cheap/">Why a Phone Game Looks Cheap: Too Much Decoration, Not Too Little</a></li><li><a href="/zh-Hant/blog/two-name-tags-on-the-map/">Two Name Tags on the Map: Ink for Ours, Paper for the Rest</a></li><li><a href="/zh-Hant/blog/stop-engine-when-hidden/">Stop the Engine When No One Is Looking</a></li></ul></section>
+      <div class="doc__links"><a href="/zh-Hant/journal/">← 返回開發日誌</a></div>
     </div>
   </article>
 </main>
@@ -145,7 +145,7 @@
     <nav class="footer-links" aria-label="法律資訊連結">
       <a href="https://ipe.rest/legal/privacy/">隱私權政策</a>
       <a href="https://ipe.rest/legal/terms/">使用條款</a>
-      <a href="/zh-Hant/journal/">Journal</a>
+      <a href="/zh-Hant/journal/">開發日誌</a>
       <a href="/zh-Hant/support/">支援</a>
     </nav>
   </div>

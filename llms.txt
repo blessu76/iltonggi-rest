@@ -8,7 +8,7 @@
 - [Privacy](https://iltonggi.ipe.rest/privacy/)
 - [Terms](https://iltonggi.ipe.rest/terms/)
 
-## Journal (every post exists in en, ko, ja, es, pt, id, vi, fr, de)
+## Journal
 - [Journal index](https://iltonggi.ipe.rest/journal/)
 - [RSS feed](https://iltonggi.ipe.rest/blog/feed.xml)
 - [Atom feed](https://iltonggi.ipe.rest/blog/atom.xml)
