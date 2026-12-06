@@ -12,11 +12,11 @@ Beaucoup de jeux de stratégie gonflent des nombres énormes puis vous demandent
 
 ## Un nombre que vous imaginez
 
-Quand un combat se décide par des comptes de dizaines, la garnison d'une ville est quelque chose que vous imaginez : quelques villes sur une frontière, chacune avec des troupes dans les dizaines. Une ville plus grande rassemble plus par tour, jusqu'à un plafond de quatre-vingt-dix-neuf, et peut tenir plus, mais tout le plateau tient dans un ordre que vous comparez d'un coup d'œil. Vous regardez deux villes et voyez laquelle est la plus forte sans ouvrir un graphique.
+Quand un combat se décide par des comptes de dizaines, la garnison d'une ville est quelque chose que vous imaginez : quelques villes sur une frontière, chacune avec des troupes dans les dizaines. Chaque ville partage le même plafond de troupes de quatre-vingt-dix-neuf, donc une ville plus grande rassemble plus par tour et peut tenir plus, mais tout le plateau tient dans un ordre que vous comparez d'un coup d'œil. Vous regardez deux villes et voyez laquelle est la plus forte sans ouvrir un graphique.
 
 ## De petits nombres rendent les choix visibles
 
-La taille d'une ville fixe combien de troupes elle rassemble par tour : la plus petite en ajoute une, une plus grande en ajoute deux, et une bien développée en ajoute trois. Quand les paliers sont de un ou deux, vous voyez aussitôt quelle ville développer d'abord. Si le même choix se cachait dans l'écart entre deux totaux de six chiffres, cet écart s'évanouirait. De petits nombres gardent l'écart entre un coup fort et un faible assez large pour le voir, et c'est ce qui fait qu'un choix ressemble à un choix.
+Le nombre de troupes qu'une ville rassemble par tour suit sa taille et le palier où vous l'avez développée : la plus petite en ajoute une, une plus grande en ajoute deux, et une bien développée en ajoute trois. Dans une partie avec recrutement automatique activé, c'est le gain par défaut ; dans une partie qui ne recrute que par ordre, vous augmentez les troupes avec l'ordre de recruter. L'acte 1 s'ouvre sur des chiffres que vous comparez d'un coup d'œil : Jolbon 7, Gungnae 8, Pyongyang 12. Quand les paliers sont de un ou deux, vous voyez aussitôt quelle ville développer d'abord. Si le même choix se cachait dans l'écart entre deux totaux de six chiffres, cet écart s'évanouirait. De petits nombres gardent l'écart entre un coup fort et un faible assez large pour le voir, et c'est ce qui fait qu'un choix ressemble à un choix.
 
 ## Où vivent les nombres
 
@@ -34,4 +34,4 @@ Ils le peuvent, pendant le développement. Le but est la taille de l'ordre, pas 
 
 ## Enfin
 
-De petits nombres sont une promesse au joueur : vous devriez pouvoir raisonner le plateau vous-même, sans faire confiance à un modèle caché.
+De petits nombres sont une intention de conception, non une promesse : ils peuvent changer pendant le développement, et le but est que vous puissiez raisonner le plateau vous-même, sans faire confiance à un modèle caché.

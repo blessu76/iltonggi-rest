@@ -12,11 +12,11 @@ Viele Strategiespiele wachsen zu riesigen Zahlen und verlangen dann Vertrauen in
 
 ## Eine Zahl, die du dir vorstellst
 
-Wenn ein Kampf durch Zählungen in den Zehnern entschieden wird, ist die Besatzung einer Stadt etwas, das du dir vorstellst: ein paar Städte an einer Grenze, jede mit Truppen in den Zehnern. Eine größere Stadt sammelt pro Zug mehr, bis zu einer Obergrenze von neunundneunzig, und kann mehr halten, doch das ganze Brett bleibt in einer Spanne, die du auf einen Blick vergleichst. Du siehst zwei Städte an und erkennst, welche stärker ist, ohne ein Diagramm zu öffnen.
+Wenn ein Kampf durch Zählungen in den Zehnern entschieden wird, ist die Besatzung einer Stadt etwas, das du dir vorstellst: ein paar Städte an einer Grenze, jede mit Truppen in den Zehnern. Jede Stadt teilt dieselbe Truppenobergrenze von neunundneunzig, also sammelt eine größere Stadt pro Zug mehr und kann mehr halten, doch das ganze Brett bleibt in einer Spanne, die du auf einen Blick vergleichst. Du siehst zwei Städte an und erkennst, welche stärker ist, ohne ein Diagramm zu öffnen.
 
 ## Kleine Zahlen machen Entscheidungen sichtbar
 
-Die Größe einer Stadt bestimmt, wie viele Truppen sie pro Zug sammelt: die kleinste fügt eine hinzu, eine größere zwei, und eine gut entwickelte drei. Sind die Stufen eins oder zwei, siehst du sofort, welche Stadt zuerst zu entwickeln ist. Wäre dieselbe Wahl im Abstand zwischen zwei sechsstelligen Summen versteckt, verschwände diese Lücke. Kleine Zahlen halten den Abstand zwischen einem starken und einem schwachen Zug weit genug zum Sehen, und das lässt eine Wahl wie eine Wahl wirken.
+Wie viele Truppen eine Stadt pro Zug sammelt, folgt ihrer Größe und der Stufe, zu der du sie entwickelt hast: die kleinste fügt eine hinzu, eine größere zwei, und eine gut entwickelte drei. In einer Partie mit eingeschalteter Auto-Rekrutierung ist das der Standardzuwachs; in einer Partie, die nur per Befehl rekrutiert, erhöhst du Truppen mit dem Rekrutierungsbefehl. Akt 1 beginnt mit Zahlen, die du auf einen Blick vergleichst: Jolbon 7, Gungnae 8, Pjöngjang 12. Sind die Stufen eins oder zwei, siehst du sofort, welche Stadt zuerst zu entwickeln ist. Wäre dieselbe Wahl im Abstand zwischen zwei sechsstelligen Summen versteckt, verschwände diese Lücke. Kleine Zahlen halten den Abstand zwischen einem starken und einem schwachen Zug weit genug zum Sehen, und das lässt eine Wahl wie eine Wahl wirken.
 
 ## Wo die Zahlen wohnen
 
@@ -34,4 +34,4 @@ Während der Entwicklung können sie es. Das Ziel ist die Größe der Spanne, ni
 
 ## Zum Schluss
 
-Kleine Zahlen sind ein Versprechen an den Spieler: Du solltest das Brett selbst durchdenken können, ohne einem verborgenen Modell zu vertrauen.
+Kleine Zahlen sind eine Design-Absicht, kein Versprechen: Sie können sich während der Entwicklung ändern, und das Ziel ist, dass du das Brett selbst durchdenken kannst, ohne einem verborgenen Modell zu vertrauen.

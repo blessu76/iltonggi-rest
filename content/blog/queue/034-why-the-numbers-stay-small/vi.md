@@ -12,11 +12,11 @@ Nhiều game chiến thuật phình con số lên khổng lồ rồi bảo bạn
 
 ## Một con số bạn hình dung được
 
-Khi một trận đánh được định bởi số đếm hàng chục, quân đồn trú của một thành là điều bạn hình dung được: vài thành trên một biên giới, mỗi thành mang quân trong khoảng chục. Một thành lớn hơn tập hợp nhiều hơn mỗi lượt, tới mức trần chín mươi chín, và giữ được nhiều hơn, nhưng cả bàn cờ vẫn nằm trong tầm bạn so sánh trong nháy mắt. Bạn nhìn hai thành và biết cái nào mạnh hơn mà không cần mở biểu đồ.
+Khi một trận đánh được định bởi số đếm hàng chục, quân đồn trú của một thành là điều bạn hình dung được: vài thành trên một biên giới, mỗi thành mang quân trong khoảng chục. Mọi thành chia sẻ cùng một mức trần quân chín mươi chín, nên thành lớn hơn tập hợp nhiều hơn mỗi lượt và giữ được nhiều hơn, nhưng cả bàn cờ vẫn nằm trong tầm bạn so sánh trong nháy mắt. Bạn nhìn hai thành và biết cái nào mạnh hơn mà không cần mở biểu đồ.
 
 ## Con số nhỏ làm lựa chọn hiện rõ
 
-Cỡ của một thành định nó tập hợp bao nhiêu quân mỗi lượt: thành nhỏ nhất thêm một, thành lớn hơn thêm hai, và thành phát triển tốt thêm ba. Khi bậc là một hay hai, bạn thấy ngay nên phát triển thành nào trước. Nếu lựa chọn ấy ẩn trong khoảng cách giữa hai tổng sáu chữ số, khoảng ấy sẽ biến mất. Con số nhỏ giữ khoảng cách giữa nước mạnh và nước yếu đủ rộng để thấy, và đó là điều khiến chọn lựa ra dáng chọn lựa.
+Một thành tập hợp bao nhiêu quân mỗi lượt tùy theo cỡ và mức đã phát triển của nó: thành nhỏ nhất thêm một, thành lớn hơn thêm hai, và thành phát triển tốt thêm ba. Trong ván bật tự động chiêu mộ, đó là mức thêm mặc định; trong ván chỉ chiêu mộ bằng lệnh, bạn tăng quân bằng lệnh chiêu mộ. Màn 1 mở đầu bằng những con số bạn so trong nháy mắt: Jolbon 7, Gungnae 8, Pyongyang 12. Khi bậc là một hay hai, bạn thấy ngay nên phát triển thành nào trước. Nếu lựa chọn ấy ẩn trong khoảng cách giữa hai tổng sáu chữ số, khoảng ấy sẽ biến mất. Con số nhỏ giữ khoảng cách giữa nước mạnh và nước yếu đủ rộng để thấy, và đó là điều khiến chọn lựa ra dáng chọn lựa.
 
 ## Con số sống ở đâu
 
@@ -34,4 +34,4 @@ Có thể, trong lúc phát triển. Mục tiêu là độ lớn của khoảng,
 
 ## Cuối cùng
 
-Con số nhỏ là lời hứa với người chơi: bạn nên tự suy được bàn cờ, không cần tin một mô hình ẩn.
+Con số nhỏ là ý định thiết kế, không phải lời hứa: có thể đổi trong lúc phát triển, và mục tiêu là để bạn tự suy được bàn cờ, không cần tin một mô hình ẩn.

@@ -12,11 +12,11 @@ translation_of: en
 
 ## Hayal edebildiğin bir sayı
 
-Bir çatışma onluk sayımlarla belirlendiğinde, bir kasabanın garnizonu hayal edebildiğin bir şeydir: sınırda birkaç kasaba, her biri onlarla asker tutar. Daha büyük bir kasaba tur başına daha çok toplar, doksan dokuza kadar tutabilir, ama tüm tahta bir bakışta karşılaştırdığın bir aralıkta kalır. İki kasabaya bakar, grafik açmadan hangisinin daha güçlü olduğunu görürsün.
+Bir çatışma onluk sayımlarla belirlendiğinde, bir kasabanın garnizonu hayal edebildiğin bir şeydir: sınırda birkaç kasaba, her biri onlarla asker tutar. Her kasaba aynı asker tavanını, doksan dokuzu paylaşır, bu yüzden daha büyük bir kasaba tur başına daha çok toplar ve daha çok tutabilir, ama tüm tahta bir bakışta karşılaştırdığın bir aralıkta kalır. İki kasabaya bakar, grafik açmadan hangisinin daha güçlü olduğunu görürsün.
 
 ## Küçük sayılar seçimleri görünür kılar
 
-Bir kasabanın büyüklüğü tur başına kaç asker topladığını belirler: en küçüğü bir ekler, daha büyük bir kasaba iki ekler, iyi gelişmiş bir kasaba üç ekler. Basamaklar bir veya iki olduğunda hangi kasabanın önce geliştirileceğini hemen görürsün. Aynı seçim iki altı haneli toplam arasındaki farka saklansaydı, o açıklık yok olurdu. Küçük sayılar güçlü bir hamleyle zayıf bir hamle arasındaki açıklığı görecek kadar geniş tutar; bu da seçmeyi seçme gibi hissettirir.
+Bir kasabanın tur başına kaç asker topladığı büyüklüğüne ve geliştirildiği aşamaya göre belirlenir: en küçüğü bir ekler, daha büyük bir kasaba iki ekler, iyi gelişmiş bir kasaba üç ekler. Otomatik asker toplama açık olan bir oyunda bu varsayılan kazançtır; yalnızca emirle asker toplanan bir oyunda askerleri toplama emriyle artırırsın. 1. perde, bir bakışta karşılaştırdığın sayılarla açılır: Jolbon 7, Gungnae 8, Pyongyang 12. Basamaklar bir veya iki olduğunda hangi kasabanın önce geliştirileceğini hemen görürsün. Aynı seçim iki altı haneli toplam arasındaki farka saklansaydı, o açıklık yok olurdu. Küçük sayılar güçlü bir hamleyle zayıf bir hamle arasındaki açıklığı görecek kadar geniş tutar; bu da seçmeyi seçme gibi hissettirir.
 
 ## Sayılar nerede yaşar
 
@@ -34,4 +34,4 @@ Geliştirme sırasında değişebilir. Amaç aralığın büyüklüğü, tek bir
 
 ## Son olarak
 
-Küçük sayılar oyuncuya bir sözdür: tahtayı kendin düşünebilmelisin, gizli bir modele güvenmeden.
+Küçük sayılar bir tasarım niyetidir, söz değil: geliştirme sırasında değişebilir ve amaç, gizli bir modele güvenmeden tahtayı kendin düşünebilmen.

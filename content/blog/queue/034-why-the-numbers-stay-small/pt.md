@@ -12,11 +12,11 @@ Muitos jogos de estratégia crescem em números enormes e então pedem que você
 
 ## Um número que você imagina
 
-Quando uma luta se decide por contagens de dezenas, a guarnição de uma cidade é algo que você imagina: poucas cidades numa fronteira, cada uma com tropas nas dezenas. Uma cidade maior reúne mais por turno e pode manter mais, mas todo o tabuleiro cabe numa faixa que você compara de relance. Você olha duas cidades e vê qual é mais forte sem abrir um gráfico.
+Quando uma luta se decide por contagens de dezenas, a guarnição de uma cidade é algo que você imagina: poucas cidades numa fronteira, cada uma com tropas nas dezenas. Cada cidade compartilha o mesmo teto de tropas de noventa e nove, então uma cidade maior reúne mais por turno e pode manter mais, mas todo o tabuleiro cabe numa faixa que você compara de relance. Você olha duas cidades e vê qual é mais forte sem abrir um gráfico.
 
 ## Números pequenos tornam as escolhas visíveis
 
-O tamanho de uma cidade fixa quantas tropas ela reúne por turno: a menor soma uma, uma maior soma duas, e uma bem desenvolvida soma três. Quando os passos são de um ou dois, você vê na hora qual cidade vale desenvolver primeiro. Se a mesma escolha se escondesse na diferença entre dois totais de seis dígitos, essa brecha sumiria. Números pequenos mantêm a distância entre uma jogada forte e uma fraca larga o bastante para se ver, e é isso que faz escolher parecer escolher.
+Quantas tropas uma cidade reúne por turno segue o tamanho e o estágio a que você a desenvolveu: a menor soma uma, uma maior soma duas, e uma bem desenvolvida soma três. Numa partida com recrutamento automático ligado, esse é o ganho padrão; numa partida que só recruta por ordem, você aumenta tropas com a ordem de recrutar. O ato 1 abre com cifras que você compara de relance: Jolbon 7, Gungnae 8, Pyongyang 12. Quando os passos são de um ou dois, você vê na hora qual cidade vale desenvolver primeiro. Se a mesma escolha se escondesse na diferença entre dois totais de seis dígitos, essa brecha sumiria. Números pequenos mantêm a distância entre uma jogada forte e uma fraca larga o bastante para se ver, e é isso que faz escolher parecer escolher.
 
 ## Onde os números moram
 
@@ -34,4 +34,4 @@ Podem, enquanto o jogo se desenvolve. O alvo é o tamanho da faixa, não uma cif
 
 ## Para terminar
 
-Números pequenos são uma promessa ao jogador: você deveria poder raciocinar o tabuleiro sozinho, sem confiar num modelo oculto.
+Números pequenos são uma intenção de design, não uma promessa: podem mudar enquanto o jogo se desenvolve, e o objetivo é que você raciocine o tabuleiro sozinho, sem confiar num modelo oculto.
