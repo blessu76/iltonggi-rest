@@ -4,7 +4,7 @@ description: Ein kurzer Abriss dessen, was nach dem Ende des Gleichgewichts der 
 slug: from-standoff-to-one-kingdom
 lang: de
 date: 2026-12-09
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

@@ -4,7 +4,7 @@ description: Was eine Besatzung in Iltonggi leistet, warum eine dünne Linie rei
 slug: holding-a-town-garrison-and-upkeep
 lang: de
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

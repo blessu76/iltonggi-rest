@@ -4,7 +4,7 @@ description: Ce que fait une garnison dans Iltonggi, pourquoi une ligne mince se
 slug: holding-a-town-garrison-and-upkeep
 lang: fr
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

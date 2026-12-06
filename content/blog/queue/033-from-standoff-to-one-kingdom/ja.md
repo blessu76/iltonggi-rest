@@ -4,7 +4,7 @@ description: 三国の対立が終わったあとを短くまとめた、一統�
 slug: from-standoff-to-one-kingdom
 lang: ja
 date: 2026-12-09
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

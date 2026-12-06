@@ -4,7 +4,7 @@ description: Quân đồn trú làm gì ở Iltonggi, vì sao tuyến mỏng đ�
 slug: holding-a-town-garrison-and-upkeep
 lang: vi
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

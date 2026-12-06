@@ -4,7 +4,7 @@ description: กองรักษาเมืองทำอะไรใน Ilt
 slug: holding-a-town-garrison-and-upkeep
 lang: th
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

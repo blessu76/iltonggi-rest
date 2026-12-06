@@ -4,7 +4,7 @@ description: Phác thảo ngắn điều đến sau khi thế giằng co ba nư�
 slug: from-standoff-to-one-kingdom
 lang: vi
 date: 2026-12-09
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

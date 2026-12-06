@@ -4,7 +4,7 @@ description: Un bref aperçu de ce qui suivit la fin de l'équilibre entre les t
 slug: from-standoff-to-one-kingdom
 lang: fr
 date: 2026-12-09
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

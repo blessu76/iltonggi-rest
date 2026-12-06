@@ -4,7 +4,7 @@ description: Qué hace una guarnición en Iltonggi, por qué se rompe una línea
 slug: holding-a-town-garrison-and-upkeep
 lang: es
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

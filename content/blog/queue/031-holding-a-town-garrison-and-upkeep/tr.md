@@ -4,7 +4,7 @@ description: Iltonggi'de garnizon ne işe yarar, ince bir hat neden kopar ve uza
 slug: holding-a-town-garrison-and-upkeep
 lang: tr
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

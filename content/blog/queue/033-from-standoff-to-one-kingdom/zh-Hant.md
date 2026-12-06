@@ -4,7 +4,7 @@ description: 三國對峙結束之後的簡述——Iltonggi 取用的背景。
 slug: from-standoff-to-one-kingdom
 lang: zh-Hant
 date: 2026-12-09
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 
