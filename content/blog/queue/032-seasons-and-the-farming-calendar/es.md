@@ -20,13 +20,13 @@ El calendario real y el ciclo de rondas son dos cosas distintas, así que no las
 
 ## La estación de lluvias acorta la larga marcha
 
-Como un movimiento largo baja a dos casillas en las rondas de lluvia o de invierno profundo, un movimiento que harías en las rondas secas queda fuera de alcance hasta que pasa el tiempo. El hábito que cubre todo esto es simple: antes de un empujón largo, pregunta qué estación es y si el año está por girar.
+En la estación de lluvias del Acto 4 y el invierno profundo del Acto 11, un movimiento de tres casillas espera hasta que termine la ronda correspondiente de ese acto; comprueba la ronda actual antes de mover. Las rondas cinco y seis y once y doce del Acto 3 son ejemplos de este ciclo de seis rondas. El hábito que cubre todo esto es simple: antes de un empujón largo, comprueba la ronda actual.
 
 ## Preguntas frecuentes
 
 ### ¿La estación cambia el mapa?
 
-Cambia lo que el año toma de tus pueblos más que el mapa en sí. La tierra sigue, pero la reunión de una región y el alcance de una marcha lejana suben y bajan con la estación.
+Cambia lo que el año toma de tus pueblos más que el mapa en sí. La tierra sigue, pero la reunión de una región y el alcance de una marcha lejana suben y bajan con las rondas del acto, así que comprueba la ronda actual antes de mover.
 
 ### ¿Debo atacar siempre en verano?
 

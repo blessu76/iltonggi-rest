@@ -20,13 +20,13 @@ O calendário real e o ciclo de rodadas são duas coisas diferentes, então não
 
 ## A estação das chuvas encurta a longa marcha
 
-Como um movimento longo cai para duas casas nas rodadas de chuva ou de inverno profundo, um movimento que você faria nas rodadas secas fica fora de alcance até o tempo passar. O hábito que cobre tudo isso é simples: antes de um empurrão longo, pergunte que estação é e se o ano está para virar.
+Na estação das chuvas do Ato 4 e no inverno profundo do Ato 11, um movimento de três casas espera até a rodada correspondente desse ato terminar; verifique a rodada atual antes de mover. As rodadas cinco e seis e onze e doze do Ato 3 são exemplos deste ciclo de seis rodadas. O hábito que cobre tudo isso é simples: antes de um empurrão longo, verifique a rodada atual.
 
 ## Perguntas frequentes
 
 ### A estação muda o mapa?
 
-Muda o que o ano tira das suas cidades mais que o mapa em si. A terra continua, mas a reunião de uma região e o alcance de uma marcha longa sobem e descem com a estação.
+Muda o que o ano tira das suas cidades mais que o mapa em si. A terra continua, mas a reunião de uma região e o alcance de uma marcha longa sobem e descem com as rodadas do ato, então verifique a rodada atual antes de mover.
 
 ### Devo atacar sempre no verão?
 

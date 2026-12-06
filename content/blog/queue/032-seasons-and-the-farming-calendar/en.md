@@ -19,13 +19,13 @@ The real calendar and the round cycle are two different things, so keep them apa
 
 ## The rainy season shortens the long march
 
-Because a long move drops to two tiles in the rainy or deep-winter rounds, a move you could make in the dry rounds is out of reach until the weather passes. The habit that covers all of this is simple: before a long push, ask what season it is and whether the year is about to turn.
+In the Act 4 rainy season and the Act 11 deep winter, a three-tile move waits until the relevant round of that act has ended; check the current round before you move. The Act 3 rounds five–six and eleven–twelve are examples of this six-round cycle. The habit that covers all of this is simple: before a long push, check the current round.
 
 ## FAQ
 
 ### Does the season change the map?
 
-It changes what the year takes from your towns more than the map itself. The land stays, but a region's gathering and the reach of a far march rise and fall with the season.
+It changes what the year takes from your towns more than the map itself. The land stays, but a region's gathering and the reach of a far march rise and fall with the act's rounds, so check the current round before you move.
 
 ### Should I always attack in summer?
 

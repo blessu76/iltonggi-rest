@@ -20,13 +20,13 @@ Le calendrier réel et le cycle des tours sont deux choses différentes, ne les 
 
 ## La saison des pluies raccourcit la longue marche
 
-Comme un long déplacement tombe à deux cases pendant les tours de pluie ou d'hiver profond, un mouvement possible pendant les tours secs reste hors de portée jusqu'à ce que le temps passe. L'habitude qui couvre tout cela est simple : avant une longue poussée, demandez quelle saison c'est et si l'année est sur le point de tourner.
+Pendant la saison des pluies de l'Acte 4 et l'hiver profond de l'Acte 11, un déplacement de trois cases attend la fin du tour concerné de cet acte ; vérifiez le tour actuel avant de bouger. Les tours cinq et six puis onze et douze de l'Acte 3 sont des exemples de ce cycle de six tours. L'habitude qui couvre tout cela est simple : avant une longue poussée, vérifiez le tour actuel.
 
 ## Questions fréquentes
 
 ### La saison change-t-elle la carte ?
 
-Elle change ce que l'année prend à vos villes plus que la carte elle-même. La terre reste, mais le rassemblement d'une région et la portée d'une marche lointaine montent et descendent avec la saison.
+Elle change ce que l'année prend à vos villes plus que la carte elle-même. La terre reste, mais le rassemblement d'une région et la portée d'une marche lointaine montent et descendent avec les tours de l'acte, donc vérifiez le tour actuel avant de bouger.
 
 ### Faut-il toujours attaquer en été ?
 

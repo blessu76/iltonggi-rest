@@ -20,13 +20,13 @@ Lịch thật và chu kỳ vòng là hai thứ khác nhau, nên đừng lẫn. M
 
 ## Mùa mưa rút ngắn chặng đường dài
 
-Vì nước đi xa xuống hai ô trong các vòng mưa hoặc đông khắc nghiệt, một nước đi bạn làm được trong các vòng khô sẽ ngoài tầm với cho tới khi thời tiết qua. Thói quen bao trùm tất cả điều này rất đơn giản: trước một cú đẩy dài, hỏi đang là mùa nào và năm có sắp trở mình không.
+Vào mùa mưa Hồi 4 và mùa đông khắc nghiệt Hồi 11, nước đi ba ô chờ tới khi vòng liên quan của hồi đó kết thúc; kiểm tra vòng hiện tại trước khi di chuyển. Các vòng năm và sáu cùng mười một và mười hai của Hồi 3 là ví dụ cho chu kỳ sáu vòng này. Thói quen bao trùm tất cả điều này rất đơn giản: trước một cú đẩy dài, hãy kiểm tra vòng hiện tại.
 
 ## Câu hỏi thường gặp
 
 ### Mùa có đổi bản đồ không?
 
-Nó đổi thứ năm tháng lấy đi từ các thành của bạn nhiều hơn là bản đồ. Đất vẫn thế, nhưng cách một vùng tập hợp và tầm với của chặng đường dài lên xuống theo mùa.
+Nó đổi thứ năm tháng lấy đi từ các thành của bạn nhiều hơn là bản đồ. Đất vẫn thế, nhưng cách một vùng tập hợp và tầm với của chặng đường dài lên xuống theo các vòng của hồi, nên hãy kiểm tra vòng hiện tại trước khi di chuyển.
 
 ### Có nên luôn tấn công vào mùa hè?
 

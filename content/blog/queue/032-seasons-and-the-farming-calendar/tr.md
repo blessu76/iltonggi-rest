@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi'de saniye saniye izlemen gereken bir kış saati yoktur, ama yılın zamanı yine de bir sefere uzanır. Bir mevsim bir saldırıyı azıcık yükseltir ya da düşürür, bazı perdelarda daha çok: kış bir bölgenin toplayabileceği askeri keser, yağmur mevsimi ise uzun bir yürüyüşü kısaltır. Bu yazı yılın oyuna nerede dokunduğunu ve çevresinde nasıl planlanacağını toplar. Sayılar geliştirme aşamasındandır ve değişebilir.
+Iltonggi'de saniye saniye izlemen gereken bir kış saati yoktur, ama yılın zamanı yine de bir sefere uzanır. Bir mevsim bir saldırıyı azıcık yükseltir ya da düşürür, bazı perdelerde daha çok: kış bir bölgenin toplayabileceği askeri keser, yağmur mevsimi ise uzun bir yürüyüşü kısaltır. Bu yazı yılın oyuna nerede dokunduğunu ve çevresinde nasıl planlanacağını toplar. Sayılar geliştirme aşamasındandır ve değişebilir.
 
 ## Bir mevsim bir savaşı biraz değiştirir
 
@@ -20,13 +20,13 @@ Gerçek takvim ile tur döngüsü iki ayrı şeydir, karıştırma. Mevsim takvi
 
 ## Yağmur mevsimi uzun yürüyüşü kısaltır
 
-Bu yüzden kuru turlarda yapabileceğin bir hamle hava geçene dek erişimin dışında kalır. Tüm bunları kapsayan alışkanlık basittir: uzun bir itişten önce hangi mevsim olduğunu ve yılın dönmek üzere olup olmadığını sor.
+Perde 4'ün yağmur mevsiminde ve Perde 11'in şiddetli kışında, üç karelik bir hamle o perdenin ilgili turu bitene dek bekler; hareket etmeden önce geçerli turu kontrol et. Perde 3'ün beşinci ve altıncı, on birinci ve on ikinci turları bu altı turluk döngünün örnekleridir. Tüm bunları kapsayan alışkanlık basittir: uzun bir itişten önce geçerli turu kontrol et.
 
 ## Sık sorulan sorular (FAQ)
 
 ### Mevsim haritayı değiştirir mi?
 
-Haritanın kendisinden çok, yılın kasabalarından ne aldığını değiştirir. Toprak kalır, ama bir bölgenin toplaması ve uzak bir yürüyüşün erimi mevsimle iner çıkar.
+Haritanın kendisinden çok, yılın kasabalarından ne aldığını değiştirir. Toprak kalır, ama bir bölgenin toplaması ve uzak bir yürüyüşün erimi perdenin turlarıyla iner çıkar, bu yüzden hareket etmeden önce geçerli turu kontrol et.
 
 ### Yazın her zaman saldırmalı mıyım?
 

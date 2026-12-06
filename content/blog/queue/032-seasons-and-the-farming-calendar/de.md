@@ -20,13 +20,13 @@ Der echte Kalender und der Rundenzyklus sind zwei verschiedene Dinge, verwechsle
 
 ## Die Regenzeit verkürzt den langen Marsch
 
-Weil ein langer Zug in den Regen- oder Tiefwinterrunden auf zwei Felder sinkt, bleibt ein Zug, den du in den trockenen Runden machen würdest, außer Reichweite, bis das Wetter vorüber ist. Die Gewohnheit, die all das abdeckt, ist einfach: Frage vor einem langen Stoß, welche Jahreszeit ist und ob das Jahr gerade wendet.
+In der Regenzeit von Akt 4 und im tiefen Winter von Akt 11 wartet ein Zug über drei Felder, bis die betreffende Runde jenes Akts beendet ist; prüfe die aktuelle Runde, bevor du ziehst. Die Runden fünf und sechs sowie elf und zwölf von Akt 3 sind Beispiele für diesen Sechs-Runden-Zyklus. Die Gewohnheit, die all das abdeckt, ist einfach: Prüfe vor einem langen Stoß die aktuelle Runde.
 
 ## Häufige Fragen
 
 ### Ändert die Jahreszeit die Karte?
 
-Sie ändert eher, was das Jahr deinen Städten nimmt, als die Karte selbst. Das Land bleibt, doch das Sammeln einer Region und die Reichweite eines fernen Marsches steigen und fallen mit der Jahreszeit.
+Sie ändert eher, was das Jahr deinen Städten nimmt, als die Karte selbst. Das Land bleibt, doch das Sammeln einer Region und die Reichweite eines fernen Marsches steigen und fallen mit den Runden des Akts, also prüfe die aktuelle Runde, bevor du ziehst.
 
 ### Sollte ich immer im Sommer angreifen?
 

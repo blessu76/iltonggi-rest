@@ -20,13 +20,13 @@ Kalender sebenarnya dan siklus giliran adalah dua hal berbeda, jadi jangan dicam
 
 ## Musim hujan memendekkan perjalanan jauh
 
-Karena perpindahan jauh turun menjadi dua petak pada giliran hujan atau dingin parah, gerakan yang bisa kau lakukan di giliran kering berada di luar jangkauan sampai cuaca lewat. Kebiasaan yang menutup semua ini sederhana: sebelum dorongan jauh, tanyakan musim apa ini dan apakah tahun sebentar lagi berbalik.
+Di musim hujan Babak 4 dan musim dingin parah Babak 11, perpindahan tiga petak menunggu sampai giliran terkait babak itu selesai; periksa giliran saat ini sebelum bergerak. Giliran lima dan enam serta sebelas dan dua belas Babak 3 adalah contoh siklus enam giliran ini. Kebiasaan yang menutup semua ini sederhana: sebelum dorongan jauh, periksa giliran saat ini.
 
 ## Pertanyaan umum
 
 ### Apakah musim mengubah peta?
 
-Yang berubah lebih pada apa yang diambil tahun dari kotamu daripada petanya. Tanahnya tetap, tetapi cara suatu wilayah mengumpulkan pasukan dan jangkauan perjalanan jauh naik turun mengikuti musim.
+Yang berubah lebih pada apa yang diambil tahun dari kotamu daripada petanya. Tanahnya tetap, tetapi cara suatu wilayah mengumpulkan pasukan dan jangkauan perjalanan jauh naik turun mengikuti giliran babak, jadi periksa giliran saat ini sebelum bergerak.
 
 ### Haruskah aku selalu menyerang di musim panas?
 
