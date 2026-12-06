@@ -4,7 +4,7 @@ description: How Iltonggi signals a turn going badly, and what to do about it.
 slug: reading-a-turn-that-goes-wrong
 lang: en
 date: 2026-12-12
-copy_review: iris 2026-12-12
+copy_review: pending
 ---
 
 Iltonggi does not hide a bad turn behind a wall of numbers. When something goes wrong, the game tries to say so plainly, and the skill is in reading those signals before the turn is over. This post gathers what the game tells you when a turn slips and what to do about it. The values come from development and may change, and it is a direction, not a fixed rule.
@@ -15,7 +15,7 @@ A losing exchange rarely lands in one silent instant. Losses show against the fo
 
 ## What a low action count tells you
 
-When you have one action left and a long move is blocked, the game is telling you the turn is nearly spent. That is a signal to do the small, safe thing now and save the push for tomorrow rather than force a march that arrives without support. A turn you end with troops still fed is rarely a wasted turn.
+When you have one action left and a long move is blocked, the game is telling you the turn is nearly spent. That is a signal to do the small, safe thing now and save the push for tomorrow rather than force a march that arrives without support. A turn you end with your line intact is rarely a wasted turn.
 
 ## Reading a lost fight before you commit
 
@@ -33,4 +33,4 @@ It can be, if you were about to win and the retreat throws that away. Read the e
 
 ## Finally
 
-A turn that goes wrong is information, not a verdict. Read the three signs, do the small safe thing, and the game keeps the rest of the campaign in your hands. A habit of reading the signs costs nothing and keeps small trouble from growing into a lost campaign.
+A turn that goes wrong is information, not a verdict. Read the three signs, do the small safe thing, and the game keeps the rest of the campaign in your hands.

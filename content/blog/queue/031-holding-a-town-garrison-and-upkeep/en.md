@@ -1,25 +1,25 @@
 ---
-title: Holding a Town: Garrisons and Upkeep
-description: What it costs to keep a town in Iltonggi, why a thin line loses ground, and how to judge a far town.
+title: Holding a Town: Garrisons and the Cost of Spreading Thin
+description: What a garrison does in Iltonggi, why a thin line loses ground, and how to judge a far town.
 slug: holding-a-town-garrison-and-upkeep
 lang: en
 date: 2026-12-07
-copy_review: iris 2026-12-07
+copy_review: pending
 ---
 
-A town is easy to take and harder to keep. Iltonggi spells out what holding a town costs, and most new players lose ground not to a bigger army but to a thin one that is spread too far. This post gathers what a garrison does, what upkeep means, and how to decide whether a far town is worth its price. The values come from development and may change.
+A town is easy to take and harder to keep. Iltonggi is clear about what holding a town asks of you, and most new players lose ground not to a bigger army but to a thin one spread too far. This post gathers what a garrison does, why a thin line breaks, and how to judge a far town. The values come from development and may change.
 
 ## What a garrison is for
 
 A town with no troops behind it is only a line on the map. A small garrison discourages raids, keeps the morale of the town steady, and buys you a turn or two when a real attack comes. You do not need a big force everywhere: one or two towns on the front line want a full garrison, and the safe towns behind can hold less.
 
-## What upkeep really costs
+## Why a thin line breaks
 
-Every soldier eats each turn, and that food comes from the towns you hold. When you recruit far from your centre, the new troops are fed by a long thin line. If that line is cut, the troops there weaken even without a battle. So before you push a town far from home, count whether the towns around it can feed the troops you plan to leave.
+Troops do not move themselves: a march is paid for in actions, and a town left with only a handful is a town an enemy can take in one attack. The danger is not a fixed upkeep but distance. Every town you hold far from your centre is another place you must keep troops in, and the more towns like that you add, the fewer troops stand where an attack will actually come.
 
 ## Is a far town worth it?
 
-A far town can be worth it if it sits on a crossing, a pass or a road you need, because then it guards more than itself. If it only adds ground, it may cost more than it returns: troops to hold it, food to feed them, and a border to watch on a new side. A useful test is to ask what that town lets the towns behind it stop spending.
+A far town can be worth it if it sits at a border you need to watch or next to a neighbour you already read, because then it guards more than itself. If it only adds ground, it may cost more than it returns: more troops to hold it and a new border to watch from a side you did not have before. A useful test is to ask what that town lets the towns behind it stop spending.
 
 ## FAQ
 
@@ -34,7 +34,3 @@ Troops caught in a town that falls are lost with it. Retreating them earlier sav
 ## Finally
 
 Count the cost of holding a town before you take it, and your line stays deeper for longer.
-
-## A short checklist before you leave
-
-Before a force moves on, ask which town will keep the road behind it fed and which one will hold it if the push fails. A garrison you can name is a garrison you have thought about.

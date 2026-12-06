@@ -1,25 +1,25 @@
 ---
 title: Why the Numbers Stay Small Enough to Count in Your Head
-description: A design choice in Iltonggi: keeping troops, food and losses in a range a player can reason about.
+description: A design choice in Iltonggi: keeping troops, actions and losses in a range a player can reason about.
 slug: why-the-numbers-stay-small
 lang: en
 date: 2026-12-10
-copy_review: iris 2026-12-10
+copy_review: pending
 ---
 
 Many strategy games grow huge numbers, and then ask you to trust a wall of them. Iltonggi goes the other way: it keeps its numbers small enough that you can hold them in your head. This post explains why, and what small numbers give a player. It describes a design choice, not a promise, and the figures come from development and may change. Iltonggi is still in development.
 
 ## A number you can picture
 
-When a fight is decided by hundreds of thousands, you stop reading the number and start trusting the bar. When it is decided by hundreds, you can feel the difference a town makes. A small range lets the troops in a town, the food it sends and the loss in a battle all sit in a range you can compare without a chart.
+When a fight is decided by counts in the hundreds, a town's garrison is something you can picture: a handful of towns on a border, each holding troops in the tens. A bigger town gathers more a turn and can hold more, but the whole board stays inside a range you can compare at a glance. You can look at two towns and see which is stronger without opening a chart.
 
 ## Small numbers make choices visible
 
-If one town gives two hundred troops and another gives three, you can see at once which is worth taking first. If the same choice were hidden in six-digit figures, the difference would vanish. Small numbers keep the gap between a strong move and a weak one wide enough to see, and that is what makes a choice feel like a choice.
+A town's size sets how many troops it gathers in a turn: the smallest add one, a larger town adds more, and a well-developed one adds more again. When the steps are one or two, you can see at once which town is worth developing first. If the same choice were hidden in the difference between two six-digit totals, that gap would vanish. Small numbers keep the distance between a strong move and a weak one wide enough to see, and that is what makes a choice feel like a choice.
 
 ## Where the numbers live
 
-The numbers live in the same place as the map: a town's garrison, the food it carries, the actions you have in a turn, and the length of a march. All of them are kept near a size you can count on one hand of hundreds. Where a value has to grow, it grows in steps you can name, not in a smooth curve you cannot feel.
+The numbers live in the same place as the map: a town's garrison, the actions you have in a turn, and how far a march can reach. All of them sit near a size you can count in your head. Where a value can grow, it grows in steps you can name, not in a smooth curve you cannot feel.
 
 ## FAQ
 
@@ -34,7 +34,3 @@ They can, while the game is in development. The aim is the size of the range, no
 ## Finally
 
 Small numbers are a promise to the player: you should be able to reason about the board yourself, without trusting a hidden model.
-
-## What you get in return
-
-Small numbers mean every choice is visible: a lost company is a wound you can point to, and a good season is a gain you can name. That is the trade the design makes, and it is meant to put the reasoning back in your hands rather than in a running total.

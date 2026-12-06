@@ -4,10 +4,10 @@ description: A short outline of the years when the three kingdoms became one, th
 slug: from-standoff-to-one-kingdom
 lang: en
 date: 2026-12-09
-copy_review: iris 2026-12-09
+copy_review: pending
 ---
 
-Iltonggi is set across a long stretch of the Three Kingdoms age, and the last decades are among the busiest. This post walks through the years when the three kingdoms became one, as background for what the game draws on. It is a short outline, not a full history, and where the record is thin the game marks it as unverified. Iltonggi is still in development.
+Iltonggi is set across a long stretch of the Three Kingdoms age, and its last decades are among the busiest. This post walks through the years when the three kingdoms became one, as background for what the game draws on. It is a short outline, not a full history, and where the record is thin the game marks it as unverified. Iltonggi is still in development.
 
 ## A long standoff
 
@@ -15,7 +15,7 @@ For much of the age, three kingdoms held a rough balance: one in the north, one 
 
 ## The years that ended the standoff
 
-In the middle of the seventh century the balance broke. A southern kingdom, helped by an ally across the sea, struck north and took the northern capital, ending that kingdom. The two victors then turned on each other, and within a few years the ally was pushed back out and the peninsula was led by one kingdom. The game draws on these years for its late acts: a strong ally who can also become a rival, and a run of fortresses that decide who holds the centre.
+In the middle of the seventh century the balance broke. A southern kingdom, helped by an ally across the sea, first brought down the south-western kingdom in 660, and then, striking north with the same ally, took the northern capital in 668 and ended that kingdom too. That did not leave one kingdom over the whole peninsula: the ally soon turned on its partner, the southern kingdom was pushed back, and it held mainly the land south of the Taedong. To the north, a new kingdom rose in 698. So the age closed with one kingdom in the south and another in the north, not a single one over all.
 
 ## How the game uses this
 
@@ -33,8 +33,4 @@ Because that is where the drama of the age sits: an ally who becomes a rival, an
 
 ## Finally
 
-The last decades of the Three Kingdoms age are a story of a balance that broke. The game borrows that arc, and lets you play out your own version of it.
-
-## Why the outline stops where it does
-
-The game does not claim to settle every question of the record, so this outline stops where the sources thin out. Where the years are argued over, Iltonggi draws a scene and marks the doubt rather than inventing a fact. A game set in history can admit it does not know.
+The last decades of the Three Kingdoms age are a story of a balance that broke, and of what the winners did next. The game borrows that arc, and lets you play out your own version of it.

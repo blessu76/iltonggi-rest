@@ -1,31 +1,31 @@
 ---
 title: Fog of War and Scouting
-description: How the fog, scouts and spies work in Iltonggi, and why a little early knowledge beats a few hundred troops.
+description: How the fog, scouts and spies work in Iltonggi, and why a little early knowledge beats a few more troops.
 slug: fog-of-war-and-scouting
 lang: en
 date: 2026-12-11
-copy_review: iris 2026-12-11
+copy_review: pending
 ---
 
-In Iltonggi you never see the whole board at once. Towns deep in enemy land hide in the fog until something reveals them, and that gap between what is on the map and what you know is a part of play. This post is about fog, scouts and spies, and how knowing a little earlier can be worth more than a few hundred troops. The values come from development and may change.
+In Iltonggi you never see the whole board at once. Towns deep in enemy land hide in the fog until something reveals them, and that gap between what is on the map and what you know is a part of play. This post is about fog, scouts and spies, and how knowing a little earlier can be worth more than a few more troops. The values come from development and may change.
 
 ## What the fog hides
 
-A town you have never seen does not show its garrison or its walls. On the map it is a soft patch, not a number. The fog lifts around your own towns and along the routes you travel, so a road you march opens a strip of ground, while a land you never visit stays dark. That means your map is shaped by where you have been, not only by where you look.
+What you can see is set by what you hold, not by where you have walked. A town you own, or a town you have a spy in, is fully known: its owner, its troops and its general. A town that shares a border with one of your towns shows only part of itself: who owns it, how many troops it holds and which general is there. Anything further out stays hidden until a look or a spy reveals it. So your map is a bright centre you hold, a ring of neighbours you can read, and fog beyond — and a road you marched last turn does not stay open on its own.
 
 ## What a scout is worth
 
 Sending a scout costs an action and a little risk, and it can save a whole campaign. One look at an enemy town before you attack tells you whether to strike now or wait a turn, and one look can stop you from walking a weak force into a strong wall. A scout is cheap next to the army it protects.
 
-## Spies and the suggestion
+## Spies and the scouting tip
 
-A spy screen offers a Scouting Suggestion that points at where a revealing look is most useful. If the board is wide and you are unsure where to look, following that hint first is a fair start. A spy can also raise the odds of a quiet look, and a kingdom that keeps a scout near its border is rarely surprised twice.
+A spy is how you see far. Send one into a town and that town becomes fully known while the spy stays. When you are unsure where to look, a Scouting tip points at the town where a look is most useful, so following it first is a fair start. A spy carries a risk of being caught — higher in a king's seat, lower in a neutral town — and a kingdom that keeps one near its border is rarely surprised twice.
 
 ## FAQ
 
-### Does the fog ever lift on its own?
+### Does the fog lift where I have marched?
 
-It lifts around what you control and what you walk. Land you never visit and towns you never approach stay dark until you look.
+No. It is set by the towns you hold and the towns you have a spy in, and by the neighbours that touch your land. A road you walked and left behind does not keep it open.
 
 ### Is scouting worth an action every turn?
 
@@ -34,7 +34,3 @@ Not every turn, but often enough. The turn before a big attack is exactly when o
 ## Finally
 
 In a game of hidden ground, the player who looks first writes the plan. Fog is not a wall to fear but a question to answer.
-
-## A small habit: look before you commit
-
-One habit covers most of this: before any force crosses a border, spend one look on the town it is heading for. A single earlier look is what separates a plan from a guess, and in a game of hidden ground the guess is the expensive part.
