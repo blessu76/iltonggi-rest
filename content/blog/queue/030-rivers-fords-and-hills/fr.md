@@ -12,15 +12,15 @@ La carte d'Iltonggi n'est pas faite que des villes à prendre. Chaque ville se t
 
 ## Une côte est une porte autant qu'un mur
 
-Une ville marquée côtière se rejoint par l'eau, pas seulement par la terre. Cela joue dans les deux sens. Une route de mer vous laisse atteindre un voisin à qui vous ne pourriez pas marcher, et signifie aussi qu'un voisin peut vous atteindre par le même chemin. Avant de traiter une côte comme un bord sûr, regardez à quelles villes l'eau touche : ce sont celles qu'un rival peut rejoindre par un côté que vous n'avez pas parcouru.
+Une ville marquée côtière n'est pas reliée à l'eau pour autant ; une route de mer est une liaison que la carte dessine, et elle s'affiche à part du littoral du fond. Au premier acte, par exemple, Mujin et Tamna sont reliés par une route de mer. Quand vous partez vers une ville côtière, distinguez le littoral du fond des liaisons que la carte dessine vraiment. Un déplacement entre villes voisines coûte une action, et un déplacement long par votre propre terre coûte deux.
 
 ## Ce que vous voyez, et ce que vous ne voyez pas
 
-Vous ne voyez jamais tout le plateau. Vos propres villes et toute ville où vous avez un espion sont pleinement connues. Une ville qui partage un bord avec une des vôtres ne montre que qui la possède, combien de troupes elle tient et quel général s'y trouve. Tout ce qui est plus loin reste caché jusqu'à ce qu'une chose le révèle. Ainsi votre carte est un centre petit et clair, un anneau que vous pouvez lire, et du brouillard au-delà.
+Vous ne voyez jamais tout le plateau. Vos propres villes et toute ville où vous avez un espion sont pleinement connues. Une ville reliée à une des vôtres par terre ou par mer ne montre que qui la possède, combien de troupes elle tient et quel général s'y trouve. Une ville où vous avez envoyé un espion vous en montre davantage. Tout ce qui est plus loin reste caché jusqu'à ce qu'une chose le révèle. Ainsi votre carte est un centre petit et clair, un anneau que vous pouvez lire, et du brouillard au-delà.
 
 ## Planifier une route tenable
 
-Une route n'est pas seulement comment arriver, mais comment rester. Avancer par votre propre terre déplace les troupes ville par ville ; pousser loin amincit les villes de l'arrière. Avant de marcher, posez trois questions : quelles villes l'eau touche-t-elle, quels voisins puis-je déjà lire, et où puis-je encore reculer. Une route tenable est souvent une route que vous pouvez raccourcir.
+Une route n'est pas seulement comment arriver, mais comment rester. Un déplacement entre deux villes voisines coûte une action, et un déplacement long par votre propre terre coûte deux ; pousser loin amincit les villes de l'arrière. Avant de marcher, posez trois questions : quelles villes l'eau touche-t-elle, quels voisins puis-je déjà lire, et où puis-je encore reculer. Une route tenable est souvent une route que vous pouvez raccourcir.
 
 ## Questions fréquentes
 

@@ -12,15 +12,15 @@ Bản đồ Iltonggi không chỉ là những thị trấn bạn chiếm đượ
 
 ## Bờ biển vừa là cửa vừa là tường
 
-Một thị trấn được đánh dấu là ven biển có thể tới bằng đường nước, không chỉ bằng đường bộ. Điều này có hai chiều. Đường biển cho bạn tới một hàng xóm mà bạn không thể đi bộ tới, và cũng nghĩa là hàng xóm có thể tới bạn bằng chính con đường đó. Trước khi coi bờ biển là rìa an toàn, hãy xem nước chạm tới thị trấn nào của bạn: đó là những nơi đối thủ có thể tới từ phía bạn chưa từng đi qua.
+Một thị trấn được đánh dấu là ven biển không tự nối với đường nước; đường biển là một kết nối do bản đồ vẽ ra, và được hiển thị tách khỏi đường bờ biển ở nền. Chẳng hạn ở hồi một, Mujin và Tamna nối với nhau bằng đường biển. Khi tới một thị trấn ven biển, hãy phân biệt đường bờ ở nền với những kết nối mà bản đồ thật sự vẽ ra. Đi giữa hai thị trấn kề nhau tốn một hành động, còn đi xa qua đất của mình tốn hai.
 
 ## Bạn thấy gì và không thấy gì
 
-Bạn không bao giờ thấy toàn bộ bàn cờ. Thị trấn của bạn và bất kỳ thị trấn nào bạn có gián điệp đều biết trọn vẹn. Một thị trấn giáp với thị trấn của bạn chỉ cho thấy ai sở hữu, bao nhiêu quân và tướng nào ở đó. Những nơi xa hơn vẫn ẩn cho tới khi có gì đó lộ ra. Vậy nên bản đồ của bạn là một trung tâm nhỏ sáng, một vòng bạn đọc được, và sương mù phía ngoài.
+Bạn không bao giờ thấy toàn bộ bàn cờ. Thị trấn của bạn và bất kỳ thị trấn nào bạn có gián điệp đều biết trọn vẹn. Một thị trấn nối với thị trấn của bạn bằng đường bộ hay đường biển chỉ cho thấy ai sở hữu, bao nhiêu quân và tướng nào ở đó. Một thị trấn bạn đã phái gián điệp tới cho thấy nhiều hơn. Những nơi xa hơn vẫn ẩn cho tới khi có gì đó lộ ra. Vậy nên bản đồ của bạn là một trung tâm nhỏ sáng, một vòng bạn đọc được, và sương mù phía ngoài.
 
 ## Chọn tuyến giữ được
 
-Tuyến không chỉ là cách tới mà là cách trụ. Đi qua đất mình thì quân chuyển từng thị trấn một; đẩy xa làm thị trấn phía sau mỏng đi. Trước khi hành quân, hỏi ba điều: nước chạm tới thị trấn nào của tôi, hàng xóm nào tôi đã đọc được, và tôi còn rút về đâu. Một tuyến giữ được thường là tuyến bạn có thể rút ngắn.
+Tuyến không chỉ là cách tới mà là cách trụ. Đi giữa hai thị trấn kề nhau tốn một hành động, đi xa qua đất của mình tốn hai; đẩy xa làm thị trấn phía sau mỏng đi. Trước khi hành quân, hỏi ba điều: nước chạm tới thị trấn nào của tôi, hàng xóm nào tôi đã đọc được, và tôi còn rút về đâu. Một tuyến giữ được thường là tuyến bạn có thể rút ngắn.
 
 ## Câu hỏi thường gặp
 

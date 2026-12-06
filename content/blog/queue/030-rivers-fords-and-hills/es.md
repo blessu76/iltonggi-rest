@@ -12,15 +12,15 @@ El mapa de Iltonggi no son solo los pueblos que puedes tomar. Cada pueblo está 
 
 ## Una costa es una puerta y también un muro
 
-A un pueblo marcado como costero se puede llegar por el agua, no solo por tierra. Esto corta en ambos sentidos. Una ruta de mar te deja alcanzar a un vecino al que no podrías caminar, y también significa que un vecino puede alcanzarte por el mismo camino. Antes de tratar una costa como un borde seguro, mira a cuáles de tus pueblos toca el agua: esos son los que un rival puede alcanzar por un lado que no recorriste.
+Que un pueblo esté marcado como costero no lo une por sí solo al agua; una ruta de mar es una conexión que dibuja el mapa, y aparece aparte del litoral del fondo. En el primer acto, por ejemplo, Mujin y Tamna están unidos por una ruta de mar. Cuando vayas hacia un pueblo costero, distingue el litoral del fondo de las conexiones que el mapa dibuja de verdad. Un movimiento entre vecinos cuesta una acción, y un movimiento largo por tu propia tierra cuesta dos.
 
 ## Qué puedes ver y qué no
 
-Nunca ves todo el tablero. Tus propios pueblos y cualquier pueblo donde tengas un espía se conocen por completo. Un pueblo que comparte borde con uno tuyo muestra solo quién lo posee, cuántas tropas tiene y qué general está allí. Todo lo más lejano queda oculto hasta que algo lo revele. Así, tu mapa es un centro pequeño y claro, un anillo que puedes leer y niebla más allá.
+Nunca ves todo el tablero. Tus propios pueblos y cualquier pueblo donde tengas un espía se conocen por completo. Un pueblo unido a uno tuyo por tierra o por mar muestra solo quién lo posee, cuántas tropas tiene y qué general está allí. Un pueblo al que has enviado un espía te muestra más. Todo lo más lejano queda oculto hasta que algo lo revele. Así, tu mapa es un centro pequeño y claro, un anillo que puedes leer y niebla más allá.
 
 ## Planear una ruta sostenible
 
-Una ruta no es solo cómo llegas, sino cómo te quedas. Avanzar por tu propia tierra mueve las tropas de a un pueblo; empujar lejos deja flacos los pueblos de atrás. Antes de marchar, pregunta tres cosas: a cuáles de mis pueblos toca el agua, qué vecinos ya puedo leer y hacia dónde puedo retirarme. Una ruta sostenible suele ser una ruta que puedes acortar.
+Una ruta no es solo cómo llegas, sino cómo te quedas. Un movimiento entre dos pueblos vecinos cuesta una acción, y un movimiento largo por tu propia tierra cuesta dos; empujar lejos deja flacos los pueblos de atrás. Antes de marchar, pregunta tres cosas: a cuáles de mis pueblos toca el agua, qué vecinos ya puedo leer y hacia dónde puedo retirarme. Una ruta sostenible suele ser una ruta que puedes acortar.
 
 ## Preguntas frecuentes
 

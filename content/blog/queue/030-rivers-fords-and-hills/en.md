@@ -11,15 +11,15 @@ A map in Iltonggi is not only the towns you can take. Every town sits on one of 
 
 ## A coastline is a door as well as a wall
 
-A town marked as coastal can be reached across the water, not only by land. That cuts both ways. A sea lane lets you reach a neighbour you could not walk to, and it also means a neighbour can reach you the same way. Before you treat a coast as a safe edge, look at which of your towns the water touches: those are the ones a rival can arrive at from a side you did not walk.
+A town marked as coastal is not automatically joined to the water; a sea lane is a connection the map draws, and it is shown apart from the coastline in the background. In the first act, for example, Mujin and Tamna are joined by a sea lane. When you head for a coastal town, tell the shoreline in the background apart from the connections the map actually draws. An adjacent move costs one action, and a long move across your own land costs two.
 
 ## What you can see, and what you cannot
 
-You never see the whole board. Your own towns and any town you have a spy in are fully known. A town that shares a border with one of your towns shows only who owns it, how many troops it holds and which general is there. Anything further out stays hidden until something reveals it. So your map is a small bright centre, a ring you can read, and fog beyond.
+You never see the whole board. Your own towns and any town you have a spy in are fully known. A town joined to one of your towns by land or by sea shows only who owns it, how many troops it holds and which general is there. A town you have sent a spy into shows you more. Anything further out stays hidden until something reveals it. So your map is a small bright centre, a ring you can read, and fog beyond.
 
 ## Planning a route you can hold
 
-A route is not only how you get there but how you stay. Moving through your own land keeps troops moving one town at a time; a long push leaves the towns behind thin. Before a march, ask three things: which of my towns the water touches, which neighbours I can already read, and which town I can still retreat to. A route you can hold is usually a route you can shorten.
+A route is not only how you get there but how you stay. A move between two neighbouring towns costs one action, and a long move across your own land costs two; a long push leaves the towns behind thin. Before a march, ask three things: which of my towns the water touches, which neighbours I can already read, and which town I can still retreat to. A route you can hold is usually a route you can shorten.
 
 ## FAQ
 

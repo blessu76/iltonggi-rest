@@ -12,15 +12,15 @@ Peta Iltonggi bukan hanya kota yang bisa kau rebut. Tiap kota berada di salah sa
 
 ## Pesisir adalah pintu sekaligus dinding
 
-Kota yang ditandai pesisir bisa dicapai lewat air, bukan hanya lewat darat. Ini berlaku dua arah. Jalur laut membuatmu mencapai tetangga yang tak bisa kau datangi dengan berjalan, dan sekaligus berarti tetangga bisa mencapaimu lewat jalan yang sama. Sebelum menganggap pesisir sebagai tepi yang aman, lihat kota mana yang tersentuh air: itulah yang bisa dicapai lawan dari sisi yang tidak kau lalui.
+Kota yang ditandai pesisir tidak otomatis terhubung ke air; jalur laut adalah sambungan yang digambar peta, dan ditampilkan terpisah dari garis pantai di latar. Di babak pertama, misalnya, Mujin dan Tamna tersambung lewat jalur laut. Saat menuju kota pesisir, bedakan garis pantai di latar dari sambungan yang benar-benar digambar peta. Gerak antara tetangga memakan satu aksi, dan gerak jauh lewat tanah sendiri memakan dua.
 
 ## Apa yang terlihat dan yang tidak
 
-Kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota yang berbatasan dengan kotamu hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Yang lebih jauh tetap tersembunyi sampai sesuatu mengungkapnya. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
+Kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota yang tersambung ke kotamu lewat darat atau laut hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Kota yang kau kirimi mata-mata menunjukkan lebih banyak. Yang lebih jauh tetap tersembunyi sampai sesuatu mengungkapnya. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
 
 ## Menyusun rute yang bisa dipertahankan
 
-Rute bukan hanya cara tiba, tetapi cara bertahan. Bergerak lewat tanah sendiri memindahkan pasukan kota demi kota; mendorong jauh membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: kota mana yang tersentuh air, tetangga mana yang sudah bisa kubaca, dan ke mana aku masih bisa mundur. Rute yang bisa dipertahankan biasanya rute yang bisa kau perpendek.
+Rute bukan hanya cara tiba, tetapi cara bertahan. Gerak antara dua kota bertetangga memakan satu aksi, dan gerak jauh lewat tanah sendiri memakan dua; mendorong jauh membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: kota mana yang tersentuh air, tetangga mana yang sudah bisa kubaca, dan ke mana aku masih bisa mundur. Rute yang bisa dipertahankan biasanya rute yang bisa kau perpendek.
 
 ## Pertanyaan umum
 

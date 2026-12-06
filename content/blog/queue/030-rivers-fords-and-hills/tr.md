@@ -12,17 +12,17 @@ Iltonggi'de harita yalnızca alabileceğin kasabalar değildir. Her kasaba iki y
 
 ## Kıyı hem kapı hem duvardır
 
-Kıyı olarak işaretli bir kasabaya yalnızca karadan değil, sudan da varılır. Bu iki yönde de işler. Bir deniz yolu, yürüyerek varamayacağın bir komşuya ulaşmanı sağlar; aynı zamanda bir komşunun aynı yoldan sana ulaşabileceği anlamına gelir. Bir kıyıyı güvenli kenar saymadan önce suyun hangi kasabalarına dokunduğuna bak: bir rakibin, senin geçmediğin bir yandan varabileceği yerler tam olarak onlardır.
+Kıyı olarak işaretli bir kasaba kendiliğinden suya bağlanmaz; bir deniz yolu haritanın çizdiği bir bağlantıdır ve arka plandaki kıyı şeridinden ayrı gösterilir. Örneğin birinci perdede Mujin ile Tamna bir deniz yoluyla bağlıdır. Kıyı bir kasabaya giderken arka plandaki kıyı şeridini haritanın gerçekten çizdiği bağlantılardan ayır. Komşu iki kasaba arasındaki hareket bir eylem, kendi toprağından geçen uzak bir hareket iki eylem harcar.
 
 ## Neyi görürsün, neyi görmezsin
 
-Tahtanın tamamını asla görmezsin. Kendi kasabaların ve içine casus koyduğun her kasaba tümüyle bilinir. Seninkine komşu olan bir kasaba yalnızca kime ait olduğunu, kaç asker tuttuğunu ve hangi generalin orada olduğunu gösterir. Daha ötesi, bir şey açığa çıkarana dek gizli kalır. Böylece haritan tuttuğun küçük parlak bir merkez, okuyabildiğin bir halka ve ötesinde sis olur.
+Tahtanın tamamını asla görmezsin. Kendi kasabaların ve içine casus koyduğun her kasaba tümüyle bilinir. Seninkine karadan ya da denizden bağlı bir kasaba yalnızca kime ait olduğunu, kaç asker tuttuğunu ve hangi generalin orada olduğunu gösterir. Casus gönderdiğin bir kasaba sana daha fazlasını gösterir. Daha ötesi, bir şey açığa çıkarana dek gizli kalır. Böylece haritan tuttuğun küçük parlak bir merkez, okuyabildiğin bir halka ve ötesinde sis olur.
 
 ## Tutabileceğin bir güzergah seçmek
 
-Güzergah yalnızca nasıl gittiğin değil, nasıl kaldığındır. Kendi toprağından geçmek askerleri kasaba kasaba taşır; uzağa itmek arkadaki kasabaları inceltir. Yürümeden önce üç şey sor: suyun hangi kasabalarına dokunduğu, hangi komşuları zaten okuyabildiğim ve nereye hâlâ çekilebileceğim. Tutabileceğin bir güzergah genelde kısaltabileceğin bir güzergahtır.
+Güzergah yalnızca nasıl gittiğin değil, nasıl kaldığındır. Komşu iki kasaba arasındaki hareket bir eylem, kendi toprağından geçen uzak bir hareket iki eylem harcar; uzağa itmek arkadaki kasabaları inceltir. Yürümeden önce üç şey sor: suyun hangi kasabalarına dokunduğu, hangi komşuları zaten okuyabildiğim ve nereye hâlâ çekilebileceğim. Tutabileceğin bir güzergah genelde kısaltabileceğin bir güzergahtır.
 
-## Sık sorulan sorular
+## Sık sorulan sorular (FAQ)
 
 ### Her kasabaya denizden varılır mı?
 

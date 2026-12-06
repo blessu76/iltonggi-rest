@@ -12,15 +12,15 @@ O mapa de Iltonggi não são só as cidades que você pode tomar. Cada cidade fi
 
 ## Uma costa é uma porta e também um muro
 
-A uma cidade marcada como costeira dá para chegar pela água, não só por terra. Isso vale nos dois sentidos. Uma rota de mar deixa você alcançar um vizinho a que não poderia caminhar, e também significa que um vizinho pode alcançar você pelo mesmo caminho. Antes de tratar uma costa como borda segura, veja a quais das suas cidades a água toca: essas são as que um rival pode alcançar por um lado que você não percorreu.
+Uma cidade marcada como costeira não se liga ao mar por si só; uma rota de mar é uma conexão que o mapa desenha, e aparece à parte do litoral do fundo. No primeiro ato, por exemplo, Mujin e Tamna estão ligados por uma rota de mar. Quando for a uma cidade costeira, distinga o litoral do fundo das conexões que o mapa de fato desenha. Um movimento entre vizinhos custa uma ação, e um movimento longo pela sua própria terra custa duas.
 
 ## O que você vê e o que não vê
 
-Você nunca vê o tabuleiro inteiro. Suas próprias cidades e qualquer cidade onde você tenha um espião são plenamente conhecidas. Uma cidade que faz borda com uma sua mostra apenas quem a possui, quantas tropas tem e qual general está ali. Tudo o mais distante fica oculto até algo revelá-lo. Assim, seu mapa é um centro pequeno e claro, um anel que você consegue ler e névoa além.
+Você nunca vê o tabuleiro inteiro. Suas próprias cidades e qualquer cidade onde você tenha um espião são plenamente conhecidas. Uma cidade ligada a uma sua por terra ou por mar mostra apenas quem a possui, quantas tropas tem e qual general está ali. Uma cidade para a qual você enviou um espião mostra mais. Tudo o mais distante fica oculto até algo revelá-lo. Assim, seu mapa é um centro pequeno e claro, um anel que você consegue ler e névoa além.
 
 ## Planejar uma rota sustentável
 
-Uma rota não é só como você chega, mas como você fica. Avançar pela sua própria terra move as tropas de cidade em cidade; empurrar longe deixa as cidades de trás finas. Antes de marchar, pergunte três coisas: a quais das minhas cidades a água toca, quais vizinhos eu já consigo ler e para onde posso recuar. Uma rota sustentável costuma ser uma rota que você consegue encurtar.
+Uma rota não é só como você chega, mas como você fica. Um movimento entre duas cidades vizinhas custa uma ação, e um movimento longo pela sua própria terra custa duas; empurrar longe deixa as cidades de trás finas. Antes de marchar, pergunte três coisas: a quais das minhas cidades a água toca, quais vizinhos eu já consigo ler e para onde posso recuar. Uma rota sustentável costuma ser uma rota que você consegue encurtar.
 
 ## Perguntas frequentes
 
