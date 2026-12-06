@@ -11,15 +11,15 @@ Iltonggi has no winter clock you have to watch by the second, but the time of ye
 
 ## A season changes a fight by a little
 
-The season you are in — read from the real date — nudges combat. Winter works against an attacker: a winter attack is a little weaker than the same attack in summer, unless the force is kitted for the cold. Rain, snow and fog each bend the odds a touch as well, and a defender gains a little when the weather turns bad. None of it decides a fight alone, but over a long campaign it adds up.
+In a game with the real-weather combat effect turned on, the season at the destination, read from the real date, is applied to the fight. The winter season gives an attack without cold gear −4% and a defence +2%. In Act 3, rounds five and six and rounds eleven and twelve apply a 0.7× factor to recruiting and automatic reinforcement in the designated northern towns. In the Act 4 rainy season, the last two rounds of every six cut a long move to two tiles. In the Act 11 deep winter a long move also drops to two tiles, and the designated towns outside your homeland take the winter reinforcement penalty.
 
 ## Winter can cut a region's supply
 
-In some acts the year bites harder. In the winter rounds, certain northern regions can only gather a part of the troops they otherwise would, so a town that recruits well in summer fills more slowly in winter. The rounds run in a cycle: winter arrives every sixth round and lasts two, so rounds five and six, then eleven and twelve, are the cold ones. A player who counts the cycle keeps recruiting where the cold does not reach.
+The real calendar and the round cycle are two different things, so keep them apart. A season is read from the calendar and applied to a fight, while the numbered rounds belong to an act. Counting the cycle tells you when a cold or rainy stretch is coming, so you can keep recruiting where the cold does not reach.
 
 ## The rainy season shortens the long march
 
-One act brings a rainy season that lasts two rounds in every six. While it holds, a far march across your own land reaches fewer towns than usual, so a move you could make in the dry rounds is out of reach until the rain passes. The habit that covers all of this is simple: before a long push, ask what season it is and whether the year is about to turn.
+Because a long move drops to two tiles in the rainy or deep-winter rounds, a move you could make in the dry rounds is out of reach until the weather passes. The habit that covers all of this is simple: before a long push, ask what season it is and whether the year is about to turn.
 
 ## FAQ
 
@@ -29,7 +29,7 @@ It changes what the year takes from your towns more than the map itself. The lan
 
 ### Should I always attack in summer?
 
-Not always. A neighbour can be readier then too, and winter cuts only some regions. Use the season as one factor among the ground and the enemy, not the only one.
+Not always. A neighbour can be readier then too, and winter cuts only some regions. Weigh the actions you have left and the defender's troops alongside the season, not the season alone.
 
 ## Finally
 

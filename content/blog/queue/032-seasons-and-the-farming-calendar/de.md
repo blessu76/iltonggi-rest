@@ -12,15 +12,15 @@ Iltonggi hat keine Winteruhr, die du sekundengenau beobachten musst, doch die Ja
 
 ## Eine Jahreszeit verändert einen Kampf ein wenig
 
-Die Jahreszeit, in der du bist — aus dem echten Datum gelesen — schiebt den Kampf. Der Winter arbeitet gegen den Angreifer: Ein Winterangriff ist etwas schwächer als derselbe Angriff im Sommer, es sei denn, die Macht ist für die Kälte gerüstet. Regen, Schnee und Nebel beugen die Chancen ebenfalls ein wenig, und der Verteidiger gewinnt etwas, wenn das Wetter schlecht wird. Nichts davon entscheidet einen Kampf allein, doch über einen langen Feldzug summiert es sich.
+In einer Partie mit eingeschaltetem Echtwetter-Kampfeffekt wird die Jahreszeit am Ziel, aus dem echten Datum gelesen, auf den Kampf angewendet. Die Wintersaison gibt einem Angriff ohne Kälteschutz −4 % und einer Verteidigung +2 %. In Akt 3 wenden die Runden fünf und sechs sowie elf und zwölf einen Faktor von 0,7× auf Werbung und automatische Verstärkung in den bestimmten nördlichen Städten an. In der Regenzeit von Akt 4 kürzen die letzten zwei Runden von je sechs einen langen Zug auf zwei Felder. Im tiefen Winter von Akt 11 sinkt ein langer Zug ebenfalls auf zwei Felder, und die bestimmten Städte außerhalb deiner Heimat erhalten den Winterverstärkungsabschlag.
 
 ## Winter kann den Nachschub einer Region schneiden
 
-In manchen Akten beißt das Jahr tiefer. In den Winterrunden können bestimmte nördliche Regionen nur einen Teil der Truppen sammeln, die sie sonst sammeln würden, sodass eine Stadt, die im Sommer gut wirbt, sich im Winter langsamer füllt. Die Runden laufen im Zyklus: Der Winter kommt jede sechste Runde und dauert zwei, also sind die Runden fünf und sechs, dann elf und zwölf, die kalten. Wer den Zyklus zählt, wirbt weiter, wo die Kälte nicht hinreicht.
+Der echte Kalender und der Rundenzyklus sind zwei verschiedene Dinge, verwechsle sie nicht. Eine Jahreszeit wird aus dem Kalender gelesen und auf einen Kampf angewendet, während die nummerierten Runden zu einem Akt gehören. Den Zyklus zu zählen sagt dir, wann ein kalter oder regnerischer Abschnitt kommt, damit du weiter wirbst, wo die Kälte nicht hinreicht.
 
 ## Die Regenzeit verkürzt den langen Marsch
 
-Ein Akt bringt eine Regenzeit, die zwei Runden von je sechs dauert. Solange sie hält, erreicht ein ferner Marsch durch dein eigenes Land weniger Städte als sonst, sodass ein Zug, den du in den trockenen Runden machen würdest, außer Reichweite bleibt, bis der Regen vorüber ist. Die Gewohnheit, die all das abdeckt, ist einfach: Frage vor einem langen Stoß, welche Jahreszeit ist und ob das Jahr gerade wendet.
+Weil ein langer Zug in den Regen- oder Tiefwinterrunden auf zwei Felder sinkt, bleibt ein Zug, den du in den trockenen Runden machen würdest, außer Reichweite, bis das Wetter vorüber ist. Die Gewohnheit, die all das abdeckt, ist einfach: Frage vor einem langen Stoß, welche Jahreszeit ist und ob das Jahr gerade wendet.
 
 ## Häufige Fragen
 
@@ -30,7 +30,7 @@ Sie ändert eher, was das Jahr deinen Städten nimmt, als die Karte selbst. Das 
 
 ### Sollte ich immer im Sommer angreifen?
 
-Nicht immer. Ein Nachbar mag dann auch bereiter sein, und der Winter schneidet nur manche Regionen. Nutze die Jahreszeit als einen Faktor neben Gelände und Feind, nicht als den einzigen.
+Nicht immer. Ein Nachbar mag dann auch bereiter sein, und der Winter schneidet nur manche Regionen. Wäge die verbleibenden Aktionen und die Truppen des Verteidigers genauso ab wie die Jahreszeit, nicht die Jahreszeit allein.
 
 ## Zum Schluss
 

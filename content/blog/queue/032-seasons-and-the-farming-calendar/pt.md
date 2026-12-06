@@ -12,15 +12,15 @@ Iltonggi não tem um relógio de inverno para vigiar ao segundo, mas a época do
 
 ## Uma estação muda um pouco uma batalha
 
-A estação em que você está — lida da data real — empurra o combate. O inverno joga contra o atacante: um ataque de inverno é um pouco mais fraco que o mesmo ataque no verão, a menos que a força esteja equipada para o frio. Chuva, neve e névoa também torcem um pouco as chances, e o defensor ganha algo quando o tempo piora. Nada disso decide uma batalha sozinho, mas numa campanha longa se acumula.
+Numa partida com o efeito de combate pelo clima real ligado, a estação no destino, lida da data real, é aplicada à luta. A estação de inverno dá −4% a um ataque sem equipamento de frio e +2% à defesa. No Ato 3, as rodadas cinco e seis e as onze e doze aplicam um fator de 0,7× ao recrutamento e ao reforço automático nas cidades do norte designadas. Na estação das chuvas do Ato 4, as duas últimas rodadas de cada seis cortam um movimento longo para duas casas. No inverno profundo do Ato 11 um movimento longo também cai para duas casas, e as cidades designadas fora da sua terra natal recebem a penalidade de reforço de inverno.
 
 ## O inverno pode cortar o suprimento de uma região
 
-Em alguns atos o ano morde mais fundo. Nas rodadas de inverno, certas regiões do norte só conseguem reunir uma parte das tropas que reuniriam de outro modo, então uma cidade que recruta bem no verão enche mais devagar no inverno. As rodadas correm em ciclo: o inverno chega a cada sexta rodada e dura duas, então as rodadas cinco e seis, depois onze e doze, são as frias. Quem conta o ciclo segue recrutando onde o frio não alcança.
+O calendário real e o ciclo de rodadas são duas coisas diferentes, então não os misture. Uma estação é lida do calendário e aplicada a uma luta, enquanto as rodadas numeradas pertencem a um ato. Contar o ciclo diz quando chega um trecho frio ou chuvoso, para você seguir recrutando onde o frio não alcança.
 
 ## A estação das chuvas encurta a longa marcha
 
-Um ato traz uma estação das chuvas que dura duas rodadas a cada seis. Enquanto ela dura, uma marcha longa pela sua própria terra alcança menos cidades que o normal, então um movimento que você faria nas rodadas secas fica fora de alcance até a chuva passar. O hábito que cobre tudo isso é simples: antes de um empurrão longo, pergunte que estação é e se o ano está para virar.
+Como um movimento longo cai para duas casas nas rodadas de chuva ou de inverno profundo, um movimento que você faria nas rodadas secas fica fora de alcance até o tempo passar. O hábito que cobre tudo isso é simples: antes de um empurrão longo, pergunte que estação é e se o ano está para virar.
 
 ## Perguntas frequentes
 
@@ -30,7 +30,7 @@ Muda o que o ano tira das suas cidades mais que o mapa em si. A terra continua, 
 
 ### Devo atacar sempre no verão?
 
-Nem sempre. Um vizinho também pode estar mais pronto então, e o inverno só corta algumas regiões. Use a estação como um fator entre o terreno e o inimigo, não o único.
+Nem sempre. Um vizinho também pode estar mais pronto então, e o inverno só corta algumas regiões. Pese mais as ações que ainda tem e as tropas do defensor do que a estação sozinha.
 
 ## Para terminar
 

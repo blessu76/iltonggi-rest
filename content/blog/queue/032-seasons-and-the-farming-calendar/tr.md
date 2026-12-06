@@ -12,17 +12,17 @@ Iltonggi'de saniye saniye izlemen gereken bir kış saati yoktur, ama yılın za
 
 ## Bir mevsim bir savaşı biraz değiştirir
 
-İçinde olduğun mevsim — gerçek tarihten okunur — savaşı iter. Kış saldırana karşı çalışır: bir kış saldırısı, kuvvet soğuğa hazırlanmadıysa, aynı saldırının yazdakinden biraz daha zayıftır. Yağmur, kar ve sis de şansı biraz büker ve hava bozunca savunan biraz kazanır. Hiçbiri bir savaşı tek başına belirlemez, ama uzun bir seferde birikir.
+Gerçek hava savaş etkisinin açık olduğu bir oyunda, hedefteki mevsim, gerçek tarihten okunarak savaşa uygulanır. Kış mevsimi, soğuk ekipmanı olmayan saldırıya −4%, savunmaya +2% verir. Perde 3'te beşinci ve altıncı, on birinci ve on ikinci turlar, belirlenen kuzey kasabalarında asker toplama ve otomatik takviyeye 0,7× çarpanı uygular. Perde 4'ün yağmur mevsiminde, her altının son iki turu uzun bir hamleyi iki kareye düşürür. Perde 11'in şiddetli kışında da uzun hamle iki kareye iner ve yurdun dışındaki belirlenen kasabalar kış takviye cezasını alır.
 
 ## Kış bir bölgenin ikmalini kesebilir
 
-Bazı perdelarda yıl daha derin ısırır. Kış turlarında belirli kuzey bölgeleri, normalde toplayacakları askerin ancak bir kısmını toplayabilir, bu yüzden yazın iyi asker toplayan bir kasaba kışın daha yavaş dolar. Turlar bir döngüde akar: kış her altıncı turda gelir ve iki tur sürer, yani beş ve altıncı, sonra on bir ve on ikinci turlar soğuk olanlardır. Döngüyü sayan, soğuğun ulaşmadığı yerde asker toplamayı sürdürür.
+Gerçek takvim ile tur döngüsü iki ayrı şeydir, karıştırma. Mevsim takvimden okunur ve bir savaşa uygulanır; numaralı turlar ise bir perdeye aittir. Döngüyü saymak, soğuk ya da yağmurlu bir aralığın ne zaman geleceğini söyler, böylece soğuğun ulaşmadığı yerde asker toplamayı sürdürürsün.
 
 ## Yağmur mevsimi uzun yürüyüşü kısaltır
 
-Bir perde, her altı turda iki tur süren bir yağmur mevsimi getirir. O sürerken, kendi toprağından geçen uzak bir yürüyüş normalden daha az kasabaya varır, bu yüzden kuru turlarda yapabileceğin bir hamle yağmur geçene dek erişimin dışında kalır. Tüm bunları kapsayan alışkanlık basittir: uzun bir itişten önce hangi mevsimde olduğunu ve yılın dönmek üzere olup olmadığını sor.
+Bu yüzden kuru turlarda yapabileceğin bir hamle hava geçene dek erişimin dışında kalır. Tüm bunları kapsayan alışkanlık basittir: uzun bir itişten önce hangi mevsim olduğunu ve yılın dönmek üzere olup olmadığını sor.
 
-## Sık sorulan sorular
+## Sık sorulan sorular (FAQ)
 
 ### Mevsim haritayı değiştirir mi?
 
@@ -30,7 +30,7 @@ Haritanın kendisinden çok, yılın kasabalarından ne aldığını değiştiri
 
 ### Yazın her zaman saldırmalı mıyım?
 
-Her zaman değil. Bir komşu o sırada daha hazır da olabilir ve kış yalnızca bazı bölgeleri keser. Mevsimi arazi ve düşmanın yanında bir etken olarak kullan, tek etken değil.
+Her zaman değil. Komşu da o zaman daha hazır olabilir ve kış yalnızca bazı bölgeleri keser. Kalan aksiyonlarını ve savunanın askerlerini mevsimle birlikte tart, yalnızca mevsimi değil.
 
 ## Son olarak
 

@@ -12,15 +12,15 @@ Iltonggi tidak punya jam musim dingin yang harus kau awasi tiap detik, tetapi wa
 
 ## Sebuah musim mengubah pertempuran sedikit
 
-Musim tempatmu berada — dibaca dari tanggal sebenarnya — mendorong pertempuran. Musim dingin melawan penyerang: serangan musim dingin sedikit lebih lemah daripada serangan yang sama di musim panas, kecuali pasukannya disiapkan untuk dingin. Hujan, salju, dan kabut juga membengkokkan peluang sedikit, dan pihak bertahan sedikit diuntungkan saat cuaca memburuk. Tak satu pun menentukan pertempuran sendiri, tetapi dalam kampanye panjang semuanya menumpuk.
+Dalam permainan dengan efek pertempuran cuaca nyata dinyalakan, musim di tujuan, dibaca dari tanggal sebenarnya, diterapkan pada pertempuran. Musim dingin memberi serangan tanpa perlengkapan dingin −4% dan pertahanan +2%. Di Babak 3, giliran lima dan enam serta sebelas dan dua belas menerapkan faktor 0,7× pada perekrutan dan bala bantuan otomatis di kota utara yang ditunjuk. Di musim hujan Babak 4, dua giliran terakhir dari setiap enam memotong perpindahan jauh menjadi dua petak. Di musim dingin parah Babak 11, perpindahan jauh juga turun menjadi dua petak, dan kota yang ditunjuk di luar tanah airmu menerima penalti bala bantuan musim dingin.
 
 ## Musim dingin bisa memotong pasokan suatu wilayah
 
-Di sebagian babak, tahun menggigit lebih dalam. Pada giliran musim dingin, wilayah utara tertentu hanya bisa mengumpulkan sebagian pasukan yang biasanya bisa mereka kumpulkan, sehingga kota yang merekrut baik di musim panas terisi lebih lambat di musim dingin. Giliran berjalan dalam siklus: musim dingin datang tiap giliran keenam dan berlangsung dua giliran, jadi giliran lima dan enam, lalu sebelas dan dua belas, adalah yang dingin. Yang menghitung siklus tetap merekrut di tempat dingin tidak menjangkau.
+Kalender sebenarnya dan siklus giliran adalah dua hal berbeda, jadi jangan dicampur. Musim dibaca dari kalender dan diterapkan pada pertempuran, sedangkan giliran bernomor milik sebuah babak. Menghitung siklus memberitahu kapan cuaca dingin atau hujan datang, agar kau tetap merekrut di tempat dingin tidak menjangkau.
 
 ## Musim hujan memendekkan perjalanan jauh
 
-Satu babak membawa musim hujan yang berlangsung dua giliran setiap enam. Selama musim itu, perjalanan jauh melintasi tanahmu sendiri mencapai lebih sedikit kota dari biasanya, sehingga gerakan yang bisa kau lakukan di giliran kering berada di luar jangkauan sampai hujan lewat. Kebiasaan yang menutup semua ini sederhana: sebelum dorongan jauh, tanyakan musim apa ini dan apakah tahun sebentar lagi berbalik.
+Karena perpindahan jauh turun menjadi dua petak pada giliran hujan atau dingin parah, gerakan yang bisa kau lakukan di giliran kering berada di luar jangkauan sampai cuaca lewat. Kebiasaan yang menutup semua ini sederhana: sebelum dorongan jauh, tanyakan musim apa ini dan apakah tahun sebentar lagi berbalik.
 
 ## Pertanyaan umum
 
@@ -30,7 +30,7 @@ Yang berubah lebih pada apa yang diambil tahun dari kotamu daripada petanya. Tan
 
 ### Haruskah aku selalu menyerang di musim panas?
 
-Tidak selalu. Tetangga juga bisa lebih siap saat itu, dan musim dingin hanya memotong sebagian wilayah. Pakai musim sebagai satu faktor di antara medan dan musuh, bukan satu-satunya.
+Tidak selalu. Tetangga juga bisa lebih siap saat itu, dan musim dingin hanya memotong sebagian wilayah. Timbang sisa aksimu dan pasukan pihak bertahan bersama musim, bukan musim saja.
 
 ## Akhir kata
 

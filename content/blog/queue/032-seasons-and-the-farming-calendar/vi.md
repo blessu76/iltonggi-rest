@@ -12,15 +12,15 @@ Iltonggi không có đồng hồ mùa đông để bạn canh từng giây, như
 
 ## Một mùa đổi một trận đánh chút ít
 
-Mùa bạn đang ở — đọc từ ngày thật — đẩy trận đánh. Mùa đông chống lại bên tấn công: một đòn tấn công mùa đông yếu hơn một chút so với cùng đòn ấy vào mùa hè, trừ khi lực lượng được sắm cho giá rét. Mưa, tuyết và sương cũng bẻ cán cân một chút, và bên phòng thủ được lợi một chút khi thời tiết trở xấu. Không điều nào tự nó định đoạt trận đánh, nhưng trong một chiến dịch dài thì chúng cộng dồn.
+Trong ván có bật hiệu ứng chiến đấu theo thời tiết thật, mùa tại điểm đến, đọc từ ngày thật, được áp vào trận đánh. Mùa đông cho đòn tấn công không có đồ chống rét −4% và phòng thủ +2%. Ở Hồi 3, vòng năm và sáu cùng vòng mười một và mười hai áp hệ số 0,7× cho việc chiêu quân và tiếp viện tự động ở các thành phía bắc được chỉ định. Vào mùa mưa Hồi 4, hai vòng cuối của mỗi sáu vòng rút nước đi xa xuống hai ô. Vào mùa đông khắc nghiệt Hồi 11, nước đi xa cũng xuống hai ô, và các thành được chỉ định ngoài quê hương nhận hình phạt tiếp viện mùa đông.
 
 ## Mùa đông có thể cắt tiếp vận của một vùng
 
-Ở vài hồi, năm cắn sâu hơn. Trong các vòng mùa đông, một số vùng phía bắc chỉ tập hợp được một phần số quân mà lẽ ra họ tập hợp được, nên một thành chiêu quân giỏi mùa hè sẽ đầy chậm hơn vào mùa đông. Các vòng chạy theo chu kỳ: mùa đông đến mỗi sáu vòng và kéo dài hai vòng, nên vòng năm và sáu, rồi mười một và mười hai, là những vòng lạnh. Ai đếm chu kỳ thì cứ chiêu quân ở nơi giá rét không tới.
+Lịch thật và chu kỳ vòng là hai thứ khác nhau, nên đừng lẫn. Mùa đọc từ lịch và áp vào trận đánh, còn các vòng đánh số thuộc về một hồi. Đếm chu kỳ cho biết khi nào một quãng lạnh hoặc mưa tới, để bạn cứ chiêu quân ở nơi giá rét không tới.
 
 ## Mùa mưa rút ngắn chặng đường dài
 
-Một hồi mang theo mùa mưa kéo dài hai vòng trong mỗi sáu. Khi mùa ấy còn, một chặng hành quân dài xuyên đất của bạn chỉ tới được ít thành hơn thường lệ, nên một nước đi bạn làm được trong các vòng khô sẽ ngoài tầm với cho tới khi mưa qua. Thói quen bao trùm tất cả điều này rất đơn giản: trước một cú đẩy dài, hỏi đang là mùa nào và năm có sắp trở mình không.
+Vì nước đi xa xuống hai ô trong các vòng mưa hoặc đông khắc nghiệt, một nước đi bạn làm được trong các vòng khô sẽ ngoài tầm với cho tới khi thời tiết qua. Thói quen bao trùm tất cả điều này rất đơn giản: trước một cú đẩy dài, hỏi đang là mùa nào và năm có sắp trở mình không.
 
 ## Câu hỏi thường gặp
 
@@ -30,7 +30,7 @@ Nó đổi thứ năm tháng lấy đi từ các thành của bạn nhiều hơn
 
 ### Có nên luôn tấn công vào mùa hè?
 
-Không hẳn. Hàng xóm cũng có thể sẵn sàng hơn lúc đó, và mùa đông chỉ cắt một số vùng. Hãy dùng mùa như một yếu tố bên cạnh địa hình và địch, không phải yếu tố duy nhất.
+Không hẳn. Hàng xóm cũng có thể sẵn sàng hơn lúc đó, và mùa đông chỉ cắt một số vùng. Hãy cân nhắc số hành động còn lại và quân phòng thủ của đối phương cùng với mùa, chứ không chỉ mùa.
 
 ## Cuối cùng
 

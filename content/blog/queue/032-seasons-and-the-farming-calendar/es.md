@@ -12,15 +12,15 @@ Iltonggi no tiene un reloj de invierno que vigilar al segundo, pero la época de
 
 ## Una estación cambia un poco una batalla
 
-La estación en la que estás —leída de la fecha real— empuja el combate. El invierno va contra el atacante: un ataque invernal es algo más débil que el mismo ataque en verano, salvo que la fuerza esté equipada para el frío. La lluvia, la nieve y la niebla también tuercen un poco las probabilidades, y el defensor gana algo cuando el tiempo empeora. Nada de esto decide una batalla por sí solo, pero en una campaña larga se acumula.
+En una partida con el efecto de combate por clima real activado, la estación en el destino, leída de la fecha real, se aplica a la lucha. La estación de invierno da −4% a un ataque sin equipo de frío y +2% a la defensa. En el Acto 3, las rondas cinco y seis y las once y doce aplican un factor de 0,7× al reclutamiento y al refuerzo automático en los pueblos del norte designados. En la estación de lluvias del Acto 4, las dos últimas rondas de cada seis recortan un movimiento largo a dos casillas. En el invierno profundo del Acto 11 un movimiento largo también baja a dos casillas, y los pueblos designados fuera de tu tierra natal reciben la penalización de refuerzo invernal.
 
 ## El invierno puede recortar el suministro de una región
 
-En algunos actos el año muerde más hondo. En las rondas de invierno, ciertas regiones del norte solo pueden reunir una parte de las tropas que reunirían de otro modo, así que un pueblo que recluta bien en verano se llena más despacio en invierno. Las rondas corren en ciclo: el invierno llega cada sexta ronda y dura dos, así que las rondas cinco y seis, luego once y doce, son las frías. Quien cuenta el ciclo sigue reclutando donde el frío no llega.
+El calendario real y el ciclo de rondas son dos cosas distintas, así que no las mezcles. Una estación se lee del calendario y se aplica a una lucha, mientras que las rondas numeradas pertenecen a un acto. Contar el ciclo te dice cuándo llega un tramo frío o lluvioso, para que sigas reclutando donde el frío no llega.
 
 ## La estación de lluvias acorta la larga marcha
 
-Un acto trae una estación de lluvias que dura dos rondas de cada seis. Mientras dura, una marcha lejana por tu propia tierra alcanza menos pueblos de lo habitual, así que un movimiento que harías en las rondas secas queda fuera de alcance hasta que pasa la lluvia. El hábito que cubre todo esto es simple: antes de un empujón largo, pregunta qué estación es y si el año está por girar.
+Como un movimiento largo baja a dos casillas en las rondas de lluvia o de invierno profundo, un movimiento que harías en las rondas secas queda fuera de alcance hasta que pasa el tiempo. El hábito que cubre todo esto es simple: antes de un empujón largo, pregunta qué estación es y si el año está por girar.
 
 ## Preguntas frecuentes
 
@@ -30,7 +30,7 @@ Cambia lo que el año toma de tus pueblos más que el mapa en sí. La tierra sig
 
 ### ¿Debo atacar siempre en verano?
 
-No siempre. Un vecino también puede estar más listo entonces, y el invierno solo recorta algunas regiones. Usa la estación como un factor entre el terreno y el enemigo, no el único.
+No siempre. Un vecino también puede estar más listo entonces, y el invierno solo recorta algunas regiones. Pesan más las acciones que te quedan y las tropas del defensor que la estación por sí sola.
 
 ## Para terminar
 
