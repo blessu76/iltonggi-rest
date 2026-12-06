@@ -15,6 +15,8 @@ from test_blog import write_post
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "ops"))
+sys.path.insert(0, str(ROOT / "scripts"))
+import publish_blog as pb  # noqa: E402
 import slot_gate as sg  # noqa: E402
 
 KST = sg.KST
@@ -117,7 +119,7 @@ class SlotGate(unittest.TestCase):
         wrapper = self.publisher_wrapper()
         output = io.StringIO()
         with redirect_stdout(output):
-            self.assertEqual(sg.run(at("2026-11-14T18:15:00+09:00"), self.state, wrapper), 2)  # empty queue -> non-zero
+            self.assertEqual(sg.run(at("2026-11-14T18:15:00+09:00"), self.state, wrapper), pb.EMPTY_QUEUE_RC)  # empty queue -> non-zero
         self.assertIn("queue is empty - nothing to publish (2026-11-14)", output.getvalue())
         self.assertEqual(
             [line for line in output.getvalue().splitlines() if line.startswith("STOCK ")],
@@ -127,7 +129,7 @@ class SlotGate(unittest.TestCase):
         self.assertFalse(self.git_calls.exists())
 
         post = write_post(self.queue, "001-first", "first", pad=100)
-        self.assertEqual(sg.run(at("2026-11-14T18:30:00+09:00"), self.state, wrapper), 1)
+        self.assertEqual(sg.run(at("2026-11-14T18:30:00+09:00"), self.state, wrapper), pb.NO_PUBLISHABLE_RC)
         self.assertFalse(self.read()["published"])
         self.assertTrue(post.is_dir())
 
@@ -184,7 +186,7 @@ class SlotGate(unittest.TestCase):
         now = at("2026-11-14T18:45:00+09:00")
         output = io.StringIO()
         with redirect_stdout(output):
-            self.assertEqual(sg.run(now, self.state, wrapper), 2)  # empty queue -> non-zero, slot not recorded
+            self.assertEqual(sg.run(now, self.state, wrapper), pb.EMPTY_QUEUE_RC)  # empty queue -> non-zero, slot not recorded
         self.assertIn("publish_blog: queue is empty - nothing to publish (2026-11-14)", output.getvalue())
         self.assertFalse(self.read()["published"])
         write_post(self.queue, "002-second", "second")
@@ -199,7 +201,7 @@ class SlotGate(unittest.TestCase):
         unreviewed.write_text(translation.replace("copy_review: iris\n", ""), encoding="utf-8")
         wrapper = self.publisher_wrapper(on_pull="mv unreviewed.md content/blog/queue/001-first/th.md")
         self.write(date="2026-11-14", time="17:59", published=False)
-        self.assertEqual(sg.run(at("2026-11-14T18:45:00+09:00"), self.state, wrapper), 1)
+        self.assertEqual(sg.run(at("2026-11-14T18:45:00+09:00"), self.state, wrapper), pb.NO_PUBLISHABLE_RC)
         self.assertFalse(self.read()["published"])
         self.assertTrue(post.is_dir())
         self.assertFalse(self.posts.exists())
@@ -325,7 +327,7 @@ class SlotGate(unittest.TestCase):
     def test_stock_requires_exact_today_message(self):
         wrapper = self.tmp / "test-wrapper.sh"
         empty = "publish_blog: queue is empty - nothing to publish"
-        # STOCK is logged exactly when the publisher confirms an empty queue for today, whatever the exit code (empty queue = rc 2).
+        # STOCK is logged exactly when the publisher confirms an empty queue for today, whatever the exit code (empty queue = rc 75).
         for message, rc, stock in (
             (empty + " (2026-11-14)", 2, True),
             (empty + " (2026-11-14)", 0, True),
@@ -357,7 +359,7 @@ class SlotGate(unittest.TestCase):
         now = at("2026-11-14T18:45:00+09:00")
         output = io.StringIO()
         with redirect_stdout(output):
-            self.assertEqual(sg.run(now, self.state, wrapper, dry_run=True), 2)  # empty queue -> non-zero even in dry-run
+            self.assertEqual(sg.run(now, self.state, wrapper, dry_run=True), pb.EMPTY_QUEUE_RC)  # empty queue -> non-zero even in dry-run
             post = write_post(self.queue, "001-first", "first")
             self.assertEqual(sg.run(now, self.state, wrapper, dry_run=True), 0)
         self.assertIn("queue is empty - nothing to publish (2026-11-14)", output.getvalue())
@@ -367,6 +369,69 @@ class SlotGate(unittest.TestCase):
         self.assertFalse(self.posts.exists())
         self.assertFalse(self.git_calls.exists())
         self.assertFalse(self.state.exists())
+
+
+class WrapperRcBranch(unittest.TestCase):
+    """The launchd wrapper's empty-queue branch (2026-12-06 review): rc 75 must log STOCK and raise no alert, while any other
+    non-zero code (e.g. 66, an unpublishable queue) is a real failure that alerts. Runs the real wrapper against a local clone."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.tmp = Path(tmp.name)
+        self.home = self.tmp / "home"
+        self.home.mkdir()
+        remote = self.tmp / "remote.git"
+        self.run_git(self.tmp, "init", "--bare", "--initial-branch=main", str(remote))
+        self.clone = self.tmp / "clone"
+        self.run_git(self.tmp, "clone", str(remote), str(self.clone))
+        self.run_git(self.clone, "config", "user.name", "Fixture")
+        self.run_git(self.clone, "config", "user.email", "fixture@example.invalid")
+        self.run_git(self.clone, "config", "commit.gpgsign", "false")
+        (self.clone / "scripts").mkdir(parents=True)
+        # stub kit check (always satisfied) and a publisher whose exit code we drive
+        (self.clone / "scripts" / "kit_lock.py").write_text("import sys; sys.exit(0)\n", encoding="utf-8")
+        self.publisher = self.clone / "scripts" / "publish_blog.py"
+        (self.clone / "content" / "blog" / "queue").mkdir(parents=True)
+        self.run_git(self.clone, "add", "-A")
+        self.run_git(self.clone, "commit", "-m", "seed")
+        self.run_git(self.clone, "push", "origin", "main")
+
+    def run_git(self, repo, *args):
+        return subprocess.run(["git", *args], cwd=repo, capture_output=True, text=True, check=True)
+
+    def wrapper_tick(self, publisher_body):
+        (self.publisher).write_text(publisher_body, encoding="utf-8")
+        self.run_git(self.clone, "add", "-A")
+        self.run_git(self.clone, "commit", "-m", "set publisher")
+        self.run_git(self.clone, "push", "origin", "main")
+        env = dict(os.environ, ILTONGGI_BLOG_ANYTIME="1", ILTONGGI_BLOG_CLONE=str(self.clone), HOME=str(self.home))
+        return subprocess.run(
+            ["bash", str(ROOT / "scripts" / "launchd" / "iltonggi_blog_publish.sh")],
+            capture_output=True, text=True, env=env,
+        )
+
+    def alert_files(self):
+        return list((self.home / ".ipe" / "logs").glob("*.ALERT"))
+
+    def test_empty_queue_rc_75_logs_stock_without_alert(self):
+        out = self.wrapper_tick("import sys\nprint('publish_blog: queue is empty - nothing to publish (2026-12-06)')\nsys.exit(75)\n")
+        self.assertEqual(out.returncode, 75)
+        self.assertIn("STOCK blog queue is empty", out.stdout)
+        self.assertEqual(self.alert_files(), [])  # an empty queue does not page the owner
+
+    def test_unpublishable_queue_rc_66_alerts(self):
+        out = self.wrapper_tick("import sys\nprint('publish_blog: no publishable post in the queue', file=sys.stderr)\nsys.exit(66)\n")
+        self.assertEqual(out.returncode, 66)
+        self.assertNotIn("STOCK ", out.stdout)
+        self.assertTrue(self.alert_files())  # a queue with nothing publishable is a real failure -> alert
+
+    def test_argparse_usage_error_rc_2_is_not_read_as_empty_queue(self):
+        # argparse exits 2 on a usage error; that must alert, not be mistaken for an empty queue (2026-12-06 review).
+        out = self.wrapper_tick("import sys\nprint('usage error', file=sys.stderr)\nsys.exit(2)\n")
+        self.assertEqual(out.returncode, 2)
+        self.assertNotIn("STOCK ", out.stdout)
+        self.assertTrue(self.alert_files())
 
 
 if __name__ == "__main__":

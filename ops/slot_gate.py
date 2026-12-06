@@ -6,7 +6,7 @@ launchd calls this every 15 minutes from 12:00 to 18:45 KST (ops/rest.ipe.iltong
 On a new KST day it draws today's `time` in 12:00-17:59 (hour != yesterday's hour) and moves the old values to prev_*. Once now >= time and
 published is false it runs the publish wrapper (~/.ipe/bin/iltonggi_blog_publish.sh -> scripts/publish_blog.py). The gate sets published=true
 when the wrapper exits 0 and the publisher confirms a push or an existing post for today. An empty queue exits non-zero
-(publish_blog.py EMPTY_QUEUE_RC=2): the gate logs a STOCK line and never marks the slot published, so the next 15-minute tick retries;
+(publish_blog.py EMPTY_QUEUE_RC=75): the gate logs a STOCK line and never marks the slot published, so the next 15-minute tick retries;
 any other failure also stays eligible for the next tick. The wrapper raises the ALERT on real failures.
 
     python3 ops/slot_gate.py [--dry-run] [--now 2026-11-13T14:10:00+09:00] [--state PATH] [--wrapper PATH]
@@ -107,7 +107,7 @@ def run(now, state_path=STATE, wrapper=WRAPPER, dry_run=False, rng=random, publi
         return 0
     rc, published_date, empty_queue_date = publisher(wrapper, dry_run)
     if not dry_run and empty_queue_date == today:
-        # An empty queue is a non-zero exit (publish_blog.py EMPTY_QUEUE_RC) so the slot is never recorded as published.
+        # An empty queue is a non-zero exit (publish_blog.py EMPTY_QUEUE_RC=75) so the slot is never recorded as published.
         print("STOCK iltonggi blog queue is empty (%s) - refill the queue for the next tick" % today)
     elif rc != 0:
         print("slot_gate: publish failed (exit %d) - retrying on the next tick" % rc, file=sys.stderr)

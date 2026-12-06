@@ -27,7 +27,7 @@ translation_of: en        # en·ko 원문에는 쓰지 않음
 2. `python3 scripts/blog.py`로 현재 원고의 front matter, 본문 문법, 안전 린트를 검사한 뒤 커밋한다. 12개 파일과 언어별 카피 검수는 발행기가 확인한다.
 3. 대기열 폴더는 **발행 스크립트만 비운다**(사람은 더하기만). 이미 올라간 글을 고치려면 `content/blog/posts/<slug>/` 파일을 직접 고치고(`updated: …+09:00` 추가) 빌드.
 
-**발행**은 `python3 scripts/publish_blog.py`로 실행한다. `pull --ff-only` 이후 대기열 첫 글에 12개 언어 파일과 각 파일의 Iris 검수 기록 `copy_review`가 있는지 확인한다. 파일이나 검수 기록이 빠지면 해당 파일명을 알리고 그 슬롯의 발행을 보류한다. 통과하면 글을 `posts/`로 옮기고 KST `date`와 `published`를 붙인 뒤 빌드, 검사, 테스트, 커밋, `push origin HEAD:main` 순서로 진행한다. 원격 경합으로 푸시가 거절되면 발행 커밋을 되돌리고 다음 슬롯에서 최신 원고를 다시 검사한다. `--dry-run`으로 미리 확인할 수 있고 `--no-push`, `--slug`, 같은 날 추가 발행용 `--force`를 지원한다.
+**발행**은 `python3 scripts/publish_blog.py`로 실행한다. `pull --ff-only` 이후 대기열을 순서대로 훑어 12개 언어 파일과 각 파일의 Iris 검수 기록 `copy_review`가 모두 있는 **첫 글**을 발행한다. 앞 글에 파일이나 검수 기록이 빠지면 그 글은 건너뛰고(건너뛴 글과 이유를 stderr에 남긴다) 뒤 글을 이어서 검사한다. 건너뛴 글이 하나도 발행 가능하지 않으면 — 대기열이 빈 경우와 구분되는 종료코드로 — 실패한다(빈 대기열 75 = EX_TEMPFAIL, 발행 가능한 글 없음 66 = EX_NOINPUT; 둘 다 argparse 사용 오류의 2와 겹치지 않는다). 통과하면 글을 `posts/`로 옮기고 KST `date`와 `published`를 붙인 뒤 빌드, 검사, 테스트, 커밋, `push origin HEAD:main` 순서로 진행한다. 원격 경합으로 푸시가 거절되면 발행 커밋을 되돌리고 다음 슬롯에서 최신 원고를 다시 검사한다. `--dry-run`으로 미리 확인할 수 있고 `--no-push`, `--slug`, 같은 날 추가 발행용 `--force`를 지원한다.
 
 **자동 실행**은 맥미니 launchd가 KST 12:00~17:59 중 하루 한 슬롯을 고른다. 당일 발행을 확인하기 전까지 18:45까지 15분 단위로 재시도한다. 당일 발행 없이 대기열이 비어 있으면 슬롯 게이트가 `STOCK`을 기록한다. 설치·확인은 `scripts/launchd/README.md`를 참고한다.
 

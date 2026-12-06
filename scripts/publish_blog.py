@@ -8,10 +8,15 @@
     python3 scripts/publish_blog.py --force         # allow a 2nd post on the same KST day
 
 The queue is `content/blog/queue/<NNN>-<slug>/` (NNN = order). Every required language file must carry `copy_review`
-and pass the structure check and safety lint. One post per KST day: if a post was already published today, the script exits 0.
-An empty queue is not a success (it must not record the day's slot as published): it prints the empty message plus a
-"queue is low" warning and exits EMPTY_QUEUE_RC (2). A queue with fewer than LOW_QUEUE posts still publishes, but warns.
-Any failure after files moved rolls the working tree back (it must be clean when the script starts) and exits 1.
+and pass the structure check and safety lint. The publisher walks the queue in order and publishes the first post that
+passes every check, so an unfinished post at the head (e.g. a newer format still waiting for its th/tr/zh-Hant files)
+never blocks the posts behind it; every skipped post is logged to stderr with its reason. One post per KST day: if a post
+was already published today, the script exits 0. An empty queue is not a success (it must not record the day's slot as
+published): it prints the empty message plus a "queue is low" warning and exits EMPTY_QUEUE_RC (75 = EX_TEMPFAIL, a
+distinct code so the wrapper's rc-75 empty-queue branch never clashes with argparse usage errors). A queue where no post
+passes validation exits NO_PUBLISHABLE_RC (66 = EX_NOINPUT) - also not a success, also distinct from an empty queue. A
+queue with fewer than LOW_QUEUE posts still publishes, but warns. Any failure after files moved rolls the working tree
+back (it must be clean when the script starts) and exits 1.
 """
 import argparse
 import datetime as dt
@@ -28,7 +33,11 @@ ROOT = blog.ROOT
 KST = blog.KST
 
 LOW_QUEUE = 2        # warn in the log when fewer than this many posts are waiting
-EMPTY_QUEUE_RC = 2   # exit code for an empty queue: non-zero so the daily slot is not recorded and the next tick retries
+# Distinct, non-zero exits so the launchd wrapper can tell the cases apart. 75 = sysexits EX_TEMPFAIL (the queue is empty,
+# retry later), 66 = EX_NOINPUT (the queue has posts but none is publishable yet). Neither is 2, so argparse usage errors
+# (argparse exits 2) are never mistaken for an empty queue and swallowed.
+EMPTY_QUEUE_RC = 75       # exit code for an empty queue: non-zero so the daily slot is not recorded and the next tick retries
+NO_PUBLISHABLE_RC = 66    # exit code when the queue is non-empty but no post passes validation (distinct from EMPTY_QUEUE_RC)
 
 
 def queue_dirs(root):
@@ -84,6 +93,27 @@ def validate(d, slug, root):
     return files
 
 
+def select_post(queue, root, slug=None):
+    """-> (dir, slug, files) of the first queue entry that passes validation, or raise BlogError when none does.
+
+    `slug` (from --slug) restricts the walk to that one entry. Entries that fail are left in the queue and reported on
+    stderr with their reason, so a post blocked on missing translations (or any other check) never stalls the posts behind it.
+    """
+    problems = []
+    for d in queue:
+        entry_slug = queue_slug(d)
+        try:
+            files = validate(d, entry_slug, root)
+        except blog.BlogError as ex:
+            problems.append("%s: %s" % (d.name, ex))
+            print("publish_blog: skipping %s - %s" % (d.name, ex), file=sys.stderr)
+            continue
+        if slug is None and len(queue) > 1:
+            print("publish_blog: %s is the first publishable post (skipped %d earlier)" % (d.name, queue.index(d)))
+        return d, entry_slug, files
+    raise blog.BlogError("no publishable post in the queue: " + "; ".join(problems))
+
+
 def stamp(text, when):
     head, sep, rest = text.replace("\r\n", "\n")[4:].partition("\n---")
     head = re.sub(r"^(published|date):.*\n?", "", head, flags=re.M).rstrip("\n")
@@ -133,7 +163,6 @@ def main(argv=None):
     if not queue:
         print("publish_blog: queue is empty - nothing to publish (%s)" % today)
         return EMPTY_QUEUE_RC  # non-zero: never mark the daily slot as published, the next tick retries
-    d = queue[0]
     git = not a.no_git
     if git and not a.dry_run:
         try:
@@ -147,14 +176,15 @@ def main(argv=None):
             return 1
         if not a.force and skip_if_published_today(root, today):
             return 0
-        if not d.is_dir():  # the pull removed this entry
+        queued = queue_dirs(root)  # the pull may have added or removed entries
+        queue = [x for x in queued if queue_slug(x) == a.slug] if a.slug else queued
+        if not queue:  # the pull removed every entry
             return 0
     try:
-        slug = queue_slug(d)
-        files = validate(d, slug, root)
+        d, slug, files = select_post(queue, root, a.slug)
     except blog.BlogError as ex:
-        print("publish_blog: %s is not publishable: %s" % (d.name, ex), file=sys.stderr)
-        return 1  # non-zero -> the launchd wrapper raises the alert (never a silent skip)
+        print("publish_blog: %s" % ex, file=sys.stderr)
+        return NO_PUBLISHABLE_RC  # non-empty but nothing passes: a distinct non-zero code, not an empty queue
     if a.dry_run:
         print("publish_blog: DRY RUN - would publish %s (%s) at %s" % (d.name, slug, when.isoformat()))
         return 0

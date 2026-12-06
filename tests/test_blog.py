@@ -87,7 +87,8 @@ class Blog(unittest.TestCase):
         try:
             q = tmp / "content" / "blog" / "queue"
             write_post(q, "001-short", "short", pad=100)
-            self.assertEqual(pb.main(["--root", str(tmp), "--no-git", "--at", "2026-10-30T12:00:00+09:00"]), 1)
+            self.assertEqual(pb.main(["--root", str(tmp), "--no-git", "--at", "2026-10-30T12:00:00+09:00"]), pb.NO_PUBLISHABLE_RC)
+            self.assertNotEqual(pb.NO_PUBLISHABLE_RC, pb.EMPTY_QUEUE_RC)
             self.assertTrue((q / "001-short").exists())  # nothing moved
         finally:
             shutil.rmtree(tmp)
@@ -127,6 +128,47 @@ class Blog(unittest.TestCase):
             self.assertEqual(rc, 0)
             self.assertNotIn("queue is low", output.getvalue())
             self.assertTrue((q.parent / "posts" / "first" / "en.md").is_file())
+
+    def test_publish_skips_unfinished_head_and_publishes_next(self):
+        """The 2026-12-06 stall: an unfinished post at the head must not hold back the posts behind it."""
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            head = write_post(q, "029-head", "head", langs=blog.LEGACY_LANGS)  # missing th/tr/zh-Hant
+            write_post(q, "030-next", "next")
+            err = io.StringIO()
+            with redirect_stderr(err):
+                rc = pb.main(["--root", tmp, "--no-git", "--at", "2026-12-06T13:00:00+09:00"])
+            self.assertEqual(rc, 0)
+            self.assertTrue(head.is_dir())                                   # the head stays queued, untouched
+            self.assertTrue((q.parent / "posts" / "next" / "en.md").is_file())  # the post behind it went out
+            self.assertFalse((q.parent / "posts" / "head").exists())
+            skipped = err.getvalue()
+            self.assertIn("skipping 029-head", skipped)                      # and the skip names the post + reason
+            for lang in blog.EXTRA_LANGS:
+                self.assertIn(lang + ".md: missing", skipped)
+
+    def test_no_publishable_post_is_not_an_empty_queue(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            write_post(q, "001-short", "short", pad=100)                     # too short -> nothing passes
+            err = io.StringIO()
+            with redirect_stderr(err):
+                rc = pb.main(["--root", tmp, "--no-git", "--at", "2026-12-06T13:00:00+09:00"])
+            self.assertEqual(rc, pb.NO_PUBLISHABLE_RC)
+            self.assertNotEqual(pb.NO_PUBLISHABLE_RC, pb.EMPTY_QUEUE_RC)
+            self.assertNotEqual(rc, 0)
+            self.assertIn("no publishable post in the queue", err.getvalue())
+            self.assertFalse((q.parent / "posts").exists())
+
+    def test_empty_queue_rc_is_distinct_from_argparse_usage_error(self):
+        """rc 75 for an empty queue and rc 66 for an unpublishable one are both != 2, so argparse's own exit 2 (usage
+        error) can never be misread by the launchd wrapper as a benign empty queue (2026-12-06 review)."""
+        self.assertEqual((pb.EMPTY_QUEUE_RC, pb.NO_PUBLISHABLE_RC), (75, 66))
+
+    def test_wrapper_treats_empty_queue_rc_as_stock_not_failure(self):
+        w = ROOT / "scripts" / "launchd" / "iltonggi_blog_publish.sh"
+        self.assertNotIn('-eq 2 ', w.read_text(encoding="utf-8"))
+        self.assertIn('-eq 75', w.read_text(encoding="utf-8"))
 
     def test_twitter_card_meta(self):
         for rel in ("index.html", "ko/support/index.html", "en/journal/index.html", "404.html"):
@@ -187,7 +229,7 @@ class Blog(unittest.TestCase):
                     for mode in (["--dry-run"], []):
                         output = io.StringIO()
                         with redirect_stderr(output):
-                            self.assertEqual(pb.main(args + mode), 1)
+                            self.assertEqual(pb.main(args + mode), pb.NO_PUBLISHABLE_RC)
                         for lang in blog.EXTRA_LANGS:
                             self.assertIn(lang + ".md", output.getvalue())
                         self.assertIn(": missing" if missing_files else "missing `copy_review`", output.getvalue())
@@ -205,23 +247,26 @@ class Blog(unittest.TestCase):
             with self.assertRaisesRegex(blog.BlogError, r"missing `copy_review`: ko\.md, zh-Hant\.md"):
                 pb.validate(post, "first", tmp)
             args = ["--root", tmp, "--no-git", "--at", "2026-11-27T13:00:00+09:00"]
-            self.assertEqual(pb.main(args + ["--dry-run"]), 1)
-            self.assertEqual(pb.main(args + ["--slug", "first", "--force"]), 1)
-            self.assertEqual(pb.main(args), 1)
+            # A --slug run only looks at that post: it is unpublishable, so the walk fails (never a silent skip).
+            self.assertEqual(pb.main(args + ["--dry-run", "--slug", "first"]), pb.NO_PUBLISHABLE_RC)
+            self.assertEqual(pb.main(args + ["--slug", "first", "--force"]), pb.NO_PUBLISHABLE_RC)
+            # Without --slug the unfinished head does not block the reviewed post behind it.
+            self.assertEqual(pb.main(args), 0)
             self.assertTrue(post.is_dir())
-            self.assertFalse((queue.parent / "posts").exists())
+            self.assertTrue((queue.parent / "posts" / "second" / "en.md").is_file())
+            self.assertFalse((queue.parent / "posts" / "first").exists())
 
     def test_publish_refuses_bad(self):
         tmp = Path(tempfile.mkdtemp())
         try:
             q = tmp / "content" / "blog" / "queue"
             write_post(q, "001-leaky", "leaky", bad="see /Users/me/x")
-            self.assertEqual(pb.main(["--root", str(tmp), "--no-git"]), 1)
+            self.assertEqual(pb.main(["--root", str(tmp), "--no-git"]), pb.NO_PUBLISHABLE_RC)
             self.assertTrue((q / "001-leaky").exists())
             shutil.rmtree(q / "001-leaky")
             d = write_post(q, "001-short", "short")
             (d / "th.md").unlink()
-            self.assertEqual(pb.main(["--root", str(tmp), "--no-git"]), 1)
+            self.assertEqual(pb.main(["--root", str(tmp), "--no-git"]), pb.NO_PUBLISHABLE_RC)
         finally:
             shutil.rmtree(tmp)
 

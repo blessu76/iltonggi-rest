@@ -630,10 +630,24 @@ def atom(posts):
 
 
 def main(argv=None):
-    """Lint (and structure-check) every queued and published post."""
+    """Lint (and structure-check) every queued and published post, and hold the queue's head to the full publish bar.
+
+    The queue walk below allows drafts (allow_incomplete_queue), so a head post missing its th/tr/zh-Hant files used to slip
+    through - and block the whole queue, because the publisher only ever looked at the first entry (2026-12-06 review). The
+    extra head check requires every language of the first queued post, exactly like publish_blog.py's own validation.
+    """
     bad = 0
     for kind, published in (("queue", False), ("posts", True)):
-        for d in sorted(p for p in (BLOG / kind).glob("*") if p.is_dir()):
+        entries = sorted(p for p in (BLOG / kind).glob("*") if p.is_dir())
+        if kind == "queue" and entries:
+            head = entries[0]
+            try:
+                check_post_files(head, re.sub(r"^\d+-", "", head.name), published=False)
+                print("ok  queue head %s (all languages required)" % head.name)
+            except BlogError as ex:
+                bad += 1
+                print("BAD queue head %s: %s" % (head.name, ex))
+        for d in entries:
             slug = re.sub(r"^\d+-", "", d.name) if kind == "queue" else d.name
             try:
                 files = check_post_files(d, slug, published=published, allow_incomplete_queue=not published)
