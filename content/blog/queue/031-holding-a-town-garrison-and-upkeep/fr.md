@@ -8,15 +8,15 @@ copy_review: pending
 translation_of: en
 ---
 
-Tenir une ville est plus dur que la prendre. Iltonggi montre clairement ce qu'il faut pour la garder. Beaucoup de débutants perdent du terrain non contre une armée plus grande, mais contre une force mince trop étirée. Voici ce que fait une garnison, pourquoi une ligne mince se rompt, et comment juger une ville lointaine. Les valeurs viennent du développement et peuvent changer.
+Tenir une ville est plus dur que la prendre. Iltonggi montre clairement ce qu'il faut pour la garder. Ce qui fait perdre du terrain est rarement une armée plus grande : c'est une ligne mince trop étirée. Voici ce que fait une garnison, pourquoi une ligne mince se rompt, et comment juger une ville lointaine. Les valeurs viennent du développement et peuvent changer.
 
 ## À quoi sert une garnison
 
-Une ville sans troupes n'est qu'une ligne sur la carte. Même petite, une garnison dissuade les razzias, garde la moralité de la ville et vous gagne un tour ou deux face à une vraie attaque. Pas besoin de beaucoup partout : le front veut une garnison pleine, l'arrière sûr peut porter moins.
+Une ville sans troupes n'est qu'une ligne sur la carte. Les troupes que vous laissez dans une ville comptent dans sa défense quand elle est attaquée, donc une petite garnison vaut mieux que rien. Pas besoin de beaucoup partout : commencez par les villes du front qui touchent un ennemi, et laissez l'arrière sûr plus mince.
 
 ## Pourquoi une ligne mince se rompt
 
-Les troupes ne bougent pas seules. Marcher coûte des actions, et une ville tenue par quelques hommes est une ville que l'ennemi prend en une seule attaque. Le danger n'est pas un entretien fixe, mais la distance : chaque ville poussée loin de votre base est un lieu de plus où laisser des troupes, et chacun de ces lieux laisse moins d'hommes là où la vraie attaque arrivera.
+Les troupes ne bougent pas seules. Un déplacement entre voisins coûte une action et un déplacement long en coûte deux, donc une ville tenue par quelques hommes est une ville que l'ennemi prend en une seule attaque. Le danger n'est pas un entretien fixe, mais la distance : chaque nouvelle ville ajoutée au front est un lieu de plus où laisser des troupes.
 
 ## Une ville lointaine vaut-elle le coup ?
 
@@ -30,7 +30,7 @@ Non. Une vraie garnison au front et un intérieur plus mince. Répartir égaleme
 
 ### Perdre une ville perd-il ses troupes ?
 
-Les troupes prises dans une ville qui tombe sont perdues avec elle. Les retirer plus tôt en sauve la plupart.
+Si vous reculez en défendant en personne, une partie des troupes survivantes peut se replier vers une ville voisine qui est à vous. Les troupes prises dans une ville qui tombe sont perdues avec elle.
 
 ## Enfin
 

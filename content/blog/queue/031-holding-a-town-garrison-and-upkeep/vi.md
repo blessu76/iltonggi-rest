@@ -8,15 +8,15 @@ copy_review: pending
 translation_of: en
 ---
 
-Giữ thành khó hơn chiếm thành. Iltonggi cho thấy rõ cần gì để trụ được. Nhiều người mới mất đất không phải vì quân địch lớn hơn, mà vì lực lượng mỏng trải quá xa. Bài này nói về quân đồn trú làm gì, vì sao tuyến mỏng đứt, và cách xét một thành xa. Các con số là của bản đang phát triển và có thể thay đổi.
+Giữ thành khó hơn chiếm thành. Iltonggi cho thấy rõ cần gì để trụ được. Thứ làm mất đất hiếm khi là quân địch lớn hơn: mà là tuyến mỏng trải quá xa. Bài này nói về quân đồn trú làm gì, vì sao tuyến mỏng đứt, và cách xét một thành xa. Các con số là của bản đang phát triển và có thể thay đổi.
 
 ## Quân đồn trú để làm gì
 
-Một thành không có quân chỉ là một đường trên bản đồ. Dù nhỏ, quân đồn trú vẫn ngăn cướp phá, giữ tinh thần thành, và cho bạn một hai lượt khi đòn tấn công thật tới. Bạn không cần quân đông mọi nơi: tuyến đầu cần đồn trú đủ, hậu phương an toàn có thể ít hơn.
+Một thành không có quân chỉ là một đường trên bản đồ. Quân bạn để lại trong thành được tính vào phòng thủ khi thành bị đánh, nên đồn trú nhỏ vẫn hơn không có. Bạn không cần quân đông mọi nơi: hãy bắt đầu từ các thành tuyến đầu giáp địch, hậu phương an toàn có thể ít hơn.
 
 ## Vì sao tuyến mỏng đứt
 
-Quân không tự đi. Hành quân tốn lượt hành động, và một thành chỉ có vài người là thành mà địch chiếm trong một đòn. Nguy hiểm không nằm ở chi phí cố định, mà ở khoảng cách: mỗi thành bạn đẩy ra xa căn cứ là thêm một chỗ phải để quân, và mỗi chỗ như vậy để lại ít người hơn đúng nơi đòn tấn công thật sẽ tới.
+Quân không tự đi. Đi giữa hai thành kề tốn một hành động, đi xa tốn hai, nên một thành chỉ có vài người là thành mà địch chiếm trong một đòn. Nguy hiểm không nằm ở chi phí cố định, mà ở khoảng cách: mỗi thành mới bạn thêm vào tuyến đầu là thêm một chỗ phải để quân.
 
 ## Một thành xa có đáng không?
 
@@ -30,7 +30,7 @@ Không. Đồn trú thật ở tuyến đầu và hậu phương mỏng hơn. Tr
 
 ### Mất thành có mất luôn quân không?
 
-Quân kẹt trong thành thất thủ mất theo. Rút sớm cứu được gần hết.
+Nếu rút lui khi đang tự mình phòng thủ, một phần quân sống sót có thể chạy về thành bên cạnh của bạn. Quân kẹt trong thành thất thủ mất theo.
 
 ## Cuối cùng
 

@@ -8,15 +8,15 @@ copy_review: pending
 translation_of: en
 ---
 
-Menahan kota lebih sulit daripada merebutnya. Iltonggi memperlihatkan dengan jelas apa yang dibutuhkan untuk menahannya. Banyak pemain baru kehilangan wilayah bukan karena pasukan lebih besar, tetapi karena pasukan tipis yang tersebar terlalu jauh. Ini soal apa yang dilakukan garnisun, kenapa garis tipis putus, dan cara menilai kota yang jauh. Angkanya masih dalam pengembangan dan bisa berubah.
+Menahan kota lebih sulit daripada merebutnya. Iltonggi memperlihatkan dengan jelas apa yang dibutuhkan untuk menahannya. Yang membuat kehilangan wilayah jarang pasukan yang lebih besar: melainkan garis tipis yang tersebar terlalu jauh. Ini soal apa yang dilakukan garnisun, kenapa garis tipis putus, dan cara menilai kota yang jauh. Angkanya masih dalam pengembangan dan bisa berubah.
 
 ## Untuk apa garnisun
 
-Kota tanpa pasukan hanyalah garis di peta. Sekecil apa pun, garnisun mencegah penjarahan, menjaga moral kota, dan memberimu satu atau dua giliran saat serangan sungguhan datang. Kau tidak perlu pasukan besar di mana-mana: garis depan butuh garnisun penuh dan wilayah aman di belakang boleh lebih sedikit.
+Kota tanpa pasukan hanyalah garis di peta. Pasukan yang kau tinggalkan di sebuah kota ikut masuk pertahanannya saat diserang, jadi garnisun kecil lebih baik daripada tidak ada. Kau tidak perlu pasukan besar di mana-mana: mulailah dari kota garis depan yang bersentuhan dengan musuh, dan wilayah aman di belakang boleh lebih sedikit.
 
 ## Kenapa garis tipis putus
 
-Pasukan tidak bergerak sendiri. Berbaris butuh aksi, dan kota yang hanya dijaga beberapa orang adalah kota yang bisa direbut musuh dalam satu serangan. Bahayanya bukan biaya tetap, melainkan jarak: setiap kota yang kau dorong jauh dari pangkalan adalah satu tempat lagi untuk meninggalkan pasukan, dan setiap tempat itu menyisakan lebih sedikit orang di tempat serangan sungguhan akan datang.
+Pasukan tidak bergerak sendiri. Perpindahan antar tetangga butuh satu aksi dan perpindahan jauh butuh dua, jadi kota yang hanya dijaga beberapa orang adalah kota yang bisa direbut musuh dalam satu serangan. Bahayanya bukan biaya tetap, melainkan jarak: setiap kota baru yang kau tambahkan ke garis depan adalah satu tempat lagi untuk meninggalkan pasukan.
 
 ## Apakah kota jauh layak?
 
@@ -30,7 +30,7 @@ Tidak. Garnisun sungguhan di garis depan dan bagian dalam lebih tipis. Menyebar 
 
 ### Apakah kehilangan kota berarti kehilangan pasukannya?
 
-Pasukan yang terjebak di kota yang jatuh hilang bersamanya. Mundur lebih awal menyelamatkan hampir semuanya.
+Jika kau mundur saat bertahan sendiri, sebagian pasukan yang selamat bisa mengundurkan diri ke kota tetanggamu. Pasukan yang terjebak di kota yang jatuh hilang bersamanya.
 
 ## Akhir kata
 

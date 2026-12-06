@@ -8,15 +8,15 @@ copy_review: pending
 translation_of: en
 ---
 
-Eine Stadt zu halten ist schwerer, als sie zu nehmen. Iltonggi zeigt klar, was dafür nötig ist. Viele Neulinge verlieren Land nicht an ein größeres Heer, sondern an eine dünne, zu weit verteilte Macht. Hier geht es darum, was eine Besatzung leistet, warum eine dünne Linie reißt und wie du eine ferne Stadt beurteilst. Die Werte stammen aus der Entwicklung und können sich ändern.
+Eine Stadt zu halten ist schwerer, als sie zu nehmen. Iltonggi zeigt klar, was dafür nötig ist. Was Land kostet, ist selten ein größeres Heer: es ist eine dünne, zu weit verteilte Linie. Hier geht es darum, was eine Besatzung leistet, warum eine dünne Linie reißt und wie du eine ferne Stadt beurteilst. Die Werte stammen aus der Entwicklung und können sich ändern.
 
 ## Wozu eine Besatzung dient
 
-Eine Stadt ohne Truppen ist nur eine Linie auf der Karte. Schon eine kleine Besatzung schreckt Überfälle ab, hält die Moral der Stadt und gewinnt dir ein bis zwei Runden bei einem echten Angriff. Du brauchst nicht überall viel: die Front will volle Besatzung, das sichere Hinterland darf weniger tragen.
+Eine Stadt ohne Truppen ist nur eine Linie auf der Karte. Truppen, die du in einer Stadt lässt, zählen bei einem Angriff in ihre Verteidigung, also ist eine kleine Besatzung besser als keine. Du brauchst nicht überall viel: fang mit den Frontstädten an, die an einen Feind grenzen, und lass das sichere Hinterland dünner.
 
 ## Warum eine dünne Linie reißt
 
-Truppen bewegen sich nicht von selbst. Marschieren kostet Aktionen, und eine Stadt mit nur wenigen Männern ist eine Stadt, die der Feind in einem einzigen Angriff nimmt. Die Gefahr ist kein fester Unterhalt, sondern die Entfernung: jede Stadt, die du weit von deiner Basis vorstreckst, ist ein Ort mehr, an dem Truppen bleiben müssen, und jeder dieser Orte lässt weniger Männer dort, wo der echte Angriff ankommt.
+Truppen bewegen sich nicht von selbst. Ein Zug zwischen Nachbarn kostet eine Aktion, ein weiter Zug kostet zwei, also ist eine Stadt mit nur wenigen Männern eine Stadt, die der Feind in einem einzigen Angriff nimmt. Die Gefahr ist kein fester Unterhalt, sondern die Entfernung: jede neue Stadt, die du der Front hinzufügst, ist ein Ort mehr, an dem Truppen bleiben müssen.
 
 ## Ist eine ferne Stadt es wert?
 
@@ -30,7 +30,7 @@ Nein. Echte Besatzung an der Front, dünner im sicheren Inneren. Gleichmäßiges
 
 ### Verliert eine Stadt mit sich ihre Truppen?
 
-Truppen, die in einer fallenden Stadt festsitzen, gehen mit ihr verloren. Frühes Zurückziehen rettet die meisten.
+Wenn du dich zurückziehst, während du selbst verteidigst, kann ein Teil der überlebenden Truppen in eine Nachbarstadt von dir ausweichen. Truppen, die in einer fallenden Stadt festsitzen, gehen mit ihr verloren.
 
 ## Zum Schluss
 

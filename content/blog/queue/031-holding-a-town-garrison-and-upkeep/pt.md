@@ -8,15 +8,15 @@ copy_review: pending
 translation_of: en
 ---
 
-Manter uma cidade é mais difícil que tomá-la. Iltonggi deixa claro o que é preciso para sustentá-la. Muitos novatos perdem terreno não para um exército maior, mas para uma força fina espalhada longe demais. Aqui vão o que uma guarnição faz, por que uma linha fina se rompe e como julgar uma cidade distante. Os valores são de desenvolvimento e podem mudar.
+Manter uma cidade é mais difícil que tomá-la. Iltonggi deixa claro o que é preciso para sustentá-la. O que faz perder terreno raramente é um exército maior: é uma linha fina espalhada longe demais. Aqui vão o que uma guarnição faz, por que uma linha fina se rompe e como julgar uma cidade distante. Os valores são de desenvolvimento e podem mudar.
 
 ## Para que serve uma guarnição
 
-Uma cidade sem tropas é só uma linha no mapa. Mesmo pequena, uma guarnição desencoraja incursões, mantém a moral da cidade e ganha um turno ou dois diante de um ataque real. Você não precisa de muita força em todo lugar: a linha de frente quer guarnição cheia e a retaguarda segura pode ter menos.
+Uma cidade sem tropas é só uma linha no mapa. As tropas que você deixa numa cidade contam para a defesa dela quando é atacada, então uma guarnição pequena é melhor que nenhuma. Você não precisa de muita força em todo lugar: comece pelas cidades da frente que tocam um inimigo e deixe a retaguarda segura mais leve.
 
 ## Por que uma linha fina se rompe
 
-As tropas não se movem sozinhas. Marchar custa ações, e uma cidade com poucos homens é uma cidade que o inimigo toma num só ataque. O perigo não é uma manutenção fixa, e sim a distância: cada cidade que você empurra para longe da base é mais um lugar onde deixar tropas, e cada um desses lugares deixa menos homens onde o ataque de verdade vai chegar.
+As tropas não se movem sozinhas. Um movimento entre vizinhos custa uma ação e um movimento longo custa duas, então uma cidade com poucos homens é uma cidade que o inimigo toma num só ataque. O perigo não é uma manutenção fixa, e sim a distância: cada cidade nova que você soma à frente é mais um lugar onde deixar tropas.
 
 ## Uma cidade distante vale a pena?
 
@@ -30,7 +30,7 @@ Não. Guarnição de verdade na frente e retaguarda mais fina. Espalhar por igua
 
 ### Perder uma cidade perde suas tropas?
 
-Tropas presas numa cidade que cai se perdem com ela. Recuá-las antes salva quase todas.
+Se você recuar defendendo em pessoa, parte das tropas que sobrevivem pode se retirar para uma cidade vizinha sua. Tropas presas numa cidade que cai se perdem com ela.
 
 ## Para terminar
 

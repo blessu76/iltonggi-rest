@@ -7,15 +7,15 @@ date: 2026-12-07
 copy_review: pending
 ---
 
-A town is easy to take and harder to keep. Iltonggi is clear about what holding a town asks of you, and most new players lose ground not to a bigger army but to a thin one spread too far. This post gathers what a garrison does, why a thin line breaks, and how to judge a far town. The values come from development and may change.
+A town is easy to take and harder to keep. Iltonggi is clear about what holding a town asks of you, and what loses ground is rarely a bigger army: it is a thin line spread too far. This post gathers what a garrison does, why a thin line breaks, and how to judge a far town. The values come from development and may change.
 
 ## What a garrison is for
 
-A town with no troops behind it is only a line on the map. A small garrison discourages raids, keeps the morale of the town steady, and buys you a turn or two when a real attack comes. You do not need a big force everywhere: one or two towns on the front line want a full garrison, and the safe towns behind can hold less.
+A town with no troops behind it is only a line on the map. The troops you leave in a town count into its defence when it is attacked, so a small garrison is better than none. You do not need a big force everywhere: start with the front-line towns that touch an enemy, and the safe towns behind can hold less.
 
 ## Why a thin line breaks
 
-Troops do not move themselves: a march is paid for in actions, and a town left with only a handful is a town an enemy can take in one attack. The danger is not a fixed upkeep but distance. Every town you hold far from your centre is another place you must keep troops in, and the more towns like that you add, the fewer troops stand where an attack will actually come.
+Troops do not move themselves: a move between neighbours costs one action, and a long move costs two, so a town left with only a handful is a town an enemy can take in one attack. The danger is not a fixed upkeep but distance: every new town you add to the front line is one more place you must keep troops in.
 
 ## Is a far town worth it?
 
@@ -29,7 +29,7 @@ No. Keep a real garrison on the front line and leave the safe interior thinner. 
 
 ### Does losing a town lose its troops?
 
-Troops caught in a town that falls are lost with it. Retreating them earlier saves most of them.
+If you pull back while defending in person, some of the surviving troops can fall back to a neighbouring town of yours. Troops caught in a town that falls are lost with it.
 
 ## Finally
 

@@ -8,15 +8,15 @@ copy_review: pending
 translation_of: en
 ---
 
-Mantener un pueblo es más difícil que tomarlo. Iltonggi deja claro qué hace falta para sostenerlo. Muchos novatos pierden terreno no ante un ejército mayor, sino ante una fuerza delgada repartida demasiado lejos. Aquí van qué hace una guarnición, por qué se rompe una línea delgada y cómo juzgar un pueblo lejano. Los valores son de desarrollo y pueden cambiar.
+Mantener un pueblo es más difícil que tomarlo. Iltonggi deja claro qué hace falta para sostenerlo. Lo que hace perder terreno rara vez es un ejército mayor: es una línea delgada repartida demasiado lejos. Aquí van qué hace una guarnición, por qué se rompe una línea delgada y cómo juzgar un pueblo lejano. Los valores son de desarrollo y pueden cambiar.
 
 ## Para qué sirve una guarnición
 
-Un pueblo sin tropas es solo una línea en el mapa. Incluso pequeña, una guarnición disuade las incursiones, mantiene la moral del pueblo y te gana un turno o dos ante un ataque de verdad. No necesitas mucha fuerza en todas partes: el frente quiere guarnición completa y la retaguardia segura puede llevar menos.
+Un pueblo sin tropas es solo una línea en el mapa. Las tropas que dejas en un pueblo cuentan para su defensa cuando lo atacan, así que una guarnición pequeña es mejor que ninguna. No necesitas mucha fuerza en todas partes: empieza por los pueblos del frente que tocan a un enemigo y deja más ligera la retaguardia segura.
 
 ## Por qué se rompe una línea delgada
 
-Las tropas no se mueven solas. Marchar cuesta acciones, y un pueblo con unos pocos hombres es un pueblo que el enemigo toma en un solo ataque. El peligro no es un mantenimiento fijo, sino la distancia: cada pueblo que empujas lejos de tu base es un lugar más donde dejar tropas, y cada uno de esos lugares deja menos hombres donde el ataque de verdad llegará.
+Las tropas no se mueven solas. Un movimiento entre vecinos cuesta una acción y un movimiento largo cuesta dos, así que un pueblo con unos pocos hombres es un pueblo que el enemigo toma en un solo ataque. El peligro no es un mantenimiento fijo, sino la distancia: cada pueblo nuevo que sumas al frente es un lugar más donde dejar tropas.
 
 ## ¿Vale un pueblo lejano?
 
@@ -30,7 +30,7 @@ No. Guarnición real en el frente y retaguardia más fina. Repartir por igual de
 
 ### ¿Perder un pueblo pierde sus tropas?
 
-Las tropas atrapadas en un pueblo que cae se pierden con él. Retirarlas antes salva a casi todas.
+Si te retiras mientras defiendes en persona, parte de las tropas que sobreviven puede replegarse a un pueblo vecino tuyo. Las tropas atrapadas en un pueblo que cae se pierden con él.
 
 ## Para terminar
 
