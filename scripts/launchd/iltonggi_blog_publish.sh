@@ -38,5 +38,10 @@ if ! python3 scripts/kit_lock.py check >/dev/null 2>&1; then
   python3 scripts/kit_lock.py sync --kit "$KIT" || { echo "ERROR kit sync failed"; alert 1 "ipe_web_kit sync failed"; exit 1; }
 fi
 python3 scripts/publish_blog.py "$@"; rc=$?
-if [ "$rc" -ne 0 ]; then alert "$rc" "blog publish FAILED"; elif [ "$*" != "--dry-run" ]; then rm -f "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT"; fi
+# Exit 2 = the queue is empty (publish_blog.py EMPTY_QUEUE_RC): a non-zero failure the gate retries, but not a crash worth a 15-minute
+# notification spam. Log a clear STOCK line and leave it in the ALERT history for the radar, without the macOS alert.
+if [ "$rc" -eq 2 ]; then
+  echo "STOCK blog queue is empty ($(TZ=Asia/Seoul date '+%F') KST) - refill content/blog/queue"
+  mkdir -p "$HOME/.ipe/logs"; echo "queue is empty $(TZ=Asia/Seoul date '+%F %H:%M') KST" >> "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT.history"
+elif [ "$rc" -ne 0 ]; then alert "$rc" "blog publish FAILED"; elif [ "$*" != "--dry-run" ]; then rm -f "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT"; fi
 exit $rc

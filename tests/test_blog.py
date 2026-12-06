@@ -4,7 +4,7 @@ import shutil
 import sys
 import tempfile
 import unittest
-from contextlib import redirect_stderr
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
@@ -92,6 +92,42 @@ class Blog(unittest.TestCase):
         finally:
             shutil.rmtree(tmp)
 
+    def test_empty_queue_fails_without_recording_a_slot(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            q.mkdir(parents=True)
+            output = io.StringIO()
+            with redirect_stdout(output):
+                rc = pb.main(["--root", tmp, "--no-git", "--at", "2026-11-28T12:00:00+09:00"])
+            self.assertEqual(rc, pb.EMPTY_QUEUE_RC)  # non-zero -> the daily slot is not recorded, the next tick retries
+            self.assertGreater(rc, 0)
+            self.assertIn("queue is empty - nothing to publish (2026-11-28)", output.getvalue())
+            self.assertIn("queue is low (0 post(s) < 2)", output.getvalue())
+            self.assertFalse((q.parent / "posts").exists())  # nothing published
+
+    def test_single_queued_post_warns_but_publishes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            write_post(q, "001-first", "first")
+            output = io.StringIO()
+            with redirect_stdout(output):
+                rc = pb.main(["--root", tmp, "--no-git", "--at", "2026-11-28T12:00:00+09:00"])
+            self.assertEqual(rc, 0)  # one post is enough to publish
+            self.assertIn("queue is low (1 post(s) < 2)", output.getvalue())
+            self.assertTrue((q.parent / "posts" / "first" / "en.md").is_file())
+
+    def test_full_queue_publishes_without_warning(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            write_post(q, "001-first", "first")
+            write_post(q, "002-second", "second")
+            output = io.StringIO()
+            with redirect_stdout(output):
+                rc = pb.main(["--root", tmp, "--no-git", "--at", "2026-11-28T12:00:00+09:00"])
+            self.assertEqual(rc, 0)
+            self.assertNotIn("queue is low", output.getvalue())
+            self.assertTrue((q.parent / "posts" / "first" / "en.md").is_file())
+
     def test_twitter_card_meta(self):
         for rel in ("index.html", "ko/support/index.html", "en/journal/index.html", "404.html"):
             h = (bs.ROOT / rel).read_text(encoding="utf-8")
@@ -128,7 +164,7 @@ class Blog(unittest.TestCase):
             self.assertEqual(pb.main(args + ["--at", "2026-11-27T12:00:00+09:00"]), 0)
             got = blog.load_posts(tmp)
             self.assertEqual([(p["slug"], p["no"]) for p in got], [("second", 2), ("first", 1)])
-            self.assertEqual(pb.main(args + ["--at", "2026-11-28T12:00:00+09:00"]), 0)  # empty queue
+            self.assertEqual(pb.main(args + ["--at", "2026-11-28T12:00:00+09:00"]), pb.EMPTY_QUEUE_RC)  # empty queue -> non-zero, no publish
         finally:
             shutil.rmtree(tmp)
 

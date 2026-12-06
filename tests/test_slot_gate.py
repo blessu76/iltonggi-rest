@@ -117,7 +117,7 @@ class SlotGate(unittest.TestCase):
         wrapper = self.publisher_wrapper()
         output = io.StringIO()
         with redirect_stdout(output):
-            self.assertEqual(sg.run(at("2026-11-14T18:15:00+09:00"), self.state, wrapper), 0)
+            self.assertEqual(sg.run(at("2026-11-14T18:15:00+09:00"), self.state, wrapper), 2)  # empty queue -> non-zero
         self.assertIn("queue is empty - nothing to publish (2026-11-14)", output.getvalue())
         self.assertEqual(
             [line for line in output.getvalue().splitlines() if line.startswith("STOCK ")],
@@ -184,7 +184,7 @@ class SlotGate(unittest.TestCase):
         now = at("2026-11-14T18:45:00+09:00")
         output = io.StringIO()
         with redirect_stdout(output):
-            self.assertEqual(sg.run(now, self.state, wrapper), 0)
+            self.assertEqual(sg.run(now, self.state, wrapper), 2)  # empty queue -> non-zero, slot not recorded
         self.assertIn("publish_blog: queue is empty - nothing to publish (2026-11-14)", output.getvalue())
         self.assertFalse(self.read()["published"])
         write_post(self.queue, "002-second", "second")
@@ -322,14 +322,16 @@ class SlotGate(unittest.TestCase):
                 self.assertEqual(sg.run(at("2026-11-14T14:15:00+09:00"), self.state, wrapper), 0)
                 self.assertIs(self.read()["published"], expected)
 
-    def test_stock_requires_exact_today_message_and_success_exit(self):
+    def test_stock_requires_exact_today_message(self):
         wrapper = self.tmp / "test-wrapper.sh"
         empty = "publish_blog: queue is empty - nothing to publish"
-        for message, rc in (
-            (empty + " (2026-11-13)", 0),
-            (empty + " (2026-11-14) extra text", 0),
-            (empty + " (2026-11-14)", 1),
-            ("publish_blog: published first at 2026-11-14T18:45:00+09:00", 1),
+        # STOCK is logged exactly when the publisher confirms an empty queue for today, whatever the exit code (empty queue = rc 2).
+        for message, rc, stock in (
+            (empty + " (2026-11-14)", 2, True),
+            (empty + " (2026-11-14)", 0, True),
+            (empty + " (2026-11-13)", 2, False),
+            (empty + " (2026-11-14) extra text", 0, False),
+            ("publish_blog: published first at 2026-11-14T18:45:00+09:00", 1, False),
         ):
             with self.subTest(message=message, rc=rc):
                 self.write(date="2026-11-14", time="17:59", published=False)
@@ -337,7 +339,7 @@ class SlotGate(unittest.TestCase):
                 output = io.StringIO()
                 with redirect_stdout(output), redirect_stderr(output):
                     self.assertEqual(sg.run(at("2026-11-14T18:45:00+09:00"), self.state, wrapper), rc)
-                self.assertNotIn("STOCK ", output.getvalue())
+                self.assertEqual("STOCK " in output.getvalue(), stock)
                 self.assertFalse(self.read()["published"])
 
     def test_missing_state_creates_today_and_outside_window_is_idle(self):
@@ -355,7 +357,7 @@ class SlotGate(unittest.TestCase):
         now = at("2026-11-14T18:45:00+09:00")
         output = io.StringIO()
         with redirect_stdout(output):
-            self.assertEqual(sg.run(now, self.state, wrapper, dry_run=True), 0)
+            self.assertEqual(sg.run(now, self.state, wrapper, dry_run=True), 2)  # empty queue -> non-zero even in dry-run
             post = write_post(self.queue, "001-first", "first")
             self.assertEqual(sg.run(now, self.state, wrapper, dry_run=True), 0)
         self.assertIn("queue is empty - nothing to publish (2026-11-14)", output.getvalue())

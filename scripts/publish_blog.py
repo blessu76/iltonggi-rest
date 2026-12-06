@@ -9,6 +9,8 @@
 
 The queue is `content/blog/queue/<NNN>-<slug>/` (NNN = order). Every required language file must carry `copy_review`
 and pass the structure check and safety lint. One post per KST day: if a post was already published today, the script exits 0.
+An empty queue is not a success (it must not record the day's slot as published): it prints the empty message plus a
+"queue is low" warning and exits EMPTY_QUEUE_RC (2). A queue with fewer than LOW_QUEUE posts still publishes, but warns.
 Any failure after files moved rolls the working tree back (it must be clean when the script starts) and exits 1.
 """
 import argparse
@@ -24,6 +26,9 @@ import blog  # noqa: E402
 
 ROOT = blog.ROOT
 KST = blog.KST
+
+LOW_QUEUE = 2        # warn in the log when fewer than this many posts are waiting
+EMPTY_QUEUE_RC = 2   # exit code for an empty queue: non-zero so the daily slot is not recorded and the next tick retries
 
 
 def queue_dirs(root):
@@ -121,12 +126,13 @@ def main(argv=None):
 
     if not a.force and skip_if_published_today(root, today):
         return 0
-    queue = queue_dirs(root)
-    if a.slug:
-        queue = [d for d in queue if queue_slug(d) == a.slug]
+    queued = queue_dirs(root)
+    if len(queued) < LOW_QUEUE:
+        print("publish_blog: WARN queue is low (%d post(s) < %d) - refill content/blog/queue" % (len(queued), LOW_QUEUE))
+    queue = [d for d in queued if queue_slug(d) == a.slug] if a.slug else queued
     if not queue:
         print("publish_blog: queue is empty - nothing to publish (%s)" % today)
-        return 0
+        return EMPTY_QUEUE_RC  # non-zero: never mark the daily slot as published, the next tick retries
     d = queue[0]
     git = not a.no_git
     if git and not a.dry_run:
