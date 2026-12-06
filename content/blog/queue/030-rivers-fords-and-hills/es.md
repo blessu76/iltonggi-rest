@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-El mapa de Iltonggi no son solo los pueblos que puedes tomar. Cada pueblo está sobre una de dos clases de camino: los bordes de tierra y las rutas de mar, y lo que ves de los pueblos vecinos es limitado. Una ruta que parece corta puede costar más acciones y más tropas que una más larga. Este texto reúne lo que una costa hace a una campaña y cómo leer el tablero antes de moverte. Los valores son de desarrollo y pueden cambiar.
+El mapa de Iltonggi no son solo los pueblos que puedes tomar. Un pueblo se une a sus vecinos por un borde de tierra o por una ruta de mar que el mapa marca, y en un tablero con niebla activada, lo que ves de los pueblos vecinos es limitado. Una ruta que parece corta puede costar más acciones y más tropas que una más larga. Este texto reúne lo que una costa hace a una campaña y cómo leer el tablero antes de moverte. Los valores son de desarrollo y pueden cambiar.
 
 ## Una costa es una puerta y también un muro
 
@@ -16,21 +16,21 @@ Que un pueblo esté marcado como costero no lo une por sí solo al agua; una rut
 
 ## Qué puedes ver y qué no
 
-Nunca ves todo el tablero. Tus propios pueblos y cualquier pueblo donde tengas un espía se conocen por completo. Un pueblo unido a uno tuyo por tierra o por mar muestra solo quién lo posee, cuántas tropas tiene y qué general está allí. Un pueblo al que has enviado un espía te muestra más. Todo lo más lejano queda oculto hasta que algo lo revele. Así, tu mapa es un centro pequeño y claro, un anillo que puedes leer y niebla más allá.
+En un tablero con niebla activada, nunca ves todo el tablero. Tus propios pueblos y cualquier pueblo donde tengas un espía se conocen por completo. Un pueblo unido a uno tuyo por tierra o por mar muestra solo quién lo posee, cuántas tropas tiene y qué general está allí. Un pueblo al que has enviado un espía te muestra más. Todo lo más lejano queda oculto hasta que algo lo revele. Así, tu mapa es un centro pequeño y claro, un anillo que puedes leer y niebla más allá.
 
 ## Planear una ruta sostenible
 
-Una ruta no es solo cómo llegas, sino cómo te quedas. Un movimiento entre dos pueblos vecinos cuesta una acción, y un movimiento largo por tu propia tierra cuesta dos; empujar lejos deja flacos los pueblos de atrás. Antes de marchar, pregunta tres cosas: a cuáles de mis pueblos toca el agua, qué vecinos ya puedo leer y hacia dónde puedo retirarme. Una ruta sostenible suele ser una ruta que puedes acortar.
+Una ruta no es solo cómo llegas, sino cómo te quedas. Un movimiento entre dos pueblos vecinos cuesta una acción, y un movimiento largo por tu propia tierra cuesta dos; empujar lejos deja flacos los pueblos de atrás. Antes de marchar, pregunta tres cosas: a cuáles de mis pueblos el mapa une por tierra o por una ruta de mar marcada, qué vecinos ya puedo leer y hacia dónde puedo retirarme. Una ruta sostenible suele ser una ruta que puedes acortar.
 
 ## Preguntas frecuentes
 
 ### ¿Se puede llegar por mar a todos los pueblos?
 
-No. Solo los pueblos en la costa están sobre una ruta de mar; a un pueblo interior solo se llega por un borde de tierra. Comprueba si un pueblo es costero antes de contar con el agua.
+No. Solo los pueblos que el mapa une por una ruta de mar se alcanzan por mar; a un pueblo interior solo se llega por un borde de tierra. La marca costera del fondo no basta por sí sola: Yodongseong está en la costa pero solo se une por tierra.
 
 ### ¿Por qué no veo las tropas de un pueblo?
 
-Solo lees los pueblos que sostienes, los pueblos donde tienes un espía y los vecinos que tocan tu tierra. Todo lo demás es niebla hasta que una mirada o un espía lo revele.
+Solo lees los pueblos que sostienes, los pueblos donde tienes un espía y los vecinos unidos directamente a tu tierra o por una ruta de mar. Todo lo demás es niebla hasta que una mirada o un espía lo revele.
 
 ## Para terminar
 

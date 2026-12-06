@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-O mapa de Iltonggi não são só as cidades que você pode tomar. Cada cidade fica sobre um de dois tipos de caminho: as bordas de terra e as rotas de mar, e o que você vê das cidades vizinhas é limitado. Uma rota que parece curta pode custar mais ações e mais tropas que uma mais longa. Este texto reúne o que uma costa faz a uma campanha e como ler o tabuleiro antes de mover. Os valores são de desenvolvimento e podem mudar.
+O mapa de Iltonggi não são só as cidades que você pode tomar. Uma cidade se liga às vizinhas por uma borda de terra ou por uma rota de mar que o mapa marca, e num tabuleiro com névoa ativada, o que você vê das cidades vizinhas é limitado. Uma rota que parece curta pode custar mais ações e mais tropas que uma mais longa. Este texto reúne o que uma costa faz a uma campanha e como ler o tabuleiro antes de mover. Os valores são de desenvolvimento e podem mudar.
 
 ## Uma costa é uma porta e também um muro
 
@@ -16,21 +16,21 @@ Uma cidade marcada como costeira não se liga ao mar por si só; uma rota de mar
 
 ## O que você vê e o que não vê
 
-Você nunca vê o tabuleiro inteiro. Suas próprias cidades e qualquer cidade onde você tenha um espião são plenamente conhecidas. Uma cidade ligada a uma sua por terra ou por mar mostra apenas quem a possui, quantas tropas tem e qual general está ali. Uma cidade para a qual você enviou um espião mostra mais. Tudo o mais distante fica oculto até algo revelá-lo. Assim, seu mapa é um centro pequeno e claro, um anel que você consegue ler e névoa além.
+Num tabuleiro com névoa ativada, você nunca vê o tabuleiro inteiro. Suas próprias cidades e qualquer cidade onde você tenha um espião são plenamente conhecidas. Uma cidade ligada a uma sua por terra ou por mar mostra apenas quem a possui, quantas tropas tem e qual general está ali. Uma cidade para a qual você enviou um espião mostra mais. Tudo o mais distante fica oculto até algo revelá-lo. Assim, seu mapa é um centro pequeno e claro, um anel que você consegue ler e névoa além.
 
 ## Planejar uma rota sustentável
 
-Uma rota não é só como você chega, mas como você fica. Um movimento entre duas cidades vizinhas custa uma ação, e um movimento longo pela sua própria terra custa duas; empurrar longe deixa as cidades de trás finas. Antes de marchar, pergunte três coisas: a quais das minhas cidades a água toca, quais vizinhos eu já consigo ler e para onde posso recuar. Uma rota sustentável costuma ser uma rota que você consegue encurtar.
+Uma rota não é só como você chega, mas como você fica. Um movimento entre duas cidades vizinhas custa uma ação, e um movimento longo pela sua própria terra custa duas; empurrar longe deixa as cidades de trás finas. Antes de marchar, pergunte três coisas: a quais das minhas cidades o mapa liga por terra ou por uma rota de mar marcada, quais vizinhos eu já consigo ler e para onde posso recuar. Uma rota sustentável costuma ser uma rota que você consegue encurtar.
 
 ## Perguntas frequentes
 
 ### Dá para chegar por mar a todas as cidades?
 
-Não. Só as cidades na costa ficam sobre uma rota de mar; a uma cidade do interior só se chega por uma borda de terra. Verifique se uma cidade é costeira antes de contar com a água.
+Não. Só as cidades que o mapa liga por uma rota de mar se alcançam por mar; a uma cidade do interior só se chega por uma borda de terra. A marca costeira do fundo não basta por si só: Yodongseong fica na costa mas só se liga por terra.
 
 ### Por que não vejo as tropas de uma cidade?
 
-Você só lê as cidades que domina, as cidades onde tem um espião e os vizinhos que tocam sua terra. Todo o resto é névoa até um olhar ou um espião revelar.
+Você só lê as cidades que domina, as cidades onde tem um espião e os vizinhos ligados diretamente à sua terra ou por uma rota de mar. Todo o resto é névoa até um olhar ou um espião revelar.
 
 ## Para terminar
 

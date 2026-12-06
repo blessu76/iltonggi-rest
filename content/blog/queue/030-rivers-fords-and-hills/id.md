@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Peta Iltonggi bukan hanya kota yang bisa kau rebut. Tiap kota berada di salah satu dari dua jenis jalan: batas darat dan jalur laut, dan apa yang kau lihat dari kota di sekitarmu terbatas. Rute yang tampak pendek tetap bisa memakan lebih banyak aksi dan pasukan daripada rute yang lebih panjang. Tulisan ini merangkum apa yang dilakukan garis pantai terhadap kampanye dan cara membaca papan sebelum bergerak. Angka-angkanya masih dalam pengembangan dan bisa berubah.
+Peta Iltonggi bukan hanya kota yang bisa kau rebut. Sebuah kota tersambung ke tetangganya lewat batas darat atau jalur laut yang ditandai peta, dan di papan dengan kabut menyala, apa yang kau lihat dari kota di sekitarmu terbatas. Rute yang tampak pendek tetap bisa memakan lebih banyak aksi dan pasukan daripada rute yang lebih panjang. Tulisan ini merangkum apa yang dilakukan garis pantai terhadap kampanye dan cara membaca papan sebelum bergerak. Angka-angkanya masih dalam pengembangan dan bisa berubah.
 
 ## Pesisir adalah pintu sekaligus dinding
 
@@ -16,21 +16,21 @@ Kota yang ditandai pesisir tidak otomatis terhubung ke air; jalur laut adalah sa
 
 ## Apa yang terlihat dan yang tidak
 
-Kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota yang tersambung ke kotamu lewat darat atau laut hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Kota yang kau kirimi mata-mata menunjukkan lebih banyak. Yang lebih jauh tetap tersembunyi sampai sesuatu mengungkapnya. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
+Di papan dengan kabut menyala, kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota yang tersambung ke kotamu lewat darat atau laut hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Kota yang kau kirimi mata-mata menunjukkan lebih banyak. Yang lebih jauh tetap tersembunyi sampai sesuatu mengungkapnya. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
 
 ## Menyusun rute yang bisa dipertahankan
 
-Rute bukan hanya cara tiba, tetapi cara bertahan. Gerak antara dua kota bertetangga memakan satu aksi, dan gerak jauh lewat tanah sendiri memakan dua; mendorong jauh membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: kota mana yang tersentuh air, tetangga mana yang sudah bisa kubaca, dan ke mana aku masih bisa mundur. Rute yang bisa dipertahankan biasanya rute yang bisa kau perpendek.
+Rute bukan hanya cara tiba, tetapi cara bertahan. Gerak antara dua kota bertetangga memakan satu aksi, dan gerak jauh lewat tanah sendiri memakan dua; mendorong jauh membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: kota mana yang peta sambungkan ke kota milikku lewat darat atau jalur laut bertanda, tetangga mana yang sudah bisa kubaca, dan ke mana aku masih bisa mundur. Rute yang bisa dipertahankan biasanya rute yang bisa kau perpendek.
 
 ## Pertanyaan umum
 
 ### Bisakah semua kota dicapai lewat laut?
 
-Tidak. Hanya kota di pesisir yang berada di jalur laut; kota di pedalaman hanya bisa dicapai lewat batas darat. Periksa apakah sebuah kota pesisir sebelum mengandalkan air.
+Tidak. Hanya kota yang peta sambungkan lewat jalur laut yang bisa dicapai lewat laut; kota di pedalaman hanya bisa dicapai lewat batas darat. Tanda pesisir di latar saja tidak cukup: Yodongseong berada di pesisir tetapi hanya tersambung lewat darat.
 
 ### Mengapa pasukan sebuah kota tidak terlihat?
 
-Kau hanya membaca kota yang kau kuasai, kota yang kau sisipi mata-mata, dan tetangga yang menyentuh tanahmu. Sisanya kabut sampai satu lihatan atau mata-mata mengungkapnya.
+Kau hanya membaca kota yang kau kuasai, kota yang kau sisipi mata-mata, dan tetangga yang tersambung langsung ke tanahmu atau lewat jalur laut. Sisanya kabut sampai satu lihatan atau mata-mata mengungkapnya.
 
 ## Akhir kata
 
