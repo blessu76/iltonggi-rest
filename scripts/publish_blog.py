@@ -10,9 +10,11 @@
 The queue is `content/blog/queue/<NNN>-<slug>/` (NNN = order). Every required language file must carry `copy_review`
 and pass the structure check and safety lint. The publisher walks the queue in order and publishes the first post that
 passes every check, so an unfinished post at the head (e.g. a newer format still waiting for its th/tr/zh-Hant files)
-never blocks the posts behind it; every skipped post is logged to stderr with its reason. One post per KST day: if a post
-was already published today, the script exits 0. An empty queue is not a success (it must not record the day's slot as
-published): it prints the empty message plus a "queue is low" warning and exits EMPTY_QUEUE_RC (75 = EX_TEMPFAIL, a
+never blocks the posts behind it; every skipped post is logged to stderr with its reason and recorded in
+ops/alert/blog-skipped.txt (the wrapper raises a one-off alert on it, so a skip is never silent behind a successful
+publish). A post whose `copy_review` is not `<name> YYYY-MM-DD` (e.g. a dateless `검수 대기` placeholder) counts as
+unreviewed and is skipped. One post per KST day: if a post
+was already published today, the script exits 0. An empty queue is not a success (it must not record the day's slot as it prints the empty message plus a "queue is low" warning and exits EMPTY_QUEUE_RC (75 = EX_TEMPFAIL, a
 distinct code so the wrapper's rc-75 empty-queue branch never clashes with argparse usage errors). A queue where no post
 passes validation exits NO_PUBLISHABLE_RC (66 = EX_NOINPUT) - also not a success, also distinct from an empty queue. A
 queue with fewer than LOW_QUEUE posts still publishes, but warns. Any failure after files moved rolls the working tree
@@ -84,9 +86,9 @@ def validate(d, slug, root):
     errs = ["%s" % e for lang, (meta, body) in files.items() for e in blog.body_errors(meta, body, lang)]
     if errs:
         raise blog.BlogError("body too short: " + "; ".join(errs))
-    unreviewed = [lang + ".md" for lang, (meta, _) in files.items() if not meta.get("copy_review", "").strip()]
+    unreviewed = [lang + ".md" for lang, (meta, _) in files.items() if not blog.copy_review_ok(meta)]
     if unreviewed:
-        raise blog.BlogError("missing `copy_review`: " + ", ".join(unreviewed))
+        raise blog.BlogError("missing `copy_review` (need `<name> YYYY-MM-DD`): " + ", ".join(unreviewed))
     for lang, (meta, body) in files.items():
         for w in blog.warnings(meta, body, lang) + blog.geo_warnings(body, lang):
             print("publish_blog: WARN " + w)
@@ -94,24 +96,49 @@ def validate(d, slug, root):
 
 
 def select_post(queue, root, slug=None):
-    """-> (dir, slug, files) of the first queue entry that passes validation, or raise BlogError when none does.
+    """-> (dir, slug, files, skips) of the first queue entry that passes validation, or raise BlogError when none does.
 
     `slug` (from --slug) restricts the walk to that one entry. Entries that fail are left in the queue and reported on
     stderr with their reason, so a post blocked on missing translations (or any other check) never stalls the posts behind it.
+    The `skips` list ([{name, reason}]) lets the caller raise a lasting alert when a post was passed over (2026-12-06 W1).
     """
     problems = []
+    skips = []
     for d in queue:
         entry_slug = queue_slug(d)
         try:
             files = validate(d, entry_slug, root)
         except blog.BlogError as ex:
             problems.append("%s: %s" % (d.name, ex))
+            skips.append({"name": d.name, "reason": str(ex)})
             print("publish_blog: skipping %s - %s" % (d.name, ex), file=sys.stderr)
             continue
         if slug is None and len(queue) > 1:
             print("publish_blog: %s is the first publishable post (skipped %d earlier)" % (d.name, queue.index(d)))
-        return d, entry_slug, files
+        return d, entry_slug, files, skips
     raise blog.BlogError("no publishable post in the queue: " + "; ".join(problems))
+
+
+def skipped_alert_path(root):
+    return Path(root) / "ops" / "alert" / "blog-skipped.txt"
+
+
+def write_skipped_alert(root, skips, when):
+    """Record the posts the publisher passed over. Kept (not removed) across successful runs so a skipped post still shows
+    up in the radar; the caller clears it once no post is skipped anymore (2026-12-06 W1)."""
+    lines = ["# posts the blog publisher skipped (refill/review, or remove them)", "# updated %s" % when.isoformat(timespec="seconds")]
+    lines += ["%s: %s" % (s["name"], s["reason"].replace("\n", " ")) for s in skips]
+    path = skipped_alert_path(root)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("publish_blog: WARN %d post(s) skipped - see %s" % (len(skips), path), file=sys.stderr)
+
+
+def clear_skipped_alert(root):
+    path = skipped_alert_path(root)
+    if path.exists():
+        path.unlink()
+        print("publish_blog: cleared skipped-post warning (%s)" % path)
 
 
 def stamp(text, when):
@@ -145,6 +172,7 @@ def main(argv=None):
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-push", action="store_true")
     ap.add_argument("--no-git", action="store_true", help="skip git entirely (tests)")
+    ap.add_argument("--no-skips", action="store_true", help="treat any skipped post as a failure (tests)")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--at", help="ISO time with +09:00 (tests); default now")
     ap.add_argument("--root", default=str(ROOT))
@@ -181,10 +209,19 @@ def main(argv=None):
         if not queue:  # the pull removed every entry
             return 0
     try:
-        d, slug, files = select_post(queue, root, a.slug)
+        d, slug, files, skips = select_post(queue, root, a.slug)
     except blog.BlogError as ex:
         print("publish_blog: %s" % ex, file=sys.stderr)
         return NO_PUBLISHABLE_RC  # non-empty but nothing passes: a distinct non-zero code, not an empty queue
+    if skips:
+        # A skipped post would otherwise be silent when the post behind it publishes fine (stderr log + the wrapper clears
+        # .ALERT on success). Leave a warning file that survives a successful publish; the wrapper alerts on it (2026-12-06 W1).
+        if a.no_skips:
+            print("publish_blog: --no-skips: %d post(s) skipped" % len(skips), file=sys.stderr)
+            return NO_PUBLISHABLE_RC
+        write_skipped_alert(root, skips, when)
+    else:
+        clear_skipped_alert(root)
     if a.dry_run:
         print("publish_blog: DRY RUN - would publish %s (%s) at %s" % (d.name, slug, when.isoformat()))
         return 0

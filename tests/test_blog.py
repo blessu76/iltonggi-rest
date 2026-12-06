@@ -26,7 +26,7 @@ def write_post(base, folder, slug, published=None, bad=None, pad=310, langs=blog
         if bad and l == "de":
             body += "\n" + bad + "\n"
         (d / (l + ".md")).write_text(
-            "---\ntitle: T %s\ndescription: D %s\ndate: 2026-10-29\nslug: %s\nlang: %s\ncopy_review: iris\n%s%s---\n\n%s" % (l, l, slug, l, tr, pub, body),
+            "---\ntitle: T %s\ndescription: D %s\ndate: 2026-10-29\nslug: %s\nlang: %s\ncopy_review: iris 2026-10-29\n%s%s---\n\n%s" % (l, l, slug, l, tr, pub, body),
             encoding="utf-8")
     return d
 
@@ -191,7 +191,7 @@ class Blog(unittest.TestCase):
             for l in blog.LANGS:
                 m, _ = blog.parse((posts / "first" / (l + ".md")).read_text(encoding="utf-8"))
                 self.assertEqual((m["date"], m["published"]), ("2026-11-26", "2026-11-26T12:00:00+09:00"))
-                self.assertEqual(m["copy_review"], "iris")
+                self.assertEqual(m["copy_review"], "iris 2026-10-29")
             first, = blog.load_posts(tmp)
             self.assertEqual(set(first["files"]), set(blog.LANGS))
             with patch.dict(bs.PATH):
@@ -223,7 +223,7 @@ class Blog(unittest.TestCase):
                         post = write_post(queue, folder, slug, langs=blog.EXTRA_LANGS)
                         for lang in blog.EXTRA_LANGS:
                             path = post / (lang + ".md")
-                            path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris\n", ""), encoding="utf-8")
+                            path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", ""), encoding="utf-8")
                     original = {p.name: p.read_bytes() for p in post.iterdir()}
                     args = ["--root", tmp, "--no-git", "--at", "2026-12-03T13:00:00+09:00"]
                     for mode in (["--dry-run"], []):
@@ -242,15 +242,16 @@ class Blog(unittest.TestCase):
             post = write_post(queue, "001-first", "first")
             for lang, replacement in (("ko", ""), ("zh-Hant", 'copy_review: " "\n')):
                 path = post / (lang + ".md")
-                path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris\n", replacement), encoding="utf-8")
+                path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", replacement), encoding="utf-8")
             write_post(queue, "002-second", "second")
-            with self.assertRaisesRegex(blog.BlogError, r"missing `copy_review`: ko\.md, zh-Hant\.md"):
+            with self.assertRaisesRegex(blog.BlogError, r"missing `copy_review` \(need `<name> YYYY-MM-DD`\): ko\.md, zh-Hant\.md"):
                 pb.validate(post, "first", tmp)
             args = ["--root", tmp, "--no-git", "--at", "2026-11-27T13:00:00+09:00"]
             # A --slug run only looks at that post: it is unpublishable, so the walk fails (never a silent skip).
             self.assertEqual(pb.main(args + ["--dry-run", "--slug", "first"]), pb.NO_PUBLISHABLE_RC)
             self.assertEqual(pb.main(args + ["--slug", "first", "--force"]), pb.NO_PUBLISHABLE_RC)
             # Without --slug the unfinished head does not block the reviewed post behind it.
+            self.assertEqual(pb.main(args + ["--no-skips"]), pb.NO_PUBLISHABLE_RC)  # --no-skips: a skipped post is a failure
             self.assertEqual(pb.main(args), 0)
             self.assertTrue(post.is_dir())
             self.assertTrue((queue.parent / "posts" / "second" / "en.md").is_file())
@@ -269,6 +270,129 @@ class Blog(unittest.TestCase):
             self.assertEqual(pb.main(["--root", str(tmp), "--no-git"]), pb.NO_PUBLISHABLE_RC)
         finally:
             shutil.rmtree(tmp)
+
+    def test_lint_skips_incomplete_posts_like_the_publisher(self):
+        """C1: the queue lint must not demand more than the publisher. A head the publisher would skip (e.g. a translation
+        whose `copy_review` is a dateless placeholder) is a WARN, not a failure, as long as a later post is publishable."""
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            head = write_post(q, "029-head", "head")
+            (head / "th.md").write_text(                                     # dateless copy_review -> publisher skips it
+                (head / "th.md").read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", "copy_review: 검수 대기\n"),
+                encoding="utf-8")
+            write_post(q, "030-next", "next")
+            with patch.object(blog, "BLOG", q.parent):
+                out = io.StringIO()
+                with redirect_stdout(out):
+                    self.assertEqual(blog.main(), 0)                          # a skippable head does not fail the lint
+            text = out.getvalue()
+            self.assertIn("would be skipped by the publisher", text)
+            self.assertIn("030-next is publishable", text)
+            self.assertNotIn("BAD", text)
+            # a queue of nothing but skippable posts is a loud WARN, not a failure (the publisher would exit 66)
+            shutil.rmtree(q / "030-next")
+            with patch.object(blog, "BLOG", q.parent):
+                out = io.StringIO()
+                with redirect_stdout(out):
+                    self.assertEqual(blog.main(), 0)
+            self.assertIn("warn queue has no publishable post yet", out.getvalue())
+
+    def test_publish_survives_the_real_repo_test_step_with_a_skippable_post(self):
+        """C1 reproduction on the real path: with build_site.py present the publisher runs the build + `unittest discover`
+        step (never skipped). A queue of [complete, one-language-short] must publish the complete one (rc 0), and
+        [one-language-short, complete] must publish the second (rc 0) - the unfinished post left in the queue must not fail
+        the test step and roll the publish back."""
+        with tempfile.TemporaryDirectory() as tmp:
+            # a stub build_site.py + a tests/ dir with one passing test make the publisher take its real build-and-test branch
+            (Path(tmp) / "scripts").mkdir()
+            (Path(tmp) / "scripts" / "build_site.py").write_text("import sys; print('ok'); sys.exit(0)\n", encoding="utf-8")
+            (Path(tmp) / "tests").mkdir()
+            (Path(tmp) / "tests" / "test_stub.py").write_text(
+                "import unittest\n\nclass Stub(unittest.TestCase):\n    def test_ok(self):\n        self.assertTrue(True)\n",
+                encoding="utf-8")
+            q = Path(tmp) / "content" / "blog" / "queue"
+            short = write_post(q, "029-short", "short")
+            for lang in ("th", "tr", "zh-Hant"):                             # one language short -> the publisher skips it
+                (short / (lang + ".md")).unlink()
+            write_post(q, "030-complete", "complete")
+            out = io.StringIO()
+            with redirect_stdout(out):
+                self.assertEqual(pb.main(["--root", tmp, "--no-git", "--at", "2026-12-06T13:00:00+09:00"]), 0)
+            self.assertTrue((q.parent / "posts" / "complete" / "en.md").is_file())
+            self.assertTrue(short.is_dir())                                  # the unfinished post stays queued, untouched
+            # now the reverse order: the unfinished post is now the head, a fresh complete post behind it
+            for lang in ("th", "tr", "zh-Hant"):                             # finish "short" so both are complete
+                write_post(q, "029-short", "short", langs=[lang])
+            write_post(q, "031-complete", "complete2")
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(pb.main(["--root", tmp, "--no-git", "--at", "2026-12-07T13:00:00+09:00"]), 0)
+            self.assertTrue((q.parent / "posts" / "short" / "en.md").is_file())
+
+    def test_copy_review_needs_a_name_and_date(self):
+        """C2: only `<name> YYYY-MM-DD` counts as reviewed; a dateless placeholder (e.g. `검수 대기`) is unreviewed."""
+        self.assertTrue(blog.copy_review_ok({"copy_review": "iris 2026-11-29"}))
+        for bad in ("검수 대기", "iris", "2026-11-29", "", "iris 26-11-29", "iris 2026/11/29"):
+            self.assertFalse(blog.copy_review_ok({"copy_review": bad}), bad)
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            post = write_post(q, "030-pending", "pending")
+            (post / "th.md").write_text(
+                (post / "th.md").read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", "copy_review: 검수 대기\n"),
+                encoding="utf-8")
+            write_post(q, "031-ready", "ready")
+            err = io.StringIO()
+            with redirect_stderr(err):
+                rc = pb.main(["--root", tmp, "--no-git", "--at", "2026-12-06T13:00:00+09:00"])
+            self.assertEqual(rc, 0)                                           # the placeholder post is skipped, not fatal
+            self.assertIn("skipping 030-pending", err.getvalue())
+            self.assertIn("missing `copy_review`", err.getvalue())
+            self.assertTrue(post.is_dir())
+            self.assertTrue((q.parent / "posts" / "ready" / "en.md").is_file())
+            self.assertFalse((q.parent / "posts" / "pending").exists())
+
+    def test_skipped_posts_leave_a_lasting_warning(self):
+        """W1: a skipped post must not be silent behind a successful publish -> a warning file that survives success."""
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            head = write_post(q, "029-head", "head", langs=blog.LEGACY_LANGS)   # missing th/tr/zh-Hant -> skipped
+            for lang in blog.EXTRA_LANGS:                                      # but with a dateless placeholder
+                p = head / (lang + ".md")
+                write_post(q, "029-head", "head", langs=[lang])
+                (p).write_text((p).read_text(encoding="utf-8").replace(
+                    "copy_review: iris 2026-10-29\n", "copy_review: 검수 대기\n"), encoding="utf-8")
+            write_post(q, "030-next", "next")
+            args = ["--root", tmp, "--no-git", "--at", "2026-12-06T13:00:00+09:00"]
+            warn = pb.skipped_alert_path(tmp)
+            err = io.StringIO()
+            with redirect_stderr(err):
+                self.assertEqual(pb.main(args), 0)                           # the post behind it publishes fine
+            self.assertTrue(warn.is_file())                                  # ... but the skip is still recorded
+            self.assertIn("029-head", warn.read_text(encoding="utf-8"))
+            self.assertIn("WARN 1 post(s) skipped", err.getvalue())
+            # refill the skipped head; the next publish has no skips and clears the warning
+            for lang in blog.EXTRA_LANGS:
+                write_post(q, "029-head", "head", langs=[lang])
+            with redirect_stderr(io.StringIO()):
+                self.assertEqual(pb.main(["--root", tmp, "--no-git", "--at", "2026-12-07T13:00:00+09:00"]), 0)
+            self.assertTrue((q.parent / "posts" / "head" / "en.md").is_file())
+            self.assertFalse(warn.exists())
+
+    def test_refill_removes_the_skipped_warning(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            bad = write_post(q, "029-head", "head", langs=blog.LEGACY_LANGS)  # missing th/tr/zh-Hant
+            write_post(q, "030-next", "next")
+            warn = pb.skipped_alert_path(tmp)
+            with redirect_stderr(io.StringIO()):
+                self.assertEqual(pb.main(["--root", tmp, "--no-git", "--at", "2026-12-06T13:00:00+09:00"]), 0)  # 030 publishes
+            self.assertTrue(warn.is_file())                                  # 029 was skipped -> warning written
+            for lang in blog.EXTRA_LANGS:                                    # finish 029's translations
+                write_post(q, "029-head", "head", langs=[lang])
+            with redirect_stderr(io.StringIO()):
+                self.assertEqual(pb.main(["--root", tmp, "--no-git", "--at", "2026-12-07T13:00:00+09:00"]), 0)
+            self.assertTrue((q.parent / "posts" / "head" / "en.md").is_file())
+            self.assertFalse(warn.exists())                                  # the publisher reports no skips -> cleared
+            self.assertFalse(bad.exists())                                   # the post moved out of the queue
 
     def test_build_pages(self):
         tmp = Path(tempfile.mkdtemp())

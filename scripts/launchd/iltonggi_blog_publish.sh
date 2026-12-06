@@ -14,7 +14,7 @@ alert() {
   local MSG="$2 (exit $1) $(TZ=Asia/Seoul date '+%F %H:%M') KST - see ~/.ipe/logs/iltonggi-blog-publish.log"
   echo "ALERT $MSG"; mkdir -p "$HOME/.ipe/logs"; echo "$MSG" > "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT"
   echo "$MSG" >> "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT.history"
-  osascript -e "display notification \"$MSG\" with title \"iltonggi blog\"" >/dev/null 2>&1 || true
+  "${ILTONGGI_NOTIFY_CMD:-osascript}" -e "display notification \"$MSG\" with title \"iltonggi blog\"" >/dev/null 2>&1 || true
   [ -n "${ILTONGGI_BLOG_ALERT_CMD:-}" ] && $ILTONGGI_BLOG_ALERT_CMD "$MSG" || true
 }
 echo "=== $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M:%S') KST blog publish tick"
@@ -47,4 +47,27 @@ if [ "$rc" -eq 75 ]; then
   echo "STOCK blog queue is empty ($(TZ=Asia/Seoul date '+%F') KST) - refill content/blog/queue"
   mkdir -p "$HOME/.ipe/logs"; echo "queue is empty $(TZ=Asia/Seoul date '+%F %H:%M') KST" >> "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT.history"
 elif [ "$rc" -ne 0 ]; then alert "$rc" "blog publish FAILED"; elif [ "$*" != "--dry-run" ]; then rm -f "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT"; fi
+# A post the publisher passed over (bad format, missing translations, unreviewed `copy_review`) must not be silent just
+# because a later post published fine and .ALERT was cleared above. warn_skips raises a one-off alert for it and keeps a
+# .SKIPPED marker; the marker and this alert multi-state survive a successful publish and are only lifted once the
+# publisher reports no skips (2026-12-06 W1).
+SKIPPED_FILE="$CLONE/ops/alert/blog-skipped.txt"
+SKIP_MARKER="$HOME/.ipe/logs/iltonggi-blog-publish.SKIPPED"
+warn_skips() {
+  [ "$ARGS" = "--dry-run" ] && return 0
+  [ -f "$SKIPPED_FILE" ] || return 0
+  local MSG="blog publish skipped a queued post $(TZ=Asia/Seoul date '+%F %H:%M') KST - $(tr '\n' ' ' < "$SKIPPED_FILE" | cut -c1-160) - see ~/.ipe/logs/iltonggi-blog-publish.log"
+  echo "SKIPPED $MSG"; mkdir -p "$HOME/.ipe/logs"; echo "$MSG" > "$SKIP_MARKER"
+  if [ ! -f "$HOME/.ipe/logs/iltonggi-blog-publish.SKIPPED.alerted" ]; then
+    echo "$MSG" >> "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT.history"
+    "${ILTONGGI_NOTIFY_CMD:-osascript}" -e "display notification \"$MSG\" with title \"iltonggi blog\"" >/dev/null 2>&1 || true
+    : > "$HOME/.ipe/logs/iltonggi-blog-publish.SKIPPED.alerted"
+  fi
+  [ -n "${ILTONGGI_BLOG_ALERT_CMD:-}" ] && $ILTONGGI_BLOG_ALERT_CMD "$MSG" || true
+}
+if [ -f "$SKIPPED_FILE" ]; then
+  [ "$rc" -eq 0 ] && warn_skips   # a success that skipped a post still warns; a failure already alerted above
+elif [ "$rc" -ne 75 ]; then
+  rm -f "$SKIP_MARKER" "$HOME/.ipe/logs/iltonggi-blog-publish.SKIPPED.alerted"  # no skips left -> lift the lasting warning
+fi
 exit $rc

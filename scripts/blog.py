@@ -42,6 +42,9 @@ PER_PAGE = 10
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 RESERVED = set(LANGS) | set(SITE_TAGS) | {"feed", "page", "feed.xml", "journal"}
 ISO_RE = re.compile(r"^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?\+09:00$")
+# A `copy_review:` value only counts as reviewed when it is `<name> <YYYY-MM-DD>`. A placeholder such as `검수 대기`
+# carries no date, so the post is treated as unreviewed and the publisher skips it (2026-12-06 review).
+COPY_REVIEW_RE = re.compile(r"^\S+ \d{4}-\d\d-\d\d$")
 
 # Things that must never reach a public post (brief 2026-10-29). A safety net for the publish step — Dane's review is the real gate.
 LINT = [
@@ -64,6 +67,11 @@ class BlogError(ValueError):
 
 def esc(s):
     return html.escape(s, quote=True)
+
+
+def copy_review_ok(meta):
+    """True only when `copy_review:` is `<name> <YYYY-MM-DD>`. A present-but-dateless value (e.g. `검수 대기`) is not reviewed."""
+    return bool(COPY_REVIEW_RE.match(meta.get("copy_review", "").strip()))
 
 
 def lint(text):
@@ -629,24 +637,52 @@ def atom(posts):
                 site, site, site, _last_modified(posts).isoformat(timespec="seconds"), entries))
 
 
-def main(argv=None):
-    """Lint (and structure-check) every queued and published post, and hold the queue's head to the full publish bar.
+def queue_publishable(d, root):
+    """-> (slug, [reason]) — does the queued post pass the publisher's own bar (select_post/validate in publish_blog.py)?
 
-    The queue walk below allows drafts (allow_incomplete_queue), so a head post missing its th/tr/zh-Hant files used to slip
-    through - and block the whole queue, because the publisher only ever looked at the first entry (2026-12-06 review). The
-    extra head check requires every language of the first queued post, exactly like publish_blog.py's own validation.
+    Mirrors publish_blog.validate so the lint never demands more than the publisher does: a queue head missing its th/tr/
+    zh-Hant files, or a translation whose `copy_review` is still a dateless placeholder, is a skip (reason), not a failure.
+    The publisher walks past such a post, so a skip must not fail the lint either (2026-12-06 review C1/C2).
+    """
+    slug = re.sub(r"^\d+-", "", d.name)
+    try:
+        files = check_post_files(d, slug, published=False, allow_incomplete_queue=True)
+    except BlogError as ex:
+        return slug, [str(ex)]
+    reasons = []
+    for lang in files:
+        reasons += ["%s.md: %s" % (lang, p) for p in lint((d / (lang + ".md")).read_text(encoding="utf-8"))]
+    reasons += [str(e) for lang, (meta, body) in files.items() for e in body_errors(meta, body, lang)]
+    reasons += [lang + ".md" for lang, (meta, _) in files.items() if not copy_review_ok(meta)]
+    return slug, reasons
+
+
+def main(argv=None):
+    """Lint (and structure-check) every queued and published post, and report whether the queue holds a publishable post.
+
+    The queue walk below allows drafts (allow_incomplete_queue), so a head post blocked on missing translations used to
+    slip through, and an earlier strict "head must be complete" check then failed the whole lint even though the publisher
+    simply skips that post (2026-12-06 review C1). Instead, when the queue is non-empty it looks for a post the publisher
+    would accept (queue_publishable mirrors publish_blog.validate); posts that would be skipped are WARNed by name with the
+    reason, and "no publishable post" is a WARN (not a failure) so a queue of drafts awaiting review does not red the gate.
     """
     bad = 0
     for kind, published in (("queue", False), ("posts", True)):
         entries = sorted(p for p in (BLOG / kind).glob("*") if p.is_dir())
         if kind == "queue" and entries:
-            head = entries[0]
-            try:
-                check_post_files(head, re.sub(r"^\d+-", "", head.name), published=False)
-                print("ok  queue head %s (all languages required)" % head.name)
-            except BlogError as ex:
-                bad += 1
-                print("BAD queue head %s: %s" % (head.name, ex))
+            best = None
+            for d in entries:
+                slug, reasons = queue_publishable(d, ROOT)
+                if not reasons:
+                    best = (d, slug)
+                    break
+                print("  warn queue %s would be skipped by the publisher: %s" % (d.name, "; ".join(reasons)))
+            if best is None:
+                # Not fatal here: the queue can legitimately hold only drafts awaiting review, in which case the publisher
+                # exits 66 and the wrapper alerts. Fail the lint only on real per-post errors; warn loudly instead.
+                print("warn queue has no publishable post yet (publish_blog.py would exit 66)")
+            else:
+                print("ok  queue %s is publishable (publisher's first choice)" % best[0].name)
         for d in entries:
             slug = re.sub(r"^\d+-", "", d.name) if kind == "queue" else d.name
             try:

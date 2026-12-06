@@ -198,7 +198,7 @@ class SlotGate(unittest.TestCase):
         post = write_post(self.queue, "001-first", "first")
         unreviewed = self.tmp / "unreviewed.md"
         translation = (post / "th.md").read_text(encoding="utf-8")
-        unreviewed.write_text(translation.replace("copy_review: iris\n", ""), encoding="utf-8")
+        unreviewed.write_text(translation.replace("copy_review: iris 2026-10-29\n", ""), encoding="utf-8")
         wrapper = self.publisher_wrapper(on_pull="mv unreviewed.md content/blog/queue/001-first/th.md")
         self.write(date="2026-11-14", time="17:59", published=False)
         self.assertEqual(sg.run(at("2026-11-14T18:45:00+09:00"), self.state, wrapper), pb.NO_PUBLISHABLE_RC)
@@ -400,12 +400,21 @@ class WrapperRcBranch(unittest.TestCase):
     def run_git(self, repo, *args):
         return subprocess.run(["git", *args], cwd=repo, capture_output=True, text=True, check=True)
 
-    def wrapper_tick(self, publisher_body):
+    def fake_osascript(self):
+        """A stand-in for osascript so the wrapper's alert never actually raises a macOS notification (2026-12-06 W2)."""
+        self.calls_file = self.tmp / "osascript.calls"
+        fake = self.tmp / "osascript"
+        fake.write_text('#!/bin/sh\nprintf \'%s\\n\' "$*" >> "%s"\n' % (self.calls_file, self.calls_file), encoding="utf-8")
+        fake.chmod(0o700)
+        return fake
+
+    def wrapper_tick(self, publisher_body, notify=None):
         (self.publisher).write_text(publisher_body, encoding="utf-8")
         self.run_git(self.clone, "add", "-A")
         self.run_git(self.clone, "commit", "-m", "set publisher")
         self.run_git(self.clone, "push", "origin", "main")
-        env = dict(os.environ, ILTONGGI_BLOG_ANYTIME="1", ILTONGGI_BLOG_CLONE=str(self.clone), HOME=str(self.home))
+        env = dict(os.environ, ILTONGGI_BLOG_ANYTIME="1", ILTONGGI_BLOG_CLONE=str(self.clone), HOME=str(self.home),
+                   ILTONGGI_NOTIFY_CMD=str(notify or self.fake_osascript()))
         return subprocess.run(
             ["bash", str(ROOT / "scripts" / "launchd" / "iltonggi_blog_publish.sh")],
             capture_output=True, text=True, env=env,
@@ -413,6 +422,9 @@ class WrapperRcBranch(unittest.TestCase):
 
     def alert_files(self):
         return list((self.home / ".ipe" / "logs").glob("*.ALERT"))
+
+    def skipped_files(self):
+        return list((self.home / ".ipe" / "logs").glob("*.SKIPPED"))
 
     def test_empty_queue_rc_75_logs_stock_without_alert(self):
         out = self.wrapper_tick("import sys\nprint('publish_blog: queue is empty - nothing to publish (2026-12-06)')\nsys.exit(75)\n")
@@ -432,6 +444,34 @@ class WrapperRcBranch(unittest.TestCase):
         self.assertEqual(out.returncode, 2)
         self.assertNotIn("STOCK ", out.stdout)
         self.assertTrue(self.alert_files())
+
+    def test_success_with_a_skipped_post_still_alerts(self):
+        """W1/W2: a successful publish that skipped a post must raise an alert (not be silently hidden by clearing .ALERT),
+        and the notification must go through the fake osascript, never the real one."""
+        fake = self.fake_osascript()
+        out = self.wrapper_tick(
+            "import sys, pathlib\n"
+            "pathlib.Path('ops/alert').mkdir(parents=True, exist_ok=True)\n"
+            "pathlib.Path('ops/alert/blog-skipped.txt').write_text('029-head: skipped\\n')\n"
+            "print('publish_blog: published next at 2026-12-06T13:00:00+09:00')\n"
+            "print('publish_blog: WARN 1 post(s) skipped', file=sys.stderr)\n"
+            "sys.exit(0)\n",
+            notify=fake)
+        self.assertEqual(out.returncode, 0)
+        self.assertIn("SKIPPED ", out.stdout)
+        self.assertTrue(self.skipped_files())                 # the lasting marker survives the successful publish
+        self.assertTrue(self.calls_file.read_text(encoding="utf-8"))  # the fake osascript was asked to notify
+        # a later run where the publisher reports no skips lifts the marker (the publisher removes the file; the wrapper clears it)
+        self.calls_file.unlink()
+        out = self.wrapper_tick(
+            "import sys, pathlib\n"
+            "p = pathlib.Path('ops/alert/blog-skipped.txt')\n"
+            "p.unlink(missing_ok=True)\n"
+            "print('publish_blog: published two at 2026-12-07T13:00:00+09:00')\n"
+            "sys.exit(0)\n", notify=fake)
+        self.assertEqual(out.returncode, 0)
+        self.assertNotIn("SKIPPED ", out.stdout)
+        self.assertEqual(self.skipped_files(), [])
 
 
 if __name__ == "__main__":

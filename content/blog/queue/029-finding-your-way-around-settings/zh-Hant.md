@@ -5,7 +5,6 @@ slug: finding-your-way-around-settings
 lang: zh-Hant
 translation_of: en
 date: 2026-11-29
-copy_review: iris 2026-11-29
 ---
 
 《一統記》的**設定**有五個分頁，從調整音樂與震動的**音效**，到查看暱稱與遊戲版本的**資訊**。你可以從主選單開啟，也能在回合中透過**稍作休息**選單開啟。
