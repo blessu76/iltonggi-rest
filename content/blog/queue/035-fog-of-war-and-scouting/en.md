@@ -19,7 +19,7 @@ Sending a scout costs an action and a little risk, and it can save a whole campa
 
 ## Spies and the scouting tip
 
-A spy is how you see far. Send one into a town and that town becomes fully known while the spy stays. When you are unsure where to look, a Scouting tip points at the town where a look is most useful, so following it first is a fair start. A spy carries a risk of being caught — higher in a king's seat, lower in a neutral town — and a kingdom that keeps one near its border is rarely surprised twice.
+A spy is how you see far. Send one into a town and that town becomes fully known while the spy stays. When you are unsure where to look, the scouting tip points at the town where a look is most useful, so following it first is a fair start. A spy carries a risk of being caught — higher in a king's seat, lower in a neutral town — and a kingdom that keeps one near its border is rarely surprised twice.
 
 ## FAQ
 

@@ -20,7 +20,7 @@ Einen Späher zu senden kostet eine Aktion und etwas Risiko und kann einen ganze
 
 ## Spione und der Aufklärungshinweis
 
-Ein Spion ist dein Mittel, weit zu sehen. Setze einen in eine Stadt, und diese Stadt wird völlig bekannt, solange der Spion bleibt. Bist du unsicher, wohin du schaust, zeigt ein Scouting tip (Aufklärungshinweis) die Stadt, wo ein Blick am nützlichsten ist; ihm zuerst zu folgen ist ein guter Anfang. Ein Spion riskiert, gefasst zu werden — höher auf dem Thron eines Königs, geringer in einer neutralen Stadt — und ein Reich mit einem an der Grenze wird selten zweimal überrascht.
+Ein Spion ist dein Mittel, weit zu sehen. Setze einen in eine Stadt, und diese Stadt wird völlig bekannt, solange der Spion bleibt. Bist du unsicher, wohin du schaust, zeigt der Aufklärungstipp die Stadt, wo ein Blick am nützlichsten ist; ihm zuerst zu folgen ist ein guter Anfang. Ein Spion riskiert, gefasst zu werden — höher auf dem Thron eines Königs, geringer in einer neutralen Stadt — und ein Reich mit einem an der Grenze wird selten zweimal überrascht.
 
 ## Häufige Fragen
 

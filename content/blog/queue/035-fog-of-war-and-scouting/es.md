@@ -20,7 +20,7 @@ Enviar un explorador cuesta una acción y algo de riesgo, y puede salvar una cam
 
 ## Espías y la sugerencia de exploración
 
-Un espía es tu manera de ver lejos. Mete uno en un pueblo y ese pueblo se conoce del todo mientras el espía siga allí. Cuando no sabes dónde mirar, una Scouting tip (sugerencia de exploración) apunta al pueblo donde una mirada es más útil, así que seguirla primero es un buen comienzo. Un espía corre el riesgo de ser capturado — mayor en el trono de un rey, menor en un pueblo neutral — y un reino que mantiene uno cerca de su frontera rara vez se sorprende dos veces.
+Un espía es tu manera de ver lejos. Mete uno en un pueblo y ese pueblo se conoce del todo mientras el espía siga allí. Cuando no sabes dónde mirar, el reconocimiento sugerido apunta al pueblo donde una mirada es más útil, así que seguirla primero es un buen comienzo. Un espía corre el riesgo de ser capturado — mayor en el trono de un rey, menor en un pueblo neutral — y un reino que mantiene uno cerca de su frontera rara vez se sorprende dos veces.
 
 ## Preguntas frecuentes
 

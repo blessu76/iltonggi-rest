@@ -20,7 +20,7 @@ Gửi một trinh sát tốn một hành động và chút rủi ro, mà có th�
 
 ## Gián điệp và gợi ý trinh sát
 
-Gián điệp là cách bạn nhìn xa. Đặt một con vào thành thì thành ấy được biết trọn vẹn chừng nào gián điệp còn ở. Khi bạn không chắc nhìn đâu, một Scouting tip (gợi ý trinh sát) chỉ thành nơi một cái nhìn hữu ích nhất, nên đi theo nó trước là khởi đầu hợp lý. Gián điệp có rủi ro bị bắt — cao hơn ở ngai vua, thấp hơn ở thành trung lập — và một nước giữ một con gần biên giới hiếm khi bị bất ngờ hai lần.
+Gián điệp là cách bạn nhìn xa. Đặt một con vào thành thì thành ấy được biết trọn vẹn chừng nào gián điệp còn ở. Khi bạn không chắc nhìn đâu, gợi ý trinh sát chỉ thành nơi một cái nhìn hữu ích nhất, nên đi theo nó trước là khởi đầu hợp lý. Gián điệp có rủi ro bị bắt — cao hơn ở ngai vua, thấp hơn ở thành trung lập — và một nước giữ một con gần biên giới hiếm khi bị bất ngờ hai lần.
 
 ## Câu hỏi thường gặp
 

@@ -20,7 +20,7 @@ Enviar um batedor custa uma ação e um pouco de risco, e pode salvar uma campan
 
 ## Espiões e a dica de exploração
 
-Um espião é como você vê longe. Ponha um numa cidade e essa cidade fica totalmente conhecida enquanto o espião ficar. Quando não sabe onde olhar, uma Scouting tip (dica de exploração) aponta a cidade onde uma olhada é mais útil, então segui-la primeiro é um bom começo. Um espião corre o risco de ser pego — maior no trono de um rei, menor numa cidade neutra — e um reino que mantém um perto da fronteira raramente se surpreende duas vezes.
+Um espião é como você vê longe. Ponha um numa cidade e essa cidade fica totalmente conhecida enquanto o espião ficar. Quando não sabe onde olhar, o reconhecimento sugerido aponta a cidade onde uma olhada é mais útil, então segui-la primeiro é um bom começo. Um espião corre o risco de ser pego — maior no trono de um rei, menor numa cidade neutra — e um reino que mantém um perto da fronteira raramente se surpreende duas vezes.
 
 ## Perguntas frequentes
 

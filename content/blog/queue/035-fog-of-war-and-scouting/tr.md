@@ -20,9 +20,9 @@ Keşif kolu göndermek bir eylem ve biraz risk ister ve bütün bir seferi kurta
 
 ## Casuslar ve keşif ipucu
 
-Casus uzaktan görme yolundur. Birini bir kasabaya koy; casus orada kaldıkça o kasaba tümüyle bilinir. Nereye bakacağından emin değilsen, bir Scouting tip (keşif ipucu) bir bakışın en yararlı olduğu kasabayı gösterir; önce onu izlemek iyi bir başlangıçtır. Casus yakalanma riski taşır — bir kralın tahtında daha yüksek, tarafsız bir kasabada daha düşük — ve sınırına bir tane koyan bir krallık nadiren iki kez şaşırır.
+Casus uzaktan görme yolundur. Birini bir kasabaya koy; casus orada kaldıkça o kasaba tümüyle bilinir. Nereye bakacağından emin değilsen, keşif ipucu bir bakışın en yararlı olduğu kasabayı gösterir; önce onu izlemek iyi bir başlangıçtır. Casus yakalanma riski taşır — bir kralın tahtında daha yüksek, tarafsız bir kasabada daha düşük — ve sınırına bir tane koyan bir krallık nadiren iki kez şaşırır.
 
-## Sık sorulan sorular
+## Sık sorulan sorular (FAQ)
 
 ### Yürüdüğüm yerde sis kalkar mı?
 

@@ -20,7 +20,7 @@ Envoyer un éclaireur coûte une action et un peu de risque, et peut sauver une 
 
 ## Espions et le conseil de repérage
 
-Un espion est votre façon de voir loin. Mettez-en un dans une ville et cette ville devient entièrement connue tant que l'espion reste. Quand vous ne savez pas où regarder, un Scouting tip (conseil de repérage) pointe la ville où un regard est le plus utile, donc le suivre d'abord est un bon départ. Un espion risque d'être pris — plus au trône d'un roi, moins dans une ville neutre — et un royaume qui en garde un près de sa frontière est rarement surpris deux fois.
+Un espion est votre façon de voir loin. Mettez-en un dans une ville et cette ville devient entièrement connue tant que l'espion reste. Quand vous ne savez pas où regarder, la recommandation de reconnaissance pointe la ville où un regard est le plus utile, donc le suivre d'abord est un bon départ. Un espion risque d'être pris — plus au trône d'un roi, moins dans une ville neutre — et un royaume qui en garde un près de sa frontière est rarement surpris deux fois.
 
 ## Questions fréquentes
 

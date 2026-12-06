@@ -20,7 +20,7 @@ Mengirim pengintai memakan satu aksi dan sedikit risiko, dan bisa menyelamatkan 
 
 ## Mata-mata dan petunjuk pengintaian
 
-Mata-mata adalah caramu melihat jauh. Taruh satu di sebuah kota dan kota itu dikenal sepenuhnya selama mata-mata itu tinggal. Bila kau tidak yakin ke mana harus melihat, sebuah Scouting tip (petunjuk pengintaian) menunjuk kota di mana sebuah pandangan paling berguna, jadi mengikutinya lebih dulu adalah awal yang pantas. Mata-mata berisiko tertangkap — lebih tinggi di singgasana raja, lebih rendah di kota netral — dan kerajaan yang menyimpan satu di dekat perbatasannya jarang terkejut dua kali.
+Mata-mata adalah caramu melihat jauh. Taruh satu di sebuah kota dan kota itu dikenal sepenuhnya selama mata-mata itu tinggal. Bila kau tidak yakin ke mana harus melihat, saran pengintaian menunjuk kota di mana sebuah pandangan paling berguna, jadi mengikutinya lebih dulu adalah awal yang pantas. Mata-mata berisiko tertangkap — lebih tinggi di singgasana raja, lebih rendah di kota netral — dan kerajaan yang menyimpan satu di dekat perbatasannya jarang terkejut dua kali.
 
 ## Pertanyaan umum
 
