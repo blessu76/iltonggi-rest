@@ -25,7 +25,7 @@ If a fight looks badly lost before it begins, pulling back and saving half your 
 
 ### How do I know a turn is going wrong?
 
-Watch three signs: losses that outrun what you sent, a retreat prompt, and towns left thin behind a long push. Any one of them is a reason to slow down for a turn.
+Watch three signs: losses that outrun the force you sent, a retreat prompt, and towns left thin behind a long push. Any one of them is a reason to slow down for a turn.
 
 ### Is retreating ever the wrong move?
 

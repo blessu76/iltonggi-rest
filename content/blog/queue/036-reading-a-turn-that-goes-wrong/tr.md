@@ -22,7 +22,7 @@ Bir eylemin kaldığında ve uzun bir hamle engellendiğinde oyun sana turun ner
 
 Bir çarpışma başlamadan önce kötü kaybedilmiş görünüyorsa, geri çekilip askerinin yarısını kurtarmak bir hamledir, başarısızlık değil. Geri çekilme seçeneği bir ceza ekranı değil; oyunun kasten sunduğu bir araçtır. Ne zaman savaşmayacağını bilmek, ne zaman savaşacağını bilmenin diğer yarısıdır.
 
-## Sık sorulan sorular
+## Sık sorulan sorular (FAQ)
 
 ### Bir turun kötüye gittiğini nasıl anlarım?
 
