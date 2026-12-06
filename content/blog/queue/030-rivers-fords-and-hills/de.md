@@ -1,37 +1,37 @@
 ---
-title: Flüsse, Furten und Hügel: Die Karte vor dem Marsch lesen
-description: Warum eine Flusslinie, eine Furt und ein Hügel einen Marsch in Iltonggi entscheiden, und wie du eine haltbare Route wählst.
+title: Seewege, Küsten und die Karte vor dem Marsch lesen
+description: Was eine Küste und die Sicht um eine Stadt in Iltonggi bedeuten, und wie du eine haltbare Route wählst.
 slug: rivers-fords-and-hills
 lang: de
 date: 2026-12-06
-copy_review: iris 2026-12-06
+copy_review: pending
 translation_of: en
 ---
 
-Die Karte in Iltonggi sind nicht nur die Städte, die du nehmen kannst. Flüsse, Furten und Hügel formen einen Feldzug vor der ersten Schlacht, und eine kurz wirkende Route kann mehr Aktionen und Truppen kosten als eine lange. Dieser Text sammelt, was das Gelände mit einem Marsch macht und wie du es vor dem Zug liest. Die Werte stammen aus der Entwicklung und können sich ändern.
+Die Karte in Iltonggi sind nicht nur die Städte, die du nehmen kannst. Jede Stadt liegt auf einer von zwei Wegearten: Landgrenzen und Seewege, und was du von den Städten um dich siehst, ist begrenzt. Eine kurz wirkende Route kann trotzdem mehr Aktionen und Truppen kosten als eine lange. Dieser Text sammelt, was eine Küste mit einem Feldzug macht und wie du das Brett vor dem Zug liest. Die Werte stammen aus der Entwicklung und können sich ändern.
 
-## Wasser ist eine Mauer, die Furt eine Tür
+## Eine Küste ist eine Tür und auch eine Mauer
 
-Ein Fluss ohne Übergang teilt die Karte in zwei Hälften. Truppen, die ans andere Ufer wollen, müssen eine Furt oder eine Brücke nutzen, und diese Stelle wird der einzige Ort zum Überqueren. Darum ist eine Furt es wert, verteidigt und beobachtet zu werden: Hältst du den einzigen Übergang zwischen dir und einem Nachbarn, bremst eine kleinere Macht eine größere. Musst du überqueren, dann dort, wo du Truppen zur Bewachung der Tür zurücklassen kannst.
+Eine als Küste markierte Stadt ist auch über das Wasser erreichbar, nicht nur über Land. Das gilt in beide Richtungen. Ein Seeweg lässt dich einen Nachbarn erreichen, zu dem du nicht laufen könntest, und heißt zugleich, dass ein Nachbar dich auf demselben Weg erreichen kann. Bevor du eine Küste als sicheren Rand behandelst, sieh, welche deiner Städte das Wasser berührt: genau die kann ein Rivale von einer Seite erreichen, die du nicht gegangen bist.
 
-## Warum ein Hügel eine Runde wert ist
+## Was du siehst und was nicht
 
-Ein Hügel ändert eine Schlacht, nicht einen Schritt. Heere auf höherem Grund verlieren im Treffen weniger, also ist eine Stadt hinter einem Grat schwerer zu stürzen als eine im Flachland. Rechne den Hügel beim Planen als die Runde, die du für den Vorteil ausgibst, nicht als verlorene Runde.
+Du siehst nie das ganze Brett. Deine eigenen Städte und jede Stadt, in der du einen Spion hast, sind vollständig bekannt. Eine Stadt, die an eine deiner grenzt, zeigt nur, wem sie gehört, wie viele Truppen sie hält und welcher General dort ist. Alles Weiter draußen bleibt verborgen, bis etwas es aufdeckt. So ist deine Karte ein kleines helles Zentrum, ein Ring, den du lesen kannst, und Nebel dahinter.
 
 ## Eine haltbare Route planen
 
-Eine Route ist nicht nur der Weg hin, sondern das Bleiben. Durch eigenes Land zu ziehen hält den Nachschub; weit durch offenes Land zu drücken macht die Städte dahinter dünn. Frage vor dem Marsch drei Dinge: wo der nächste Übergang ist, welche Stadt die Kolonne ernährt und wohin du zurückweichen kannst.
+Eine Route ist nicht nur der Weg hin, sondern das Bleiben. Durch eigenes Land zu ziehen bewegt Truppen Stadt für Stadt; weit zu drücken macht die Städte dahinter dünn. Frage vor dem Marsch drei Dinge: welche meiner Städte das Wasser berührt, welche Nachbarn ich schon lesen kann und wohin ich noch zurückweichen kann. Eine haltbare Route ist meist eine, die du verkürzen kannst.
 
 ## Häufige Fragen
 
-### Kostet eine Flussüberquerung immer mehr Aktionen?
+### Sind alle Städte über See erreichbar?
 
-Die Überquerung selbst kostet nicht extra, doch sie verengt deine Linie auf einen Punkt. Der wahre Preis sind die Truppen, die du zu ihrer Bewachung lässt.
+Nein. Nur Städte an der Küste liegen auf einem Seeweg; eine Binnenstadt ist nur über eine Landgrenze zu erreichen. Prüfe, ob eine Stadt Küste ist, bevor du auf das Wasser zählst.
 
-### Ist ein Hügel besser als eine Mauer?
+### Warum sehe ich die Truppen einer Stadt nicht?
 
-Sie beantworten verschiedene Fragen. Die Mauer schützt die Stadt, die du hast; der Hügel hilft dem Heer im offenen Feld.
+Du liest nur die Städte, die du hältst, die Städte, in denen du einen Spion hast, und die Nachbarn, die an dein Land grenzen. Alles andere ist Nebel, bis ein Blick oder ein Spion es aufdeckt.
 
 ## Zum Schluss
 
-Lies das Gelände vor den Städten, und der Feldzug wird kürzer und billiger. Jede Karte ist etwas anders gezeichnet, also vertraue dem Brett, das du siehst.
+Lies die Küste und den Nebel vor den Städten, und der Feldzug wird kürzer und billiger. Jede Karte ist etwas anders gezeichnet, also vertraue dem Brett, das du siehst.

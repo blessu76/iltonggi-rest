@@ -1,37 +1,37 @@
 ---
-title: Sông, bến đò và đồi: đọc bản đồ trước khi hành quân
-description: Vì sao một dòng sông, một bến đò và một ngọn đồi quyết định cuộc hành quân trong Iltonggi, và cách chọn tuyến đường giữ được.
+title: Đường biển, bờ biển và đọc bản đồ trước khi hành quân
+description: Bờ biển và tầm nhìn quanh một thị trấn nghĩa là gì trong Iltonggi, và cách chọn tuyến đường giữ được.
 slug: rivers-fords-and-hills
 lang: vi
 date: 2026-12-06
-copy_review: iris 2026-12-06
+copy_review: pending
 translation_of: en
 ---
 
-Bản đồ Iltonggi không chỉ là những thị trấn bạn chiếm được. Sông, bến đò và đồi định hình một chiến dịch trước trận đầu, và một tuyến trông ngắn có thể tốn nhiều hành động và quân hơn tuyến dài. Bài này gom lại điều địa hình làm với một cuộc hành quân và cách đọc nó trước khi di chuyển. Các con số là của bản đang phát triển và có thể thay đổi.
+Bản đồ Iltonggi không chỉ là những thị trấn bạn chiếm được. Mỗi thị trấn nằm trên một trong hai loại đường: biên giới đất liền và đường biển, và những gì bạn thấy về các thị trấn quanh mình thì có hạn. Một tuyến trông ngắn vẫn có thể tốn nhiều hành động và quân hơn tuyến dài. Bài này gom lại điều bờ biển làm với một chiến dịch và cách đọc bàn cờ trước khi di chuyển. Các con số là của bản đang phát triển và có thể thay đổi.
 
-## Nước là tường, bến đò là cửa
+## Bờ biển vừa là cửa vừa là tường
 
-Một con sông không có chỗ vượt chia bản đồ làm hai. Quân muốn sang bờ bên kia phải dùng bến đò hoặc cầu, và đó thành nơi duy nhất có thể qua. Vì thế bến đò đáng phòng thủ và đáng canh. Nếu giữ được chỗ vượt duy nhất giữa bạn và hàng xóm, lực lượng nhỏ có thể cản lực lượng lớn. Nếu phải qua, hãy qua nơi bạn còn để lại quân giữ cửa.
+Một thị trấn được đánh dấu là ven biển có thể tới bằng đường nước, không chỉ bằng đường bộ. Điều này có hai chiều. Đường biển cho bạn tới một hàng xóm mà bạn không thể đi bộ tới, và cũng nghĩa là hàng xóm có thể tới bạn bằng chính con đường đó. Trước khi coi bờ biển là rìa an toàn, hãy xem nước chạm tới thị trấn nào của bạn: đó là những nơi đối thủ có thể tới từ phía bạn chưa từng đi qua.
 
-## Vì sao một ngọn đồi đáng một lượt
+## Bạn thấy gì và không thấy gì
 
-Đồi đổi một trận đánh, không đổi một bước. Quân đứng trên cao mất ít hơn khi giáp chiến, nên thị trấn sau một sống núi khó hạ hơn thị trấn trên đất phẳng. Khi lên tuyến, hãy tính đồi là lượt bạn bỏ ra để tới với lợi thế, không phải lượt mất đi.
+Bạn không bao giờ thấy toàn bộ bàn cờ. Thị trấn của bạn và bất kỳ thị trấn nào bạn có gián điệp đều biết trọn vẹn. Một thị trấn giáp với thị trấn của bạn chỉ cho thấy ai sở hữu, bao nhiêu quân và tướng nào ở đó. Những nơi xa hơn vẫn ẩn cho tới khi có gì đó lộ ra. Vậy nên bản đồ của bạn là một trung tâm nhỏ sáng, một vòng bạn đọc được, và sương mù phía ngoài.
 
 ## Chọn tuyến giữ được
 
-Tuyến không chỉ là cách tới mà là cách trụ. Đi qua đất mình thì tiếp vận liền; đẩy xa qua đồng trống làm thị trấn phía sau mỏng đi. Trước khi hành quân, hỏi ba điều: chỗ vượt kế tiếp ở đâu, thị trấn nào nuôi cánh quân này, và có thể rút về đâu.
+Tuyến không chỉ là cách tới mà là cách trụ. Đi qua đất mình thì quân chuyển từng thị trấn một; đẩy xa làm thị trấn phía sau mỏng đi. Trước khi hành quân, hỏi ba điều: nước chạm tới thị trấn nào của tôi, hàng xóm nào tôi đã đọc được, và tôi còn rút về đâu. Một tuyến giữ được thường là tuyến bạn có thể rút ngắn.
 
 ## Câu hỏi thường gặp
 
-### Qua sông có luôn tốn thêm hành động không?
+### Mọi thị trấn đều tới được bằng đường biển sao?
 
-Việc qua sông không cộng thêm chi phí ngoài di chuyển, nhưng dồn tuyến vào một điểm hẹp. Cái giá thật là quân bạn để lại giữ nó.
+Không. Chỉ thị trấn ven biển nằm trên đường biển; thị trấn nội địa chỉ tới được qua biên giới đất liền. Kiểm tra xem thị trấn có ven biển không trước khi trông cậy vào đường nước.
 
-### Đồi có tốt hơn tường thành không?
+### Vì sao tôi không thấy quân của một thị trấn?
 
-Chúng trả lời hai câu hỏi khác nhau. Tường che thị trấn bạn đã có; đồi giúp đạo quân đánh ngoài đồng.
+Bạn chỉ đọc được thị trấn bạn giữ, thị trấn bạn có gián điệp, và hàng xóm giáp đất của bạn. Còn lại là sương mù cho tới khi một cái nhìn hay gián điệp lộ ra.
 
 ## Cuối cùng
 
-Đọc địa hình trước thị trấn, chiến dịch sẽ ngắn và rẻ hơn. Mỗi bản đồ vẽ một khác, nên hãy tin vào bàn cờ trước mắt.
+Đọc bờ biển và sương mù trước thị trấn, chiến dịch sẽ ngắn và rẻ hơn. Mỗi bản đồ vẽ một khác, nên hãy tin vào bàn cờ trước mắt.

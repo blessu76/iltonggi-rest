@@ -1,37 +1,37 @@
 ---
-title: Rivières, gués et collines : lire la carte avant de marcher
-description: Pourquoi une ligne de rivière, un gué et une colline décident d'une marche dans Iltonggi, et comment choisir une route tenable.
+title: Routes de mer, côtes et lire la carte avant de marcher
+description: Ce que signifient une côte et la vision autour d'une ville dans Iltonggi, et comment choisir une route tenable.
 slug: rivers-fords-and-hills
 lang: fr
 date: 2026-12-06
-copy_review: iris 2026-12-06
+copy_review: pending
 translation_of: en
 ---
 
-La carte d'Iltonggi n'est pas faite que des villes à prendre. Les rivières, les gués et les collines façonnent une campagne avant la première bataille, et une route qui semble courte peut coûter plus d'actions et de troupes qu'une plus longue. Ce texte rassemble ce que le terrain fait à une marche et comment le lire avant de bouger. Les valeurs viennent du développement et peuvent changer.
+La carte d'Iltonggi n'est pas faite que des villes à prendre. Chaque ville se trouve sur l'une de deux sortes de voies : les bords de terre et les routes de mer, et ce que vous voyez des villes voisines est limité. Une route qui semble courte peut coûter plus d'actions et de troupes qu'une plus longue. Ce texte rassemble ce qu'une côte fait à une campagne et comment lire le plateau avant de bouger. Les valeurs viennent du développement et peuvent changer.
 
-## L'eau est un mur, le gué une porte
+## Une côte est une porte autant qu'un mur
 
-Une rivière sans passage coupe la carte en deux. Les troupes qui visent l'autre rive doivent passer par un gué ou un pont, et ce point devient le seul lieu de franchissement. Un gué mérite donc défense et surveillance : si vous tenez le seul passage entre vous et un voisin, une force moindre retient une plus grande. S'il faut traverser, traversez là où vous pouvez laisser des troupes garder la porte.
+Une ville marquée côtière se rejoint par l'eau, pas seulement par la terre. Cela joue dans les deux sens. Une route de mer vous laisse atteindre un voisin à qui vous ne pourriez pas marcher, et signifie aussi qu'un voisin peut vous atteindre par le même chemin. Avant de traiter une côte comme un bord sûr, regardez à quelles villes l'eau touche : ce sont celles qu'un rival peut rejoindre par un côté que vous n'avez pas parcouru.
 
-## Pourquoi une colline vaut un tour
+## Ce que vous voyez, et ce que vous ne voyez pas
 
-Une colline change une bataille, pas un pas. Les armées en hauteur perdent moins dans le choc, donc une ville derrière une crête est plus dure à abattre qu'une ville en plaine. En planifiant, comptez la colline comme le tour dépensé pour arriver avec l'avantage, non comme un tour perdu.
+Vous ne voyez jamais tout le plateau. Vos propres villes et toute ville où vous avez un espion sont pleinement connues. Une ville qui partage un bord avec une des vôtres ne montre que qui la possède, combien de troupes elle tient et quel général s'y trouve. Tout ce qui est plus loin reste caché jusqu'à ce qu'une chose le révèle. Ainsi votre carte est un centre petit et clair, un anneau que vous pouvez lire, et du brouillard au-delà.
 
 ## Planifier une route tenable
 
-Une route n'est pas seulement comment arriver, mais comment rester. Avancer par votre propre terre garde le ravitaillement ; pousser loin en terrain ouvert amincit les villes de l'arrière. Avant de marcher, posez trois questions : où est le prochain passage, quelle ville nourrira la colonne, et où pouvez-vous reculer.
+Une route n'est pas seulement comment arriver, mais comment rester. Avancer par votre propre terre déplace les troupes ville par ville ; pousser loin amincit les villes de l'arrière. Avant de marcher, posez trois questions : quelles villes l'eau touche-t-elle, quels voisins puis-je déjà lire, et où puis-je encore reculer. Une route tenable est souvent une route que vous pouvez raccourcir.
 
 ## Questions fréquentes
 
-### Traverser une rivière coûte-t-il toujours plus d'actions ?
+### Peut-on rejoindre toutes les villes par la mer ?
 
-Le franchissement n'ajoute pas de coût à part, mais resserre votre ligne en un point. Le vrai prix, ce sont les troupes laissées à sa garde.
+Non. Seules les villes de la côte sont sur une route de mer ; une ville intérieure ne se rejoint que par un bord de terre. Vérifiez qu'une ville est côtière avant de compter sur l'eau.
 
-### Une colline vaut-elle mieux qu'un mur ?
+### Pourquoi ne vois-je pas les troupes d'une ville ?
 
-Ils répondent à des questions différentes. Le mur protège la ville que vous avez ; la colline aide l'armée en rase campagne.
+Vous ne lisez que les villes que vous tenez, les villes où vous avez un espion et les voisins qui touchent votre terre. Tout le reste est brouillard jusqu'à ce qu'un coup d'œil ou un espion le révèle.
 
 ## Enfin
 
-Lisez le terrain avant les villes et la campagne devient plus courte et moins chère. Chaque carte est dessinée un peu autrement : fiez-vous au plateau que vous voyez.
+Lisez la côte et le brouillard avant les villes, et la campagne devient plus courte et moins chère. Chaque carte est dessinée un peu autrement : fiez-vous au plateau que vous voyez.

@@ -1,37 +1,37 @@
 ---
-title: Ríos, vados y colinas: leer el mapa antes de marchar
-description: Por qué una línea de río, un vado y una colina deciden una marcha en Iltonggi, y cómo elegir una ruta que puedas sostener.
+title: Rutas de mar, costas y leer el mapa antes de marchar
+description: Qué significan una costa y la visión alrededor de un pueblo en Iltonggi, y cómo elegir una ruta que puedas sostener.
 slug: rivers-fords-and-hills
 lang: es
 date: 2026-12-06
-copy_review: iris 2026-12-06
+copy_review: pending
 translation_of: en
 ---
 
-El mapa de Iltonggi no son solo los pueblos que puedes tomar. Los ríos, los vados y las colinas dan forma a una campaña antes de la primera batalla, y una ruta que parece corta puede costar más acciones y más tropas que una más larga. Este texto reúne lo que el terreno hace a una marcha y cómo leerlo antes de moverte. Los valores son de desarrollo y pueden cambiar.
+El mapa de Iltonggi no son solo los pueblos que puedes tomar. Cada pueblo está sobre una de dos clases de camino: los bordes de tierra y las rutas de mar, y lo que ves de los pueblos vecinos es limitado. Una ruta que parece corta puede costar más acciones y más tropas que una más larga. Este texto reúne lo que una costa hace a una campaña y cómo leer el tablero antes de moverte. Los valores son de desarrollo y pueden cambiar.
 
-## El agua es un muro, el vado una puerta
+## Una costa es una puerta y también un muro
 
-Un río sin cruce parte el mapa en dos. Las tropas que quieren llegar a la otra orilla deben usar un vado o un puente, y ese punto se vuelve el único lugar donde cruzar. Por eso un vado merece defensa y vigilancia: si sostienes el único cruce entre tú y un vecino, una fuerza menor puede frenar a una mayor. Si debes cruzar, hazlo donde puedas dejar tropas que mantengan abierta la puerta.
+A un pueblo marcado como costero se puede llegar por el agua, no solo por tierra. Esto corta en ambos sentidos. Una ruta de mar te deja alcanzar a un vecino al que no podrías caminar, y también significa que un vecino puede alcanzarte por el mismo camino. Antes de tratar una costa como un borde seguro, mira a cuáles de tus pueblos toca el agua: esos son los que un rival puede alcanzar por un lado que no recorriste.
 
-## Por qué una colina vale un turno
+## Qué puedes ver y qué no
 
-Una colina cambia una batalla, no un paso. Los ejércitos en terreno alto pierden menos en el choque, así que un pueblo tras una loma es más difícil de derribar que uno en llano. Al planear, cuenta una colina como el turno que gastas para llegar con ventaja, no como un turno perdido.
+Nunca ves todo el tablero. Tus propios pueblos y cualquier pueblo donde tengas un espía se conocen por completo. Un pueblo que comparte borde con uno tuyo muestra solo quién lo posee, cuántas tropas tiene y qué general está allí. Todo lo más lejano queda oculto hasta que algo lo revele. Así, tu mapa es un centro pequeño y claro, un anillo que puedes leer y niebla más allá.
 
 ## Planear una ruta sostenible
 
-Una ruta no es solo cómo llegas, sino cómo te quedas. Avanzar por tu propia tierra mantiene el suministro; empujar lejos por campo abierto deja flacos los pueblos de atrás. Antes de marchar, pregunta tres cosas: dónde está el próximo cruce, qué pueblo alimentará la columna y hacia dónde puedes retirarte.
+Una ruta no es solo cómo llegas, sino cómo te quedas. Avanzar por tu propia tierra mueve las tropas de a un pueblo; empujar lejos deja flacos los pueblos de atrás. Antes de marchar, pregunta tres cosas: a cuáles de mis pueblos toca el agua, qué vecinos ya puedo leer y hacia dónde puedo retirarme. Una ruta sostenible suele ser una ruta que puedes acortar.
 
 ## Preguntas frecuentes
 
-### ¿Cruzar un río cuesta siempre más acciones?
+### ¿Se puede llegar por mar a todos los pueblos?
 
-El cruce no añade un costo aparte, pero estrecha tu línea en un solo punto. El precio real son las tropas que dejas para guardarlo.
+No. Solo los pueblos en la costa están sobre una ruta de mar; a un pueblo interior solo se llega por un borde de tierra. Comprueba si un pueblo es costero antes de contar con el agua.
 
-### ¿Es una colina mejor que una muralla?
+### ¿Por qué no veo las tropas de un pueblo?
 
-Responden a preguntas distintas. La muralla protege el pueblo que ya tienes; la colina ayuda al ejército en campo abierto.
+Solo lees los pueblos que sostienes, los pueblos donde tienes un espía y los vecinos que tocan tu tierra. Todo lo demás es niebla hasta que una mirada o un espía lo revele.
 
 ## Para terminar
 
-Lee el terreno antes que los pueblos y la campaña se vuelve más corta y barata. Cada mapa se dibuja algo distinto, así que confía en el tablero que ves.
+Lee la costa y la niebla antes que los pueblos y la campaña se vuelve más corta y barata. Cada mapa se dibuja algo distinto, así que confía en el tablero que ves.

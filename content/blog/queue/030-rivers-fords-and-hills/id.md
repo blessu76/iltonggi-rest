@@ -1,37 +1,37 @@
 ---
-title: Sungai, arungan, dan bukit: membaca peta sebelum bergerak
-description: Mengapa garis sungai, arungan, dan bukit menentukan perjalanan di Iltonggi, dan cara memilih rute yang bisa kau pertahankan.
+title: Jalur laut, pesisir, dan membaca peta sebelum bergerak
+description: Apa arti garis pantai dan penglihatan di sekitar kota di Iltonggi, dan cara memilih rute yang bisa kau pertahankan.
 slug: rivers-fords-and-hills
 lang: id
 date: 2026-12-06
-copy_review: iris 2026-12-06
+copy_review: pending
 translation_of: en
 ---
 
-Peta Iltonggi bukan hanya kota yang bisa kau rebut. Sungai, arungan, dan bukit membentuk sebuah kampanye sebelum pertempuran pertama, dan rute yang tampak pendek bisa memakan lebih banyak aksi dan pasukan daripada rute yang lebih panjang. Tulisan ini merangkum apa yang dilakukan medan terhadap perjalanan dan cara membacanya sebelum bergerak. Angka-angkanya masih dalam pengembangan dan bisa berubah.
+Peta Iltonggi bukan hanya kota yang bisa kau rebut. Tiap kota berada di salah satu dari dua jenis jalan: batas darat dan jalur laut, dan apa yang kau lihat dari kota di sekitarmu terbatas. Rute yang tampak pendek tetap bisa memakan lebih banyak aksi dan pasukan daripada rute yang lebih panjang. Tulisan ini merangkum apa yang dilakukan garis pantai terhadap kampanye dan cara membaca papan sebelum bergerak. Angka-angkanya masih dalam pengembangan dan bisa berubah.
 
-## Air adalah dinding, arungan adalah pintu
+## Pesisir adalah pintu sekaligus dinding
 
-Sungai tanpa penyeberangan membelah peta jadi dua. Pasukan yang ingin ke seberang harus memakai arungan atau jembatan, dan titik itu menjadi satu-satunya tempat menyeberang. Karena itu arungan layak dijaga dan diawasi: jika kau memegang satu-satunya penyeberangan antara dirimu dan tetangga, pasukan kecil bisa memperlambat pasukan besar. Jika harus menyeberang, menyeberanglah di tempat kau bisa meninggalkan pasukan penjaga pintu.
+Kota yang ditandai pesisir bisa dicapai lewat air, bukan hanya lewat darat. Ini berlaku dua arah. Jalur laut membuatmu mencapai tetangga yang tak bisa kau datangi dengan berjalan, dan sekaligus berarti tetangga bisa mencapaimu lewat jalan yang sama. Sebelum menganggap pesisir sebagai tepi yang aman, lihat kota mana yang tersentuh air: itulah yang bisa dicapai lawan dari sisi yang tidak kau lalui.
 
-## Mengapa bukit layak satu giliran
+## Apa yang terlihat dan yang tidak
 
-Bukit mengubah satu pertempuran, bukan satu langkah. Pasukan di tanah tinggi lebih sedikit kehilangan dalam benturan, jadi kota di balik punggungan lebih sulit ditumbangkan daripada kota di dataran. Saat menyusun rute, hitung bukit sebagai giliran yang kau pakai untuk tiba dengan keunggulan, bukan giliran yang terbuang.
+Kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota yang berbatasan dengan kotamu hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Yang lebih jauh tetap tersembunyi sampai sesuatu mengungkapnya. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
 
 ## Menyusun rute yang bisa dipertahankan
 
-Rute bukan hanya cara tiba, tetapi cara bertahan. Bergerak lewat tanah sendiri menjaga pasokan; mendorong jauh lewat medan terbuka membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: di mana penyeberangan berikutnya, kota mana yang memberi makan kolom ini, dan ke mana kau bisa mundur.
+Rute bukan hanya cara tiba, tetapi cara bertahan. Bergerak lewat tanah sendiri memindahkan pasukan kota demi kota; mendorong jauh membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: kota mana yang tersentuh air, tetangga mana yang sudah bisa kubaca, dan ke mana aku masih bisa mundur. Rute yang bisa dipertahankan biasanya rute yang bisa kau perpendek.
 
 ## Pertanyaan umum
 
-### Apakah menyeberang sungai selalu menambah aksi?
+### Bisakah semua kota dicapai lewat laut?
 
-Menyeberang sendiri tidak menambah biaya terpisah, tetapi menyempitkan garismu ke satu titik. Harga sebenarnya adalah pasukan yang kau tinggalkan untuk menjaganya.
+Tidak. Hanya kota di pesisir yang berada di jalur laut; kota di pedalaman hanya bisa dicapai lewat batas darat. Periksa apakah sebuah kota pesisir sebelum mengandalkan air.
 
-### Apakah bukit lebih baik daripada tembok?
+### Mengapa pasukan sebuah kota tidak terlihat?
 
-Keduanya menjawab pertanyaan berbeda. Tembok melindungi kota yang sudah kau miliki; bukit membantu pasukan di medan terbuka.
+Kau hanya membaca kota yang kau kuasai, kota yang kau sisipi mata-mata, dan tetangga yang menyentuh tanahmu. Sisanya kabut sampai satu lihatan atau mata-mata mengungkapnya.
 
 ## Akhir kata
 
-Bacalah medan sebelum kota, dan kampanye menjadi lebih pendek dan lebih murah. Tiap peta digambar sedikit berbeda, jadi percayai papan yang kau lihat.
+Bacalah pesisir dan kabut sebelum kota, dan kampanye menjadi lebih pendek dan lebih murah. Tiap peta digambar sedikit berbeda, jadi percayai papan yang kau lihat.
