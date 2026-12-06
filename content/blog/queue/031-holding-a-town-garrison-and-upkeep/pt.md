@@ -16,7 +16,7 @@ Uma cidade sem tropas é só uma linha no mapa. As tropas que você deixa numa c
 
 ## Por que uma linha fina se rompe
 
-As tropas não se movem sozinhas. Um movimento entre vizinhos custa uma ação e um movimento longo custa duas, então uma cidade com poucos homens é uma cidade que o inimigo toma num só ataque. O perigo não é uma manutenção fixa, e sim a distância: cada cidade nova que você soma à frente é mais um lugar onde deixar tropas.
+As tropas não se movem sozinhas. Um movimento entre vizinhos custa uma ação e um movimento longo custa duas, então uma cidade com poucos homens pode cair nas mãos do inimigo num só ataque. O perigo não é uma manutenção fixa, e sim a distância: cada cidade nova que você soma à frente é mais um lugar onde deixar tropas.
 
 ## Uma cidade distante vale a pena?
 

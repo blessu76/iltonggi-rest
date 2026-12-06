@@ -12,11 +12,11 @@ Bir kasabayı tutmak, onu almaktan zordur. Iltonggi tutmanın ne gerektirdiğini
 
 ## Garnizon ne işe yarar
 
-Tropu olmayan bir kasaba haritada sadece bir çizgidir. Bir kasabada bıraktığın birlikler, saldırıya uğradığında savunmasına sayılır, yani küçük bir garnizon hiç yoktan iyidir. Her yerde çok güç gerekmez: düşmana komşu cephe kasabalarından başla, güvenli iç bölge daha az taşıyabilir.
+Askeri olmayan bir kasaba haritada sadece bir çizgidir. Bir kasabada bıraktığın birlikler, saldırıya uğradığında savunmasına sayılır, yani küçük bir garnizon hiç yoktan iyidir. Her yerde çok güç gerekmez: düşmana komşu cephe kasabalarından başla, güvenli iç bölge daha az taşıyabilir.
 
 ## İnce bir hat neden kopar
 
-Birlikler kendi kendine yürümez. Komşular arası bir hamle bir aksiyon, uzun bir hamle iki aksiyon ister, ve sadece birkaç kişinin tuttuğu bir kasabayı düşman tek saldırıda alır. Tehlike sabit bir masraf değil, mesafedir: cepheye eklediğin her yeni kasaba, birlik bırakılacak bir yer daha demektir.
+Birlikler kendi kendine yürümez. Komşular arası bir hamle bir aksiyon, uzun bir hamle iki aksiyon ister, ve sadece birkaç kişinin tuttuğu bir kasabayı düşman tek saldırıda alabilir. Tehlike sabit bir masraf değil, mesafedir: cepheye eklediğin her yeni kasaba, birlik bırakılacak bir yer daha demektir.
 
 ## Uzak bir kasaba değer mi?
 

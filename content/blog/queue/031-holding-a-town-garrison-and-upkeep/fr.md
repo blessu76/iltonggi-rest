@@ -16,7 +16,7 @@ Une ville sans troupes n'est qu'une ligne sur la carte. Les troupes que vous lai
 
 ## Pourquoi une ligne mince se rompt
 
-Les troupes ne bougent pas seules. Un déplacement entre voisins coûte une action et un déplacement long en coûte deux, donc une ville tenue par quelques hommes est une ville que l'ennemi prend en une seule attaque. Le danger n'est pas un entretien fixe, mais la distance : chaque nouvelle ville ajoutée au front est un lieu de plus où laisser des troupes.
+Les troupes ne bougent pas seules. Un déplacement entre voisins coûte une action et un déplacement long en coûte deux, donc une ville tenue par quelques hommes peut être prise par l'ennemi en une seule attaque. Le danger n'est pas un entretien fixe, mais la distance : chaque nouvelle ville ajoutée au front est un lieu de plus où laisser des troupes.
 
 ## Une ville lointaine vaut-elle le coup ?
 

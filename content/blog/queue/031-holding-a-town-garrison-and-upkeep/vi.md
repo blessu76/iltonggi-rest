@@ -16,7 +16,7 @@ Một thành không có quân chỉ là một đường trên bản đồ. Quân
 
 ## Vì sao tuyến mỏng đứt
 
-Quân không tự đi. Đi giữa hai thành kề tốn một hành động, đi xa tốn hai, nên một thành chỉ có vài người là thành mà địch chiếm trong một đòn. Nguy hiểm không nằm ở chi phí cố định, mà ở khoảng cách: mỗi thành mới bạn thêm vào tuyến đầu là thêm một chỗ phải để quân.
+Quân không tự đi. Đi giữa hai thành kề tốn một hành động, đi xa tốn hai, nên một thành chỉ có vài người có thể bị địch chiếm trong một đòn. Nguy hiểm không nằm ở chi phí cố định, mà ở khoảng cách: mỗi thành mới bạn thêm vào tuyến đầu là thêm một chỗ phải để quân.
 
 ## Một thành xa có đáng không?
 

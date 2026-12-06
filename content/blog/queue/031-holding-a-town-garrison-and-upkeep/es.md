@@ -16,7 +16,7 @@ Un pueblo sin tropas es solo una línea en el mapa. Las tropas que dejas en un p
 
 ## Por qué se rompe una línea delgada
 
-Las tropas no se mueven solas. Un movimiento entre vecinos cuesta una acción y un movimiento largo cuesta dos, así que un pueblo con unos pocos hombres es un pueblo que el enemigo toma en un solo ataque. El peligro no es un mantenimiento fijo, sino la distancia: cada pueblo nuevo que sumas al frente es un lugar más donde dejar tropas.
+Las tropas no se mueven solas. Un movimiento entre vecinos cuesta una acción y un movimiento largo cuesta dos, así que un pueblo con unos pocos hombres puede caer ante el enemigo en un solo ataque. El peligro no es un mantenimiento fijo, sino la distancia: cada pueblo nuevo que sumas al frente es un lugar más donde dejar tropas.
 
 ## ¿Vale un pueblo lejano?
 

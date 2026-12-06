@@ -16,7 +16,7 @@ Eine Stadt ohne Truppen ist nur eine Linie auf der Karte. Truppen, die du in ein
 
 ## Warum eine dünne Linie reißt
 
-Truppen bewegen sich nicht von selbst. Ein Zug zwischen Nachbarn kostet eine Aktion, ein weiter Zug kostet zwei, also ist eine Stadt mit nur wenigen Männern eine Stadt, die der Feind in einem einzigen Angriff nimmt. Die Gefahr ist kein fester Unterhalt, sondern die Entfernung: jede neue Stadt, die du der Front hinzufügst, ist ein Ort mehr, an dem Truppen bleiben müssen.
+Truppen bewegen sich nicht von selbst. Ein Zug zwischen Nachbarn kostet eine Aktion, ein weiter Zug kostet zwei, also ist eine Stadt mit nur wenigen Männern eine Stadt, die der Feind in einem einzigen Angriff nehmen kann. Die Gefahr ist kein fester Unterhalt, sondern die Entfernung: jede neue Stadt, die du der Front hinzufügst, ist ein Ort mehr, an dem Truppen bleiben müssen.
 
 ## Ist eine ferne Stadt es wert?
 
