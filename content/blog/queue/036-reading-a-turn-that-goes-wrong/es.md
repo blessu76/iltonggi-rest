@@ -12,21 +12,21 @@ Iltonggi no esconde un mal turno tras un muro de números. Cuando algo va mal, e
 
 ## Las señales que envía un turno
 
-Un intercambio perdedor rara vez ocurre en un instante silencioso. Las bajas se ven frente a las fuerzas que enviaste, aparece una opción de retirada en el borde del combate, y un reino que rompió una alianza lo marca en la pantalla de diplomacia. Antes de pulsar Fin del turno, conviene mirar los tres lugares donde aparecen: el panel de batalla, el mapa junto a tu frontera y tu lista de aliados.
+Un intercambio perdedor rara vez ocurre en un instante silencioso. Las bajas se ven grandes frente a las fuerzas que enviaste, aparece una opción de retirada en el borde del combate mientras mandas en persona, y solo si tienes un pueblo vecino tuyo al que replegarte. Un reino que rompió una alianza lo marca en la pantalla de diplomacia. Antes de pulsar Fin de turno, conviene mirar los tres lugares donde aparecen: el panel de batalla, el mapa junto a tu frontera y tu lista de aliados.
 
 ## Qué te dice un recuento bajo de acciones
 
-Cuando te queda una acción y un movimiento largo está bloqueado, el juego te dice que el turno está casi gastado. Es una señal para hacer ahora lo pequeño y seguro y guardar el empuje para mañana, en vez de forzar una marcha que llegue sin apoyo. Un turno que terminas con la línea intacta rara vez es un turno perdido.
+Cuando te queda una acción y un movimiento largo está bloqueado, el juego te dice que el turno está casi gastado. Es una señal para hacer ahora lo pequeño y seguro y guardar el empuje para el siguiente turno, en vez de forzar una marcha que llegue sin apoyo. Un movimiento largo cuesta dos acciones. Un turno que terminas con la línea intacta rara vez es un turno perdido.
 
 ## Leer una pelea perdida antes de comprometerte
 
-Si una pelea parece perdida antes de empezar, retirarse y salvar a la mitad de tus tropas es una jugada, no un fracaso. La opción de retirada no es una pantalla de castigo; es una herramienta que el juego ofrece a propósito. Saber cuándo no luchar es la otra mitad de saber cuándo hacerlo.
+Si una pelea parece perdida antes de empezar, retirarse y preservar parte de tu fuerza restante es una jugada, no un fracaso. Cuánto conservas depende de la fuerza que te quedaba. La opción de retirada no es una pantalla de castigo; es una herramienta que el juego ofrece a propósito. Saber cuándo no luchar es la otra mitad de saber cuándo hacerlo.
 
 ## Preguntas frecuentes
 
 ### ¿Cómo sé que un turno va mal?
 
-Vigila tres señales: bajas que superan lo que enviaste, un aviso de retirada y pueblos dejados finos tras un empuje largo. Cualquiera de ellas es motivo para bajar el ritmo un turno.
+Vigila tres señales: bajas grandes frente a lo que enviaste, un aviso de retirada y pueblos dejados finos tras un empuje largo. Cualquiera de ellas es motivo para bajar el ritmo un turno.
 
 ### ¿Retirarse es alguna vez un error?
 

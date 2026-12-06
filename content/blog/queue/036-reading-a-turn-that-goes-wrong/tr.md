@@ -12,21 +12,21 @@ Iltonggi kötü bir turu bir sayı duvarının arkasına saklamaz. Bir şey ters
 
 ## Bir turun gönderdiği işaretler
 
-Kaybedilen bir çarpışma nadiren tek bir sessiz anda olur. Kayıplar gönderdiğin kuvvetlerin karşısında görünür, çarpışmanın kenarında bir geri çekilme seçeneği belirir ve bir ittifakı bozan krallık bunu diplomasi ekranında işaretler. Turu Bitir'e basmadan önce, bunların göründüğü üç yere bakmaya değer: savaş paneli, sınırın boyunca uzanan harita ve müttefik listesi.
+Kaybedilen bir çarpışma nadiren tek bir sessiz anda olur. Kayıplar gönderdiğin kuvvetlerin karşısında büyük görünür, çarpışmanın kenarında bir geri çekilme seçeneği bizzat komuta ederken belirir ve yalnızca geri çekilebileceğin komşu bir kendi kasaban varsa çıkar. Bir ittifakı bozan krallık bunu diplomasi ekranında işaretler. Turu Bitir'e basmadan önce, bunların göründüğü üç yere bakmaya değer: savaş paneli, sınırın boyunca uzanan harita ve müttefik listesi.
 
 ## Düşük bir eylem sayısı sana ne söyler
 
-Bir eylemin kaldığında ve uzun bir hamle engellendiğinde oyun sana turun neredeyse tükendiğini söylüyor. Bu, şimdi küçük ve güvenli olanı yapıp itişi yarına saklama işaretidir; desteksiz varan bir yürüyüşü zorlamak yerine. Hattını sağlam bitirdiğin bir tur nadiren boşa gitmiş bir turdur.
+Bir eylemin kaldığında ve uzun bir hamle engellendiğinde oyun sana turun neredeyse tükendiğini söylüyor. Bu, şimdi küçük ve güvenli olanı yapıp itişi sonraki tura saklama işaretidir; desteksiz varan bir yürüyüşü zorlamak yerine. Uzun bir hamle iki eylem tutar. Hattını sağlam bitirdiğin bir tur nadiren boşa gitmiş bir turdur.
 
 ## Bağlanmadan önce kaybedilen bir çarpışmayı okumak
 
-Bir çarpışma başlamadan önce kötü kaybedilmiş görünüyorsa, geri çekilip askerinin yarısını kurtarmak bir hamledir, başarısızlık değil. Geri çekilme seçeneği bir ceza ekranı değil; oyunun kasten sunduğu bir araçtır. Ne zaman savaşmayacağını bilmek, ne zaman savaşacağını bilmenin diğer yarısıdır.
+Bir çarpışma başlamadan önce kötü kaybedilmiş görünüyorsa, geri çekilip elinde kalan kuvvetin bir kısmını korumak bir hamledir, başarısızlık değil. Ne kadarını koruduğun, elinde kalan kuvvete bağlıdır. Geri çekilme seçeneği bir ceza ekranı değil; oyunun kasten sunduğu bir araçtır. Ne zaman savaşmayacağını bilmek, ne zaman savaşacağını bilmenin diğer yarısıdır.
 
 ## Sık sorulan sorular (FAQ)
 
 ### Bir turun kötüye gittiğini nasıl anlarım?
 
-Üç işarete dikkat et: gönderdiğini aşan kayıplar, bir geri çekilme uyarısı ve uzun bir itişten sonra geride ince bırakılan kasabalar. Herhangi biri, bir tur yavaşlamak için bir sebeptir.
+Üç işarete dikkat et: gönderdiğine kıyasla büyük kayıplar, bir geri çekilme uyarısı ve uzun bir itişten sonra geride ince bırakılan kasabalar. Herhangi biri, bir tur yavaşlamak için bir sebeptir.
 
 ### Geri çekilmek bazen bir hata mı olur?
 

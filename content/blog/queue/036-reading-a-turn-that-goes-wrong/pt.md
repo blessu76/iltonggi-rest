@@ -12,21 +12,21 @@ O Iltonggi não esconde um turno mau atrás de um muro de números. Quando algo 
 
 ## Os sinais que um turno envia
 
-Uma troca perdida raramente acontece num instante silencioso. As perdas aparecem face às forças que enviaste, surge uma opção de recuo na borda do combate, e um reino que quebrou uma aliança marca-o no ecrã de diplomacia. Antes de premir Fim do turno, vale a pena olhar para os três lugares onde isto aparece: o painel de batalha, o mapa junto à tua fronteira e a tua lista de aliados.
+Uma troca perdida raramente acontece num instante silencioso. As perdas aparecem grandes face às forças que enviaste, surge uma opção de recuo na borda do combate enquanto comandas em pessoa, e só se tiveres uma povoação vizinha tua para recuar. Um reino que quebrou uma aliança marca-o no ecrã de diplomacia. Antes de premir Fim do turno, vale a pena olhar para os três lugares onde isto aparece: o painel de batalha, o mapa junto à tua fronteira e a tua lista de aliados.
 
 ## O que te diz uma contagem baixa de ações
 
-Quando te resta uma ação e um movimento longo está bloqueado, o jogo está a dizer-te que o turno está quase gasto. É um sinal para fazer agora o pequeno e seguro e guardar o avanço para amanhã, em vez de forçar uma marcha que chega sem apoio. Um turno que terminas com a linha intacta raramente é um turno perdido.
+Quando te resta uma ação e um movimento longo está bloqueado, o jogo está a dizer-te que o turno está quase gasto. É um sinal para fazer agora o pequeno e seguro e guardar o avanço para o próximo turno, em vez de forçar uma marcha que chega sem apoio. Um movimento longo custa duas ações. Um turno que terminas com a linha intacta raramente é um turno perdido.
 
 ## Ler uma luta perdida antes de te comprometeres
 
-Se uma luta parece perdida antes de começar, recuar e salvar metade das tuas tropas é uma jogada, não um fracasso. A opção de recuo não é um ecrã de castigo; é uma ferramenta que o jogo oferece de propósito. Saber quando não lutar é a outra metade de saber quando lutar.
+Se uma luta parece perdida antes de começar, recuar e preservar parte da tua força restante é uma jogada, não um fracasso. Quanto guardas depende da força que tinhas. A opção de recuo não é um ecrã de castigo; é uma ferramenta que o jogo oferece de propósito. Saber quando não lutar é a outra metade de saber quando lutar.
 
 ## Perguntas frequentes
 
 ### Como sei que um turno está a correr mal?
 
-Vigia três sinais: perdas que superam o que enviaste, um aviso de recuo e povoações deixadas finas após um avanço longo. Qualquer um deles é razão para abrandar um turno.
+Vigia três sinais: perdas grandes face ao que enviaste, um aviso de recuo e povoações deixadas finas após um avanço longo. Qualquer um deles é razão para abrandar um turno.
 
 ### Recuar é alguma vez um erro?
 
