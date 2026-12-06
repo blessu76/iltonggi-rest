@@ -1,14 +1,14 @@
 ---
-title: Những năm chấm dứt thế giằng co
-description: Tóm tắt ngắn những năm ba nước hợp nhất, bối cảnh mà Iltonggi lấy dùng.
+title: Từ giằng co đến một nước: những năm chấm dứt thế cân bằng
+description: Phác thảo ngắn những năm ba nước hợp nhất, bối cảnh mà Iltonggi lấy dùng.
 slug: from-standoff-to-one-kingdom
 lang: vi
 date: 2026-12-09
-copy_review: iris 2026-12-09
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi lấy bối cảnh một quãng dài của thời Tam Quốc, và mấy thập niên cuối thuộc những năm bận rộn nhất. Bài này lướt qua những năm ba nước trở thành một, làm nền cho điều trò chơi khai thác. Đây là nét phác ngắn, không phải sử đầy đủ, và nơi ghi chép mỏng trò chơi cũng đánh dấu chưa kiểm chứng.
+Iltonggi lấy bối cảnh một quãng dài của thời Tam Quốc, và mấy thập niên cuối thuộc những năm bận rộn nhất. Bài này lướt qua những năm ba nước trở thành một, làm nền cho điều trò chơi khai thác. Đây là nét phác ngắn, không phải sử đầy đủ, và nơi ghi chép mỏng trò chơi cũng đánh dấu chưa kiểm chứng. Iltonggi vẫn đang phát triển.
 
 ## Thế giằng co dài lâu
 
@@ -16,7 +16,7 @@ Suốt phần lớn thời ấy, ba nước giữ thế cân bằng: một ở b
 
 ## Những năm chấm dứt nó
 
-Giữa thế kỷ thứ bảy, thế cân bằng vỡ. Một nước phía nam, được đồng minh bên kia biển giúp, đánh lên bắc và chiếm kinh đô, kết thúc nước đó. Hai bên thắng rồi quay vào nhau, và trong vài năm đồng minh bị đẩy ra, bán đảo do một nước dẫn dắt. Trò chơi lấy từ những năm này cho các hồi cuối: một đồng minh mạnh cũng có thể thành đối thủ, và một loạt thành trì quyết định ai giữ trung tâm.
+Giữa thế kỷ thứ bảy, thế cân bằng vỡ. Một nước phía nam, được đồng minh bên kia biển giúp, trước hết lật đổ nước tây nam vào năm 660, rồi cùng đồng minh ấy đánh lên bắc và chiếm kinh đô phía bắc vào năm 668, kết thúc luôn nước đó. Điều ấy không để lại một nước trên toàn bán đảo: đồng minh chẳng bao lâu quay lại chống người bạn đồng hành, nước phía nam bị đẩy lùi và chủ yếu giữ đất phía nam sông Taedong. Ở phía bắc, một nước mới nổi lên năm 698. Thế là thời ấy khép lại với một nước ở nam và một nước ở bắc, không phải một nước trên tất cả.
 
 ## Trò chơi dùng điều này thế nào
 
@@ -34,4 +34,4 @@ Vì kịch tính của thời ấy nằm ở đó: đồng minh thành đối th
 
 ## Cuối cùng
 
-Mấy thập niên cuối thời Tam Quốc là câu chuyện một thế cân bằng đã vỡ. Trò chơi mượn cung bậc ấy và để bạn diễn bản của mình.
+Mấy thập niên cuối thời Tam Quốc là câu chuyện một thế cân bằng đã vỡ, và về việc những kẻ thắng đã làm gì sau đó. Trò chơi mượn cung bậc ấy và để bạn diễn bản của mình.

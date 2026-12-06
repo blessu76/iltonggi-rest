@@ -1,26 +1,26 @@
 ---
-title: Kafada sayılacak kadar küçük sayılar
-description: Iltonggi sayılarını neden küçük tutar ve bu seçimleri nasıl görünür kılar.
+title: Sayılar neden küçük kalır, kafada sayılacak kadar
+description: Iltonggi'de bir tasarım tercihi: askerleri, eylemleri ve kayıpları oyuncunun düşünebileceği bir aralıkta tutmak.
 slug: why-the-numbers-stay-small
 lang: tr
 date: 2026-12-10
-copy_review: iris 2026-12-10
+copy_review: pending
 translation_of: en
 ---
 
-Çoğu strateji oyunu sayıları devasa büyütür, sonra o duvara güvenmeni ister. Iltonggi tersini yapar: sayıları kafanda tutabileceğin kadar küçük tutar. Bu yazı nedenini ve küçük sayıların oyuncuya ne verdiğini anlatır. Bu bir tasarım tercihidir, söz değil; değerler geliştirme aşamasındandır ve değişebilir.
+Çoğu strateji oyunu sayıları devasa büyütür, sonra o duvara güvenmeni ister. Iltonggi tersini yapar: sayıları kafanda tutabileceğin kadar küçük tutar. Bu yazı nedenini ve küçük sayıların oyuncuya ne verdiğini anlatır. Bu bir tasarım tercihidir, söz değil; değerler geliştirme aşamasındandır ve değişebilir. Iltonggi hâlâ geliştiriliyor.
 
 ## Hayal edebildiğin bir sayı
 
-Yüz binler bir çatışmayı belirlediğinde sayıyı okumayı bırakıp çubuğa güvenirsin. Yüzler belirlediğinde bir kasabanın yarattığı farkı hissedersin. Küçük bir aralık, bir kasabanın askerini, gönderdiği yiyeceği ve bir savaşın kaybını grafik olmadan karşılaştırılabilir bir yerde tutar.
+Bir çatışma onluk veya bir iki yüzlük sayımlarla belirlendiğinde, bir kasabanın garnizonu hayal edebildiğin bir şeydir: sınırda birkaç kasaba, her biri onlarla asker tutar. Daha büyük bir kasaba tur başına daha çok toplar ve daha çok tutabilir, ama tüm tahta bir bakışta karşılaştırdığın bir aralıkta kalır. İki kasabaya bakar, grafik açmadan hangisinin daha güçlü olduğunu görürsün.
 
 ## Küçük sayılar seçimleri görünür kılar
 
-Bir kasaba iki yüz, bir diğeri üç veriyorsa hangisinin önce alınacağını hemen görürsün. Aynı seçim altı haneye saklansaydı fark kaybolurdu. Küçük sayılar güçlü bir hamleyle zayıf bir hamle arasındaki açıklığı görecek kadar geniş tutar; bu da seçmeyi seçme gibi hissettirir.
+Bir kasabanın büyüklüğü tur başına kaç asker topladığını belirler: en küçüğü bir ekler, daha büyük bir kasaba daha çok ekler, iyi gelişmiş bir kasaba daha da çok ekler. Basamaklar bir veya iki olduğunda hangi kasabanın önce geliştirileceğini hemen görürsün. Aynı seçim iki altı haneli toplam arasındaki farka saklansaydı, o açıklık yok olurdu. Küçük sayılar güçlü bir hamleyle zayıf bir hamle arasındaki açıklığı görecek kadar geniş tutar; bu da seçmeyi seçme gibi hissettirir.
 
 ## Sayılar nerede yaşar
 
-Haritanın yaşadığı yerde yaşarlar: bir kasabanın garnizonu, taşıdığı yiyecek, bir turda sahip olduğun eylemler ve bir yürüyüşün uzunluğu. Hepsi bir elin sayacağı yüzler mertebesine yakın durur. Bir değer büyümek zorundaysa, hissedemediğin düzgün bir eğriyle değil, adını koyabildiğin basamaklarla büyür.
+Haritanın yaşadığı yerde yaşarlar: bir kasabanın garnizonu, bir turda sahip olduğun eylemler ve bir yürüyüşün ne kadar eriştiği. Hepsi kafanda sayacağın bir mertebeye yakın durur. Bir değer büyüyebiliyorsa, hissedemediğin düzgün bir eğriyle değil, adını koyabildiğin basamaklarla büyür.
 
 ## Sık sorulan sorular
 

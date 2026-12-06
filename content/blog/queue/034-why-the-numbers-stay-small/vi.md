@@ -1,26 +1,26 @@
 ---
-title: Những con số nhỏ, đủ để tính trong đầu
-description: Vì sao Iltonggi giữ con số nhỏ và điều đó khiến lựa chọn hiện rõ thế nào.
+title: Vì sao những con số vẫn nhỏ, đủ để tính trong đầu
+description: Một chọn lựa thiết kế ở Iltonggi: giữ quân, hành động và tổn thất trong tầm người chơi suy được.
 slug: why-the-numbers-stay-small
 lang: vi
 date: 2026-12-10
-copy_review: iris 2026-12-10
+copy_review: pending
 translation_of: en
 ---
 
-Nhiều game chiến thuật phình con số lên khổng lồ rồi bảo bạn tin vào bức tường số ấy. Iltonggi đi ngược lại: giữ con số đủ nhỏ để bạn mang trong đầu. Bài này giải thích vì sao và con số nhỏ cho người chơi điều gì. Đây là một chọn lựa thiết kế, không phải lời hứa, và các con số là của bản đang phát triển, có thể thay đổi.
+Nhiều game chiến thuật phình con số lên khổng lồ rồi bảo bạn tin vào bức tường số ấy. Iltonggi đi ngược lại: giữ con số đủ nhỏ để bạn mang trong đầu. Bài này giải thích vì sao và con số nhỏ cho người chơi điều gì. Đây là một chọn lựa thiết kế, không phải lời hứa, và các con số là của bản đang phát triển, có thể thay đổi. Iltonggi vẫn đang phát triển.
 
 ## Một con số bạn hình dung được
 
-Khi hàng trăm nghìn quyết định trận đánh, bạn thôi đọc con số và bắt đầu tin vào thanh. Khi hàng trăm quyết định, bạn cảm được khác biệt một thị trấn tạo ra. Khoảng nhỏ khiến quân của một thị trấn, lương nó gửi đi và tổn thất một trận đều nằm trong tầm so sánh mà không cần biểu đồ.
+Khi một trận đánh được định bởi số đếm hàng chục hay một hai trăm, quân đồn trú của một thành là điều bạn hình dung được: vài thành trên một biên giới, mỗi thành mang quân trong khoảng chục. Một thành lớn hơn tập hợp nhiều hơn mỗi lượt và giữ được nhiều hơn, nhưng cả bàn cờ vẫn nằm trong tầm bạn so sánh trong nháy mắt. Bạn nhìn hai thành và biết cái nào mạnh hơn mà không cần mở biểu đồ.
 
 ## Con số nhỏ làm lựa chọn hiện rõ
 
-Nếu một thành cho hai trăm và thành khác cho ba, bạn thấy ngay nên chiếm cái nào trước. Nếu lựa chọn ấy ẩn trong sáu chữ số, khác biệt biến mất. Con số nhỏ giữ khoảng cách giữa nước mạnh và nước yếu đủ rộng để thấy, và đó là điều khiến chọn lựa ra dáng chọn lựa.
+Cỡ của một thành định nó tập hợp bao nhiêu quân mỗi lượt: thành nhỏ nhất thêm một, thành lớn hơn thêm nhiều hơn, và thành phát triển tốt thêm nhiều hơn nữa. Khi bậc là một hay hai, bạn thấy ngay nên phát triển thành nào trước. Nếu lựa chọn ấy ẩn trong khoảng cách giữa hai tổng sáu chữ số, khoảng ấy sẽ biến mất. Con số nhỏ giữ khoảng cách giữa nước mạnh và nước yếu đủ rộng để thấy, và đó là điều khiến chọn lựa ra dáng chọn lựa.
 
 ## Con số sống ở đâu
 
-Chúng sống cùng chỗ với bản đồ: quân đồn trú của thành, lương nó mang, hành động trong một lượt, và độ dài một chặng hành quân. Tất cả giữ gần mức đếm được bằng một bàn tay trăm. Nơi một giá trị phải lớn lên, nó lớn theo bậc bạn gọi tên được, không phải đường cong mượt bạn không cảm được.
+Chúng sống cùng chỗ với bản đồ: quân đồn trú của thành, hành động bạn có trong một lượt, và một chặng hành quân với tới đâu. Tất cả giữ gần mức bạn đếm được trong đầu. Nơi một giá trị có thể lớn lên, nó lớn theo bậc bạn gọi tên được, không phải đường cong mượt bạn không cảm được.
 
 ## Câu hỏi thường gặp
 

@@ -1,37 +1,37 @@
 ---
-title: Ein Feldzug hat seine Jahreszeit
-description: Wie die Jahreszeit einen Feldzug in Iltonggi berührt: Ernte, Nachschub und Planen nach dem Kalender.
+title: Die Jahreszeiten eines Feldzugs: Winter, Monsun und der lange Marsch
+description: Wie Winter und Regenzeit Nachschub und lange Märsche in Iltonggi berühren, und wie du darum herum planst.
 slug: seasons-and-the-farming-calendar
 lang: de
 date: 2026-12-08
-copy_review: iris 2026-12-08
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi hat keine Winteruhr, die du beobachten musst, doch das Spiel behandelt die Jahreszeit als etwas, das ein Feldzug spürt. Ernten, Flusspegel und lange Märsche hängen von der Zeit ab, und ein Plan, der in einer Jahreszeit wirkt, kann in einer anderen stocken. Dieser Text sammelt, wie der Kalender das Spiel berührt und wie du danach planst. Die Werte stammen aus der Entwicklung und können sich ändern.
+Iltonggi hat keine Winteruhr, die du sekundengenau beobachten musst, doch die Jahreszeit reicht dennoch in einen Feldzug hinein. Eine Jahreszeit hebt oder senkt einen Angriff ein wenig, und in manchen Akten mehr: Der Winter schneidet die Truppen, die eine Region sammeln kann, und die Regenzeit verkürzt einen langen Marsch. Dieser Text sammelt, wo das Jahr das Spiel berührt und wie du darum herum planst. Die Werte stammen aus der Entwicklung und können sich ändern.
 
-## Ein Feldzug hat eine Jahreszeit
+## Eine Jahreszeit verändert einen Kampf ein wenig
 
-Ein Krieg ist selten ein langer Stoß. Truppen müssen essen, und sie zu ernähren ist nach der Ernte leichter als davor. Rund um die Ernte können die Städte mehr abgeben; in mageren Wochen weniger. Darum kommt ein Feldzug direkt nach der Ernte weiter als einer mit leeren Speichern.
+Die Jahreszeit, in der du bist — aus dem echten Datum gelesen — schiebt den Kampf. Der Winter arbeitet gegen den Angreifer: Ein Winterangriff ist etwas schwächer als derselbe Angriff im Sommer, es sei denn, die Macht ist für die Kälte gerüstet. Regen, Schnee und Nebel beugen die Chancen ebenfalls ein wenig, und der Verteidiger gewinnt etwas, wenn das Wetter schlecht wird. Nichts davon entscheidet einen Kampf allein, doch über einen langen Feldzug summiert es sich.
 
-## Warum ein langer Marsch später teurer ist
+## Winter kann den Nachschub einer Region schneiden
 
-Je weiter ein Marsch von seiner Startjahreszeit entfernt ist, desto dünner wird die Nachschublinie. Eine in guten Wochen entsandte Macht reist weit und isst noch. Dieselbe Macht spät entsandt mag vor der Ankunft knapp werden. Frage beim Planen nicht nur wie weit, sondern wann.
+In manchen Akten beißt das Jahr tiefer. In den Winterrunden können bestimmte nördliche Regionen nur einen Teil der Truppen sammeln, die sie sonst sammeln würden, sodass eine Stadt, die im Sommer gut wirbt, sich im Winter langsamer füllt. Die Runden laufen im Zyklus: Der Winter kommt jede sechste Runde und dauert zwei, also sind die Runden fünf und sechs, dann elf und zwölf, die kalten. Wer den Zyklus zählt, wirbt weiter, wo die Kälte nicht hinreicht.
 
-## Nach dem Kalender planen
+## Die Regenzeit verkürzt den langen Marsch
 
-Eine einfache Regel: den großen Stoß für die fetten Wochen und die stille Arbeit (Aufklären, Bauen, Werben) für die mageren. Wird die Jahreszeit ungünstig, ist es oft besser, eine bestehende Linie zu halten, als eine neue zu öffnen, die du nicht ernähren kannst.
+Ein Akt bringt eine Regenzeit, die zwei Runden von je sechs dauert. Solange sie hält, erreicht ein ferner Marsch durch dein eigenes Land weniger Städte als sonst, sodass ein Zug, den du in den trockenen Runden machen würdest, außer Reichweite bleibt, bis der Regen vorüber ist. Die Gewohnheit, die all das abdeckt, ist einfach: Frage vor einem langen Stoß, welche Jahreszeit ist und ob das Jahr gerade wendet.
 
 ## Häufige Fragen
 
 ### Ändert die Jahreszeit die Karte?
 
-Sie ändert eher, was deine Städte abgeben können, als die Karte. Das Land bleibt, doch das Essen, das ein Feldzug daraus zieht, steigt und fällt.
+Sie ändert eher, was das Jahr deinen Städten nimmt, als die Karte selbst. Das Land bleibt, doch das Sammeln einer Region und die Reichweite eines fernen Marsches steigen und fallen mit der Jahreszeit.
 
-### Sollte ich nach der Ernte immer angreifen?
+### Sollte ich immer im Sommer angreifen?
 
-Nicht immer. Ein Nachbar mag dann auch am stärksten sein. Nutze die Jahreszeit als einen Faktor neben Gelände und Feind.
+Nicht immer. Ein Nachbar mag dann auch bereiter sein, und der Winter schneidet nur manche Regionen. Nutze die Jahreszeit als einen Faktor neben Gelände und Feind, nicht als den einzigen.
 
 ## Zum Schluss
 
-Plane nach Jahreszeit und Straße, und deine Truppen kommen öfter gesättigt an.
+Plane einen Feldzug nach Jahreszeit und Straße, und deine Truppen kommen öfter dort an, wo sie halten können.

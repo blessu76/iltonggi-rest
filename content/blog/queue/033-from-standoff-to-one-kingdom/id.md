@@ -1,14 +1,14 @@
 ---
-title: Tahun-tahun yang mengakhiri kebuntuan
-description: Ringkas tahun ketika tiga kerajaan menjadi satu, latar yang diambil Iltonggi.
+title: Dari kebuntuan ke satu kerajaan: tahun-tahun yang mengakhiri keseimbangan
+description: Rangka singkat tahun-tahun ketika tiga kerajaan menjadi satu, latar yang diambil Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: id
 date: 2026-12-09
-copy_review: iris 2026-12-09
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi berlatar rentang panjang zaman Tiga Kerajaan, dan dasawarsa terakhirnya termasuk yang paling sibuk. Tulisan ini menelusuri tahun-tahun ketika tiga kerajaan menjadi satu, sebagai latar apa yang diambil permainan. Ini rangka singkat, bukan sejarah lengkap, dan bila catatannya tipis permainan menandainya belum terverifikasi.
+Iltonggi berlatar rentang panjang zaman Tiga Kerajaan, dan dasawarsa terakhirnya termasuk yang paling sibuk. Tulisan ini menelusuri tahun-tahun ketika tiga kerajaan menjadi satu, sebagai latar apa yang diambil permainan. Ini rangka singkat, bukan sejarah lengkap, dan bila catatannya tipis permainan menandainya belum terverifikasi. Iltonggi masih dalam pengembangan.
 
 ## Kebuntuan panjang
 
@@ -16,7 +16,7 @@ Sepanjang zaman itu tiga kerajaan menjaga keseimbangan kasar: satu di utara, sat
 
 ## Tahun yang mengakhirinya
 
-Pada pertengahan abad ketujuh keseimbangan itu pecah. Sebuah kerajaan selatan, dibantu sekutu seberang laut, menyerang ke utara dan merebut ibu kotanya, mengakhiri kerajaan itu. Dua pemenang lalu saling berhadapan, dan dalam beberapa tahun sekutu itu diusir dan semenanjung dipimpin satu kerajaan. Permainan mengambil dari tahun-tahun ini untuk babak akhirnya: sekutu kuat yang bisa juga menjadi saingan, dan rentetan benteng yang menentukan siapa memegang pusat.
+Pada pertengahan abad ketujuh keseimbangan itu pecah. Sebuah kerajaan selatan, dibantu sekutu seberang laut, lebih dulu meruntuhkan kerajaan barat daya pada 660, lalu menyerang ke utara bersama sekutu yang sama dan merebut ibu kota utara pada 668, mengakhiri kerajaan itu juga. Itu tidak menyisakan satu kerajaan atas seluruh semenanjung: sekutu itu segera berbalik melawan rekannya, kerajaan selatan dipukul mundur dan terutama mempertahankan tanah di selatan Taedong. Di utara, sebuah kerajaan baru muncul pada 698. Maka zaman itu ditutup dengan satu kerajaan di selatan dan satu di utara, bukan satu atas semuanya.
 
 ## Bagaimana permainan memakainya
 
@@ -34,4 +34,4 @@ Karena di situlah drama zaman itu: sekutu yang menjadi saingan, dan keputusan ya
 
 ## Akhir kata
 
-Dasawarsa terakhir zaman Tiga Kerajaan adalah kisah keseimbangan yang pecah. Permainan meminjam alurnya dan membiarkanmu memainkan versimu sendiri.
+Dasawarsa terakhir zaman Tiga Kerajaan adalah kisah keseimbangan yang pecah, dan tentang apa yang lalu dilakukan para pemenang. Permainan meminjam alurnya dan membiarkanmu memainkan versimu sendiri.

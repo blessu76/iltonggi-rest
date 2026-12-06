@@ -1,37 +1,37 @@
 ---
-title: Ler um turno que dá errado
-description: O que Iltonggi te diz quando um turno azeda, e o que fazer a respeito.
+title: Ler um turno que corre mal
+description: Como o Iltonggi sinaliza um turno a correr mal, e o que fazer quanto a isso.
 slug: reading-a-turn-that-goes-wrong
 lang: pt
 date: 2026-12-12
-copy_review: iris 2026-12-12
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi não esconde um turno ruim atrás de um muro de números. Quando algo dá errado, o jogo tenta dizer isso com clareza, e a habilidade está em ler esses sinais antes que o turno acabe. Este texto reúne o que o jogo te diz quando um turno azeda e o que fazer então. Os valores são de desenvolvimento e podem mudar; é uma direção, não uma regra fixa.
+O Iltonggi não esconde um turno mau atrás de um muro de números. Quando algo corre mal, o jogo procura dizê-lo com clareza, e a perícia está em ler esses sinais antes de o turno acabar. Este artigo reúne o que o jogo te diz quando um turno se torce e o que fazer quanto a isso. Os valores vêm do desenvolvimento e podem mudar; é uma orientação, não uma regra fixa.
 
 ## Os sinais que um turno envia
 
-Uma troca perdida raramente cai num instante silencioso. As perdas aparecem contra as forças que você enviou, surge uma opção de recuo na borda do combate, e um reino que rompeu uma aliança o marca na tela de diplomacia. Antes de apertar Fim do Turno vale uma olhada nos três lugares onde eles aparecem.
+Uma troca perdida raramente acontece num instante silencioso. As perdas aparecem face às forças que enviaste, surge uma opção de recuo na borda do combate, e um reino que quebrou uma aliança marca-o no ecrã de diplomacia. Antes de premir Fim do turno, vale a pena olhar para os três lugares onde isto aparece: o painel de batalha, o mapa junto à tua fronteira e a tua lista de aliados.
 
-## O que uma contagem baixa de ações diz
+## O que te diz uma contagem baixa de ações
 
-Quando resta uma ação e um movimento longo é bloqueado, o jogo está dizendo que o turno está quase gasto. É um sinal para fazer agora o pequeno e seguro e guardar o avanço para amanhã, em vez de forçar uma marcha que chega sem apoio. Um turno que você termina com tropas ainda alimentadas raramente é um turno perdido.
+Quando te resta uma ação e um movimento longo está bloqueado, o jogo está a dizer-te que o turno está quase gasto. É um sinal para fazer agora o pequeno e seguro e guardar o avanço para amanhã, em vez de forçar uma marcha que chega sem apoio. Um turno que terminas com a linha intacta raramente é um turno perdido.
 
-## Ler uma derrota antes de se comprometer
+## Ler uma luta perdida antes de te comprometeres
 
-Se um combate parece perdido antes de começar, recuar e salvar metade das suas tropas é uma jogada, não um fracasso. A opção de recuo não é uma tela de castigo, mas uma ferramenta que o jogo oferece de propósito. Saber quando não lutar é a outra metade de saber quando sim.
+Se uma luta parece perdida antes de começar, recuar e salvar metade das tuas tropas é uma jogada, não um fracasso. A opção de recuo não é um ecrã de castigo; é uma ferramenta que o jogo oferece de propósito. Saber quando não lutar é a outra metade de saber quando lutar.
 
 ## Perguntas frequentes
 
-### Como sei que um turno está indo mal?
+### Como sei que um turno está a correr mal?
 
-Olhe três sinais: perdas que superam o que você enviou, um aviso de recuo e cidades desguarnecidas atrás de um avanço longo. Qualquer um deles é razão para desacelerar um turno.
+Vigia três sinais: perdas que superam o que enviaste, um aviso de recuo e povoações deixadas finas após um avanço longo. Qualquer um deles é razão para abrandar um turno.
 
 ### Recuar é alguma vez um erro?
 
-Pode ser, se você estava prestes a vencer e o recuo joga isso fora. Leia primeiro a troca: recue quando está perdido, aguente quando está apertado.
+Pode ser, se estavas prestes a ganhar e o recuo deita isso fora. Lê primeiro a troca: recua quando a luta está perdida, aguenta quando está renhida.
 
 ## Para terminar
 
-Um turno que dá errado é informação, não um veredito. Leia os três sinais, faça o pequeno e seguro, e o jogo deixa o resto da campanha nas suas mãos.
+Um turno que corre mal é informação, não um veredicto. Lê os três sinais, faz o pequeno e seguro, e o jogo deixa o resto da campanha nas tuas mãos.

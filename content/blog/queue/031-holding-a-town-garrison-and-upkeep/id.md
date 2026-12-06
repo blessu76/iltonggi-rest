@@ -1,26 +1,26 @@
 ---
-title: Merebut kota itu mudah; menjaganya sulit
-description: Apa biaya menahan sebuah kota di Iltonggi: garnisun, biaya hidup, dan kapan kota jauh layak.
+title: Menahan kota: garnisun dan harga garis yang terlalu panjang
+description: Apa yang dilakukan garnisun di Iltonggi, kenapa garis tipis putus, dan cara menilai kota yang jauh.
 slug: holding-a-town-garrison-and-upkeep
 lang: id
 date: 2026-12-07
-copy_review: iris 2026-12-07
+copy_review: pending
 translation_of: en
 ---
 
-Di Iltonggi menahan sebuah kota punya harga yang jelas. Banyak pemain baru kehilangan wilayah bukan karena pasukan lebih besar, tetapi karena pasukan tipis yang tersebar terlalu jauh. Ini soal garnisun, biaya hidup, dan cara menilai apakah kota jauh layak harganya. Angkanya masih dalam pengembangan dan bisa berubah.
+Menahan kota lebih sulit daripada merebutnya. Iltonggi memperlihatkan dengan jelas apa yang dibutuhkan untuk menahannya. Banyak pemain baru kehilangan wilayah bukan karena pasukan lebih besar, tetapi karena pasukan tipis yang tersebar terlalu jauh. Ini soal apa yang dilakukan garnisun, kenapa garis tipis putus, dan cara menilai kota yang jauh. Angkanya masih dalam pengembangan dan bisa berubah.
 
 ## Untuk apa garnisun
 
-Kota tanpa pasukan hanyalah garis di peta. Garnisun kecil pun mencegah penjarahan, menjaga moral kota, dan memberimu satu atau dua giliran saat serangan sungguhan datang. Kau tidak perlu pasukan besar di mana-mana: garis depan butuh garnisun penuh dan wilayah aman di belakang boleh lebih sedikit.
+Kota tanpa pasukan hanyalah garis di peta. Sekecil apa pun, garnisun mencegah penjarahan, menjaga moral kota, dan memberimu satu atau dua giliran saat serangan sungguhan datang. Kau tidak perlu pasukan besar di mana-mana: garis depan butuh garnisun penuh dan wilayah aman di belakang boleh lebih sedikit.
 
-## Apa arti biaya hidup sebenarnya
+## Kenapa garis tipis putus
 
-Setiap prajurit makan tiap giliran, dan makanannya datang dari kota yang kau miliki. Jika kau merekrut jauh dari pusat, pasukan baru diberi makan oleh garis panjang dan tipis. Jika garis itu terputus, pasukan di sana melemah tanpa bertempur. Jadi sebelum mendorong kota jauh, hitung apakah kota sekitarnya bisa memberi makan pasukan yang kau tinggalkan.
+Pasukan tidak bergerak sendiri. Berbaris butuh aksi, dan kota yang hanya dijaga beberapa orang adalah kota yang bisa direbut musuh dalam satu serangan. Bahayanya bukan biaya tetap, melainkan jarak: setiap kota yang kau dorong jauh dari pangkalan adalah satu tempat lagi untuk meninggalkan pasukan, dan setiap tempat itu menyisakan lebih sedikit orang di tempat serangan sungguhan akan datang.
 
 ## Apakah kota jauh layak?
 
-Layak jika ia duduk di penyeberangan, celah gunung, atau jalan yang kau butuhkan, karena ia menjaga lebih dari dirinya. Jika hanya menambah wilayah, bisa lebih mahal daripada hasilnya: pasukan, makanan, dan perbatasan baru untuk dijaga.
+Layak jika ia berada di perbatasan yang harus kau jaga, atau di dekat tetangga yang sudah kau kenal, karena saat itu ia menjaga lebih dari dirinya. Jika hanya menambah wilayah, bisa lebih mahal daripada hasilnya: pasukan yang kau tinggalkan dan perbatasan baru yang harus dijaga dan tadinya tidak ada.
 
 ## Pertanyaan umum
 
@@ -34,4 +34,4 @@ Pasukan yang terjebak di kota yang jatuh hilang bersamanya. Mundur lebih awal me
 
 ## Akhir kata
 
-Hitung biaya menahan kota sebelum merebutnya, dan garismu bertahan lebih lama.
+Hitung biaya menahan kota sebelum merebutnya, dan garismu bertahan lebih lama serta lebih tebal.

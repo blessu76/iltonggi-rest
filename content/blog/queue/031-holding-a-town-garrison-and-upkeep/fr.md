@@ -1,32 +1,32 @@
 ---
-title: Prendre une ville est facile ; la garder, difficile
-description: Ce que coûte tenir une ville dans Iltonggi : garnison, entretien, et quand une ville lointaine vaut son prix.
+title: Tenir une ville : garnisons et le prix d'une ligne étirée
+description: Ce que fait une garnison dans Iltonggi, pourquoi une ligne mince se rompt, et comment juger une ville lointaine.
 slug: holding-a-town-garrison-and-upkeep
 lang: fr
 date: 2026-12-07
-copy_review: iris 2026-12-07
+copy_review: pending
 translation_of: en
 ---
 
-Dans Iltonggi, tenir une ville a un prix clair. Beaucoup de débutants perdent du terrain non contre une armée plus grande, mais contre une force mince trop étirée. Voici la garnison, l'entretien, et comment juger si une ville lointaine vaut son prix. Les valeurs viennent du développement et peuvent changer.
+Tenir une ville est plus dur que la prendre. Iltonggi montre clairement ce qu'il faut pour la garder. Beaucoup de débutants perdent du terrain non contre une armée plus grande, mais contre une force mince trop étirée. Voici ce que fait une garnison, pourquoi une ligne mince se rompt, et comment juger une ville lointaine. Les valeurs viennent du développement et peuvent changer.
 
 ## À quoi sert une garnison
 
-Une ville sans troupes n'est qu'une ligne sur la carte. Une petite garnison dissuade les razzias, garde la moralité de la ville et vous gagne un tour ou deux face à une vraie attaque. Pas besoin de beaucoup partout : le front veut une garnison pleine, l'arrière sûr peut porter moins.
+Une ville sans troupes n'est qu'une ligne sur la carte. Même petite, une garnison dissuade les razzias, garde la moralité de la ville et vous gagne un tour ou deux face à une vraie attaque. Pas besoin de beaucoup partout : le front veut une garnison pleine, l'arrière sûr peut porter moins.
 
-## Ce que coûte vraiment l'entretien
+## Pourquoi une ligne mince se rompt
 
-Chaque soldat mange à chaque tour, et cette nourriture vient de vos villes. Si vous recrutez loin du centre, les nouvelles troupes sont nourries par une ligne longue et fine. Si elle est coupée, ces troupes s'affaiblissent sans combattre. Avant de pousser une ville au loin, comptez si les villes autour peuvent nourrir les troupes que vous comptez laisser.
+Les troupes ne bougent pas seules. Marcher coûte des actions, et une ville tenue par quelques hommes est une ville que l'ennemi prend en une seule attaque. Le danger n'est pas un entretien fixe, mais la distance : chaque ville poussée loin de votre base est un lieu de plus où laisser des troupes, et chacun de ces lieux laisse moins d'hommes là où la vraie attaque arrivera.
 
 ## Une ville lointaine vaut-elle le coup ?
 
-Elle vaut le coup sur un gué, un col ou une route nécessaire, car elle garde plus qu'elle-même. Si elle n'ajoute que du terrain, elle peut coûter plus qu'elle ne rend : troupes, nourriture et une nouvelle frontière à surveiller.
+Elle vaut le coup sur une frontière que vous devez garder, ou près d'un voisin connu, car elle garde alors plus qu'elle-même. Si elle n'ajoute que du terrain, elle peut coûter plus qu'elle ne rend : des troupes à laisser et une nouvelle frontière à surveiller qui n'existait pas avant.
 
 ## Questions fréquentes
 
 ### Faut-il garder des troupes dans chaque ville ?
 
-Non. Une vraie garnison au front et un intérieur plus fin. Répartir également affaiblit ce qui compte.
+Non. Une vraie garnison au front et un intérieur plus mince. Répartir également affaiblit ce qui compte.
 
 ### Perdre une ville perd-il ses troupes ?
 
@@ -34,4 +34,4 @@ Les troupes prises dans une ville qui tombe sont perdues avec elle. Les retirer 
 
 ## Enfin
 
-Comptez le coût de tenir une ville avant de la prendre, et votre ligne tiendra plus longtemps.
+Comptez le coût de tenir une ville avant de la prendre, et votre ligne tiendra plus longtemps et plus épaisse.

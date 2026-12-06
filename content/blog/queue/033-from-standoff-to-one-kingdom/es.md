@@ -1,14 +1,14 @@
 ---
-title: Los años que cerraron el empate
-description: Un repaso breve de los años en que los tres reinos fueron uno, base que toma Iltonggi.
+title: Del empate a un solo reino: los años que acabaron con el equilibrio
+description: Un esbozo breve de los años en que los tres reinos se hicieron uno, fondo que toma Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: es
 date: 2026-12-09
-copy_review: iris 2026-12-09
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi se sitúa en un largo trecho de la era de los Tres Reinos, y las últimas décadas son de las más agitadas. Este texto recorre los años en que los tres reinos se hicieron uno, como fondo de lo que el juego toma. Es un esbozo breve, no una historia completa, y donde el registro es escaso el juego lo marca como no verificado.
+Iltonggi se sitúa en un largo trecho de la era de los Tres Reinos, y sus últimas décadas son de las más agitadas. Este texto recorre los años en que los tres reinos se hicieron uno, como fondo de lo que el juego toma. Es un esbozo breve, no una historia completa, y donde el registro es escaso el juego lo marca como no verificado. Iltonggi aún está en desarrollo.
 
 ## Un empate duradero
 
@@ -16,7 +16,7 @@ Durante buena parte de la era, tres reinos mantuvieron un equilibrio: uno al nor
 
 ## Los años que lo rompieron
 
-A mediados del siglo séptimo el equilibrio se quebró. Un reino del sur, ayudado por un aliado de allende el mar, atacó al norte y tomó su capital, acabando con ese reino. Los dos vencedores se volvieron entonces uno contra otro, y en pocos años el aliado fue expulsado y la península quedó bajo un solo reino. El juego toma de estos años sus actos finales: un aliado fuerte que también puede volverse rival, y una serie de fortalezas que deciden quién domina el centro.
+A mediados del siglo séptimo el equilibrio se quebró. Un reino del sur, ayudado por un aliado de allende el mar, derribó primero al reino del suroeste en 660 y luego, atacando al norte con el mismo aliado, tomó la capital del norte en 668 y acabó también con ese reino. Eso no dejó un solo reino sobre toda la península: el aliado pronto se volvió contra su socio, el reino del sur fue rechazado y retuvo sobre todo la tierra al sur del Taedong. Al norte, un nuevo reino surgió en 698. Así la era se cerró con un reino en el sur y otro en el norte, no uno solo sobre todo.
 
 ## Cómo lo usa el juego
 
@@ -34,4 +34,4 @@ Porque ahí está el drama de la era: un aliado que se vuelve rival y decisiones
 
 ## Para terminar
 
-Las últimas décadas de los Tres Reinos son la historia de un equilibrio roto. El juego toma ese arco y te deja jugar tu propia versión.
+Las últimas décadas de los Tres Reinos son la historia de un equilibrio roto, y de lo que hicieron luego los vencedores. El juego toma ese arco y te deja jugar tu propia versión.

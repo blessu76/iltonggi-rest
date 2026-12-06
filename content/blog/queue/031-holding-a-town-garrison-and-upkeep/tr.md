@@ -1,26 +1,26 @@
 ---
-title: Bir kasabayı almak kolay, tutmak zor
-description: Iltonggi'de bir kasabayı tutmanın bedeli: garnizon, masraf ve uzak bir kasabanın ne zaman değdiği.
+title: Bir kasabayı tutmak: garnizon ve fazla uzayan hattın bedeli
+description: Iltonggi'de garnizon ne işe yarar, ince bir hat neden kopar ve uzak bir kasaba nasıl değerlendirilir.
 slug: holding-a-town-garrison-and-upkeep
 lang: tr
 date: 2026-12-07
-copy_review: iris 2026-12-07
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi'de bir kasabayı tutmanın açık bir bedeli vardır. Çoğu yeni oyuncu toprağı daha büyük bir orduya değil, çok uzağa yayılmış ince bir güce kaybeder. Bu yazı garnizonu, masrafı ve uzak bir kasabanın bedelini hak edip etmediğini anlatır. Sayılar geliştirme aşamasındandır ve değişebilir.
+Bir kasabayı tutmak, onu almaktan zordur. Iltonggi tutmanın ne gerektirdiğini açıkça gösterir. Çoğu yeni oyuncu toprağı daha büyük bir orduya değil, çok uzağa yayılmış ince bir güce kaybeder. Bu yazı garnizonun ne yaptığını, ince bir hattın neden koptuğunu ve uzak bir kasabanın nasıl değerlendirileceğini anlatır. Sayılar geliştirme aşamasındandır ve değişebilir.
 
 ## Garnizon ne işe yarar
 
-Tropu olmayan bir kasaba haritada sadece bir çizgidir. Küçük bir garnizon akınları caydırır, kasabanın moralini korur ve gerçek bir saldırıda sana bir iki tur kazandırır. Her yerde çok güç gerekmez: cephe tam garnizon ister, güvenli iç bölge daha az taşıyabilir.
+Tropu olmayan bir kasaba haritada sadece bir çizgidir. Küçük de olsa bir garnizon akınları caydırır, kasabanın moralini korur ve gerçek bir saldırıda sana bir iki tur kazandırır. Her yerde çok güç gerekmez: cephe tam garnizon ister, güvenli iç bölge daha az taşıyabilir.
 
-## Masraf gerçekte ne tutar
+## İnce bir hat neden kopar
 
-Her asker her tur yer ve bu yiyecek tuttuğun kasabalardan gelir. Merkezden uzakta asker toplarsan yeni birlikler uzun ve ince bir hatla beslenir. Hat kesilirse oradaki birlikler savaşmadan zayıflar. Bu yüzden bir kasabayı uzağa itmeden önce, çevredeki kasabaların bırakacağın birlikleri besleyip besleyemeyeceğini say.
+Birlikler kendi kendine yürümez. Yürüyüş aksiyon ister, ve sadece birkaç kişinin tuttuğu bir kasabayı düşman tek saldırıda alır. Tehlike sabit bir masraf değil, mesafedir: üssünden uzağa ittiğin her kasaba, birlik bırakılacak bir yer daha demektir ve o yerlerin her biri, gerçek saldırının geleceği yerde daha az adam bırakır.
 
 ## Uzak bir kasaba değer mi?
 
-Bir geçit, bir bel veya ihtiyacın olan bir yol üzerindeyse değer, çünkü o zaman kendinden fazlasını korur. Yalnızca toprak katıyorsa, getirisinden pahalı olabilir: asker, yiyecek ve yeni bir sınır.
+Tutman gereken bir sınırda ya da bilinen bir komşunun yanındaysa değer, çünkü o zaman kendinden fazlasını korur. Yalnızca toprak katıyorsa, getirisinden pahalı olabilir: bırakacağın birlikler ve önceden olmayan yeni bir sınır.
 
 ## Sık sorulan sorular
 
@@ -34,4 +34,4 @@ Düşen kasabada sıkışan askerler onunla kaybolur. Erken çekilmek çoğunu k
 
 ## Son olarak
 
-Almadan önce tutmanın bedelini sayarsan hattın daha uzun dayanır.
+Almadan önce tutmanın bedelini sayarsan hattın daha uzun ve daha kalın dayanır.

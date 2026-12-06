@@ -1,26 +1,26 @@
 ---
-title: Des nombres assez petits pour la tête
-description: Pourquoi Iltonggi garde ses chiffres petits et comment cela rend les choix visibles.
+title: Pourquoi les chiffres restent petits, assez pour les compter de tête
+description: Un choix de conception dans Iltonggi : garder troupes, actions et pertes dans un ordre que le joueur peut raisonner.
 slug: why-the-numbers-stay-small
 lang: fr
 date: 2026-12-10
-copy_review: iris 2026-12-10
+copy_review: pending
 translation_of: en
 ---
 
-Beaucoup de jeux de stratégie gonflent des nombres énormes puis vous demandent de faire confiance à ce mur. Iltonggi fait l'inverse : il garde ses nombres assez petits pour les tenir en tête. Ce texte explique pourquoi et ce que de petits nombres donnent au joueur. C'est un choix de conception, pas une promesse, et les chiffres viennent du développement et peuvent changer.
+Beaucoup de jeux de stratégie gonflent des nombres énormes puis vous demandent de faire confiance à ce mur. Iltonggi fait l'inverse : il garde ses nombres assez petits pour les tenir en tête. Ce texte explique pourquoi et ce que de petits nombres donnent au joueur. C'est un choix de conception, pas une promesse, et les chiffres viennent du développement et peuvent changer. Iltonggi est encore en développement.
 
 ## Un nombre que vous imaginez
 
-Quand des centaines de milliers décident un combat, vous cessez de lire le nombre et faites confiance à la barre. Quand des centaines décident, vous sentez la différence qu'apporte une ville. Une petite échelle laisse les troupes d'une ville, la nourriture qu'elle envoie et la perte d'une bataille dans un ordre comparable sans graphique.
+Quand un combat se décide par des comptes de dizaines ou d'une ou deux centaines, la garnison d'une ville est quelque chose que vous imaginez : quelques villes sur une frontière, chacune avec des troupes dans les dizaines. Une ville plus grande rassemble plus par tour et peut tenir plus, mais tout le plateau tient dans un ordre que vous comparez d'un coup d'œil. Vous regardez deux villes et voyez laquelle est la plus forte sans ouvrir un graphique.
 
 ## De petits nombres rendent les choix visibles
 
-Si une ville donne deux cents et une autre trois, vous voyez aussitôt laquelle prendre d'abord. Si le même choix se cachait dans six chiffres, la différence disparaîtrait. De petits nombres gardent l'écart entre un coup fort et un faible assez large pour le voir, et c'est ce qui fait qu'un choix ressemble à un choix.
+La taille d'une ville fixe combien de troupes elle rassemble par tour : la plus petite en ajoute une, une plus grande en ajoute davantage, et une bien développée en ajoute plus encore. Quand les paliers sont de un ou deux, vous voyez aussitôt quelle ville développer d'abord. Si le même choix se cachait dans l'écart entre deux totaux de six chiffres, cet écart s'évanouirait. De petits nombres gardent l'écart entre un coup fort et un faible assez large pour le voir, et c'est ce qui fait qu'un choix ressemble à un choix.
 
 ## Où vivent les nombres
 
-Ils vivent là où la carte : la garnison d'une ville, la nourriture qu'elle porte, les actions d'un tour et la longueur d'une marche. Tous restent près d'une taille comptable d'une main de centaines. Là où une valeur doit croître, elle croît par paliers que vous nommez, non par une courbe lisse que vous ne sentez pas.
+Ils vivent là où la carte : la garnison d'une ville, les actions d'un tour et la portée d'une marche. Tous restent près d'une taille que vous comptez de tête. Là où une valeur peut croître, elle croît par paliers que vous nommez, non par une courbe lisse que vous ne sentez pas.
 
 ## Questions fréquentes
 
@@ -30,7 +30,7 @@ Non. Moins de chiffres, ce n'est pas moins de choix. C'est que les choix se voie
 
 ### Les nombres vont-ils changer ?
 
-Ils le peuvent, pendant le développement. Le but est la taille de l'échelle, pas un chiffre exact.
+Ils le peuvent, pendant le développement. Le but est la taille de l'ordre, pas un chiffre exact.
 
 ## Enfin
 

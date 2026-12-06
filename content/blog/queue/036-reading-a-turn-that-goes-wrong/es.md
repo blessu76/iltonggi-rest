@@ -1,36 +1,36 @@
 ---
 title: Leer un turno que va mal
-description: Lo que Iltonggi te dice cuando un turno se tuerce, y qué hacer al respecto.
+description: Cómo avisa Iltonggi de que un turno va mal, y qué hacer al respecto.
 slug: reading-a-turn-that-goes-wrong
 lang: es
 date: 2026-12-12
-copy_review: iris 2026-12-12
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi no esconde un turno malo tras un muro de números. Cuando algo va mal, el juego intenta decirlo con claridad, y la habilidad está en leer esas señales antes de que el turno acabe. Este texto reúne lo que el juego te dice cuando un turno se tuerce y qué hacer entonces. Los valores son de desarrollo y pueden cambiar; es una dirección, no una regla fija.
+Iltonggi no esconde un mal turno tras un muro de números. Cuando algo va mal, el juego procura decirlo con claridad, y la destreza está en leer esas señales antes de que el turno acabe. Este artículo reúne lo que el juego te dice cuando un turno se tuerce y qué hacer al respecto. Los valores proceden del desarrollo y pueden cambiar; es una orientación, no una regla fija.
 
 ## Las señales que envía un turno
 
-Un intercambio perdido rara vez cae en un instante silencioso. Las pérdidas se ven frente a las fuerzas que enviaste, aparece una opción de retirada al borde del combate, y un reino que rompió una alianza lo marca en la pantalla de diplomacia. Antes de pulsar Fin del Turno vale un vistazo a los tres lugares donde aparecen.
+Un intercambio perdedor rara vez ocurre en un instante silencioso. Las bajas se ven frente a las fuerzas que enviaste, aparece una opción de retirada en el borde del combate, y un reino que rompió una alianza lo marca en la pantalla de diplomacia. Antes de pulsar Fin del turno, conviene mirar los tres lugares donde aparecen: el panel de batalla, el mapa junto a tu frontera y tu lista de aliados.
 
 ## Qué te dice un recuento bajo de acciones
 
-Cuando te queda una acción y un movimiento largo se bloquea, el juego te dice que el turno está casi gastado. Es una señal para hacer ahora lo pequeño y seguro y guardar el empuje para mañana, en vez de forzar una marcha que llega sin apoyo. Un turno que terminas con tropas aún alimentadas rara vez es un turno perdido.
+Cuando te queda una acción y un movimiento largo está bloqueado, el juego te dice que el turno está casi gastado. Es una señal para hacer ahora lo pequeño y seguro y guardar el empuje para mañana, en vez de forzar una marcha que llegue sin apoyo. Un turno que terminas con la línea intacta rara vez es un turno perdido.
 
-## Leer una derrota antes de comprometerte
+## Leer una pelea perdida antes de comprometerte
 
-Si un combate parece perdido antes de empezar, retroceder y salvar la mitad de tus tropas es una jugada, no un fracaso. La opción de retirada no es una pantalla de castigo, sino una herramienta que el juego ofrece a propósito. Saber cuándo no luchar es la otra mitad de saber cuándo sí.
+Si una pelea parece perdida antes de empezar, retirarse y salvar a la mitad de tus tropas es una jugada, no un fracaso. La opción de retirada no es una pantalla de castigo; es una herramienta que el juego ofrece a propósito. Saber cuándo no luchar es la otra mitad de saber cuándo hacerlo.
 
 ## Preguntas frecuentes
 
 ### ¿Cómo sé que un turno va mal?
 
-Mira tres señales: pérdidas que superan lo que enviaste, un aviso de retirada y pueblos desguarnecidos tras un empuje largo. Cualquiera de ellas es razón para bajar el ritmo un turno.
+Vigila tres señales: bajas que superan lo que enviaste, un aviso de retirada y pueblos dejados finos tras un empuje largo. Cualquiera de ellas es motivo para bajar el ritmo un turno.
 
 ### ¿Retirarse es alguna vez un error?
 
-Puede serlo si estabas a punto de ganar y la retirada lo echa por la borda. Lee primero el intercambio: retrocede cuando está perdido, aguanta cuando está reñido.
+Puede serlo, si estabas a punto de ganar y la retirada lo tira por la borda. Lee primero el intercambio: retrocede cuando la pelea está perdida, aguanta cuando está reñida.
 
 ## Para terminar
 

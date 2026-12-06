@@ -1,26 +1,26 @@
 ---
-title: Angka kecil yang bisa dihitung di kepala
-description: Mengapa Iltonggi menjaga angkanya kecil dan bagaimana itu membuat pilihan terlihat.
+title: Kenapa angkanya tetap kecil, cukup dihitung di kepala
+description: Pilihan desain di Iltonggi: menjaga pasukan, aksi, dan kerugian dalam rentang yang bisa dipikirkan pemain.
 slug: why-the-numbers-stay-small
 lang: id
 date: 2026-12-10
-copy_review: iris 2026-12-10
+copy_review: pending
 translation_of: en
 ---
 
-Banyak game strategi tumbuh dengan angka raksasa lalu memintamu percaya pada dinding angka itu. Iltonggi sebaliknya: menjaga angkanya cukup kecil untuk kau simpan di kepala. Tulisan ini menjelaskan mengapa dan apa yang diberikan angka kecil. Ini pilihan desain, bukan janji, dan angkanya dari pengembangan serta bisa berubah.
+Banyak game strategi tumbuh jadi angka raksasa lalu memintamu percaya pada dinding angka itu. Iltonggi sebaliknya: menjaga angkanya cukup kecil untuk kau simpan di kepala. Tulisan ini menjelaskan mengapa dan apa yang diberikan angka kecil. Ini pilihan desain, bukan janji, dan angkanya dari pengembangan serta bisa berubah. Iltonggi masih dalam pengembangan.
 
 ## Angka yang bisa kau bayangkan
 
-Saat ratusan ribu menentukan pertempuran, kau berhenti membaca angka dan mulai percaya bilahnya. Saat ratusan yang menentukan, kau merasakan beda yang dibuat sebuah kota. Rentang kecil membuat pasukan sebuah kota, makanan yang dikirim, dan kerugian satu pertempuran berada dalam jangkauan yang bisa kau bandingkan tanpa grafik.
+Ketika sebuah pertempuran ditentukan oleh hitungan puluhan atau satu dua ratus, garnisun sebuah kota adalah sesuatu yang bisa kau bayangkan: beberapa kota di perbatasan, masing-masing dengan pasukan dalam puluhan. Kota yang lebih besar mengumpulkan lebih banyak tiap giliran dan bisa menahan lebih banyak, tetapi seluruh papan tetap berada dalam rentang yang kau bandingkan sekilas. Kau melihat dua kota dan tahu mana yang lebih kuat tanpa membuka grafik.
 
 ## Angka kecil membuat pilihan terlihat
 
-Jika satu kota memberi dua ratus dan kota lain tiga, kau langsung tahu mana yang layak direbut dulu. Jika pilihan yang sama tersembunyi dalam enam digit, bedanya hilang. Angka kecil menjaga jarak antara langkah kuat dan lemah cukup lebar untuk terlihat, dan itulah yang membuat memilih terasa seperti memilih.
+Ukuran sebuah kota menentukan berapa pasukan yang dikumpulkannya tiap giliran: yang terkecil menambah satu, kota yang lebih besar menambah lebih banyak, dan yang berkembang baik menambah lebih banyak lagi. Bila langkahnya satu atau dua, kau langsung tahu kota mana yang layak dikembangkan dulu. Jika pilihan yang sama tersembunyi dalam selisih antara dua total enam digit, jarak itu akan lenyap. Angka kecil menjaga jarak antara langkah kuat dan langkah lemah cukup lebar untuk terlihat, dan itulah yang membuat memilih terasa seperti memilih.
 
 ## Di mana angka tinggal
 
-Angka tinggal di tempat yang sama dengan peta: garnisun sebuah kota, makanan yang dibawanya, aksi dalam satu giliran, dan panjang sebuah perjalanan. Semuanya dijaga dekat ukuran yang bisa kau hitung dengan satu tangan berisi ratusan. Bila sebuah nilai harus tumbuh, ia tumbuh dalam langkah yang bisa kau sebut, bukan kurva halus yang tak terasa.
+Angka tinggal di tempat yang sama dengan peta: garnisun sebuah kota, aksi yang kau punya dalam satu giliran, dan seberapa jauh sebuah perjalanan menjangkau. Semuanya dijaga dekat ukuran yang bisa kau hitung di kepala. Bila sebuah nilai bisa tumbuh, ia tumbuh dalam langkah yang bisa kau sebut, bukan kurva halus yang tak terasa.
 
 ## Pertanyaan umum
 

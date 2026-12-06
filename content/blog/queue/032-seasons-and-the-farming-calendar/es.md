@@ -1,37 +1,37 @@
 ---
-title: Una campaña tiene estación
-description: Cómo la estación afecta una campaña en Iltonggi: cosecha, suministro y planear según el calendario.
+title: Las estaciones de una campaña: invierno, monzón y la larga marcha
+description: Cómo el invierno y la estación de lluvias afectan el suministro y las marchas largas en Iltonggi, y cómo planear según ellos.
 slug: seasons-and-the-farming-calendar
 lang: es
 date: 2026-12-08
-copy_review: iris 2026-12-08
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi no tiene un reloj de invierno que vigilar, pero el juego trata la estación como algo que una campaña siente. Las cosechas, el nivel de los ríos y las marchas largas dependen de la época, y un plan que sirve en una estación puede atascarse en otra. Este texto trata cómo el calendario toca la partida y cómo planear según él. Los valores son de desarrollo y pueden cambiar.
+Iltonggi no tiene un reloj de invierno que vigilar al segundo, pero la época del año sí llega a una campaña. Una estación sube o baja un poco un ataque, y en algunos actos más: el invierno recorta las tropas que una región puede reunir, y la estación de lluvias acorta una marcha larga. Este texto reúne dónde el año toca la partida y cómo planear según él. Los valores son de desarrollo y pueden cambiar.
 
-## Una campaña tiene estación
+## Una estación cambia un poco una batalla
 
-Una guerra rara vez es un solo empujón. Las tropas deben comer, y alimentarlas es más fácil tras la cosecha que antes. Cerca de la cosecha los pueblos pueden dar más; en las semanas flacas, menos. Por eso una campaña que empieza justo tras la cosecha llega más lejos que una que empieza con los graneros bajos.
+La estación en la que estás —leída de la fecha real— empuja el combate. El invierno va contra el atacante: un ataque invernal es algo más débil que el mismo ataque en verano, salvo que la fuerza esté equipada para el frío. La lluvia, la nieve y la niebla también tuercen un poco las probabilidades, y el defensor gana algo cuando el tiempo empeora. Nada de esto decide una batalla por sí solo, pero en una campaña larga se acumula.
 
-## Por qué una marcha larga cuesta más tarde
+## El invierno puede recortar el suministro de una región
 
-Cuanto más se aleja una marcha de su estación inicial, más fina se vuelve su línea de suministro. Una fuerza enviada en las buenas semanas viaja lejos y aún come. La misma fuerza enviada tarde puede quedarse corta antes de llegar. Al planear, pregunta no solo cuán lejos, sino cuándo.
+En algunos actos el año muerde más hondo. En las rondas de invierno, ciertas regiones del norte solo pueden reunir una parte de las tropas que reunirían de otro modo, así que un pueblo que recluta bien en verano se llena más despacio en invierno. Las rondas corren en ciclo: el invierno llega cada sexta ronda y dura dos, así que las rondas cinco y seis, luego once y doce, son las frías. Quien cuenta el ciclo sigue reclutando donde el frío no llega.
 
-## Planear según el calendario
+## La estación de lluvias acorta la larga marcha
 
-Una regla simple: guardar el gran empujón para las semanas gordas y el trabajo callado (explorar, construir, reclutar) para las flacas. Si la estación se vuelve en contra, puede ser mejor sostener una línea que ya tienes que abrir una nueva que no puedes alimentar.
+Un acto trae una estación de lluvias que dura dos rondas de cada seis. Mientras dura, una marcha lejana por tu propia tierra alcanza menos pueblos de lo habitual, así que un movimiento que harías en las rondas secas queda fuera de alcance hasta que pasa la lluvia. El hábito que cubre todo esto es simple: antes de un empujón largo, pregunta qué estación es y si el año está por girar.
 
 ## Preguntas frecuentes
 
 ### ¿La estación cambia el mapa?
 
-Cambia lo que tus pueblos pueden dar más que el mapa. La tierra sigue, pero el alimento que una campaña saca de ella sube y baja.
+Cambia lo que el año toma de tus pueblos más que el mapa en sí. La tierra sigue, pero la reunión de una región y el alcance de una marcha lejana suben y bajan con la estación.
 
-### ¿Debo atacar siempre tras la cosecha?
+### ¿Debo atacar siempre en verano?
 
-No siempre. Un vecino también puede ser más fuerte entonces. Usa la estación como un factor entre el terreno y el enemigo.
+No siempre. Un vecino también puede estar más listo entonces, y el invierno solo recorta algunas regiones. Usa la estación como un factor entre el terreno y el enemigo, no el único.
 
 ## Para terminar
 
-Planea por la estación y por el camino, y tus tropas llegarán alimentadas más a menudo.
+Planea una campaña por la estación y por el camino, y tus tropas llegarán donde puedan sostenerse más a menudo de lo que no.

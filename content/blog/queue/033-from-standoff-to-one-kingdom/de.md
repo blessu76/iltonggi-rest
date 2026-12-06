@@ -1,14 +1,14 @@
 ---
-title: Die Jahre, die das Gleichgewicht beendeten
-description: Ein kurzer Überblick über die Jahre, in denen die drei Reiche eins wurden – Hintergrund für Iltonggi.
+title: Vom Gleichgewicht zu einem Reich: die Jahre, die alles beendeten
+description: Ein kurzer Abriss der Jahre, in denen die drei Reiche eins wurden – Hintergrund für Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: de
 date: 2026-12-09
-copy_review: iris 2026-12-09
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und die letzten Jahrzehnte gehören zu den geschäftigsten. Dieser Text geht durch die Jahre, in denen die drei Reiche eins wurden, als Hintergrund dessen, was das Spiel aufgreift. Es ist ein kurzer Abriss, keine vollständige Geschichte, und wo die Quellen dünn sind, markiert das Spiel dies als unbestätigt.
+Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und seine letzten Jahrzehnte gehören zu den geschäftigsten. Dieser Text geht durch die Jahre, in denen die drei Reiche eins wurden, als Hintergrund dessen, was das Spiel aufgreift. Es ist ein kurzer Abriss, keine vollständige Geschichte, und wo die Quellen dünn sind, markiert das Spiel dies als unbestätigt. Iltonggi ist noch in Entwicklung.
 
 ## Ein langes Gleichgewicht
 
@@ -16,7 +16,7 @@ Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und
 
 ## Die Jahre, die es brachen
 
-Mitte des siebten Jahrhunderts brach das Gleichgewicht. Ein südliches Reich, gestützt auf einen Verbündeten jenseits des Meeres, schlug nach Norden und nahm dessen Hauptstadt, was jenes Reich beendete. Die beiden Sieger wandten sich dann gegeneinander, und in wenigen Jahren wurde der Verbündete hinausgedrängt und die Halbinsel von einem Reich geführt. Das Spiel nimmt aus diesen Jahren seine späten Akte: ein starker Verbündeter, der auch Rivale werden kann, und eine Reihe von Festungen, die entscheiden, wer das Zentrum hält.
+Mitte des siebten Jahrhunderts brach das Gleichgewicht. Ein südliches Reich, gestützt auf einen Verbündeten jenseits des Meeres, stürzte zuerst 660 das südwestliche Reich und nahm dann, mit demselben Verbündeten nach Norden stoßend, 668 die nördliche Hauptstadt und beendete auch jenes Reich. Das ließ nicht ein einziges Reich über die ganze Halbinsel zurück: Der Verbündete wandte sich bald gegen seinen Partner, das südliche Reich wurde zurückgedrängt und hielt vor allem das Land südlich des Taedong. Im Norden entstand 698 ein neues Reich. So schloss das Zeitalter mit einem Reich im Süden und einem im Norden, nicht einem einzigen über alles.
 
 ## Wie das Spiel es nutzt
 
@@ -34,4 +34,4 @@ Weil dort das Drama der Zeit liegt: ein Verbündeter, der Rivale wird, und Entsc
 
 ## Zum Schluss
 
-Die letzten Jahrzehnte der Drei Reiche sind die Geschichte eines zerbrochenen Gleichgewichts. Das Spiel leiht sich diesen Bogen und lässt dich deine eigene Fassung spielen.
+Die letzten Jahrzehnte der Drei Reiche sind die Geschichte eines zerbrochenen Gleichgewichts – und dessen, was die Sieger danach taten. Das Spiel leiht sich diesen Bogen und lässt dich deine eigene Fassung spielen.

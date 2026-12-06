@@ -1,32 +1,32 @@
 ---
-title: Neblina e batedores
-description: O papel da neblina, dos batedores e dos espiões em Iltonggi, e por que saber antes vale mais que centenas de tropas.
+title: Névoa de guerra e exploração
+description: Como funcionam a névoa, os batedores e os espiões em Iltonggi, e por que saber antes vale mais que umas poucas tropas.
 slug: fog-of-war-and-scouting
 lang: pt
 date: 2026-12-11
-copy_review: iris 2026-12-11
+copy_review: pending
 translation_of: en
 ---
 
-Em Iltonggi você nunca vê o tabuleiro inteiro de uma vez. As cidades no fundo do território inimigo se escondem na neblina até algo revelá-las, e essa brecha entre o que está no mapa e o que você sabe é parte do jogo. Este texto trata da neblina, dos batedores e dos espiões, e de como saber um pouco antes vale mais que algumas centenas de tropas. Os valores são de desenvolvimento e podem mudar.
+Em Iltonggi você nunca vê o tabuleiro inteiro de uma vez. As cidades no fundo do território inimigo se escondem na névoa até algo revelá-las, e essa brecha entre o que está no mapa e o que você sabe é parte do jogo. Este texto trata da névoa, dos batedores e dos espiões, e de como saber um pouco antes vale mais que umas poucas tropas. Os valores são de desenvolvimento e podem mudar.
 
-## O que a neblina esconde
+## O que a névoa esconde
 
-Uma cidade que você nunca viu não mostra guarnição nem muralhas. No mapa é uma mancha suave, não um número. A neblina se ergue ao redor das suas cidades e pelas rotas que você percorre, então uma estrada que você marcha abre uma faixa de terra, enquanto uma terra que você nunca visita fica escura. Seu mapa é desenhado por onde você esteve, não só por onde olha.
+O que você vê é fixado pelo que você possui, não por onde caminhou. Uma cidade que você possui, ou uma onde tem um espião, é totalmente conhecida: seu dono, suas tropas e seu general. Uma cidade que faz fronteira com uma sua mostra só parte de si: quem a possui, quantas tropas tem e qual general está lá. Tudo mais distante fica oculto até um olhar ou um espião revelá-lo. Então seu mapa é um centro brilhante que você possui, um anel de vizinhos que você lê, e névoa além — e uma estrada que você marchou no turno passado não fica aberta sozinha.
 
 ## Quanto vale um batedor
 
 Enviar um batedor custa uma ação e um pouco de risco, e pode salvar uma campanha inteira. Olhar uma vez uma cidade inimiga antes de atacar diz se golpeia agora ou espera um turno, e uma olhada pode evitar que você meta uma força fraca num muro forte. Um batedor é barato diante do exército que protege.
 
-## Espiões e a sugestão
+## Espiões e a dica de exploração
 
-Uma tela de espiões oferece uma Sugestão de Exploração que aponta onde uma olhada reveladora é mais útil. Se o tabuleiro é largo e você não sabe onde olhar, seguir primeiro essa dica é um bom começo. Um espião também aumenta as chances de olhar em silêncio, e um reino que mantém um batedor junto à fronteira raramente se surpreende duas vezes.
+Um espião é como você vê longe. Ponha um numa cidade e essa cidade fica totalmente conhecida enquanto o espião ficar. Quando não sabe onde olhar, uma Scouting tip (dica de exploração) aponta a cidade onde uma olhada é mais útil, então segui-la primeiro é um bom começo. Um espião corre o risco de ser pego — maior no trono de um rei, menor numa cidade neutra — e um reino que mantém um perto da fronteira raramente se surpreende duas vezes.
 
 ## Perguntas frequentes
 
-### A neblina se ergue sozinha?
+### A névoa se ergue onde eu marchei?
 
-Ela se ergue ao redor do que você controla e por onde caminha. A terra que você nunca visita e as cidades a que nunca se aproxima ficam escuras até você olhar.
+Não. Ela é fixada pelas cidades que você possui e pelas cidades onde tem um espião, e pelos vizinhos que tocam sua terra. Uma estrada que você caminhou e deixou para trás não a mantém aberta.
 
 ### Vale um batedor uma ação a cada turno?
 
@@ -34,4 +34,4 @@ Não todo turno, mas com frequência. O turno antes de um grande ataque é justo
 
 ## Para terminar
 
-Num jogo de terreno oculto, quem olha primeiro escreve o plano. A neblina não é um muro a temer, mas uma pergunta a responder.
+Num jogo de terreno oculto, quem olha primeiro escreve o plano. A névoa não é um muro a temer, mas uma pergunta a responder.

@@ -1,26 +1,26 @@
 ---
-title: Eine Stadt zu nehmen ist leicht, sie zu halten schwer
-description: Was es in Iltonggi kostet, eine Stadt zu halten: Besatzung, Unterhalt und wann eine ferne Stadt ihren Preis wert ist.
+title: Eine Stadt halten: Besatzung und der Preis einer überdehnten Linie
+description: Was eine Besatzung in Iltonggi leistet, warum eine dünne Linie reißt und wie du eine ferne Stadt beurteilst.
 slug: holding-a-town-garrison-and-upkeep
 lang: de
 date: 2026-12-07
-copy_review: iris 2026-12-07
+copy_review: pending
 translation_of: en
 ---
 
-In Iltonggi hat das Halten einer Stadt einen klaren Preis. Viele Neulinge verlieren Land nicht an ein größeres Heer, sondern an eine dünne, zu weit verteilte Macht. Hier geht es um Besatzung, Unterhalt und die Frage, ob eine ferne Stadt ihren Preis wert ist. Die Werte stammen aus der Entwicklung und können sich ändern.
+Eine Stadt zu halten ist schwerer, als sie zu nehmen. Iltonggi zeigt klar, was dafür nötig ist. Viele Neulinge verlieren Land nicht an ein größeres Heer, sondern an eine dünne, zu weit verteilte Macht. Hier geht es darum, was eine Besatzung leistet, warum eine dünne Linie reißt und wie du eine ferne Stadt beurteilst. Die Werte stammen aus der Entwicklung und können sich ändern.
 
 ## Wozu eine Besatzung dient
 
 Eine Stadt ohne Truppen ist nur eine Linie auf der Karte. Schon eine kleine Besatzung schreckt Überfälle ab, hält die Moral der Stadt und gewinnt dir ein bis zwei Runden bei einem echten Angriff. Du brauchst nicht überall viel: die Front will volle Besatzung, das sichere Hinterland darf weniger tragen.
 
-## Was der Unterhalt wirklich kostet
+## Warum eine dünne Linie reißt
 
-Jeder Soldat isst jede Runde, und dieses Essen kommt aus deinen Städten. Rekrutierst du weit vom Zentrum, werden die neuen Truppen von einer langen, dünnen Linie ernährt. Wird sie durchtrennt, schwächen sich diese Truppen ohne Schlacht. Zähle vor einem weiten Vorstoß, ob die umliegenden Städte die Truppen ernähren können, die du lassen willst.
+Truppen bewegen sich nicht von selbst. Marschieren kostet Aktionen, und eine Stadt mit nur wenigen Männern ist eine Stadt, die der Feind in einem einzigen Angriff nimmt. Die Gefahr ist kein fester Unterhalt, sondern die Entfernung: jede Stadt, die du weit von deiner Basis vorstreckst, ist ein Ort mehr, an dem Truppen bleiben müssen, und jeder dieser Orte lässt weniger Männer dort, wo der echte Angriff ankommt.
 
 ## Ist eine ferne Stadt es wert?
 
-Sie ist es wert an einem Übergang, einem Pass oder einer nötigen Straße, denn dann bewacht sie mehr als sich selbst. Bringt sie nur Land, kostet sie womöglich mehr, als sie einbringt: Truppen, Nahrung und eine neue Grenze zu bewachen.
+Sie ist es wert an einer Grenze, die du halten musst, oder neben einem bekannten Nachbarn, denn dann bewacht sie mehr als sich selbst. Bringt sie nur Land, kostet sie womöglich mehr, als sie einbringt: Truppen, die du lässt, und eine neue Grenze zu bewachen, die es vorher nicht gab.
 
 ## Häufige Fragen
 
@@ -34,4 +34,4 @@ Truppen, die in einer fallenden Stadt festsitzen, gehen mit ihr verloren. Frühe
 
 ## Zum Schluss
 
-Zähle die Kosten des Haltens, bevor du eine Stadt nimmst, und deine Linie hält länger.
+Zähle die Kosten des Haltens, bevor du eine Stadt nimmst, und deine Linie hält länger und dicker.

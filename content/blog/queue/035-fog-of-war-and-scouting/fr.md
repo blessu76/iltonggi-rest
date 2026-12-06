@@ -1,32 +1,32 @@
 ---
-title: Brouillard et éclaireurs
-description: Le rôle du brouillard, des éclaireurs et des espions dans Iltonggi, et pourquoi savoir avant vaut plus que des centaines de troupes.
+title: Brouillard de guerre et éclairage
+description: Comment marchent le brouillard, les éclaireurs et les espions dans Iltonggi, et pourquoi savoir avant vaut mieux que quelques troupes.
 slug: fog-of-war-and-scouting
 lang: fr
 date: 2026-12-11
-copy_review: iris 2026-12-11
+copy_review: pending
 translation_of: en
 ---
 
-Dans Iltonggi, vous ne voyez jamais tout le plateau d'un coup. Les villes au fond du pays ennemi se cachent dans le brouillard jusqu'à ce que quelque chose les révèle, et cet écart entre ce qui est sur la carte et ce que vous savez fait partie du jeu. Ce texte traite du brouillard, des éclaireurs et des espions, et du fait que savoir un peu plus tôt vaut plus que quelques centaines de troupes. Les valeurs viennent du développement et peuvent changer.
+Dans Iltonggi, vous ne voyez jamais tout le plateau d'un coup. Les villes au fond du pays ennemi se cachent dans le brouillard jusqu'à ce que quelque chose les révèle, et cet écart entre ce qui est sur la carte et ce que vous savez fait partie du jeu. Ce texte traite du brouillard, des éclaireurs et des espions, et du fait que savoir un peu plus tôt vaut mieux que quelques troupes. Les valeurs viennent du développement et peuvent changer.
 
 ## Ce que le brouillard cache
 
-Une ville jamais vue ne montre ni garnison ni murs. Sur la carte, c'est une tache douce, pas un nombre. Le brouillard se lève autour de vos villes et le long des routes que vous parcourez : une route marchée ouvre une bande de terrain, tandis qu'une terre jamais visitée reste sombre. Votre carte est donc dessinée par où vous êtes allé, pas seulement par où vous regardez.
+Ce que vous voyez est fixé par ce que vous détenez, non par où vous avez marché. Une ville que vous détenez, ou une où vous avez un espion, est entièrement connue : son propriétaire, ses troupes et son général. Une ville qui partage une frontière avec une des vôtres ne montre qu'une partie d'elle : qui la détient, combien de troupes elle a et quel général s'y trouve. Tout ce qui est plus loin reste caché jusqu'à ce qu'un regard ou un espion le révèle. Votre carte est donc un centre brillant que vous détenez, un anneau de voisins que vous lisez, et du brouillard au-delà — et une route que vous avez marchée au tour passé ne reste pas ouverte toute seule.
 
 ## Ce que vaut un éclaireur
 
 Envoyer un éclaireur coûte une action et un peu de risque, et peut sauver une campagne entière. Un seul regard sur une ville ennemie avant d'attaquer vous dit s'il faut frapper maintenant ou attendre un tour, et un regard peut vous éviter de jeter une force faible contre un mur fort. Un éclaireur est bon marché face à l'armée qu'il protège.
 
-## Espions et suggestion
+## Espions et le conseil de repérage
 
-Un écran d'espions offre une Suggestion d'Éclairage qui indique où un regard révélateur est le plus utile. Si le plateau est large et que vous hésitez où regarder, suivre d'abord cet indice est un bon départ. Un espion augmente aussi les chances d'un regard discret, et un royaume qui garde un éclaireur près de sa frontière est rarement surpris deux fois.
+Un espion est votre façon de voir loin. Mettez-en un dans une ville et cette ville devient entièrement connue tant que l'espion reste. Quand vous ne savez pas où regarder, un Scouting tip (conseil de repérage) pointe la ville où un regard est le plus utile, donc le suivre d'abord est un bon départ. Un espion risque d'être pris — plus au trône d'un roi, moins dans une ville neutre — et un royaume qui en garde un près de sa frontière est rarement surpris deux fois.
 
 ## Questions fréquentes
 
-### Le brouillard se lève-t-il tout seul ?
+### Le brouillard se lève-t-il là où j'ai marché ?
 
-Il se lève autour de ce que vous contrôlez et par où vous marchez. La terre jamais visitée et les villes jamais approchées restent sombres jusqu'à ce que vous regardiez.
+Non. Il est fixé par les villes que vous détenez et celles où vous avez un espion, et par les voisins qui touchent votre terre. Une route que vous avez parcourue et laissée derrière ne la garde pas ouverte.
 
 ### Un éclaireur vaut-il une action chaque tour ?
 

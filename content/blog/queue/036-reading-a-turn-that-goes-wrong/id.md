@@ -1,37 +1,37 @@
 ---
-title: Membaca giliran yang memburuk
-description: Apa yang dikatakan Iltonggi saat giliran memburuk, dan apa yang harus dilakukan.
+title: Membaca Giliran yang Berjalan Buruk
+description: Bagaimana Iltonggi menandai giliran yang memburuk, dan apa yang harus dilakukan.
 slug: reading-a-turn-that-goes-wrong
 lang: id
 date: 2026-12-12
-copy_review: iris 2026-12-12
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi tidak menyembunyikan giliran buruk di balik dinding angka. Saat ada yang salah, permainan berusaha mengatakannya dengan jelas, dan keahliannya ada pada membaca tanda itu sebelum giliran berakhir. Tulisan ini merangkum apa yang dikatakan permainan saat giliran memburuk dan apa yang harus dilakukan. Angkanya dari pengembangan dan bisa berubah; ini arah, bukan aturan tetap.
+Iltonggi tidak menyembunyikan giliran buruk di balik dinding angka. Ketika ada yang salah, permainan berusaha mengatakannya dengan jelas, dan keahliannya ada pada membaca tanda-tanda itu sebelum giliran berakhir. Tulisan ini merangkum apa yang permainan katakan saat sebuah giliran melenceng dan apa yang harus dilakukan. Nilainya berasal dari pengembangan dan bisa berubah; ini arah, bukan aturan tetap.
 
-## Tanda yang dikirim sebuah giliran
+## Tanda-tanda yang dikirim sebuah giliran
 
-Pertukaran yang kalah jarang jatuh dalam sekejap sunyi. Kerugian tampak dibanding pasukan yang kau kirim, pilihan mundur muncul di tepi pertempuran, dan kerajaan yang memutus aliansi menandainya di layar diplomasi. Sebelum menekan Akhiri Giliran, layak melirik tiga tempat tanda itu muncul.
+Pertukaran yang kalah jarang terjadi dalam satu saat sunyi. Kerugian tampak terhadap pasukan yang kau kirim, pilihan mundur muncul di tepi pertempuran, dan kerajaan yang memutus persekutuan menandainya di layar diplomasi. Sebelum menekan Akhiri Giliran, layak menengok tiga tempat hal itu muncul: panel pertempuran, peta di sepanjang perbatasanmu, dan daftar sekutumu.
 
-## Arti jumlah aksi yang rendah
+## Apa yang dikatakan jumlah aksi yang rendah
 
-Saat tersisa satu aksi dan gerak jauh diblokir, permainan sedang bilang gilirannya hampir habis. Itu tanda untuk melakukan hal kecil dan aman sekarang dan menyimpan dorongan untuk besok, alih-alih memaksa pawai yang tiba tanpa dukungan. Giliran yang kau akhiri dengan pasukan masih terberi jarang jadi giliran sia-sia.
+Saat tersisa satu aksi dan perpindahan jauh terhalang, permainan sedang berkata giliranmu hampir habis. Itu tanda untuk melakukan hal kecil yang aman sekarang dan menyimpan dorongan untuk besok, bukan memaksa gerak yang tiba tanpa dukungan. Giliran yang kau akhiri dengan garis utuh jarang menjadi giliran yang sia-sia.
 
-## Membaca pertempuran yang kalah sebelum maju
+## Membaca pertempuran yang kalah sebelum kau bertaruh
 
-Jika pertempuran tampak kalah sebelum mulai, mundur dan menyelamatkan separuh pasukanmu adalah langkah, bukan kegagalan. Pilihan mundur bukan layar hukuman, melainkan alat yang permainan berikan sengaja. Tahu kapan tidak bertempur adalah separuh lain dari tahu kapan harus.
+Jika sebuah pertempuran tampak kalah sebelum dimulai, mundur dan menyelamatkan separuh pasukanmu adalah langkah, bukan kegagalan. Pilihan mundur bukan layar hukuman; itu alat yang permainan tawarkan dengan sengaja. Tahu kapan tak bertempur adalah separuh lain dari tahu kapan bertempur.
 
 ## Pertanyaan umum
 
-### Bagaimana tahu giliran sedang memburuk?
+### Bagaimana aku tahu sebuah giliran memburuk?
 
-Lihat tiga tanda: kerugian melebihi yang kau kirim, ajakan mundur, dan kota yang menipis di belakang dorongan panjang. Salah satunya alasan untuk melambat satu giliran.
+Awasi tiga tanda: kerugian yang melebihi yang kau kirim, ajakan mundur, dan kota yang ditinggal tipis di belakang dorongan panjang. Salah satunya saja sudah alasan untuk melambat satu giliran.
 
-### Apakah mundur bisa salah?
+### Apakah mundur kadang jadi kesalahan?
 
-Bisa, jika kau hampir menang dan mundur membuangnya. Baca dulu pertukarannya: mundur jika kalah, bertahan jika ketat.
+Bisa jadi, kalau kau hampir menang dan mundur membuang itu. Baca dulu pertukarannya: mundur saat pertempuran kalah, bertahan saat pertempuran ketat.
 
-## Akhir kata
+## Akhirnya
 
-Giliran yang memburuk adalah informasi, bukan putusan. Baca tiga tanda, lakukan hal kecil dan aman, dan permainan menyisakan sisa kampanye di tanganmu.
+Giliran yang berjalan buruk adalah informasi, bukan putusan. Baca ketiga tanda, lakukan hal kecil yang aman, dan permainan menyisakan sisa kampanye di tanganmu.

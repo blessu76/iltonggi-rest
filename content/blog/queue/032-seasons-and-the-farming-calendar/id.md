@@ -1,37 +1,37 @@
 ---
-title: Sebuah kampanye punya musim
-description: Bagaimana musim memengaruhi kampanye di Iltonggi: panen, pasokan, dan menyusun rencana menurut kalender.
+title: Musim sebuah kampanye: musim dingin, monsun, dan perjalanan jauh
+description: Bagaimana musim dingin dan musim hujan memengaruhi pasokan dan perjalanan jauh di Iltonggi, dan cara merencanakan di sekitarnya.
 slug: seasons-and-the-farming-calendar
 lang: id
 date: 2026-12-08
-copy_review: iris 2026-12-08
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi tidak punya jam musim dingin untuk kau awasi, tetapi permainan memperlakukan musim sebagai hal yang dirasakan sebuah kampanye. Panen, tinggi sungai, dan perjalanan jauh semuanya dipengaruhi waktu, dan rencana yang berhasil di satu musim bisa mandek di musim lain. Ini soal bagaimana kalender menyentuh permainan dan cara menyusun rencana mengikutinya. Angkanya masih dalam pengembangan dan bisa berubah.
+Iltonggi tidak punya jam musim dingin yang harus kau awasi tiap detik, tetapi waktu dalam setahun tetap menjangkau sebuah kampanye. Sebuah musim menaikkan atau menurunkan serangan sedikit, dan di sebagian babak lebih banyak: musim dingin memotong pasukan yang bisa dikumpulkan suatu wilayah, dan musim hujan memendekkan perjalanan jauh. Ini soal di mana tahun menyentuh permainan dan cara merencanakan di sekitarnya. Angkanya masih dalam pengembangan dan bisa berubah.
 
-## Kampanye punya musim
+## Sebuah musim mengubah pertempuran sedikit
 
-Perang jarang berupa satu dorongan panjang. Pasukan harus makan, dan memberi makan lebih mudah sesudah panen daripada sebelumnya. Sekitar panen kota bisa memberi lebih; di pekan kurus, lebih sedikit. Karena itu kampanye yang mulai tepat setelah panen bisa melangkah lebih jauh daripada yang mulai saat lumbung menipis.
+Musim tempatmu berada — dibaca dari tanggal sebenarnya — mendorong pertempuran. Musim dingin melawan penyerang: serangan musim dingin sedikit lebih lemah daripada serangan yang sama di musim panas, kecuali pasukannya disiapkan untuk dingin. Hujan, salju, dan kabut juga membengkokkan peluang sedikit, dan pihak bertahan sedikit diuntungkan saat cuaca memburuk. Tak satu pun menentukan pertempuran sendiri, tetapi dalam kampanye panjang semuanya menumpuk.
 
-## Mengapa perjalanan jauh makin mahal nanti
+## Musim dingin bisa memotong pasokan suatu wilayah
 
-Semakin jauh perjalanan dari musim awalnya, semakin tipis jalur pasokannya. Pasukan yang dikirim di pekan baik bisa jauh dan tetap makan. Pasukan yang sama dikirim terlambat bisa kehabisan sebelum tiba. Saat menyusun gerak jauh, tanyakan bukan hanya seberapa jauh, tetapi kapan.
+Di sebagian babak, tahun menggigit lebih dalam. Pada giliran musim dingin, wilayah utara tertentu hanya bisa mengumpulkan sebagian pasukan yang biasanya bisa mereka kumpulkan, sehingga kota yang merekrut baik di musim panas terisi lebih lambat di musim dingin. Giliran berjalan dalam siklus: musim dingin datang tiap giliran keenam dan berlangsung dua giliran, jadi giliran lima dan enam, lalu sebelas dan dua belas, adalah yang dingin. Yang menghitung siklus tetap merekrut di tempat dingin tidak menjangkau.
 
-## Menyusun menurut kalender
+## Musim hujan memendekkan perjalanan jauh
 
-Aturan sederhana: simpan dorongan besar untuk pekan gemuk dan pekerjaan sunyi (mengintai, membangun, merekrut) untuk pekan kurus. Jika musim berbalik melawanmu, lebih baik menahan garis yang sudah kau miliki daripada membuka garis baru yang tak bisa kau beri makan.
+Satu babak membawa musim hujan yang berlangsung dua giliran setiap enam. Selama musim itu, perjalanan jauh melintasi tanahmu sendiri mencapai lebih sedikit kota dari biasanya, sehingga gerakan yang bisa kau lakukan di giliran kering berada di luar jangkauan sampai hujan lewat. Kebiasaan yang menutup semua ini sederhana: sebelum dorongan jauh, tanyakan musim apa ini dan apakah tahun sebentar lagi berbalik.
 
 ## Pertanyaan umum
 
 ### Apakah musim mengubah peta?
 
-Yang berubah lebih pada apa yang bisa diberikan kotamu daripada petanya. Tanahnya tetap, tetapi makanan yang bisa ditarik kampanye naik dan turun.
+Yang berubah lebih pada apa yang diambil tahun dari kotamu daripada petanya. Tanahnya tetap, tetapi cara suatu wilayah mengumpulkan pasukan dan jangkauan perjalanan jauh naik turun mengikuti musim.
 
-### Haruskah aku selalu menyerang setelah panen?
+### Haruskah aku selalu menyerang di musim panas?
 
-Tidak selalu. Tetangga juga bisa paling kuat saat itu. Pakai musim sebagai satu faktor bersama medan dan musuh.
+Tidak selalu. Tetangga juga bisa lebih siap saat itu, dan musim dingin hanya memotong sebagian wilayah. Pakai musim sebagai satu faktor di antara medan dan musuh, bukan satu-satunya.
 
 ## Akhir kata
 
-Susun kampanye menurut musim dan jalan, dan pasukanmu lebih sering tiba dengan bekal.
+Susun kampanye menurut musim dan jalan, dan pasukanmu lebih sering tiba di tempat yang bisa mereka pertahankan.

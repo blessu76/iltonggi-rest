@@ -1,37 +1,37 @@
 ---
-title: Một chiến dịch có mùa
-description: Mùa ảnh hưởng chiến dịch ở Iltonggi thế nào: thu hoạch, tiếp vận và lập kế hoạch theo lịch.
+title: Các mùa của một chiến dịch: đông, mưa và chặng đường dài
+description: Mùa đông và mùa mưa ảnh hưởng tiếp vận và những chặng hành quân dài ở Iltonggi thế nào, và cách lập kế hoạch quanh chúng.
 slug: seasons-and-the-farming-calendar
 lang: vi
 date: 2026-12-08
-copy_review: iris 2026-12-08
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi không có đồng hồ mùa đông để bạn canh, nhưng trò chơi vẫn coi mùa là điều một chiến dịch cảm nhận. Thu hoạch, mực nước sông và những chặng hành quân dài đều chịu ảnh hưởng thời điểm, và kế hoạch hợp mùa này có thể đình trệ ở mùa khác. Bài này nói về cách lịch chạm vào ván đấu và cách lập kế hoạch theo nó. Các con số là của bản đang phát triển và có thể thay đổi.
+Iltonggi không có đồng hồ mùa đông để bạn canh từng giây, nhưng thời điểm trong năm vẫn chạm tới một chiến dịch. Một mùa nâng hay hạ một đòn tấn công một chút, và ở vài hồi thì hơn: mùa đông cắt số quân một vùng có thể tập hợp, còn mùa mưa rút ngắn một chặng hành quân dài. Bài này nói về nơi năm tháng chạm vào ván đấu và cách lập kế hoạch quanh nó. Các con số là của bản đang phát triển và có thể thay đổi.
 
-## Một chiến dịch có mùa
+## Một mùa đổi một trận đánh chút ít
 
-Chiến tranh hiếm khi là một cú đẩy dài. Quân phải ăn, và nuôi quân dễ hơn sau thu hoạch so với trước. Quanh mùa thu hoạch, các thành có thể dồi dào hơn; những tuần eo hẹp thì ít hơn. Nên một chiến dịch bắt đầu ngay sau thu hoạch đi xa hơn một chiến dịch bắt đầu khi kho đã cạn.
+Mùa bạn đang ở — đọc từ ngày thật — đẩy trận đánh. Mùa đông chống lại bên tấn công: một đòn tấn công mùa đông yếu hơn một chút so với cùng đòn ấy vào mùa hè, trừ khi lực lượng được sắm cho giá rét. Mưa, tuyết và sương cũng bẻ cán cân một chút, và bên phòng thủ được lợi một chút khi thời tiết trở xấu. Không điều nào tự nó định đoạt trận đánh, nhưng trong một chiến dịch dài thì chúng cộng dồn.
 
-## Vì sao hành quân dài tốn hơn về sau
+## Mùa đông có thể cắt tiếp vận của một vùng
 
-Càng xa mùa xuất phát, đường tiếp vận càng mỏng. Lực lượng gửi đi trong tuần tốt đi xa mà vẫn đủ ăn. Cùng lực lượng ấy gửi muộn có thể hết trước khi tới. Khi lập kế hoạch, hỏi không chỉ bao xa mà cả khi nào.
+Ở vài hồi, năm cắn sâu hơn. Trong các vòng mùa đông, một số vùng phía bắc chỉ tập hợp được một phần số quân mà lẽ ra họ tập hợp được, nên một thành chiêu quân giỏi mùa hè sẽ đầy chậm hơn vào mùa đông. Các vòng chạy theo chu kỳ: mùa đông đến mỗi sáu vòng và kéo dài hai vòng, nên vòng năm và sáu, rồi mười một và mười hai, là những vòng lạnh. Ai đếm chu kỳ thì cứ chiêu quân ở nơi giá rét không tới.
 
-## Lập kế hoạch theo lịch
+## Mùa mưa rút ngắn chặng đường dài
 
-Một quy tắc đơn giản: để cú đẩy lớn cho tuần dồi dào và việc lặng lẽ (trinh sát, xây dựng, chiêu quân) cho tuần eo hẹp. Nếu mùa quay lưng lại, giữ tuyến đang có có thể tốt hơn mở tuyến mới mà không nuôi nổi.
+Một hồi mang theo mùa mưa kéo dài hai vòng trong mỗi sáu. Khi mùa ấy còn, một chặng hành quân dài xuyên đất của bạn chỉ tới được ít thành hơn thường lệ, nên một nước đi bạn làm được trong các vòng khô sẽ ngoài tầm với cho tới khi mưa qua. Thói quen bao trùm tất cả điều này rất đơn giản: trước một cú đẩy dài, hỏi đang là mùa nào và năm có sắp trở mình không.
 
 ## Câu hỏi thường gặp
 
 ### Mùa có đổi bản đồ không?
 
-Nó đổi thứ các thành có thể nhường nhiều hơn là bản đồ. Đất vẫn thế, nhưng lương thực chiến dịch hút từ đó lên xuống.
+Nó đổi thứ năm tháng lấy đi từ các thành của bạn nhiều hơn là bản đồ. Đất vẫn thế, nhưng cách một vùng tập hợp và tầm với của chặng đường dài lên xuống theo mùa.
 
-### Có nên luôn tấn công sau thu hoạch?
+### Có nên luôn tấn công vào mùa hè?
 
-Không hẳn. Hàng xóm cũng có thể mạnh nhất lúc đó. Hãy dùng mùa như một yếu tố bên cạnh địa hình và địch.
+Không hẳn. Hàng xóm cũng có thể sẵn sàng hơn lúc đó, và mùa đông chỉ cắt một số vùng. Hãy dùng mùa như một yếu tố bên cạnh địa hình và địch, không phải yếu tố duy nhất.
 
 ## Cuối cùng
 
-Lập kế hoạch theo mùa và theo đường, quân bạn sẽ tới no hơn.
+Lập kế hoạch chiến dịch theo mùa và theo đường, quân bạn sẽ tới nơi giữ được nhiều lần hơn.

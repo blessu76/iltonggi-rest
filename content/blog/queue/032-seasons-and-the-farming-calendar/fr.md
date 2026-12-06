@@ -1,37 +1,37 @@
 ---
-title: Une campagne a sa saison
-description: Comment la saison touche une campagne dans Iltonggi : moisson, ravitaillement et plan selon le calendrier.
+title: Les saisons d'une campagne : hiver, mousson et longue marche
+description: Comment l'hiver et la saison des pluies touchent le ravitaillement et les longues marches dans Iltonggi, et comment planifier autour d'eux.
 slug: seasons-and-the-farming-calendar
 lang: fr
 date: 2026-12-08
-copy_review: iris 2026-12-08
+copy_review: pending
 translation_of: en
 ---
 
-Iltonggi n'a pas d'horloge d'hiver à surveiller, mais le jeu traite la saison comme une chose que la campagne ressent. Les moissons, le niveau des rivières et les longues marches dépendent de l'époque, et un plan qui marche une saison peut caler une autre. Ce texte traite du calendrier dans la partie et de la façon de planifier selon lui. Les valeurs viennent du développement et peuvent changer.
+Iltonggi n'a pas d'horloge d'hiver à surveiller à la seconde, mais la saison touche tout de même une campagne. Une saison relève ou baisse un peu une attaque, et dans certains actes davantage : l'hiver coupe les troupes qu'une région peut rassembler, et la saison des pluies raccourcit une longue marche. Ce texte rassemble où l'année touche la partie et comment planifier autour d'elle. Les valeurs viennent du développement et peuvent changer.
 
-## Une campagne a sa saison
+## Une saison change un peu un combat
 
-Une guerre est rarement une seule poussée. Les troupes doivent manger, et les nourrir est plus facile après la moisson qu'avant. Autour de la moisson, les villes peuvent donner plus ; dans les semaines maigres, moins. Une campagne lancée juste après la moisson va plus loin qu'une lancée greniers bas.
+La saison où vous êtes — lue à partir de la date réelle — pousse le combat. L'hiver joue contre l'attaquant : une attaque d'hiver est un peu plus faible que la même en été, sauf si la force est équipée pour le froid. Pluie, neige et brouillard infléchissent aussi un peu les chances, et le défenseur gagne un peu quand le temps se gâte. Rien de tout cela ne décide un combat seul, mais sur une longue campagne cela s'accumule.
 
-## Pourquoi une longue marche coûte plus tard
+## L'hiver peut couper le ravitaillement d'une région
 
-Plus une marche s'éloigne de sa saison de départ, plus sa ligne de ravitaillement s'amincit. Une force envoyée dans les bonnes semaines voyage loin et mange encore. La même force envoyée tard peut manquer avant d'arriver. En planifiant, demandez non seulement jusqu'où, mais quand.
+Dans certains actes, l'année mord plus fort. Pendant les tours d'hiver, certaines régions du nord ne peuvent rassembler qu'une partie des troupes qu'elles rassembleraient sinon, si bien qu'une ville qui recrute bien en été se remplit plus lentement en hiver. Les tours tournent en cycle : l'hiver revient tous les six tours et dure deux tours, donc les tours cinq et six, puis onze et douze, sont les froids. Qui compte le cycle continue de recruter là où le froid n'atteint pas.
 
-## Planifier selon le calendrier
+## La saison des pluies raccourcit la longue marche
 
-Une règle simple : garder la grande poussée pour les semaines grasses et le travail discret (explorer, bâtir, recruter) pour les maigres. Si la saison tourne contre vous, mieux vaut tenir une ligne existante qu'en ouvrir une que vous ne pouvez nourrir.
+Un acte apporte une saison des pluies qui dure deux tours sur six. Tant qu'elle tient, une marche lointaine à travers votre propre terre atteint moins de villes que d'habitude, si bien qu'un mouvement possible pendant les tours secs reste hors de portée jusqu'à ce que la pluie passe. L'habitude qui couvre tout cela est simple : avant une longue poussée, demandez quelle saison c'est et si l'année est sur le point de tourner.
 
 ## Questions fréquentes
 
 ### La saison change-t-elle la carte ?
 
-Elle change surtout ce que vos villes peuvent donner. La terre reste, mais la nourriture qu'une campagne en tire monte et descend.
+Elle change ce que l'année prend à vos villes plus que la carte elle-même. La terre reste, mais le rassemblement d'une région et la portée d'une marche lointaine montent et descendent avec la saison.
 
-### Faut-il toujours attaquer après la moisson ?
+### Faut-il toujours attaquer en été ?
 
-Pas toujours. Un voisin peut aussi être le plus fort alors. La saison est un facteur parmi le terrain et l'ennemi.
+Pas toujours. Un voisin peut aussi être plus prêt alors, et l'hiver ne coupe que certaines régions. La saison est un facteur parmi le terrain et l'ennemi, pas le seul.
 
 ## Enfin
 
-Planifiez par la saison et par la route, et vos troupes arriveront nourries plus souvent.
+Planifiez une campagne selon la saison et selon la route, et vos troupes arriveront là où elles peuvent tenir plus souvent qu'à leur tour.
