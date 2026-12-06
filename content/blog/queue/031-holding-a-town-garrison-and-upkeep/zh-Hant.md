@@ -4,7 +4,7 @@ description: 在 Iltonggi 中守軍能做什麼、薄戰線為何會斷，以及
 slug: holding-a-town-garrison-and-upkeep
 lang: zh-Hant
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

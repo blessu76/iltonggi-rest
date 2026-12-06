@@ -4,7 +4,7 @@ description: Apa yang dilakukan garnisun di Iltonggi, kenapa garis tipis putus, 
 slug: holding-a-town-garrison-and-upkeep
 lang: id
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 

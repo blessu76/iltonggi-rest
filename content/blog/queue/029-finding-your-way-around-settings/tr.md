@@ -5,7 +5,7 @@ slug: finding-your-way-around-settings
 lang: tr
 translation_of: en
 date: 2026-11-29
-copy_review: pending
+copy_review: iris 2026-12-06
 ---
 
 Iltonggi **Ayarlar** penceresinde müzik ve titreşim için **Ses**'ten takma adınız ve oyun sürümü için **Bilgi**'ye kadar beş sekme vardır. Ayarları ana menüden ya da bir tur sırasında **Mola Ver** menüsünden açabilirsiniz. Haritadan açtıysanız, tahtaya dönmek için Ayarlar'ı ve mola menüsünü kapatın.

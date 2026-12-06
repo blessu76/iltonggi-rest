@@ -4,7 +4,7 @@ description: What a garrison does in Iltonggi, why a thin line loses ground, and
 slug: holding-a-town-garrison-and-upkeep
 lang: en
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 ---
 
 A town is easy to take and harder to keep. Iltonggi is clear about what holding a town asks of you, and what loses ground is rarely a bigger army: it is a thin line spread too far. This post gathers what a garrison does, why a thin line breaks, and how to judge a far town. The values come from development and may change.

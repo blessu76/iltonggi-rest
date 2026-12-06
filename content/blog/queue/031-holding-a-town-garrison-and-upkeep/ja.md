@@ -4,7 +4,7 @@ description: 一統記で守備隊が何をするか、薄い戦線がなぜ崩�
 slug: holding-a-town-garrison-and-upkeep
 lang: ja
 date: 2026-12-07
-copy_review: pending
+copy_review: iris 2026-12-06
 translation_of: en
 ---
 
