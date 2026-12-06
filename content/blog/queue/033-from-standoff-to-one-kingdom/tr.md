@@ -1,6 +1,6 @@
 ---
-title: Denge'den tek krallığa: her şeyi bitiren yıllar
-description: Üç krallığın bir olduğu yılların kısa özeti; Iltonggi'nin dayandığı arka plan.
+title: Dengenin ardından: Silla ve Balhae
+description: Üç krallığın dengesi bittikten sonra gelenin kısa özeti; Iltonggi'nin dayandığı arka plan.
 slug: from-standoff-to-one-kingdom
 lang: tr
 date: 2026-12-09
@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi, Üç Krallık çağının uzun bir kesitinde geçer ve son on yılları en hareketlilerindendir. Bu yazı, üç krallığın bir olduğu yılları oyunun neyi ödünç aldığına zemin olarak anlatır. Kısa bir taslaktır, tam bir tarih değildir; kaydın zayıf olduğu yerde oyun da doğrulanmamış diye işaretler. Iltonggi hâlâ geliştiriliyor.
+Iltonggi, Üç Krallık çağının uzun bir kesitinde geçer ve son on yılları en hareketlilerindendir. Bu yazı, o dengenin sonunu oyunun neyi ödünç aldığına zemin olarak anlatır. Kısa bir taslaktır, tam bir tarih değildir; kaydın zayıf olduğu yerde oyun da doğrulanmamış diye işaretler. Iltonggi hâlâ geliştiriliyor.
 
 ## Uzun bir denge
 
@@ -16,17 +16,17 @@ Iltonggi, Üç Krallık çağının uzun bir kesitinde geçer ve son on yıllar�
 
 ## Onu bitiren yıllar
 
-Yedinci yüzyılın ortasında denge kırıldı. Güneyde bir krallık, denizin ötesindeki bir müttefikin yardımıyla önce 660'ta güneybatı krallığını devirdi, sonra aynı müttefikle kuzeye vurup 668'de kuzey başkentini aldı ve o krallığı da sona erdirdi. Bu, tüm yarımada üzerinde tek bir krallık bırakmadı: müttefik kısa süre sonra ortağına döndü, güney krallığı geri püskürtüldü ve ağırlıkla Taedong'un güneyindeki toprağı tuttu. Kuzeyde ise 698'de yeni bir krallık doğdu. Böylece çağ, güneyde bir ve kuzeyde bir krallıkla kapandı; hepsinin üstünde tek bir krallıkla değil.
+Yedinci yüzyılın ortasında denge kırıldı. Silla ve Tang, 660'ta Baekje'yi devirdi ve 668'de Goguryeo'nun başkenti Pyongyang'ı aldı. İkisi eski Baekje ve Goguryeo toprakları için savaştı ve savaş 676'da bittiğinde Silla, ağırlıkla Taedong ile Wonsan Körfezi arasındaki hattın güneyindeki toprağa hükmetti. Kuzeyde ise 698'de Balhae kuruldu. Böylece çağ, güneyde Silla ve kuzeyde Balhae ile kapandı.
 
 ## Oyun bunu nasıl kullanır
 
-Oyun savaşları adım adım canlandırmaz. Dönemin biçimini kullanır: bir mevsimde kırılabilen bir denge, aynı anda hem faydalı hem tehlikeli ittifaklar ve tek bir kalenin bir yılı değiştirebileceği hissi. İsimler ve tarihler bu biçime göre seçilir, doğrulanamayan ayrıntılar uydurulmak yerine işaretlenir.
+Oyun savaşları adım adım canlandırmaz. Dönemin biçimini kullanır: bir mevsimde kırılabilen bir denge, aynı anda hem faydalı hem tehlikeli ittifaklar ve tek bir kalenin bir yılı değiştirebileceği hissi. Tarih modunun 1. perdesi 391'de başlar ve bu yazı onun ardındaki geç Üç Krallık arka planını ele alır. İsimler ve tarihler bu biçime göre seçilir, doğrulanamayan ayrıntılar uydurulmak yerine işaretlenir.
 
-## Sık sorulan sorular
+## Sık sorulan sorular (FAQ)
 
 ### Iltonggi sadık bir tarih mi?
 
-Dönemde geçen bir oyun, ders kitabı değil. Geniş biçimi korur ve doğrulayamadığını işaretler.
+Tarih modunun 1. perdesi 391'de başlar ve bu yazı onun ardındaki geç Üç Krallık arka planını ele alır. Dönemde geçen bir oyun, ders kitabı değil. Geniş biçimi korur ve doğrulayamadığını işaretler.
 
 ### Neden dengenin sonuna odaklanılıyor?
 

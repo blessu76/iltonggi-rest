@@ -1,6 +1,6 @@
 ---
-title: Vom Gleichgewicht zu einem Reich: die Jahre, die alles beendeten
-description: Ein kurzer Abriss der Jahre, in denen die drei Reiche eins wurden – Hintergrund für Iltonggi.
+title: Nach dem Gleichgewicht: Silla und Balhae
+description: Ein kurzer Abriss dessen, was nach dem Ende des Gleichgewichts der drei Reiche kam – Hintergrund für Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: de
 date: 2026-12-09
@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und seine letzten Jahrzehnte gehören zu den geschäftigsten. Dieser Text geht durch die Jahre, in denen die drei Reiche eins wurden, als Hintergrund dessen, was das Spiel aufgreift. Es ist ein kurzer Abriss, keine vollständige Geschichte, und wo die Quellen dünn sind, markiert das Spiel dies als unbestätigt. Iltonggi ist noch in Entwicklung.
+Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und seine letzten Jahrzehnte gehören zu den geschäftigsten. Dieser Text geht durch das Ende dieses Gleichgewichts, als Hintergrund dessen, was das Spiel aufgreift. Es ist ein kurzer Abriss, keine vollständige Geschichte, und wo die Quellen dünn sind, markiert das Spiel dies als unbestätigt. Iltonggi ist noch in Entwicklung.
 
 ## Ein langes Gleichgewicht
 
@@ -16,17 +16,17 @@ Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und
 
 ## Die Jahre, die es brachen
 
-Mitte des siebten Jahrhunderts brach das Gleichgewicht. Ein südliches Reich, gestützt auf einen Verbündeten jenseits des Meeres, stürzte zuerst 660 das südwestliche Reich und nahm dann, mit demselben Verbündeten nach Norden stoßend, 668 die nördliche Hauptstadt und beendete auch jenes Reich. Das ließ nicht ein einziges Reich über die ganze Halbinsel zurück: Der Verbündete wandte sich bald gegen seinen Partner, das südliche Reich wurde zurückgedrängt und hielt vor allem das Land südlich des Taedong. Im Norden entstand 698 ein neues Reich. So schloss das Zeitalter mit einem Reich im Süden und einem im Norden, nicht einem einzigen über alles.
+Mitte des siebten Jahrhunderts brach das Gleichgewicht. Silla und Tang stürzten 660 Baekje und nahmen 668 Pyongyang, die Hauptstadt Goguryeos. Beide stritten um die alten Länder von Baekje und Goguryeo, und nach dem Kriegsende 676 herrschte Silla vor allem über das Land südlich der Linie zwischen dem Taedong und der Wonsan-Bucht. Im Norden wurde 698 Balhae gegründet. So schloss das Zeitalter mit Silla im Süden und Balhae im Norden.
 
 ## Wie das Spiel es nutzt
 
-Das Spiel spielt die Schlachten nicht Schritt für Schritt nach. Es nutzt die Form der Zeit: ein Gleichgewicht, das in einer Jahreszeit brechen kann, Bündnisse, die zugleich nützlich und gefährlich sind, und das Gefühl, dass eine einzige Festung ein Jahr verändert. Namen und Daten sind für diese Form gewählt, und nicht überprüfbare Details werden markiert statt erfunden.
+Das Spiel spielt die Schlachten nicht Schritt für Schritt nach. Es nutzt die Form der Zeit: ein Gleichgewicht, das in einer Jahreszeit brechen kann, Bündnisse, die zugleich nützlich und gefährlich sind, und das Gefühl, dass eine einzige Festung ein Jahr verändert. Akt 1 des Geschichtsmodus beginnt 391, und dieser Text behandelt den Hintergrund der späten Drei Reiche dahinter. Namen und Daten sind für diese Form gewählt, und nicht überprüfbare Details werden markiert statt erfunden.
 
 ## Häufige Fragen
 
 ### Ist Iltonggi eine getreue Geschichte?
 
-Es ist ein Spiel in dieser Zeit, kein Lehrbuch. Es hält die grobe Form und markiert, was es nicht belegen kann.
+Akt 1 des Geschichtsmodus beginnt 391, und dieser Text behandelt den Hintergrund der späten Drei Reiche dahinter. Es ist ein Spiel in dieser Zeit, kein Lehrbuch. Es hält die grobe Form und markiert, was es nicht belegen kann.
 
 ### Warum der Fokus auf das Ende des Gleichgewichts?
 

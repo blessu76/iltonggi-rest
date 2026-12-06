@@ -1,5 +1,5 @@
 ---
-title: From Standoff to One Kingdom: Years That Ended the Balance
+title: After the Standoff: Silla and Balhae
 description: A short outline of the years when the three kingdoms became one, the background Iltonggi draws on.
 slug: from-standoff-to-one-kingdom
 lang: en
@@ -7,7 +7,7 @@ date: 2026-12-09
 copy_review: pending
 ---
 
-Iltonggi is set across a long stretch of the Three Kingdoms age, and its last decades are among the busiest. This post walks through the years when the three kingdoms became one, as background for what the game draws on. It is a short outline, not a full history, and where the record is thin the game marks it as unverified. Iltonggi is still in development.
+Iltonggi is set across a long stretch of the Three Kingdoms age, and its last decades are among the busiest. This post sketches the end of that standoff, as background for what the game draws on. It is a short outline, not a full history, and where the record is thin the game marks it as unverified. Iltonggi is still in development.
 
 ## A long standoff
 
@@ -15,17 +15,17 @@ For much of the age, three kingdoms held a rough balance: one in the north, one 
 
 ## The years that ended the standoff
 
-In the middle of the seventh century the balance broke. A southern kingdom, helped by an ally across the sea, first brought down the south-western kingdom in 660, and then, striking north with the same ally, took the northern capital in 668 and ended that kingdom too. That did not leave one kingdom over the whole peninsula: the ally soon turned on its partner, the southern kingdom was pushed back, and it held mainly the land south of the Taedong. To the north, a new kingdom rose in 698. So the age closed with one kingdom in the south and another in the north, not a single one over all.
+In the middle of the seventh century the balance broke. Silla and Tang brought down Baekje in 660 and took Pyongyang, the Goguryeo capital, in 668. The two fought over the old Baekje and Goguryeo lands, and after the war ended in 676 Silla held mainly the land south of the line from the Taedong to Wonsan Bay. In the north, Balhae was founded in 698. So the age closed with Silla in the south and Balhae in the north.
 
 ## How the game uses this
 
-The game does not replay the battles step by step. It uses the shape of the period: a standoff that can break in a season, alliances that are useful and dangerous at once, and the feeling that a single fortress can change a year. Names and dates in the game are chosen to fit that shape, and unverifiable details are left marked rather than invented.
+The game does not replay the battles step by step. It uses the shape of the period: a standoff that can break in a season, alliances that are useful and dangerous at once, and the feeling that a single fortress can change a year. Act 1 of the history mode starts in 391, and this post covers the late Three Kingdoms background behind it. Names and dates in the game are chosen to fit that shape, and unverifiable details are left marked rather than invented.
 
 ## FAQ
 
 ### Is Iltonggi a faithful history?
 
-It is a game set in the period, not a textbook. It keeps the broad shape and marks what it cannot verify.
+Act 1 of the history mode starts in 391, and this post covers the late Three Kingdoms background behind it. It is a game set in the period, not a textbook. It keeps the broad shape and marks what it cannot verify.
 
 ### Why focus on the end of the standoff?
 

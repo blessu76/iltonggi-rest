@@ -1,6 +1,6 @@
 ---
-title: Do impasse a um só reino: os anos que encerraram o equilíbrio
-description: Um breve resumo dos anos em que os três reinos se tornaram um, base que Iltonggi aproveita.
+title: Depois do impasse: Silla e Balhae
+description: Um breve resumo do que veio após o fim do impasse entre os três reinos, base que Iltonggi aproveita.
 slug: from-standoff-to-one-kingdom
 lang: pt
 date: 2026-12-09
@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi se passa num longo trecho da era dos Três Reinos, e as últimas décadas estão entre as mais agitadas. Este texto percorre os anos em que os três reinos se tornaram um, como fundo do que o jogo aproveita. É um esboço breve, não uma história completa, e onde o registro é escasso o jogo o marca como não verificado. Iltonggi ainda está em desenvolvimento.
+Iltonggi se passa num longo trecho da era dos Três Reinos, e as últimas décadas estão entre as mais agitadas. Este texto percorre o fim desse impasse, como fundo do que o jogo aproveita. É um esboço breve, não uma história completa, e onde o registro é escasso o jogo o marca como não verificado. Iltonggi ainda está em desenvolvimento.
 
 ## Um impasse duradouro
 
@@ -16,17 +16,17 @@ Durante boa parte da era, três reinos mantiveram um equilíbrio: um ao norte, u
 
 ## Os anos que o romperam
 
-Em meados do século sétimo o equilíbrio quebrou. Um reino do sul, ajudado por um aliado de além-mar, derrubou primeiro o reino do sudoeste em 660 e depois, atacando o norte com o mesmo aliado, tomou a capital do norte em 668 e encerrou também aquele reino. Isso não deixou um só reino sobre toda a península: o aliado logo se voltou contra o parceiro, o reino do sul foi repelido e reteve sobretudo a terra ao sul do Taedong. Ao norte, um novo reino surgiu em 698. Assim a era se fechou com um reino no sul e outro no norte, não um só sobre tudo.
+Em meados do século sétimo o equilíbrio quebrou. Silla e Tang derrubaram Baekje em 660 e tomaram Pyongyang, a capital de Goguryeo, em 668. Os dois lutaram pelas terras do antigo Baekje e Goguryeo, e após encerrar a guerra em 676 Silla governou sobretudo a terra ao sul da linha entre o Taedong e a baía de Wonsan. Ao norte, Balhae foi fundado em 698. Assim a era se fechou com Silla no sul e Balhae no norte.
 
 ## Como o jogo usa isso
 
-O jogo não repete as batalhas passo a passo. Usa a forma do período: um impasse que pode romper numa estação, alianças úteis e perigosas ao mesmo tempo, e a sensação de que uma só fortaleza muda um ano. Nomes e datas são escolhidos para caber nessa forma, e detalhes não verificáveis ficam marcados em vez de inventados.
+O jogo não repete as batalhas passo a passo. Usa a forma do período: um impasse que pode romper numa estação, alianças úteis e perigosas ao mesmo tempo, e a sensação de que uma só fortaleza muda um ano. O ato 1 do modo história começa em 391, e este texto cobre o pano de fundo do fim dos Três Reinos por trás dele. Nomes e datas são escolhidos para caber nessa forma, e detalhes não verificáveis ficam marcados em vez de inventados.
 
 ## Perguntas frequentes
 
 ### Iltonggi é uma história fiel?
 
-É um jogo ambientado no período, não um livro didático. Guarda a forma geral e marca o que não pode verificar.
+O ato 1 do modo história começa em 391, e este texto cobre o pano de fundo do fim dos Três Reinos por trás dele. É um jogo ambientado no período, não um livro didático. Guarda a forma geral e marca o que não pode verificar.
 
 ### Por que focar no fim do impasse?
 

@@ -1,6 +1,6 @@
 ---
-title: De l'équilibre à un seul royaume : les années qui ont tout clos
-description: Un bref aperçu des années où les trois royaumes n'en firent qu'un, toile de fond d'Iltonggi.
+title: Après l'équilibre : Silla et Balhae
+description: Un bref aperçu de ce qui suivit la fin de l'équilibre entre les trois royaumes, toile de fond d'Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: fr
 date: 2026-12-09
@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi se situe sur un long morceau de l'ère des Trois Royaumes, et ses dernières décennies sont parmi les plus agitées. Ce texte parcourt les années où les trois royaumes n'en firent qu'un, comme fond de ce que le jeu reprend. C'est une esquisse brève, pas une histoire complète, et là où les sources sont minces le jeu le marque comme non vérifié. Iltonggi est encore en développement.
+Iltonggi se situe sur un long morceau de l'ère des Trois Royaumes, et ses dernières décennies sont parmi les plus agitées. Ce texte parcourt la fin de cet équilibre, comme fond de ce que le jeu reprend. C'est une esquisse brève, pas une histoire complète, et là où les sources sont minces le jeu le marque comme non vérifié. Iltonggi est encore en développement.
 
 ## Un équilibre durable
 
@@ -16,17 +16,17 @@ Pendant une bonne part de l'ère, trois royaumes tinrent un équilibre : un au n
 
 ## Les années qui l'ont rompu
 
-Au milieu du septième siècle, l'équilibre se brisa. Un royaume du sud, aidé par un allié d'outre-mer, abattit d'abord le royaume du sud-ouest en 660, puis, frappant au nord avec le même allié, prit la capitale du nord en 668 et mit fin à ce royaume aussi. Cela ne laissa pas un seul royaume sur toute la péninsule : l'allié se retourna bientôt contre son partenaire, le royaume du sud fut repoussé et ne tint surtout que la terre au sud du Taedong. Au nord, un nouveau royaume surgit en 698. L'ère se ferma donc avec un royaume au sud et un au nord, non un seul sur tout l'ensemble.
+Au milieu du septième siècle, l'équilibre se brisa. Silla et Tang abattirent Baekje en 660 et prirent Pyongyang, la capitale de Goguryeo, en 668. Les deux se disputèrent les terres de l'ancien Baekje et Goguryeo, et après la fin de la guerre en 676 Silla gouverna surtout la terre au sud de la ligne entre le Taedong et la baie de Wonsan. Au nord, Balhae fut fondé en 698. L'ère se ferma donc avec Silla au sud et Balhae au nord.
 
 ## Comment le jeu s'en sert
 
-Le jeu ne rejoue pas les batailles pas à pas. Il prend la forme de la période : un équilibre qui peut rompre en une saison, des alliances utiles et dangereuses à la fois, et le sentiment qu'une seule forteresse change une année. Les noms et dates sont choisis pour cette forme, et les détails invérifiables sont marqués plutôt qu'inventés.
+Le jeu ne rejoue pas les batailles pas à pas. Il prend la forme de la période : un équilibre qui peut rompre en une saison, des alliances utiles et dangereuses à la fois, et le sentiment qu'une seule forteresse change une année. L'acte 1 du mode histoire commence en 391, et ce texte couvre l'arrière-plan de la fin des Trois Royaumes. Les noms et dates sont choisis pour cette forme, et les détails invérifiables sont marqués plutôt qu'inventés.
 
 ## Questions fréquentes
 
 ### Iltonggi est-il une histoire fidèle ?
 
-C'est un jeu situé dans la période, pas un manuel. Il garde la forme générale et marque ce qu'il ne peut vérifier.
+L'acte 1 du mode histoire commence en 391, et ce texte couvre l'arrière-plan de la fin des Trois Royaumes. C'est un jeu situé dans la période, pas un manuel. Il garde la forme générale et marque ce qu'il ne peut vérifier.
 
 ### Pourquoi s'attarder sur la fin de l'équilibre ?
 
