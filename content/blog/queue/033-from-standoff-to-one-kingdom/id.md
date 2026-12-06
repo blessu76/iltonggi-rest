@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi berlatar rentang panjang zaman Tiga Kerajaan, dan dasawarsa terakhirnya termasuk yang paling sibuk. Tulisan ini menelusuri akhir kebuntuan itu, sebagai latar apa yang diambil permainan. Ini rangka singkat, bukan sejarah lengkap, dan bila catatannya tipis permainan menandainya belum terverifikasi. Iltonggi masih dalam pengembangan.
+Iltonggi berlatar rentang panjang zaman Tiga Kerajaan, dan dasawarsa terakhirnya termasuk yang paling sibuk. Tulisan ini menelusuri akhir kebuntuan itu, sebagai latar apa yang diambil permainan. Ini rangka singkat, bukan sejarah lengkap. Iltonggi masih dalam pengembangan.
 
 ## Kebuntuan panjang
 
@@ -20,13 +20,13 @@ Pada pertengahan abad ketujuh keseimbangan itu pecah. Silla dan Tang meruntuhkan
 
 ## Bagaimana permainan memakainya
 
-Permainan tidak mengulang pertempuran langkah demi langkah. Ia memakai bentuk zamannya: kebuntuan yang bisa pecah dalam satu musim, aliansi yang berguna sekaligus berbahaya, dan rasa bahwa satu benteng bisa mengubah setahun. Babak 1 mode sejarah dimulai pada 391, dan tulisan ini membahas latar akhir zaman Tiga Kerajaan di baliknya. Nama dan tanggal dipilih agar cocok dengan bentuk itu, dan rincian yang tak bisa dipastikan dibiarkan bertanda, bukan dikarang.
+Permainan tidak mengulang pertempuran langkah demi langkah. Ia memakai bentuk zamannya: kebuntuan yang bisa pecah dalam satu musim, aliansi yang berguna sekaligus berbahaya, dan rasa bahwa satu benteng bisa mengubah setahun. Babak 1 mode sejarah dimulai pada 391, dan tulisan ini membahas latar akhir zaman Tiga Kerajaan di baliknya. Nama dan tanggal dipilih agar cocok dengan bentuk itu.
 
 ## Pertanyaan umum
 
 ### Apakah Iltonggi sejarah yang setia?
 
-Babak 1 mode sejarah dimulai pada 391, dan tulisan ini membahas latar akhir zaman Tiga Kerajaan di baliknya. Ia permainan berlatar zaman itu, bukan buku pelajaran. Ia menjaga bentuk besarnya dan menandai yang tak bisa dipastikan.
+Babak 1 mode sejarah dimulai pada 391, dan tulisan ini membahas latar akhir zaman Tiga Kerajaan di baliknya. Ia permainan berlatar zaman itu, bukan buku pelajaran. Ia menjaga bentuk besarnya.
 
 ### Mengapa fokus pada akhir kebuntuan?
 

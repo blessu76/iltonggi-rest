@@ -1,13 +1,13 @@
 ---
 title: After the Standoff: Silla and Balhae
-description: A short outline of the years when the three kingdoms became one, the background Iltonggi draws on.
+description: A short outline of what followed the end of the Three Kingdoms standoff, the background Iltonggi draws on.
 slug: from-standoff-to-one-kingdom
 lang: en
 date: 2026-12-09
 copy_review: pending
 ---
 
-Iltonggi is set across a long stretch of the Three Kingdoms age, and its last decades are among the busiest. This post sketches the end of that standoff, as background for what the game draws on. It is a short outline, not a full history, and where the record is thin the game marks it as unverified. Iltonggi is still in development.
+Iltonggi is set across a long stretch of the Three Kingdoms age, and its last decades are among the busiest. This post sketches the end of that standoff, as background for what the game draws on. It is a short outline, not a full history. Iltonggi is still in development.
 
 ## A long standoff
 
@@ -19,13 +19,13 @@ In the middle of the seventh century the balance broke. Silla and Tang brought d
 
 ## How the game uses this
 
-The game does not replay the battles step by step. It uses the shape of the period: a standoff that can break in a season, alliances that are useful and dangerous at once, and the feeling that a single fortress can change a year. Act 1 of the history mode starts in 391, and this post covers the late Three Kingdoms background behind it. Names and dates in the game are chosen to fit that shape, and unverifiable details are left marked rather than invented.
+The game does not replay the battles step by step. It uses the shape of the period: a standoff that can break in a season, alliances that are useful and dangerous at once, and the feeling that a single fortress can change a year. Act 1 of the history mode starts in 391, and this post covers the late Three Kingdoms background behind it. Names and dates in the game are chosen to fit that shape.
 
 ## FAQ
 
 ### Is Iltonggi a faithful history?
 
-Act 1 of the history mode starts in 391, and this post covers the late Three Kingdoms background behind it. It is a game set in the period, not a textbook. It keeps the broad shape and marks what it cannot verify.
+Act 1 of the history mode starts in 391, and this post covers the late Three Kingdoms background behind it. It is a game set in the period, not a textbook. It keeps the broad shape.
 
 ### Why focus on the end of the standoff?
 

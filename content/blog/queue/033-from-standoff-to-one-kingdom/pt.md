@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi se passa num longo trecho da era dos Três Reinos, e as últimas décadas estão entre as mais agitadas. Este texto percorre o fim desse impasse, como fundo do que o jogo aproveita. É um esboço breve, não uma história completa, e onde o registro é escasso o jogo o marca como não verificado. Iltonggi ainda está em desenvolvimento.
+Iltonggi se passa num longo trecho da era dos Três Reinos, e as últimas décadas estão entre as mais agitadas. Este texto percorre o fim desse impasse, como fundo do que o jogo aproveita. É um esboço breve, não uma história completa. Iltonggi ainda está em desenvolvimento.
 
 ## Um impasse duradouro
 
@@ -20,13 +20,13 @@ Em meados do século sétimo o equilíbrio quebrou. Silla e Tang derrubaram Baek
 
 ## Como o jogo usa isso
 
-O jogo não repete as batalhas passo a passo. Usa a forma do período: um impasse que pode romper numa estação, alianças úteis e perigosas ao mesmo tempo, e a sensação de que uma só fortaleza muda um ano. O ato 1 do modo história começa em 391, e este texto cobre o pano de fundo do fim dos Três Reinos por trás dele. Nomes e datas são escolhidos para caber nessa forma, e detalhes não verificáveis ficam marcados em vez de inventados.
+O jogo não repete as batalhas passo a passo. Usa a forma do período: um impasse que pode romper numa estação, alianças úteis e perigosas ao mesmo tempo, e a sensação de que uma só fortaleza muda um ano. O ato 1 do modo história começa em 391, e este texto cobre o pano de fundo do fim dos Três Reinos por trás dele. Nomes e datas são escolhidos para caber nessa forma.
 
 ## Perguntas frequentes
 
 ### Iltonggi é uma história fiel?
 
-O ato 1 do modo história começa em 391, e este texto cobre o pano de fundo do fim dos Três Reinos por trás dele. É um jogo ambientado no período, não um livro didático. Guarda a forma geral e marca o que não pode verificar.
+O ato 1 do modo história começa em 391, e este texto cobre o pano de fundo do fim dos Três Reinos por trás dele. É um jogo ambientado no período, não um livro didático. Guarda a forma geral.
 
 ### Por que focar no fim do impasse?
 

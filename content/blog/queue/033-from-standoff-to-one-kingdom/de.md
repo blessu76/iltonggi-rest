@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und seine letzten Jahrzehnte gehören zu den geschäftigsten. Dieser Text geht durch das Ende dieses Gleichgewichts, als Hintergrund dessen, was das Spiel aufgreift. Es ist ein kurzer Abriss, keine vollständige Geschichte, und wo die Quellen dünn sind, markiert das Spiel dies als unbestätigt. Iltonggi ist noch in Entwicklung.
+Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und seine letzten Jahrzehnte gehören zu den geschäftigsten. Dieser Text geht durch das Ende dieses Gleichgewichts, als Hintergrund dessen, was das Spiel aufgreift. Es ist ein kurzer Abriss, keine vollständige Geschichte. Iltonggi ist noch in Entwicklung.
 
 ## Ein langes Gleichgewicht
 
@@ -20,13 +20,13 @@ Mitte des siebten Jahrhunderts brach das Gleichgewicht. Silla und Tang stürzten
 
 ## Wie das Spiel es nutzt
 
-Das Spiel spielt die Schlachten nicht Schritt für Schritt nach. Es nutzt die Form der Zeit: ein Gleichgewicht, das in einer Jahreszeit brechen kann, Bündnisse, die zugleich nützlich und gefährlich sind, und das Gefühl, dass eine einzige Festung ein Jahr verändert. Akt 1 des Geschichtsmodus beginnt 391, und dieser Text behandelt den Hintergrund der späten Drei Reiche dahinter. Namen und Daten sind für diese Form gewählt, und nicht überprüfbare Details werden markiert statt erfunden.
+Das Spiel spielt die Schlachten nicht Schritt für Schritt nach. Es nutzt die Form der Zeit: ein Gleichgewicht, das in einer Jahreszeit brechen kann, Bündnisse, die zugleich nützlich und gefährlich sind, und das Gefühl, dass eine einzige Festung ein Jahr verändert. Akt 1 des Geschichtsmodus beginnt 391, und dieser Text behandelt den Hintergrund der späten Drei Reiche dahinter. Namen und Daten sind für diese Form gewählt.
 
 ## Häufige Fragen
 
 ### Ist Iltonggi eine getreue Geschichte?
 
-Akt 1 des Geschichtsmodus beginnt 391, und dieser Text behandelt den Hintergrund der späten Drei Reiche dahinter. Es ist ein Spiel in dieser Zeit, kein Lehrbuch. Es hält die grobe Form und markiert, was es nicht belegen kann.
+Akt 1 des Geschichtsmodus beginnt 391, und dieser Text behandelt den Hintergrund der späten Drei Reiche dahinter. Es ist ein Spiel in dieser Zeit, kein Lehrbuch. Es hält die grobe Form.
 
 ### Warum der Fokus auf das Ende des Gleichgewichts?
 

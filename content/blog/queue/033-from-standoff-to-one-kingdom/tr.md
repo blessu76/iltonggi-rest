@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi, Üç Krallık çağının uzun bir kesitinde geçer ve son on yılları en hareketlilerindendir. Bu yazı, o dengenin sonunu oyunun neyi ödünç aldığına zemin olarak anlatır. Kısa bir taslaktır, tam bir tarih değildir; kaydın zayıf olduğu yerde oyun da doğrulanmamış diye işaretler. Iltonggi hâlâ geliştiriliyor.
+Iltonggi, Üç Krallık çağının uzun bir kesitinde geçer ve son on yılları en hareketlilerindendir. Bu yazı, o dengenin sonunu oyunun neyi ödünç aldığına zemin olarak anlatır. Kısa bir taslaktır, tam bir tarih değildir. Iltonggi hâlâ geliştiriliyor.
 
 ## Uzun bir denge
 
@@ -20,13 +20,13 @@ Yedinci yüzyılın ortasında denge kırıldı. Silla ve Tang, 660'ta Baekje'yi
 
 ## Oyun bunu nasıl kullanır
 
-Oyun savaşları adım adım canlandırmaz. Dönemin biçimini kullanır: bir mevsimde kırılabilen bir denge, aynı anda hem faydalı hem tehlikeli ittifaklar ve tek bir kalenin bir yılı değiştirebileceği hissi. Tarih modunun 1. perdesi 391'de başlar ve bu yazı onun ardındaki geç Üç Krallık arka planını ele alır. İsimler ve tarihler bu biçime göre seçilir, doğrulanamayan ayrıntılar uydurulmak yerine işaretlenir.
+Oyun savaşları adım adım canlandırmaz. Dönemin biçimini kullanır: bir mevsimde kırılabilen bir denge, aynı anda hem faydalı hem tehlikeli ittifaklar ve tek bir kalenin bir yılı değiştirebileceği hissi. Tarih modunun 1. perdesi 391'de başlar ve bu yazı onun ardındaki geç Üç Krallık arka planını ele alır. İsimler ve tarihler bu biçime göre seçilir.
 
 ## Sık sorulan sorular (FAQ)
 
 ### Iltonggi sadık bir tarih mi?
 
-Tarih modunun 1. perdesi 391'de başlar ve bu yazı onun ardındaki geç Üç Krallık arka planını ele alır. Dönemde geçen bir oyun, ders kitabı değil. Geniş biçimi korur ve doğrulayamadığını işaretler.
+Tarih modunun 1. perdesi 391'de başlar ve bu yazı onun ardındaki geç Üç Krallık arka planını ele alır. Dönemde geçen bir oyun, ders kitabı değil. Geniş biçimi korur.
 
 ### Neden dengenin sonuna odaklanılıyor?
 

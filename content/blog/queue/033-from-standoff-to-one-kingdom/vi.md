@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi lấy bối cảnh một quãng dài của thời Tam Quốc, và mấy thập niên cuối thuộc những năm bận rộn nhất. Bài này lướt qua đoạn kết của thế giằng co ấy, làm nền cho điều trò chơi khai thác. Đây là nét phác ngắn, không phải sử đầy đủ, và nơi ghi chép mỏng trò chơi cũng đánh dấu chưa kiểm chứng. Iltonggi vẫn đang phát triển.
+Iltonggi lấy bối cảnh một quãng dài của thời Tam Quốc, và mấy thập niên cuối thuộc những năm bận rộn nhất. Bài này lướt qua đoạn kết của thế giằng co ấy, làm nền cho điều trò chơi khai thác. Đây là nét phác ngắn, không phải sử đầy đủ. Iltonggi vẫn đang phát triển.
 
 ## Thế giằng co dài lâu
 
@@ -20,13 +20,13 @@ Giữa thế kỷ thứ bảy, thế cân bằng vỡ. Tân La và Đường l�
 
 ## Trò chơi dùng điều này thế nào
 
-Trò chơi không diễn lại trận đánh từng bước. Nó dùng hình dáng thời đại: thế giằng co có thể vỡ trong một mùa, đồng minh vừa hữu ích vừa nguy hiểm, và cảm giác một thành trì có thể đổi một năm. Màn 1 của chế độ lịch sử bắt đầu năm 391, và bài này điểm qua bối cảnh cuối thời Tam Quốc đằng sau. Tên và ngày được chọn cho hợp hình dáng ấy, còn chi tiết không kiểm chứng được thì để lại dấu chứ không bịa.
+Trò chơi không diễn lại trận đánh từng bước. Nó dùng hình dáng thời đại: thế giằng co có thể vỡ trong một mùa, đồng minh vừa hữu ích vừa nguy hiểm, và cảm giác một thành trì có thể đổi một năm. Màn 1 của chế độ lịch sử bắt đầu năm 391, và bài này điểm qua bối cảnh cuối thời Tam Quốc đằng sau. Tên và ngày được chọn cho hợp hình dáng ấy.
 
 ## Câu hỏi thường gặp
 
 ### Iltonggi có phải sử trung thực không?
 
-Màn 1 của chế độ lịch sử bắt đầu năm 391, và bài này điểm qua bối cảnh cuối thời Tam Quốc đằng sau. Đó là trò chơi lấy bối cảnh thời ấy, không phải sách giáo khoa. Nó giữ hình dáng lớn và đánh dấu điều không kiểm chứng được.
+Màn 1 của chế độ lịch sử bắt đầu năm 391, và bài này điểm qua bối cảnh cuối thời Tam Quốc đằng sau. Đó là trò chơi lấy bối cảnh thời ấy, không phải sách giáo khoa. Nó giữ hình dáng lớn.
 
 ### Vì sao tập trung vào kết thúc thế giằng co?
 

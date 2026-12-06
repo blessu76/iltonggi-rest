@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi se situe sur un long morceau de l'ère des Trois Royaumes, et ses dernières décennies sont parmi les plus agitées. Ce texte parcourt la fin de cet équilibre, comme fond de ce que le jeu reprend. C'est une esquisse brève, pas une histoire complète, et là où les sources sont minces le jeu le marque comme non vérifié. Iltonggi est encore en développement.
+Iltonggi se situe sur un long morceau de l'ère des Trois Royaumes, et ses dernières décennies sont parmi les plus agitées. Ce texte parcourt la fin de cet équilibre, comme fond de ce que le jeu reprend. C'est une esquisse brève, pas une histoire complète. Iltonggi est encore en développement.
 
 ## Un équilibre durable
 
@@ -20,13 +20,13 @@ Au milieu du septième siècle, l'équilibre se brisa. Silla et Tang abattirent 
 
 ## Comment le jeu s'en sert
 
-Le jeu ne rejoue pas les batailles pas à pas. Il prend la forme de la période : un équilibre qui peut rompre en une saison, des alliances utiles et dangereuses à la fois, et le sentiment qu'une seule forteresse change une année. L'acte 1 du mode histoire commence en 391, et ce texte couvre l'arrière-plan de la fin des Trois Royaumes. Les noms et dates sont choisis pour cette forme, et les détails invérifiables sont marqués plutôt qu'inventés.
+Le jeu ne rejoue pas les batailles pas à pas. Il prend la forme de la période : un équilibre qui peut rompre en une saison, des alliances utiles et dangereuses à la fois, et le sentiment qu'une seule forteresse change une année. L'acte 1 du mode histoire commence en 391, et ce texte couvre l'arrière-plan de la fin des Trois Royaumes. Les noms et dates sont choisis pour cette forme.
 
 ## Questions fréquentes
 
 ### Iltonggi est-il une histoire fidèle ?
 
-L'acte 1 du mode histoire commence en 391, et ce texte couvre l'arrière-plan de la fin des Trois Royaumes. C'est un jeu situé dans la période, pas un manuel. Il garde la forme générale et marque ce qu'il ne peut vérifier.
+L'acte 1 du mode histoire commence en 391, et ce texte couvre l'arrière-plan de la fin des Trois Royaumes. C'est un jeu situé dans la période, pas un manuel. Il garde la forme générale.
 
 ### Pourquoi s'attarder sur la fin de l'équilibre ?
 

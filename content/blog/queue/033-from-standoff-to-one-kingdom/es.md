@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi se sitúa en un largo trecho de la era de los Tres Reinos, y sus últimas décadas son de las más agitadas. Este texto recorre el final de ese empate, como fondo de lo que el juego toma. Es un esbozo breve, no una historia completa, y donde el registro es escaso el juego lo marca como no verificado. Iltonggi aún está en desarrollo.
+Iltonggi se sitúa en un largo trecho de la era de los Tres Reinos, y sus últimas décadas son de las más agitadas. Este texto recorre el final de ese empate, como fondo de lo que el juego toma. Es un esbozo breve, no una historia completa. Iltonggi aún está en desarrollo.
 
 ## Un empate duradero
 
@@ -20,13 +20,13 @@ A mediados del siglo séptimo el equilibrio se quebró. Silla y Tang derribaron 
 
 ## Cómo lo usa el juego
 
-El juego no repite las batallas paso a paso. Usa la forma del periodo: un empate que puede romperse en una estación, alianzas útiles y peligrosas a la vez, y la sensación de que una sola fortaleza cambia un año. El acto 1 del modo historia empieza en 391, y este texto cubre el trasfondo del final de los Tres Reinos que hay detrás. Nombres y fechas se eligen para encajar en esa forma, y los detalles no verificables se marcan en vez de inventarse.
+El juego no repite las batallas paso a paso. Usa la forma del periodo: un empate que puede romperse en una estación, alianzas útiles y peligrosas a la vez, y la sensación de que una sola fortaleza cambia un año. El acto 1 del modo historia empieza en 391, y este texto cubre el trasfondo del final de los Tres Reinos que hay detrás. Nombres y fechas se eligen para encajar en esa forma.
 
 ## Preguntas frecuentes
 
 ### ¿Es Iltonggi una historia fiel?
 
-El acto 1 del modo historia empieza en 391, y este texto cubre el trasfondo del final de los Tres Reinos que hay detrás. Es un juego ambientado en el periodo, no un manual. Conserva la forma general y marca lo que no puede verificar.
+El acto 1 del modo historia empieza en 391, y este texto cubre el trasfondo del final de los Tres Reinos que hay detrás. Es un juego ambientado en el periodo, no un manual. Conserva la forma general.
 
 ### ¿Por qué centrarse en el fin del empate?
 
