@@ -12,15 +12,15 @@ Muitos jogos de estratégia crescem em números enormes e então pedem que você
 
 ## Um número que você imagina
 
-Quando uma luta se decide por contagens de dezenas ou de uma ou duas centenas, a guarnição de uma cidade é algo que você imagina: poucas cidades numa fronteira, cada uma com tropas nas dezenas. Uma cidade maior reúne mais por turno e pode manter mais, mas todo o tabuleiro cabe numa faixa que você compara de relance. Você olha duas cidades e vê qual é mais forte sem abrir um gráfico.
+Quando uma luta se decide por contagens de dezenas, a guarnição de uma cidade é algo que você imagina: poucas cidades numa fronteira, cada uma com tropas nas dezenas. Uma cidade maior reúne mais por turno e pode manter mais, mas todo o tabuleiro cabe numa faixa que você compara de relance. Você olha duas cidades e vê qual é mais forte sem abrir um gráfico.
 
 ## Números pequenos tornam as escolhas visíveis
 
-O tamanho de uma cidade fixa quantas tropas ela reúne por turno: a menor soma uma, uma maior soma mais, e uma bem desenvolvida soma mais ainda. Quando os passos são de um ou dois, você vê na hora qual cidade vale desenvolver primeiro. Se a mesma escolha se escondesse na diferença entre dois totais de seis dígitos, essa brecha sumiria. Números pequenos mantêm a distância entre uma jogada forte e uma fraca larga o bastante para se ver, e é isso que faz escolher parecer escolher.
+O tamanho de uma cidade fixa quantas tropas ela reúne por turno: a menor soma uma, uma maior soma duas, e uma bem desenvolvida soma três. Quando os passos são de um ou dois, você vê na hora qual cidade vale desenvolver primeiro. Se a mesma escolha se escondesse na diferença entre dois totais de seis dígitos, essa brecha sumiria. Números pequenos mantêm a distância entre uma jogada forte e uma fraca larga o bastante para se ver, e é isso que faz escolher parecer escolher.
 
 ## Onde os números moram
 
-Moram onde o mapa: a guarnição de uma cidade, as ações que você tem num turno e até onde chega uma marcha. Todos ficam perto de um tamanho que você conta de cabeça. Onde um valor pode crescer, cresce em passos que você nomeia, não numa curva suave que você não sente.
+Os números-chave estão à vista no mapa: a guarnição de cada cidade, as ações que restam no turno e o alcance de um movimento. Todos ficam perto de um tamanho que você conta de cabeça. Onde um valor pode crescer, cresce em passos que você nomeia, não numa curva suave que você não sente.
 
 ## Perguntas frequentes
 

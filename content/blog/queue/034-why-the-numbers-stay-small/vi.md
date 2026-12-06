@@ -12,11 +12,11 @@ Nhiều game chiến thuật phình con số lên khổng lồ rồi bảo bạn
 
 ## Một con số bạn hình dung được
 
-Khi một trận đánh được định bởi số đếm hàng chục hay một hai trăm, quân đồn trú của một thành là điều bạn hình dung được: vài thành trên một biên giới, mỗi thành mang quân trong khoảng chục. Một thành lớn hơn tập hợp nhiều hơn mỗi lượt và giữ được nhiều hơn, nhưng cả bàn cờ vẫn nằm trong tầm bạn so sánh trong nháy mắt. Bạn nhìn hai thành và biết cái nào mạnh hơn mà không cần mở biểu đồ.
+Khi một trận đánh được định bởi số đếm hàng chục, quân đồn trú của một thành là điều bạn hình dung được: vài thành trên một biên giới, mỗi thành mang quân trong khoảng chục. Một thành lớn hơn tập hợp nhiều hơn mỗi lượt, tới mức trần chín mươi chín, và giữ được nhiều hơn, nhưng cả bàn cờ vẫn nằm trong tầm bạn so sánh trong nháy mắt. Bạn nhìn hai thành và biết cái nào mạnh hơn mà không cần mở biểu đồ.
 
 ## Con số nhỏ làm lựa chọn hiện rõ
 
-Cỡ của một thành định nó tập hợp bao nhiêu quân mỗi lượt: thành nhỏ nhất thêm một, thành lớn hơn thêm nhiều hơn, và thành phát triển tốt thêm nhiều hơn nữa. Khi bậc là một hay hai, bạn thấy ngay nên phát triển thành nào trước. Nếu lựa chọn ấy ẩn trong khoảng cách giữa hai tổng sáu chữ số, khoảng ấy sẽ biến mất. Con số nhỏ giữ khoảng cách giữa nước mạnh và nước yếu đủ rộng để thấy, và đó là điều khiến chọn lựa ra dáng chọn lựa.
+Cỡ của một thành định nó tập hợp bao nhiêu quân mỗi lượt: thành nhỏ nhất thêm một, thành lớn hơn thêm hai, và thành phát triển tốt thêm ba. Khi bậc là một hay hai, bạn thấy ngay nên phát triển thành nào trước. Nếu lựa chọn ấy ẩn trong khoảng cách giữa hai tổng sáu chữ số, khoảng ấy sẽ biến mất. Con số nhỏ giữ khoảng cách giữa nước mạnh và nước yếu đủ rộng để thấy, và đó là điều khiến chọn lựa ra dáng chọn lựa.
 
 ## Con số sống ở đâu
 

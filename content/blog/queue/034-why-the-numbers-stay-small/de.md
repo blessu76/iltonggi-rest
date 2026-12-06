@@ -12,11 +12,11 @@ Viele Strategiespiele wachsen zu riesigen Zahlen und verlangen dann Vertrauen in
 
 ## Eine Zahl, die du dir vorstellst
 
-Wenn ein Kampf durch Zählungen in den Zehnern oder ein, zwei Hundertern entschieden wird, ist die Besatzung einer Stadt etwas, das du dir vorstellst: ein paar Städte an einer Grenze, jede mit Truppen in den Zehnern. Eine größere Stadt sammelt pro Zug mehr und kann mehr halten, doch das ganze Brett bleibt in einer Spanne, die du auf einen Blick vergleichst. Du siehst zwei Städte an und erkennst, welche stärker ist, ohne ein Diagramm zu öffnen.
+Wenn ein Kampf durch Zählungen in den Zehnern entschieden wird, ist die Besatzung einer Stadt etwas, das du dir vorstellst: ein paar Städte an einer Grenze, jede mit Truppen in den Zehnern. Eine größere Stadt sammelt pro Zug mehr, bis zu einer Obergrenze von neunundneunzig, und kann mehr halten, doch das ganze Brett bleibt in einer Spanne, die du auf einen Blick vergleichst. Du siehst zwei Städte an und erkennst, welche stärker ist, ohne ein Diagramm zu öffnen.
 
 ## Kleine Zahlen machen Entscheidungen sichtbar
 
-Die Größe einer Stadt bestimmt, wie viele Truppen sie pro Zug sammelt: die kleinste fügt eine hinzu, eine größere mehr, und eine gut entwickelte noch mehr. Sind die Stufen eins oder zwei, siehst du sofort, welche Stadt zuerst zu entwickeln ist. Wäre dieselbe Wahl im Abstand zwischen zwei sechsstelligen Summen versteckt, verschwände diese Lücke. Kleine Zahlen halten den Abstand zwischen einem starken und einem schwachen Zug weit genug zum Sehen, und das lässt eine Wahl wie eine Wahl wirken.
+Die Größe einer Stadt bestimmt, wie viele Truppen sie pro Zug sammelt: die kleinste fügt eine hinzu, eine größere zwei, und eine gut entwickelte drei. Sind die Stufen eins oder zwei, siehst du sofort, welche Stadt zuerst zu entwickeln ist. Wäre dieselbe Wahl im Abstand zwischen zwei sechsstelligen Summen versteckt, verschwände diese Lücke. Kleine Zahlen halten den Abstand zwischen einem starken und einem schwachen Zug weit genug zum Sehen, und das lässt eine Wahl wie eine Wahl wirken.
 
 ## Wo die Zahlen wohnen
 

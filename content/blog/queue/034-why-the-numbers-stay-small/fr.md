@@ -12,11 +12,11 @@ Beaucoup de jeux de stratégie gonflent des nombres énormes puis vous demandent
 
 ## Un nombre que vous imaginez
 
-Quand un combat se décide par des comptes de dizaines ou d'une ou deux centaines, la garnison d'une ville est quelque chose que vous imaginez : quelques villes sur une frontière, chacune avec des troupes dans les dizaines. Une ville plus grande rassemble plus par tour et peut tenir plus, mais tout le plateau tient dans un ordre que vous comparez d'un coup d'œil. Vous regardez deux villes et voyez laquelle est la plus forte sans ouvrir un graphique.
+Quand un combat se décide par des comptes de dizaines, la garnison d'une ville est quelque chose que vous imaginez : quelques villes sur une frontière, chacune avec des troupes dans les dizaines. Une ville plus grande rassemble plus par tour, jusqu'à un plafond de quatre-vingt-dix-neuf, et peut tenir plus, mais tout le plateau tient dans un ordre que vous comparez d'un coup d'œil. Vous regardez deux villes et voyez laquelle est la plus forte sans ouvrir un graphique.
 
 ## De petits nombres rendent les choix visibles
 
-La taille d'une ville fixe combien de troupes elle rassemble par tour : la plus petite en ajoute une, une plus grande en ajoute davantage, et une bien développée en ajoute plus encore. Quand les paliers sont de un ou deux, vous voyez aussitôt quelle ville développer d'abord. Si le même choix se cachait dans l'écart entre deux totaux de six chiffres, cet écart s'évanouirait. De petits nombres gardent l'écart entre un coup fort et un faible assez large pour le voir, et c'est ce qui fait qu'un choix ressemble à un choix.
+La taille d'une ville fixe combien de troupes elle rassemble par tour : la plus petite en ajoute une, une plus grande en ajoute deux, et une bien développée en ajoute trois. Quand les paliers sont de un ou deux, vous voyez aussitôt quelle ville développer d'abord. Si le même choix se cachait dans l'écart entre deux totaux de six chiffres, cet écart s'évanouirait. De petits nombres gardent l'écart entre un coup fort et un faible assez large pour le voir, et c'est ce qui fait qu'un choix ressemble à un choix.
 
 ## Où vivent les nombres
 

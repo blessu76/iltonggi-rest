@@ -11,11 +11,11 @@ Many strategy games grow huge numbers, and then ask you to trust a wall of them.
 
 ## A number you can picture
 
-When a fight is decided by counts in the hundreds, a town's garrison is something you can picture: a handful of towns on a border, each holding troops in the tens. A bigger town gathers more a turn and can hold more, but the whole board stays inside a range you can compare at a glance. You can look at two towns and see which is stronger without opening a chart.
+When a fight is decided by counts in the tens, a town's garrison is something you can picture: a handful of towns on a border, each holding troops in the tens. A bigger town gathers more a turn, up to a cap of ninety-nine, and can hold more, but the whole board stays inside a range you can compare at a glance. You can look at two towns and see which is stronger without opening a chart.
 
 ## Small numbers make choices visible
 
-A town's size sets how many troops it gathers in a turn: the smallest add one, a larger town adds more, and a well-developed one adds more again. When the steps are one or two, you can see at once which town is worth developing first. If the same choice were hidden in the difference between two six-digit totals, that gap would vanish. Small numbers keep the distance between a strong move and a weak one wide enough to see, and that is what makes a choice feel like a choice.
+A town's size sets how many troops it gathers in a turn: the smallest add one, a larger town adds two, and a well-developed one adds three. When the steps are one or two, you can see at once which town is worth developing first. If the same choice were hidden in the difference between two six-digit totals, that gap would vanish. Small numbers keep the distance between a strong move and a weak one wide enough to see, and that is what makes a choice feel like a choice.
 
 ## Where the numbers live
 

@@ -12,11 +12,11 @@ Banyak game strategi tumbuh jadi angka raksasa lalu memintamu percaya pada dindi
 
 ## Angka yang bisa kau bayangkan
 
-Ketika sebuah pertempuran ditentukan oleh hitungan puluhan atau satu dua ratus, garnisun sebuah kota adalah sesuatu yang bisa kau bayangkan: beberapa kota di perbatasan, masing-masing dengan pasukan dalam puluhan. Kota yang lebih besar mengumpulkan lebih banyak tiap giliran dan bisa menahan lebih banyak, tetapi seluruh papan tetap berada dalam rentang yang kau bandingkan sekilas. Kau melihat dua kota dan tahu mana yang lebih kuat tanpa membuka grafik.
+Ketika sebuah pertempuran ditentukan oleh hitungan puluhan, garnisun sebuah kota adalah sesuatu yang bisa kau bayangkan: beberapa kota di perbatasan, masing-masing dengan pasukan dalam puluhan. Kota yang lebih besar mengumpulkan lebih banyak tiap giliran, sampai batas sembilan puluh sembilan, dan bisa menahan lebih banyak, tetapi seluruh papan tetap berada dalam rentang yang kau bandingkan sekilas. Kau melihat dua kota dan tahu mana yang lebih kuat tanpa membuka grafik.
 
 ## Angka kecil membuat pilihan terlihat
 
-Ukuran sebuah kota menentukan berapa pasukan yang dikumpulkannya tiap giliran: yang terkecil menambah satu, kota yang lebih besar menambah lebih banyak, dan yang berkembang baik menambah lebih banyak lagi. Bila langkahnya satu atau dua, kau langsung tahu kota mana yang layak dikembangkan dulu. Jika pilihan yang sama tersembunyi dalam selisih antara dua total enam digit, jarak itu akan lenyap. Angka kecil menjaga jarak antara langkah kuat dan langkah lemah cukup lebar untuk terlihat, dan itulah yang membuat memilih terasa seperti memilih.
+Ukuran sebuah kota menentukan berapa pasukan yang dikumpulkannya tiap giliran: yang terkecil menambah satu, kota yang lebih besar menambah dua, dan yang berkembang baik menambah tiga. Bila langkahnya satu atau dua, kau langsung tahu kota mana yang layak dikembangkan dulu. Jika pilihan yang sama tersembunyi dalam selisih antara dua total enam digit, jarak itu akan lenyap. Angka kecil menjaga jarak antara langkah kuat dan langkah lemah cukup lebar untuk terlihat, dan itulah yang membuat memilih terasa seperti memilih.
 
 ## Di mana angka tinggal
 
