@@ -10,9 +10,11 @@
 The queue is `content/blog/queue/<NNN>-<slug>/` (NNN = order). Every required language file must carry `copy_review`
 and pass the structure check and safety lint. The publisher walks the queue in order and publishes the first post that
 passes every check, so an unfinished post at the head (e.g. a newer format still waiting for its th/tr/zh-Hant files)
-never blocks the posts behind it; every skipped post is logged to stderr with its reason and recorded in
-ops/alert/blog-skipped.txt (the wrapper raises a one-off alert on it, so a skip is never silent behind a successful
-publish). A post whose `copy_review` is not `<name> YYYY-MM-DD` (e.g. a dateless `검수 대기` placeholder) counts as
+never blocks the posts behind it; every skipped post is logged to stderr with its reason and recorded in an
+out-of-repo state file (default `~/.ipe/queue/iltonggi/blog-skipped.txt`, override with ILTONGGI_SKIPPED_FILE so the
+launchd wrapper and the publisher agree; never inside the working tree, so it is never committed or published). The
+wrapper raises a one-off alert on it, so a skip is never silent behind a successful publish. A post whose `copy_review`
+is not `<name> YYYY-MM-DD` (e.g. a dateless `검수 대기` placeholder) counts as
 unreviewed and is skipped. One post per KST day: if a post
 was already published today, the script exits 0. An empty queue is not a success (it must not record the day's slot as it prints the empty message plus a "queue is low" warning and exits EMPTY_QUEUE_RC (75 = EX_TEMPFAIL, a
 distinct code so the wrapper's rc-75 empty-queue branch never clashes with argparse usage errors). A queue where no post
@@ -22,6 +24,7 @@ back (it must be clean when the script starts) and exits 1.
 """
 import argparse
 import datetime as dt
+import os
 import re
 import shutil
 import subprocess
@@ -40,6 +43,12 @@ LOW_QUEUE = 2        # warn in the log when fewer than this many posts are waiti
 # (argparse exits 2) are never mistaken for an empty queue and swallowed.
 EMPTY_QUEUE_RC = 75       # exit code for an empty queue: non-zero so the daily slot is not recorded and the next tick retries
 NO_PUBLISHABLE_RC = 66    # exit code when the queue is non-empty but no post passes validation (distinct from EMPTY_QUEUE_RC)
+# Where the skip record lives. Never inside the repo: it is a run state, not content. Inside the tree it would be committed
+# by `git add -A`, pushed and published, and removing it on the next day's tick would trip the "no file deleted outside the
+# queue" guard -> rc 1 on every tick (2026-12-06 review C1). Default is under ~/.ipe (the wrapper can read it); tests and
+# a non-standard install can override it with ILTONGGI_SKIPPED_FILE (the wrapper honours the same variable).
+DEFAULT_SKIPPED_FILE = Path.home() / ".ipe" / "queue" / "iltonggi" / "blog-skipped.txt"
+SKIPPED_ENV = "ILTONGGI_SKIPPED_FILE"
 
 
 def queue_dirs(root):
@@ -119,13 +128,16 @@ def select_post(queue, root, slug=None):
     raise blog.BlogError("no publishable post in the queue: " + "; ".join(problems))
 
 
-def skipped_alert_path(root):
-    return Path(root) / "ops" / "alert" / "blog-skipped.txt"
+def skipped_alert_path(root=None):
+    """The skip record's path: out of the repo tree so `git add -A` never commits it and a delete never trips the
+    "no deleted files outside the queue" guard (2026-12-06 review C1). ILTONGGI_SKIPPED_FILE wins; otherwise ~/.ipe."""
+    env = os.environ.get(SKIPPED_ENV)
+    return Path(env) if env else DEFAULT_SKIPPED_FILE
 
 
 def write_skipped_alert(root, skips, when):
     """Record the posts the publisher passed over. Kept (not removed) across successful runs so a skipped post still shows
-    up in the radar; the caller clears it once no post is skipped anymore (2026-12-06 W1)."""
+    up in the radar; the caller clears it once no post is skipped anymore (2026-12-06 W1). Written out of the repo."""
     lines = ["# posts the blog publisher skipped (refill/review, or remove them)", "# updated %s" % when.isoformat(timespec="seconds")]
     lines += ["%s: %s" % (s["name"], s["reason"].replace("\n", " ")) for s in skips]
     path = skipped_alert_path(root)
@@ -134,7 +146,7 @@ def write_skipped_alert(root, skips, when):
     print("publish_blog: WARN %d post(s) skipped - see %s" % (len(skips), path), file=sys.stderr)
 
 
-def clear_skipped_alert(root):
+def clear_skipped_alert(root=None):
     path = skipped_alert_path(root)
     if path.exists():
         path.unlink()
@@ -213,18 +225,23 @@ def main(argv=None):
     except blog.BlogError as ex:
         print("publish_blog: %s" % ex, file=sys.stderr)
         return NO_PUBLISHABLE_RC  # non-empty but nothing passes: a distinct non-zero code, not an empty queue
+    if a.no_skips and skips:
+        print("publish_blog: --no-skips: %d post(s) skipped" % len(skips), file=sys.stderr)
+        return NO_PUBLISHABLE_RC
+    if a.dry_run:
+        # Nothing on disk changes in a dry run (README: "writes nothing") - the skip record included (2026-12-06 review C2).
+        print("publish_blog: DRY RUN - would publish %s (%s) at %s" % (d.name, slug, when.isoformat()))
+        if skips:
+            print("publish_blog: DRY RUN - would skip %d post(s): %s" % (
+                len(skips), ", ".join(s["name"] for s in skips)), file=sys.stderr)
+        return 0
     if skips:
         # A skipped post would otherwise be silent when the post behind it publishes fine (stderr log + the wrapper clears
-        # .ALERT on success). Leave a warning file that survives a successful publish; the wrapper alerts on it (2026-12-06 W1).
-        if a.no_skips:
-            print("publish_blog: --no-skips: %d post(s) skipped" % len(skips), file=sys.stderr)
-            return NO_PUBLISHABLE_RC
+        # .ALERT on success). Leave an out-of-repo warning file that survives a successful publish; the wrapper alerts on
+        # it (2026-12-06 W1). Never written on a dry run above (2026-12-06 review C2).
         write_skipped_alert(root, skips, when)
     else:
         clear_skipped_alert(root)
-    if a.dry_run:
-        print("publish_blog: DRY RUN - would publish %s (%s) at %s" % (d.name, slug, when.isoformat()))
-        return 0
     dest = root / "content" / "blog" / "posts" / slug
     attempt = None
     try:

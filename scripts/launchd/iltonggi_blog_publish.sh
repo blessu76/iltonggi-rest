@@ -14,8 +14,14 @@ alert() {
   local MSG="$2 (exit $1) $(TZ=Asia/Seoul date '+%F %H:%M') KST - see ~/.ipe/logs/iltonggi-blog-publish.log"
   echo "ALERT $MSG"; mkdir -p "$HOME/.ipe/logs"; echo "$MSG" > "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT"
   echo "$MSG" >> "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT.history"
+  # A recurring failure (e.g. nothing publishable for a day) must not ping every 15 minutes: the macOS notification and the
+  # ALERT_CMD hook fire once per distinct message, tracked by a marker in ~/.ipe/logs. A different message notifies again;
+  # a successful publish clears the marker (2026-12-06 W2). The ALERT file/history line still updates every tick for the radar.
+  local NOTED="$HOME/.ipe/logs/iltonggi-blog-publish.ALERT.alerted"
+  if [ -f "$NOTED" ] && [ "$(cat "$NOTED" 2>/dev/null)" = "$MSG" ]; then return 0; fi
   "${ILTONGGI_NOTIFY_CMD:-osascript}" -e "display notification \"$MSG\" with title \"iltonggi blog\"" >/dev/null 2>&1 || true
   [ -n "${ILTONGGI_BLOG_ALERT_CMD:-}" ] && $ILTONGGI_BLOG_ALERT_CMD "$MSG" || true
+  printf '%s' "$MSG" > "$NOTED"
 }
 echo "=== $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M:%S') KST blog publish tick"
 if [ ! -d "$CLONE/.git" ]; then
@@ -46,15 +52,15 @@ python3 scripts/publish_blog.py "$@"; rc=$?
 if [ "$rc" -eq 75 ]; then
   echo "STOCK blog queue is empty ($(TZ=Asia/Seoul date '+%F') KST) - refill content/blog/queue"
   mkdir -p "$HOME/.ipe/logs"; echo "queue is empty $(TZ=Asia/Seoul date '+%F %H:%M') KST" >> "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT.history"
-elif [ "$rc" -ne 0 ]; then alert "$rc" "blog publish FAILED"; elif [ "$*" != "--dry-run" ]; then rm -f "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT"; fi
+elif [ "$rc" -ne 0 ]; then alert "$rc" "blog publish FAILED"; fi
 # A post the publisher passed over (bad format, missing translations, unreviewed `copy_review`) must not be silent just
-# because a later post published fine and .ALERT was cleared above. warn_skips raises a one-off alert for it and keeps a
-# .SKIPPED marker; the marker and this alert multi-state survive a successful publish and are only lifted once the
-# publisher reports no skips (2026-12-06 W1).
-SKIPPED_FILE="$CLONE/ops/alert/blog-skipped.txt"
+# because a later post published fine. warn_skips raises a one-off alert for it and keeps a .SKIPPED marker; the marker and
+# this alert survive a successful publish and are lifted once the publisher reports no skips (2026-12-06 W1). The skip
+# record is out of the repo (~/.ipe, or ILTONGGI_SKIPPED_FILE, matching publish_blog.py) so it is never committed or
+# published (2026-12-06 C1).
+SKIPPED_FILE="${ILTONGGI_SKIPPED_FILE:-$HOME/.ipe/queue/iltonggi/blog-skipped.txt}"
 SKIP_MARKER="$HOME/.ipe/logs/iltonggi-blog-publish.SKIPPED"
 warn_skips() {
-  [ "$ARGS" = "--dry-run" ] && return 0
   [ -f "$SKIPPED_FILE" ] || return 0
   local MSG="blog publish skipped a queued post $(TZ=Asia/Seoul date '+%F %H:%M') KST - $(tr '\n' ' ' < "$SKIPPED_FILE" | cut -c1-160) - see ~/.ipe/logs/iltonggi-blog-publish.log"
   echo "SKIPPED $MSG"; mkdir -p "$HOME/.ipe/logs"; echo "$MSG" > "$SKIP_MARKER"
@@ -66,8 +72,12 @@ warn_skips() {
   [ -n "${ILTONGGI_BLOG_ALERT_CMD:-}" ] && $ILTONGGI_BLOG_ALERT_CMD "$MSG" || true
 }
 if [ -f "$SKIPPED_FILE" ]; then
-  [ "$rc" -eq 0 ] && warn_skips   # a success that skipped a post still warns; a failure already alerted above
-elif [ "$rc" -ne 75 ]; then
-  rm -f "$SKIP_MARKER" "$HOME/.ipe/logs/iltonggi-blog-publish.SKIPPED.alerted"  # no skips left -> lift the lasting warning
+  [ "$rc" -eq 0 ] && { [ "$ARGS" = "--dry-run" ] || warn_skips; }   # a success that skipped a post still warns (never on --dry-run)
+else
+  # No skip record: lift the lasting warning (a dry run writes nothing, so leave its state alone - 2026-12-06 W5).
+  [ "$ARGS" = "--dry-run" ] || rm -f "$SKIP_MARKER" "$HOME/.ipe/logs/iltonggi-blog-publish.SKIPPED.alerted"
 fi
+# The wrapper only clears .ALERT and its "already notified" marker after a confirmed success; any other outcome (including
+# exit 75 and the pre-flight exits above) leaves last run's stale ALERT/marker in place for the radar (2026-12-06 W5/W3).
+if [ "$rc" -eq 0 ] && [ "$ARGS" != "--dry-run" ]; then rm -f "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT" "$HOME/.ipe/logs/iltonggi-blog-publish.ALERT.alerted"; fi
 exit $rc

@@ -1,6 +1,7 @@
 import io
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -486,6 +487,107 @@ class Blog(unittest.TestCase):
         self.assertEqual(len(errors), 2, errors)
         self.assertIn("hreflang mismatch", errors[0])
         self.assertIn("inLanguage 'en' != 'th'", errors[1])
+
+
+class SkippedState(unittest.TestCase):
+    """C1/C2/W1: the skip record lives out of the repo, and --dry-run must write nothing (2026-12-06 review)."""
+
+    def test_dry_run_writes_nothing(self):
+        """C2: a dry run must not create or delete the skip record - the working tree (and ~/.ipe) is left untouched."""
+        with tempfile.TemporaryDirectory() as tmp:
+            marker = Path(tmp) / "blog-skipped.txt"
+            with patch.dict("os.environ", {"ILTONGGI_SKIPPED_FILE": str(marker)}):
+                self.assertEqual(pb.skipped_alert_path(tmp), marker)
+                # a run that would skip a post (a dateless copy_review in the head) writes no record in a dry run
+                q = Path(tmp) / "content" / "blog" / "queue"
+                head = write_post(q, "029-head", "head")
+                (head / "th.md").write_text(
+                    (head / "th.md").read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", "copy_review: 검수 대기\n"),
+                    encoding="utf-8")
+                write_post(q, "030-next", "next")
+                for args in ([], ["--slug", "next"]):
+                    with redirect_stderr(io.StringIO()):
+                        self.assertEqual(pb.main(["--root", tmp, "--no-git", "--dry-run", "--at", "2026-12-06T13:00:00+09:00"] + args), 0)
+                    self.assertFalse(marker.exists())                       # never written
+                # an existing record is left in place: a dry run does not clear it even when a real run would (no skips now)
+                marker.write_text("existing\n", encoding="utf-8")
+                shutil.rmtree(q / "029-head")
+                with redirect_stderr(io.StringIO()):
+                    self.assertEqual(pb.main(["--root", tmp, "--no-git", "--dry-run", "--at", "2026-12-07T13:00:00+09:00"]), 0)
+                self.assertTrue(marker.exists())                            # ... but the dry run did not
+                self.assertEqual(marker.read_text(encoding="utf-8"), "existing\n")
+
+    def test_skip_record_default_path_is_out_of_the_repo(self):
+        with patch.dict("os.environ", {}, clear=True):
+            p = pb.skipped_alert_path("/anything")
+        self.assertTrue(p.is_absolute())
+        self.assertNotIn("ops", p.parts)                                    # never inside the repo tree
+        self.assertEqual(p, Path.home() / ".ipe" / "queue" / "iltonggi" / "blog-skipped.txt")
+
+    def test_lint_flags_translation_missing_head_as_skip_not_publishable(self):
+        """W1: a head missing its th/tr/zh-Hant files must not be reported publishable; a complete post behind it is."""
+        with tempfile.TemporaryDirectory() as tmp:
+            q = Path(tmp) / "content" / "blog" / "queue"
+            write_post(q, "029-head", "head", langs=blog.LEGACY_LANGS)      # missing th/tr/zh-Hant
+            write_post(q, "030-next", "next")
+            with patch.object(blog, "BLOG", q.parent):
+                out = io.StringIO()
+                with redirect_stdout(out):
+                    self.assertEqual(blog.main(), 0)
+            text = out.getvalue()
+            self.assertIn("029-head would be skipped", text)
+            self.assertIn("missing", text)
+            self.assertIn("030-next is publishable", text)
+            self.assertNotIn("029-head is publishable", text)
+
+    def test_skip_state_out_of_repo_git_regression(self):
+        """C1: two real ticks over a local bare remote. day1 skips a queued post and must leave NO skip file in the repo
+        (so `git add -A` cannot commit or publish it), and day2's delete must not trip the "no deleted files outside the
+        queue" guard: both ticks rc 0, and the pushed history contains no skip file (2026-12-06 review C1)."""
+        with tempfile.TemporaryDirectory() as tmp:
+            skip_file = Path(tmp) / "state" / "blog-skipped.txt"
+
+            def git(*args, cwd):
+                return subprocess.run(["git", *args], cwd=str(cwd), capture_output=True, text=True, check=True).stdout.strip()
+
+            remote = Path(tmp) / "remote.git"
+            work = Path(tmp) / "work"
+            work.mkdir()
+            subprocess.run(["git", "init", "--bare", "-q", str(remote)], check=True)
+            git("init", "-q", cwd=work)
+            git("config", "user.email", "t@example.com", cwd=work)
+            git("config", "user.name", "t", cwd=work)
+            git("checkout", "-q", "-b", "main", cwd=work)
+            (work / "README.md").write_text("x\n", encoding="utf-8")
+            git("add", "-A", cwd=work)
+            git("commit", "-qm", "init", cwd=work)
+            git("remote", "add", "origin", str(remote), cwd=work)
+            git("push", "-q", "origin", "main", cwd=work)
+            git("branch", "--set-upstream-to=origin/main", "main", cwd=work)  # publish_blog.py runs `git pull --ff-only`
+            q = work / "content" / "blog" / "queue"
+            head = write_post(q, "001-head", "head", langs=blog.LEGACY_LANGS)   # missing th/tr/zh-Hant -> skipped
+            write_post(q, "002-next", "next")
+            git("add", "-A", cwd=work)
+            git("commit", "-qm", "queue day1", cwd=work)
+            git("push", "-q", "origin", "main", cwd=work)
+            with patch.dict("os.environ", {"ILTONGGI_SKIPPED_FILE": str(skip_file)}):
+                args = ["--root", str(work), "--at", "2026-12-06T13:00:00+09:00"]
+                with redirect_stderr(io.StringIO()):
+                    self.assertEqual(pb.main(args), 0)                      # day1: publishes 002, skips 001
+                self.assertTrue(skip_file.is_file())                        # the skip is recorded...
+                self.assertNotIn("ops", git("show", "--name-only", "HEAD", cwd=work))  # ...but not in the commit
+                self.assertNotIn("blog-skipped", git("ls-files", cwd=work))  # never tracked
+                self.assertEqual(git("status", "--porcelain", cwd=work), "")  # tree clean -> the skip file is out of the repo
+                for lang in blog.EXTRA_LANGS:                              # refill 001 -> day2 has no skips
+                    write_post(q, "001-head", "head", langs=[lang])
+                git("add", "-A", cwd=work)
+                git("commit", "-qm", "queue day2", cwd=work)
+                with redirect_stderr(io.StringIO()):
+                    self.assertEqual(pb.main(["--root", str(work), "--at", "2026-12-07T13:00:00+09:00"]), 0)  # day2 publishes 001
+            self.assertFalse(skip_file.exists())                            # day2's clear deleted the out-of-repo file, rc 0
+            names = git("log", "--name-only", "--pretty=format:", cwd=work)
+            self.assertNotIn("blog-skipped", names)
+            self.assertNotIn("ops/alert", names)
 
 
 if __name__ == "__main__":

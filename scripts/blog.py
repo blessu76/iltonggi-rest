@@ -640,13 +640,14 @@ def atom(posts):
 def queue_publishable(d, root):
     """-> (slug, [reason]) — does the queued post pass the publisher's own bar (select_post/validate in publish_blog.py)?
 
-    Mirrors publish_blog.validate so the lint never demands more than the publisher does: a queue head missing its th/tr/
-    zh-Hant files, or a translation whose `copy_review` is still a dateless placeholder, is a skip (reason), not a failure.
-    The publisher walks past such a post, so a skip must not fail the lint either (2026-12-06 review C1/C2).
+    Mirrors publish_blog.validate exactly, so the lint never calls a post publishable that the publisher would skip:
+    `check_post_files(published=False)` without allow_incomplete_queue (the publisher requires all 12 languages), plus the
+    same safety lint, body floor and `copy_review` check. A head the publisher passes over is a skip (reason), not a
+    failure — the publisher walks past it, so a skip must not fail the lint either (2026-12-06 review C1/C2).
     """
     slug = re.sub(r"^\d+-", "", d.name)
     try:
-        files = check_post_files(d, slug, published=False, allow_incomplete_queue=True)
+        files = check_post_files(d, slug, published=False)
     except BlogError as ex:
         return slug, [str(ex)]
     reasons = []
@@ -660,11 +661,12 @@ def queue_publishable(d, root):
 def main(argv=None):
     """Lint (and structure-check) every queued and published post, and report whether the queue holds a publishable post.
 
-    The queue walk below allows drafts (allow_incomplete_queue), so a head post blocked on missing translations used to
-    slip through, and an earlier strict "head must be complete" check then failed the whole lint even though the publisher
-    simply skips that post (2026-12-06 review C1). Instead, when the queue is non-empty it looks for a post the publisher
-    would accept (queue_publishable mirrors publish_blog.validate); posts that would be skipped are WARNed by name with the
-    reason, and "no publishable post" is a WARN (not a failure) so a queue of drafts awaiting review does not red the gate.
+    The queue walk below allows drafts (allow_incomplete_queue) so a draft whose th/tr/zh-Hant files are still missing is
+    not itself a hard error; when the queue is non-empty it then looks for a post the publisher would accept
+    (queue_publishable mirrors publish_blog.validate, including the all-12-languages requirement). Posts that would be
+    skipped are WARNed by name with the reason, and "no publishable post" is a WARN (not a failure) so a queue of drafts
+    awaiting review does not red the gate. This keeps a translation-missing head from being reported publishable
+    (2026-12-06 review W1).
     """
     bad = 0
     for kind, published in (("queue", False), ("posts", True)):

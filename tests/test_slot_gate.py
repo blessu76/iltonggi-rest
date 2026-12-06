@@ -408,15 +408,16 @@ class WrapperRcBranch(unittest.TestCase):
         fake.chmod(0o700)
         return fake
 
-    def wrapper_tick(self, publisher_body, notify=None):
+    def wrapper_tick(self, publisher_body, notify=None, extra_args=()):
         (self.publisher).write_text(publisher_body, encoding="utf-8")
         self.run_git(self.clone, "add", "-A")
-        self.run_git(self.clone, "commit", "-m", "set publisher")
+        self.run_git(self.clone, "commit", "--allow-empty", "-m", "set publisher")
         self.run_git(self.clone, "push", "origin", "main")
         env = dict(os.environ, ILTONGGI_BLOG_ANYTIME="1", ILTONGGI_BLOG_CLONE=str(self.clone), HOME=str(self.home),
-                   ILTONGGI_NOTIFY_CMD=str(notify or self.fake_osascript()))
+                   ILTONGGI_NOTIFY_CMD=str(notify or self.fake_osascript()),
+                   ILTONGGI_SKIPPED_FILE=str(self.home / ".ipe" / "queue" / "iltonggi" / "blog-skipped.txt"))
         return subprocess.run(
-            ["bash", str(ROOT / "scripts" / "launchd" / "iltonggi_blog_publish.sh")],
+            ["bash", str(ROOT / "scripts" / "launchd" / "iltonggi_blog_publish.sh"), *extra_args],
             capture_output=True, text=True, env=env,
         )
 
@@ -445,32 +446,84 @@ class WrapperRcBranch(unittest.TestCase):
         self.assertNotIn("STOCK ", out.stdout)
         self.assertTrue(self.alert_files())
 
+    def _write_skip(self, body="029-head: skipped\n"):
+        """A stub publisher that leaves a skip record out of the repo (default ~/.ipe), like the real one now does (C1)."""
+        return ("import os, pathlib, sys\n"
+                "p = pathlib.Path(os.environ['ILTONGGI_SKIPPED_FILE'])\n"
+                "p.parent.mkdir(parents=True, exist_ok=True)\n"
+                "p.write_text(%r)\n"
+                "print('publish_blog: published next at 2026-12-06T13:00:00+09:00')\n"
+                "print('publish_blog: WARN 1 post(s) skipped', file=sys.stderr)\n"
+                "sys.exit(0)\n" % body)
+
+    def _clear_skip(self):
+        return ("import os, pathlib, sys\n"
+                "pathlib.Path(os.environ['ILTONGGI_SKIPPED_FILE']).unlink(missing_ok=True)\n"
+                "print('publish_blog: published two at 2026-12-07T13:00:00+09:00')\n"
+                "sys.exit(0)\n")
+
     def test_success_with_a_skipped_post_still_alerts(self):
         """W1/W2: a successful publish that skipped a post must raise an alert (not be silently hidden by clearing .ALERT),
         and the notification must go through the fake osascript, never the real one."""
         fake = self.fake_osascript()
-        out = self.wrapper_tick(
-            "import sys, pathlib\n"
-            "pathlib.Path('ops/alert').mkdir(parents=True, exist_ok=True)\n"
-            "pathlib.Path('ops/alert/blog-skipped.txt').write_text('029-head: skipped\\n')\n"
-            "print('publish_blog: published next at 2026-12-06T13:00:00+09:00')\n"
-            "print('publish_blog: WARN 1 post(s) skipped', file=sys.stderr)\n"
-            "sys.exit(0)\n",
-            notify=fake)
+        out = self.wrapper_tick(self._write_skip(), notify=fake)
         self.assertEqual(out.returncode, 0)
         self.assertIn("SKIPPED ", out.stdout)
         self.assertTrue(self.skipped_files())                 # the lasting marker survives the successful publish
         self.assertTrue(self.calls_file.read_text(encoding="utf-8"))  # the fake osascript was asked to notify
         # a later run where the publisher reports no skips lifts the marker (the publisher removes the file; the wrapper clears it)
         self.calls_file.unlink()
-        out = self.wrapper_tick(
-            "import sys, pathlib\n"
-            "p = pathlib.Path('ops/alert/blog-skipped.txt')\n"
-            "p.unlink(missing_ok=True)\n"
-            "print('publish_blog: published two at 2026-12-07T13:00:00+09:00')\n"
-            "sys.exit(0)\n", notify=fake)
+        out = self.wrapper_tick(self._clear_skip(), notify=fake)
         self.assertEqual(out.returncode, 0)
         self.assertNotIn("SKIPPED ", out.stdout)
+        self.assertEqual(self.skipped_files(), [])
+
+    def test_recurring_failure_notifies_once_per_distinct_message(self):
+        """W2: rc 66 (nothing publishable) retried every 15 min must page the owner once, not 96 times a day. The ALERT file
+        and history line still update every tick; a different message notifies again."""
+        fake = self.fake_osascript()
+        body = "import sys\nprint('publish_blog: no publishable post in the queue', file=sys.stderr)\nsys.exit(66)\n"
+        for _ in range(3):
+            out = self.wrapper_tick(body, notify=fake)
+            self.assertEqual(out.returncode, 66)
+        self.assertEqual(len(self.calls_file.read_text(encoding="utf-8").strip().splitlines()), 1)  # one notification, not three
+        self.assertTrue(self.alert_files())                   # the radar still sees the ALERT file
+        history = (self.home / ".ipe" / "logs" / "iltonggi-blog-publish.ALERT.history").read_text(encoding="utf-8")
+        self.assertEqual(len([ln for ln in history.splitlines() if "blog publish FAILED" in ln]), 3)  # history keeps every tick
+
+    def test_stale_skipped_marker_is_lifted_on_a_later_failure(self):
+        """W5: a leftover .SKIPPED marker from an old skip must not survive a later failure. A dry run still removes nothing."""
+        fake = self.fake_osascript()
+        self.wrapper_tick(self._write_skip(), notify=fake)     # creates the .SKIPPED marker
+        self.assertTrue(self.skipped_files())
+        # a failing run (rc 75/66) with no skip record must lift the marker
+        out = self.wrapper_tick(
+            "import os, pathlib, sys\npathlib.Path(os.environ['ILTONGGI_SKIPPED_FILE']).unlink(missing_ok=True)\n"
+            "print('publish_blog: queue is empty - nothing to publish (2026-12-07)')\nsys.exit(75)\n", notify=fake)
+        self.assertEqual(out.returncode, 75)
+        self.assertEqual(self.skipped_files(), [])            # the stale marker is gone
+        # and a dry run leaves both the marker and .ALERT alone (it writes nothing)
+        out = self.wrapper_tick(self._write_skip(), notify=fake)
+        self.assertTrue(self.skipped_files())
+        alert_before = len(self.alert_files())
+        before = self.skipped_files()[0].read_text(encoding="utf-8")
+        out = self.wrapper_tick(self._write_skip(), notify=fake, extra_args=("--dry-run",))
+        self.assertNotIn("SKIPPED ", out.stdout)                  # a dry run never warns
+        self.assertEqual(self.skipped_files()[0].read_text(encoding="utf-8"), before)  # dry run changed nothing
+        self.assertEqual(len(self.alert_files()), alert_before)
+
+    def test_skip_record_is_read_out_of_the_clone_not_from_the_repo(self):
+        """C1: the wrapper must not read a skip file committed inside the clone; an out-of-repo file (ILTONGGI_SKIPPED_FILE)
+        is the only source, so a stale tracked copy can never trigger a false SKIPPED alert."""
+        fake = self.fake_osascript()
+        # a stale skip file *inside the clone* (as the old code used) must be ignored
+        stale = self.clone / "ops" / "alert" / "blog-skipped.txt"
+        stale.parent.mkdir(parents=True, exist_ok=True)
+        stale.write_text("000-old: stale\n", encoding="utf-8")
+        self.run_git(self.clone, "add", "-A"); self.run_git(self.clone, "commit", "-m", "stale"); self.run_git(self.clone, "push", "origin", "main")
+        out = self.wrapper_tick(self._clear_skip(), notify=fake)   # publisher reports no skips (out of repo)
+        self.assertEqual(out.returncode, 0)
+        self.assertNotIn("SKIPPED ", out.stdout)                   # the in-repo stale file is not read
         self.assertEqual(self.skipped_files(), [])
 
 
