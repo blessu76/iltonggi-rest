@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-La carte d'Iltonggi n'est pas faite que des villes à prendre. Une ville se relie à ses voisines par un bord de terre ou par une route de mer que la carte marque, et sur un plateau où le brouillard est activé, ce que vous voyez des villes voisines est limité. Une route qui semble courte peut coûter plus d'actions et de troupes qu'une plus longue. Ce texte rassemble ce qu'une côte fait à une campagne et comment lire le plateau avant de bouger. Les valeurs viennent du développement et peuvent changer.
+La carte d'Iltonggi n'est pas faite que des villes à prendre. Une ville se relie à ses voisines par un bord de terre ou par une route de mer que la carte marque, et sur un plateau où le brouillard est activé et la partie en cours, ce que vous voyez des villes voisines est limité. Une route qui semble courte peut coûter plus d'actions et de troupes qu'une plus longue. Ce texte rassemble ce qu'une côte fait à une campagne et comment lire le plateau avant de bouger. Les valeurs viennent du développement et peuvent changer.
 
 ## Une côte est une porte autant qu'un mur
 
@@ -16,7 +16,7 @@ Une ville marquée côtière n'est pas reliée à l'eau pour autant ; une route 
 
 ## Ce que vous voyez, et ce que vous ne voyez pas
 
-Sur un plateau où le brouillard est activé, vous ne voyez jamais tout le plateau. Vos propres villes et toute ville où vous avez un espion sont pleinement connues. Une ville reliée à une des vôtres par terre ou par mer ne montre que qui la possède, combien de troupes elle tient et quel général s'y trouve. Une ville où vous avez envoyé un espion vous en montre davantage. Tout ce qui est plus loin reste caché jusqu'à ce qu'une chose le révèle. Ainsi votre carte est un centre petit et clair, un anneau que vous pouvez lire, et du brouillard au-delà.
+Sur un plateau où le brouillard est activé et la partie en cours, vous ne voyez jamais tout le plateau. Vos propres villes et toute ville où vous avez un espion sont pleinement connues. Une ville voisine reliée à une des vôtres par terre ou par une route de mer ne montre que qui la possède, combien de troupes elle tient et quel général s'y trouve. Une ville où vous avez envoyé un espion vous en montre davantage. Toute autre ville reste cachée dans le brouillard. Ainsi votre carte est un centre petit et clair, un anneau que vous pouvez lire, et du brouillard au-delà.
 
 ## Planifier une route tenable
 
@@ -30,7 +30,7 @@ Non. Seules les villes que la carte relie par une route de mer se rejoignent par
 
 ### Pourquoi ne vois-je pas les troupes d'une ville ?
 
-Vous ne lisez que les villes que vous tenez, les villes où vous avez un espion et les voisins reliés directement à votre terre ou par une route de mer. Tout le reste est brouillard jusqu'à ce qu'un coup d'œil ou un espion le révèle.
+Sur un plateau où le brouillard est activé et la partie en cours, vous pouvez voir les troupes de vos propres villes, d'une ville où vous avez envoyé un espion et des voisines reliées directement à vos villes par terre ou par une route de mer.
 
 ## Enfin
 

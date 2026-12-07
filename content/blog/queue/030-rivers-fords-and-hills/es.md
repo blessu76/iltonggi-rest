@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-El mapa de Iltonggi no son solo los pueblos que puedes tomar. Un pueblo se une a sus vecinos por un borde de tierra o por una ruta de mar que el mapa marca, y en un tablero con niebla activada, lo que ves de los pueblos vecinos es limitado. Una ruta que parece corta puede costar más acciones y más tropas que una más larga. Este texto reúne lo que una costa hace a una campaña y cómo leer el tablero antes de moverte. Los valores son de desarrollo y pueden cambiar.
+El mapa de Iltonggi no son solo los pueblos que puedes tomar. Un pueblo se une a sus vecinos por un borde de tierra o por una ruta de mar que el mapa marca, y en un tablero con la niebla activada y la partida en curso, lo que ves de los pueblos vecinos es limitado. Una ruta que parece corta puede costar más acciones y más tropas que una más larga. Este texto reúne lo que una costa hace a una campaña y cómo leer el tablero antes de moverte. Los valores son de desarrollo y pueden cambiar.
 
 ## Una costa es una puerta y también un muro
 
@@ -16,7 +16,7 @@ Que un pueblo esté marcado como costero no lo une por sí solo al agua; una rut
 
 ## Qué puedes ver y qué no
 
-En un tablero con niebla activada, nunca ves todo el tablero. Tus propios pueblos y cualquier pueblo donde tengas un espía se conocen por completo. Un pueblo unido a uno tuyo por tierra o por mar muestra solo quién lo posee, cuántas tropas tiene y qué general está allí. Un pueblo al que has enviado un espía te muestra más. Todo lo más lejano queda oculto hasta que algo lo revele. Así, tu mapa es un centro pequeño y claro, un anillo que puedes leer y niebla más allá.
+En un tablero con la niebla activada y la partida en curso, nunca ves todo el tablero. Tus propios pueblos y cualquier pueblo donde tengas un espía se conocen por completo. Un pueblo vecino unido a uno tuyo por tierra o por una ruta de mar muestra solo quién lo posee, cuántas tropas tiene y qué general está allí. Un pueblo al que has enviado un espía te muestra más. Cualquier otro pueblo queda oculto en la niebla. Así, tu mapa es un centro pequeño y claro, un anillo que puedes leer y niebla más allá.
 
 ## Planear una ruta sostenible
 
@@ -30,7 +30,7 @@ No. Solo los pueblos que el mapa une por una ruta de mar se alcanzan por mar; a 
 
 ### ¿Por qué no veo las tropas de un pueblo?
 
-Solo lees los pueblos que sostienes, los pueblos donde tienes un espía y los vecinos unidos directamente a tu tierra o por una ruta de mar. Todo lo demás es niebla hasta que una mirada o un espía lo revele.
+En un tablero con la niebla activada y la partida en curso, puedes ver las tropas de tus propios pueblos, de un pueblo al que hayas enviado un espía y de los vecinos unidos directamente a tus pueblos por tierra o por una ruta de mar.
 
 ## Para terminar
 

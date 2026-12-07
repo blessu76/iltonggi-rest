@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Die Karte in Iltonggi sind nicht nur die Städte, die du nehmen kannst. Eine Stadt ist mit ihren Nachbarn über eine Landgrenze oder über einen von der Karte markierten Seeweg verbunden, und auf einem Brett mit eingeschaltetem Nebel ist begrenzt, was du von den Städten um dich siehst. Eine kurz wirkende Route kann trotzdem mehr Aktionen und Truppen kosten als eine lange. Dieser Text sammelt, was eine Küste mit einem Feldzug macht und wie du das Brett vor dem Zug liest. Die Werte stammen aus der Entwicklung und können sich ändern.
+Die Karte in Iltonggi sind nicht nur die Städte, die du nehmen kannst. Eine Stadt ist mit ihren Nachbarn über eine Landgrenze oder über einen von der Karte markierten Seeweg verbunden, und auf einem Brett mit eingeschaltetem Nebel und laufender Partie ist begrenzt, was du von den Städten um dich siehst. Eine kurz wirkende Route kann trotzdem mehr Aktionen und Truppen kosten als eine lange. Dieser Text sammelt, was eine Küste mit einem Feldzug macht und wie du das Brett vor dem Zug liest. Die Werte stammen aus der Entwicklung und können sich ändern.
 
 ## Eine Küste ist eine Tür und auch eine Mauer
 
@@ -16,7 +16,7 @@ Eine als Küste markierte Stadt ist nicht automatisch ans Wasser gebunden; ein S
 
 ## Was du siehst und was nicht
 
-Auf einem Brett mit eingeschaltetem Nebel siehst du nie das ganze Brett. Deine eigenen Städte und jede Stadt, in der du einen Spion hast, sind vollständig bekannt. Eine Stadt, die über Land oder über See mit einer deiner verbunden ist, zeigt nur, wem sie gehört, wie viele Truppen sie hält und welcher General dort ist. Eine Stadt, in die du einen Spion geschickt hast, zeigt dir mehr. Alles Weiter draußen bleibt verborgen, bis etwas es aufdeckt. So ist deine Karte ein kleines helles Zentrum, ein Ring, den du lesen kannst, und Nebel dahinter.
+Auf einem Brett mit eingeschaltetem Nebel und laufender Partie siehst du nie das ganze Brett. Deine eigenen Städte und jede Stadt, in der du einen Spion hast, sind vollständig bekannt. Eine Nachbarstadt, die über Land oder über einen Seeweg mit einer deiner verbunden ist, zeigt nur, wem sie gehört, wie viele Truppen sie hält und welcher General dort ist. Eine Stadt, in die du einen Spion geschickt hast, zeigt dir mehr. Jede andere Stadt bleibt im Nebel verborgen. So ist deine Karte ein kleines helles Zentrum, ein Ring, den du lesen kannst, und Nebel dahinter.
 
 ## Eine haltbare Route planen
 
@@ -30,7 +30,7 @@ Nein. Nur Städte, die die Karte über einen Seeweg verbindet, sind über See er
 
 ### Warum sehe ich die Truppen einer Stadt nicht?
 
-Du liest nur die Städte, die du hältst, die Städte, in denen du einen Spion hast, und die Nachbarn, die direkt an dein Land grenzen oder über einen Seeweg verbunden sind. Alles andere ist Nebel, bis ein Blick oder ein Spion es aufdeckt.
+Auf einem Brett mit eingeschaltetem Nebel und laufender Partie kannst du die Truppen deiner eigenen Städte, einer Stadt, in die du einen Spion geschickt hast, und der Nachbarstädte sehen, die direkt über Land oder über einen Seeweg mit deinen verbunden sind.
 
 ## Zum Schluss
 

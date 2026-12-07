@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Peta Iltonggi bukan hanya kota yang bisa kau rebut. Sebuah kota tersambung ke tetangganya lewat batas darat atau jalur laut yang ditandai peta, dan di papan dengan kabut menyala, apa yang kau lihat dari kota di sekitarmu terbatas. Rute yang tampak pendek tetap bisa memakan lebih banyak aksi dan pasukan daripada rute yang lebih panjang. Tulisan ini merangkum apa yang dilakukan garis pantai terhadap kampanye dan cara membaca papan sebelum bergerak. Angka-angkanya masih dalam pengembangan dan bisa berubah.
+Peta Iltonggi bukan hanya kota yang bisa kau rebut. Sebuah kota tersambung ke tetangganya lewat batas darat atau jalur laut yang ditandai peta, dan di papan dengan kabut menyala dan permainan masih berjalan, apa yang kau lihat dari kota di sekitarmu terbatas. Rute yang tampak pendek tetap bisa memakan lebih banyak aksi dan pasukan daripada rute yang lebih panjang. Tulisan ini merangkum apa yang dilakukan garis pantai terhadap kampanye dan cara membaca papan sebelum bergerak. Angka-angkanya masih dalam pengembangan dan bisa berubah.
 
 ## Pesisir adalah pintu sekaligus dinding
 
@@ -16,7 +16,7 @@ Kota yang ditandai pesisir tidak otomatis terhubung ke air; jalur laut adalah sa
 
 ## Apa yang terlihat dan yang tidak
 
-Di papan dengan kabut menyala, kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota yang tersambung ke kotamu lewat darat atau laut hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Kota yang kau kirimi mata-mata menunjukkan lebih banyak. Yang lebih jauh tetap tersembunyi sampai sesuatu mengungkapnya. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
+Di papan dengan kabut menyala dan permainan masih berjalan, kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota tetangga yang tersambung ke kotamu lewat darat atau jalur laut hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Kota yang kau kirimi mata-mata menunjukkan lebih banyak. Kota lain tetap tersembunyi dalam kabut. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
 
 ## Menyusun rute yang bisa dipertahankan
 
@@ -30,7 +30,7 @@ Tidak. Hanya kota yang peta sambungkan lewat jalur laut yang bisa dicapai lewat 
 
 ### Mengapa pasukan sebuah kota tidak terlihat?
 
-Kau hanya membaca kota yang kau kuasai, kota yang kau sisipi mata-mata, dan tetangga yang tersambung langsung ke tanahmu atau lewat jalur laut. Sisanya kabut sampai satu lihatan atau mata-mata mengungkapnya.
+Di papan dengan kabut menyala dan permainan masih berjalan, kau bisa melihat pasukan kota milikmu, kota yang kau kirimi mata-mata, dan tetangga yang tersambung langsung ke kotamu lewat darat atau jalur laut.
 
 ## Akhir kata
 

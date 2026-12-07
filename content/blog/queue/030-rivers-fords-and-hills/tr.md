@@ -8,7 +8,7 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi'de harita yalnızca alabileceğin kasabalar değildir. Bir kasaba komşularına kara sınırıyla ya da haritanın işaretlediği bir deniz yoluyla bağlanır ve sisi açık bir tahtada çevrendeki kasabalardan gördüğün şey sınırlıdır. Kısa görünen bir yol yine de uzun bir yoldan daha çok eylem ve asker harcayabilir. Bu yazı bir kıyının sefere ne yaptığını ve hareket etmeden önce tahtanın nasıl okunacağını toplar. Sayılar geliştirme aşamasındandır ve değişebilir.
+Iltonggi'de harita yalnızca alabileceğin kasabalar değildir. Bir kasaba komşularına kara sınırıyla ya da haritanın işaretlediği bir deniz yoluyla bağlanır ve sisi açık, oyunu süren bir tahtada çevrendeki kasabalardan gördüğün şey sınırlıdır. Kısa görünen bir yol yine de uzun bir yoldan daha çok eylem ve asker harcayabilir. Bu yazı bir kıyının sefere ne yaptığını ve hareket etmeden önce tahtanın nasıl okunacağını toplar. Sayılar geliştirme aşamasındandır ve değişebilir.
 
 ## Kıyı hem kapı hem duvardır
 
@@ -16,7 +16,7 @@ Kıyı olarak işaretli bir kasaba kendiliğinden suya bağlanmaz; bir deniz yol
 
 ## Neyi görürsün, neyi görmezsin
 
-Sisi açık bir tahtada tahtanın tamamını asla görmezsin. Kendi kasabaların ve içine casus koyduğun her kasaba tümüyle bilinir. Seninkine karadan ya da denizden bağlı bir kasaba yalnızca kime ait olduğunu, kaç asker tuttuğunu ve hangi generalin orada olduğunu gösterir. Casus gönderdiğin bir kasaba sana daha fazlasını gösterir. Daha ötesi, bir şey açığa çıkarana dek gizli kalır. Böylece haritan tuttuğun küçük parlak bir merkez, okuyabildiğin bir halka ve ötesinde sis olur.
+Sisi açık, oyunu süren bir tahtada tahtanın tamamını asla görmezsin. Kendi kasabaların ve içine casus koyduğun her kasaba tümüyle bilinir. Seninkine karadan ya da bir deniz yoluyla bağlı bir komşu kasaba yalnızca kime ait olduğunu, kaç asker tuttuğunu ve hangi generalin orada olduğunu gösterir. Casus gönderdiğin bir kasaba sana daha fazlasını gösterir. Başka her kasaba siste gizli kalır. Böylece haritan tuttuğun küçük parlak bir merkez, okuyabildiğin bir halka ve ötesinde sis olur.
 
 ## Tutabileceğin bir güzergah seçmek
 
@@ -30,7 +30,7 @@ Hayır. Yalnızca haritanın bir deniz yoluyla bağladığı kasabalara denizden
 
 ### Bir kasabanın askerlerini neden göremiyorum?
 
-Yalnızca tuttuğun kasabaları, içine casus koyduğun kasabaları ve toprağına doğrudan komşu olan ya da bir deniz yoluyla bağlı komşuları okursun. Gerisi, bir bakış ya da bir casus açığa çıkarana dek sistir.
+Sisi açık, oyunu süren bir tahtada kendi kasabalarının, casus gönderdiğin bir kasabanın ve kasabalarına karadan ya da bir deniz yoluyla doğrudan bağlı komşuların askerlerini görebilirsin.
 
 ## Son olarak
 

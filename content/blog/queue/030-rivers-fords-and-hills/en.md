@@ -7,7 +7,7 @@ date: 2026-12-06
 copy_review: pending
 ---
 
-A map in Iltonggi is not only the towns you can take. A town is joined to its neighbours either by a land border or by a sea lane the map marks, and on a board with fog on, what you can see of the towns around you is limited. A route that looks short can still cost more actions and more troops than a longer one. This post gathers what a coastline does to a campaign and how to read the board before you move. The values come from development and may change, and they are a direction, not one fixed answer.
+A map in Iltonggi is not only the towns you can take. A town is joined to its neighbours either by a land border or by a sea lane the map marks, and on a board with fog on and the game still running, what you can see of the towns around you is limited. A route that looks short can still cost more actions and more troops than a longer one. This post gathers what a coastline does to a campaign and how to read the board before you move. The values come from development and may change, and they are a direction, not one fixed answer.
 
 ## A coastline is a door as well as a wall
 
@@ -15,7 +15,7 @@ A town marked as coastal is not automatically joined to the water; a sea lane is
 
 ## What you can see, and what you cannot
 
-On a board with fog on, you never see the whole board. Your own towns and any town you have a spy in are fully known. A town joined to one of your towns by land or by sea shows only who owns it, how many troops it holds and which general is there. A town you have sent a spy into shows you more. Anything further out stays hidden until something reveals it. So your map is a small bright centre, a ring you can read, and fog beyond.
+On a board with fog on and the game still running, you never see the whole board. Your own towns and any town you have a spy in are fully known. A neighbouring town joined to one of your towns by land or by a sea lane shows only who owns it, how many troops it holds and which general is there. A town you have sent a spy into shows you more. Every other town stays hidden in fog. So your map is a small bright centre, a ring you can read, and fog beyond.
 
 ## Planning a route you can hold
 
@@ -29,7 +29,7 @@ No. Only towns the map joins by a sea lane can be reached by sea; an inland town
 
 ### Why can I not see a town's troops?
 
-You only read the towns you hold, the towns you have a spy in, and the neighbours joined directly to your land or by a sea lane. Everything else is fog until a look or a spy reveals it.
+On a board with fog on and the game still running, you can see the troops of your own towns, of a town you have sent a spy to, and of the neighbours joined directly to your towns by land or by a sea lane.
 
 ## Finally
 
