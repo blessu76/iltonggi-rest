@@ -4,8 +4,9 @@ description: Conheça as cinco abas de Configurações, reduza o volume da músi
 slug: finding-your-way-around-settings
 lang: pt
 translation_of: en
-date: 2026-11-29
 copy_review: iris 2026-11-29
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 As **Configurações** de Iltonggi têm cinco abas, de **Som**, onde você ajusta a música e a vibração, a **Info**, onde pode conferir seu apelido e a versão do jogo. Você pode abrir as configurações no menu principal ou em **Uma pausa** durante um turno.

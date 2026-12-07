@@ -4,8 +4,9 @@ description: Encuentra las cinco pestañas de Ajustes, baja la música durante u
 slug: finding-your-way-around-settings
 lang: es
 translation_of: en
-date: 2026-11-29
 copy_review: iris 2026-11-29
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 Los **Ajustes** de Iltonggi tienen cinco pestañas, desde **Sonido**, donde puedes ajustar la música y la vibración, hasta **Info**, donde puedes consultar tu apodo y la versión del juego. Puedes abrirlos desde el menú principal o desde el menú **Un respiro** durante un turno.

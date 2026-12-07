@@ -4,8 +4,9 @@ description: Découvrez les cinq onglets des réglages, baissez la musique en co
 slug: finding-your-way-around-settings
 lang: fr
 translation_of: en
-date: 2026-11-29
 copy_review: iris 2026-11-29
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 Les **Réglages** d’Iltonggi comptent cinq onglets. Vous pouvez ajuster la musique et les vibrations dans **Son**, ou consulter votre pseudo et la version du jeu dans **Infos**. Les réglages s’ouvrent depuis le menu principal ou depuis **Un instant de repos** en cours de tour.

@@ -4,8 +4,9 @@ description: Xem năm thẻ Cài đặt, cách giảm nhạc nền giữa lượ
 slug: finding-your-way-around-settings
 lang: vi
 translation_of: en
-date: 2026-11-29
 copy_review: iris 2026-11-29
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 Phần **Cài đặt** của Iltonggi có năm thẻ, từ **Âm thanh** để chỉnh nhạc và chế độ rung đến **Thông tin** để xem biệt danh và phiên bản trò chơi. Bạn có thể mở Cài đặt từ menu chính hoặc vào menu **Nghỉ một lát** ngay giữa lượt.

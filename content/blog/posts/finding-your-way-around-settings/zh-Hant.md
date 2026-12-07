@@ -4,8 +4,9 @@ description: 認識設定中的五個分頁，學會在回合中把音樂調小�
 slug: finding-your-way-around-settings
 lang: zh-Hant
 translation_of: en
-date: 2026-11-29
 copy_review: iris 2026-12-06
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 Iltonggi 的**設定**有五個分頁，從調整音樂與振動的**聲音**，到查看暱稱與遊戲版本的**資訊**。你可以從主選單開啟，也能在回合中透過**稍作歇息**選單開啟。如果從地圖開啟，請關閉設定與暫停選單，就能回到棋盤。

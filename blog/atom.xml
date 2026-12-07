@@ -4,8 +4,17 @@
   <link href="https://iltonggi.ipe.rest/journal/"/>
   <link rel="self" type="application/atom+xml" href="https://iltonggi.ipe.rest/blog/atom.xml"/>
   <id>https://iltonggi.ipe.rest/journal/</id>
-  <updated>2026-11-25T13:15:00+09:00</updated>
+  <updated>2026-12-07T13:22:00+09:00</updated>
   <subtitle>How Iltonggi is being made — one short note a day.</subtitle>
+  <entry>
+    <title>Finding Your Way Around Settings in Iltonggi</title>
+    <link href="https://iltonggi.ipe.rest/blog/finding-your-way-around-settings/"/>
+    <id>https://iltonggi.ipe.rest/blog/finding-your-way-around-settings/</id>
+    <published>2026-12-07T13:22:00+09:00</published>
+    <updated>2026-12-07T13:22:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>Find all five Settings tabs, turn down the music during a turn, and check your nickname or game version in Info.</summary>
+  </entry>
   <entry>
     <title>Why a Phone Game Looks Cheap: Too Much Decoration, Not Too Little</title>
     <link href="https://iltonggi.ipe.rest/blog/why-a-phone-game-looks-cheap/"/>
@@ -176,14 +185,5 @@
     <updated>2026-11-07T20:35:00+09:00</updated>
     <author><name>ipe Studio</name></author>
     <summary>How to use troops, actions, scouting and diplomacy in your first Iltonggi game, with a focus on the early flow.</summary>
-  </entry>
-  <entry>
-    <title>From War Drums to Gayageum, We Made the Sounds Ourselves</title>
-    <link href="https://iltonggi.ipe.rest/blog/making-the-sounds/"/>
-    <id>https://iltonggi.ipe.rest/blog/making-the-sounds/</id>
-    <published>2026-11-06T12:00:00+09:00</published>
-    <updated>2026-11-06T12:00:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>How Iltonggi&#x27;s 15 effects and 4 music tracks were synthesized by script with no outside audio, and why we remade some of them.</summary>
   </entry>
 </feed>

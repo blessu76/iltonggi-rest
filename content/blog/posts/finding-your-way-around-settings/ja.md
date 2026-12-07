@@ -4,8 +4,9 @@ description: 設定の5つのタブを案内します。ターン中にBGMを下
 slug: finding-your-way-around-settings
 lang: ja
 translation_of: en
-date: 2026-11-29
 copy_review: iris 2026-11-29
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 一統記の設定には、音や振動を調整する**サウンド**から、ニックネームやバージョンを確認する**情報**まで、5つのタブがあります。メインメニューから開けるほか、ターンの途中でも**小休止**メニューから**設定**を開けます。

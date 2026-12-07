@@ -4,8 +4,9 @@ description: Kenali lima tab Pengaturan, kecilkan volume musik di tengah giliran
 slug: finding-your-way-around-settings
 lang: id
 translation_of: en
-date: 2026-11-29
 copy_review: iris 2026-11-29
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 Ada lima tab di **Pengaturan** Iltonggi, mulai dari **Suara** untuk mengatur musik dan getaran hingga **Info** untuk melihat nama panggilan dan versi gim. Kamu bisa membukanya dari menu utama atau dari menu **Istirahat Sejenak** di tengah giliran.

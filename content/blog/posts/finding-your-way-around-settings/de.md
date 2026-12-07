@@ -4,8 +4,9 @@ description: Lerne die fünf Einstellungsreiter kennen, stell die Musik mitten i
 slug: finding-your-way-around-settings
 lang: de
 translation_of: en
-date: 2026-11-29
 copy_review: iris 2026-11-29
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 Iltonggis **Einstellungen** haben fünf Reiter. Unter **Ton** regelst du Musik und Vibration, unter **Infos** findest du deinen Spitznamen und die Spielversion. Du kannst die Einstellungen über das Hauptmenü oder mitten im Zug über das Menü **Kurze Pause** öffnen.

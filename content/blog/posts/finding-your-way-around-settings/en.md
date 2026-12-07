@@ -3,8 +3,9 @@ title: Finding Your Way Around Settings in Iltonggi
 description: Find all five Settings tabs, turn down the music during a turn, and check your nickname or game version in Info.
 slug: finding-your-way-around-settings
 lang: en
-date: 2026-11-29
 copy_review: iris 2026-11-29
+date: 2026-12-07
+published: 2026-12-07T13:22:00+09:00
 ---
 
 Iltonggi’s Settings window has five tabs, from **Sound** for music and vibration to **Info** for your nickname and game version. You can open it from the main menu or from **Take a Break** during a turn. If you opened it from the map, close Settings and the pause menu to get back to the board.
