@@ -12,25 +12,25 @@ Iltonggi'de harita yalnızca alabileceğin kasabalar değildir. Bir kasaba komş
 
 ## Kıyı hem kapı hem duvardır
 
-Kıyı olarak işaretli bir kasaba kendiliğinden suya bağlanmaz; bir deniz yolu haritanın çizdiği bir bağlantıdır ve arka plandaki kıyı şeridinden ayrı gösterilir. Örneğin birinci perdede Mujin ile Tamna bir deniz yoluyla bağlıdır. Kıyı bir kasabaya giderken arka plandaki kıyı şeridini haritanın gerçekten çizdiği bağlantılardan ayır. Komşu iki kasaba arasındaki hareket bir eylem, kendi toprağından geçen uzak bir hareket iki eylem harcar.
+Kıyı olarak işaretli bir kasaba kendiliğinden suya bağlanmaz; bir deniz yolu haritanın çizdiği bir bağlantıdır ve arka plandaki kıyı şeridinden ayrı gösterilir. Örneğin birinci perdede Mujin ile Tamna bir deniz yoluyla bağlıdır. Kıyı bir kasabaya giderken arka plandaki kıyı şeridini haritanın gerçekten çizdiği bağlantılardan ayır. Komşu iki kasaba arasındaki hareket bir eylem harcayabilir, kendi toprağından geçen uzak bir hareket iki eylem harcayabilir.
 
 ## Neyi görürsün, neyi görmezsin
 
-Sisi açık, oyunu süren bir tahtada tahtanın tamamını asla görmezsin. Kendi kasabaların ve içine casus koyduğun her kasaba tümüyle bilinir. Seninkine karadan ya da bir deniz yoluyla bağlı bir komşu kasaba yalnızca kime ait olduğunu, kaç asker tuttuğunu ve hangi generalin orada olduğunu gösterir. Casus gönderdiğin bir kasaba sana daha fazlasını gösterir. Başka her kasaba siste gizli kalır. Böylece haritan tuttuğun küçük parlak bir merkez, okuyabildiğin bir halka ve ötesinde sis olur.
+Sisi açık, oyunu süren bir tahtada her kasaba farklı miktarda bilgi gösterir. Kendi kasabaların ve casuslarından birinin şu anda görevlendirildiği her kasaba tümüyle bilinir. Seninkine karadan ya da bir deniz yoluyla bağlı bir kasaba yalnızca kime ait olduğunu ve kaç asker tuttuğunu gösterir. Başka her kasabanın bilgisi siste gizli kalır. Böylece haritan tuttuğun küçük parlak bir merkez, okuyabildiğin bir halka ve ötesinde sis olur.
 
 ## Tutabileceğin bir güzergah seçmek
 
-Güzergah yalnızca nasıl gittiğin değil, nasıl kaldığındır. Komşu iki kasaba arasındaki hareket bir eylem, kendi toprağından geçen uzak bir hareket iki eylem harcar; uzağa itmek arkadaki kasabaları inceltir. Yürümeden önce üç şey sor: haritanın hangi kasabalarımı kara ya da işaretli bir deniz yoluyla bana bağladığı, hangi komşuları zaten okuyabildiğim ve nereye hâlâ çekilebileceğim. Tutabileceğin bir güzergah genelde kısaltabileceğin bir güzergahtır.
+Güzergah yalnızca nasıl gittiğin değil, nasıl kaldığındır. Komşu iki kasaba arasındaki hareket bir eylem harcayabilir, kendi toprağından geçen uzak bir hareket iki eylem harcayabilir; uzağa itmek arkadaki kasabaları inceltebilir. Yürümeden önce üç şey sor: haritanın hangi kasabalarımı kara ya da işaretli bir deniz yoluyla bana bağladığı, hangi komşuları zaten okuyabildiğim ve nereye hâlâ çekilebileceğim. Tutabileceğin bir güzergah genelde kısaltabileceğin bir güzergahtır.
 
 ## Sık sorulan sorular (FAQ)
 
 ### Her kasabaya denizden varılır mı?
 
-Hayır. Yalnızca haritanın bir deniz yoluyla bağladığı kasabalara denizden varılır; bir iç kasabaya yalnızca kara sınırından varılır. Arka plandaki kıyı işareti tek başına yetmez: Yodongseong kıyıdadır ama yalnızca karadan bağlıdır.
+Hayır. Yalnızca haritanın bir deniz yoluyla bağladığı kasabalara denizden varılır; bir iç kasabaya yalnızca kara sınırından varılır. Arka plandaki kıyı işareti tek başına yetmez: Yodong kıyıdadır ama yalnızca karadan bağlıdır.
 
 ### Bir kasabanın askerlerini neden göremiyorum?
 
-Sisi açık, oyunu süren bir tahtada kendi kasabalarının, casus gönderdiğin bir kasabanın ve kasabalarına karadan ya da bir deniz yoluyla doğrudan bağlı komşuların askerlerini görebilirsin.
+Sisi açık, oyunu süren bir tahtada kendi kasabalarının, casuslarından birinin şu anda görevlendirildiği bir kasabanın ve kasabalarına karadan ya da bir deniz yoluyla doğrudan bağlı komşuların askerlerini görebilirsin.
 
 ## Son olarak
 

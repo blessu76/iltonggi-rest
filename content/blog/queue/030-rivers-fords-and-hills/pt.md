@@ -12,25 +12,25 @@ O mapa de Iltonggi não são só as cidades que você pode tomar. Uma cidade se 
 
 ## Uma costa é uma porta e também um muro
 
-Uma cidade marcada como costeira não se liga ao mar por si só; uma rota de mar é uma conexão que o mapa desenha, e aparece à parte do litoral do fundo. No primeiro ato, por exemplo, Mujin e Tamna estão ligados por uma rota de mar. Quando for a uma cidade costeira, distinga o litoral do fundo das conexões que o mapa de fato desenha. Um movimento entre vizinhos custa uma ação, e um movimento longo pela sua própria terra custa duas.
+Uma cidade marcada como costeira não se liga ao mar por si só; uma rota de mar é uma conexão que o mapa desenha, e aparece à parte do litoral do fundo. No primeiro ato, por exemplo, Mujin e Tamna estão ligados por uma rota de mar. Quando for a uma cidade costeira, distinga o litoral do fundo das conexões que o mapa de fato desenha. Um movimento entre vizinhos pode custar uma ação, e um movimento longo pela sua própria terra pode custar duas.
 
 ## O que você vê e o que não vê
 
-Num tabuleiro com a névoa ligada e a partida em andamento, você nunca vê o tabuleiro inteiro. Suas próprias cidades e qualquer cidade onde você tenha um espião são plenamente conhecidas. Uma cidade vizinha ligada a uma sua por terra ou por uma rota de mar mostra apenas quem a possui, quantas tropas tem e qual general está ali. Uma cidade para a qual você enviou um espião mostra mais. Qualquer outra cidade fica oculta na névoa. Assim, seu mapa é um centro pequeno e claro, um anel que você consegue ler e névoa além.
+Num tabuleiro com a névoa ligada e a partida em andamento, cada cidade mostra uma quantidade diferente de informação. Suas próprias cidades e qualquer cidade onde você tenha um espião estacionado no momento são plenamente conhecidas. Uma cidade ligada a uma sua por terra ou por uma rota de mar mostra apenas quem a possui e quantas tropas tem. A informação de qualquer outra cidade fica oculta na névoa. Assim, seu mapa é um centro pequeno e claro, um anel que você consegue ler e névoa além.
 
 ## Planejar uma rota sustentável
 
-Uma rota não é só como você chega, mas como você fica. Um movimento entre duas cidades vizinhas custa uma ação, e um movimento longo pela sua própria terra custa duas; empurrar longe deixa as cidades de trás finas. Antes de marchar, pergunte três coisas: a quais das minhas cidades o mapa liga por terra ou por uma rota de mar marcada, quais vizinhos eu já consigo ler e para onde posso recuar. Uma rota sustentável costuma ser uma rota que você consegue encurtar.
+Uma rota não é só como você chega, mas como você fica. Um movimento entre duas cidades vizinhas pode custar uma ação, e um movimento longo pela sua própria terra pode custar duas; empurrar longe pode deixar as cidades de trás finas. Antes de marchar, pergunte três coisas: a quais das minhas cidades o mapa liga por terra ou por uma rota de mar marcada, quais vizinhos eu já consigo ler e para onde posso recuar. Uma rota sustentável costuma ser uma rota que você consegue encurtar.
 
 ## Perguntas frequentes
 
 ### Dá para chegar por mar a todas as cidades?
 
-Não. Só as cidades que o mapa liga por uma rota de mar se alcançam por mar; a uma cidade do interior só se chega por uma borda de terra. A marca costeira do fundo não basta por si só: Yodongseong fica na costa mas só se liga por terra.
+Não. Só as cidades que o mapa liga por uma rota de mar se alcançam por mar; a uma cidade do interior só se chega por uma borda de terra. A marca costeira do fundo não basta por si só: Yodong fica na costa mas só se liga por terra.
 
 ### Por que não vejo as tropas de uma cidade?
 
-Num tabuleiro com a névoa ligada e a partida em andamento, você pode ver as tropas das suas próprias cidades, de uma cidade para a qual você enviou um espião e dos vizinhos ligados diretamente às suas cidades por terra ou por uma rota de mar.
+Num tabuleiro com a névoa ligada e a partida em andamento, você pode ver as tropas das suas próprias cidades, de uma cidade onde você tenha um espião estacionado no momento e dos vizinhos ligados diretamente às suas cidades por terra ou por uma rota de mar.
 
 ## Para terminar
 

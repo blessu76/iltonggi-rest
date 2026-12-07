@@ -11,25 +11,25 @@ A map in Iltonggi is not only the towns you can take. A town is joined to its ne
 
 ## A coastline is a door as well as a wall
 
-A town marked as coastal is not automatically joined to the water; a sea lane is a connection the map draws, and it is shown apart from the coastline in the background. In the first act, for example, Mujin and Tamna are joined by a sea lane. When you head for a coastal town, tell the shoreline in the background apart from the connections the map actually draws. An adjacent move costs one action, and a long move across your own land costs two.
+A town marked as coastal is not automatically joined to the water; a sea lane is a connection the map draws, and it is shown apart from the coastline in the background. In the first act, for example, Mujin and Tamna are joined by a sea lane. When you head for a coastal town, tell the shoreline in the background apart from the connections the map actually draws. An adjacent move can cost one action, and a long move across your own land can cost two.
 
 ## What you can see, and what you cannot
 
-On a board with fog on and the game still running, you never see the whole board. Your own towns and any town you have a spy in are fully known. A neighbouring town joined to one of your towns by land or by a sea lane shows only who owns it, how many troops it holds and which general is there. A town you have sent a spy into shows you more. Every other town stays hidden in fog. So your map is a small bright centre, a ring you can read, and fog beyond.
+On a board with fog on and the game still running, each town shows you a different amount of information. Your own towns, and any town where one of your spies is currently stationed, are fully known. A town joined to one of yours by land or by a sea lane shows only who owns it and how many troops it holds. Every other town's information stays hidden in fog. So your map is a small bright centre, a ring you can read, and fog beyond.
 
 ## Planning a route you can hold
 
-A route is not only how you get there but how you stay. A move between two neighbouring towns costs one action, and a long move across your own land costs two; a long push leaves the towns behind thin. Before a march, ask three things: which of my towns the map marks as joined to me by land or by a marked sea lane, which neighbours I can already read, and which town I can still retreat to. A route you can hold is usually a route you can shorten.
+A route is not only how you get there but how you stay. A move between two neighbouring towns can cost one action, and a long move across your own land can cost two; a long push can leave the towns behind thin. Before a march, ask three things: which towns the map directly links to mine by land or by a marked sea lane, which neighbours I can already read, and which town I can still retreat to. A route you can hold is usually a route you can shorten.
 
 ## FAQ
 
 ### Can every town be reached by sea?
 
-No. Only towns the map joins by a sea lane can be reached by sea; an inland town is reached only across a land border. A coastal mark on the background is not enough on its own — Yodongseong sits on the coast but is joined only by land.
+No. Only towns the map joins by a sea lane can be reached by sea; an inland town is reached only across a land border. A coastal mark on the background is not enough on its own — Yodong sits on the coast but is joined only by land.
 
 ### Why can I not see a town's troops?
 
-On a board with fog on and the game still running, you can see the troops of your own towns, of a town you have sent a spy to, and of the neighbours joined directly to your towns by land or by a sea lane.
+On a board with fog on and the game still running, you can see the troops of your own towns, of a town where one of your spies is currently stationed, and of the neighbours joined directly to your towns by land or by a sea lane.
 
 ## Finally
 

@@ -12,25 +12,25 @@ Peta Iltonggi bukan hanya kota yang bisa kau rebut. Sebuah kota tersambung ke te
 
 ## Pesisir adalah pintu sekaligus dinding
 
-Kota yang ditandai pesisir tidak otomatis terhubung ke air; jalur laut adalah sambungan yang digambar peta, dan ditampilkan terpisah dari garis pantai di latar. Di babak pertama, misalnya, Mujin dan Tamna tersambung lewat jalur laut. Saat menuju kota pesisir, bedakan garis pantai di latar dari sambungan yang benar-benar digambar peta. Gerak antara tetangga memakan satu aksi, dan gerak jauh lewat tanah sendiri memakan dua.
+Kota yang ditandai pesisir tidak otomatis terhubung ke air; jalur laut adalah sambungan yang digambar peta, dan ditampilkan terpisah dari garis pantai di latar. Di babak pertama, misalnya, Mujin dan Tamna tersambung lewat jalur laut. Saat menuju kota pesisir, bedakan garis pantai di latar dari sambungan yang benar-benar digambar peta. Gerak antara tetangga bisa memakan satu aksi, dan gerak jauh lewat tanah sendiri bisa memakan dua.
 
 ## Apa yang terlihat dan yang tidak
 
-Di papan dengan kabut menyala dan permainan masih berjalan, kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota tetangga yang tersambung ke kotamu lewat darat atau jalur laut hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Kota yang kau kirimi mata-mata menunjukkan lebih banyak. Kota lain tetap tersembunyi dalam kabut. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
+Di papan dengan kabut menyala dan permainan masih berjalan, tiap kota menunjukkan jumlah informasi yang berbeda. Kota milikmu dan kota mana pun tempat salah satu mata-matamu sedang bertugas diketahui sepenuhnya. Kota yang tersambung ke kotamu lewat darat atau jalur laut hanya menunjukkan siapa pemiliknya dan berapa pasukannya. Informasi kota lain tetap tersembunyi dalam kabut. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
 
 ## Menyusun rute yang bisa dipertahankan
 
-Rute bukan hanya cara tiba, tetapi cara bertahan. Gerak antara dua kota bertetangga memakan satu aksi, dan gerak jauh lewat tanah sendiri memakan dua; mendorong jauh membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: kota mana yang peta sambungkan ke kota milikku lewat darat atau jalur laut bertanda, tetangga mana yang sudah bisa kubaca, dan ke mana aku masih bisa mundur. Rute yang bisa dipertahankan biasanya rute yang bisa kau perpendek.
+Rute bukan hanya cara tiba, tetapi cara bertahan. Gerak antara dua kota bertetangga bisa memakan satu aksi, dan gerak jauh lewat tanah sendiri bisa memakan dua; mendorong jauh bisa membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: kota mana yang peta sambungkan ke kota milikku lewat darat atau jalur laut bertanda, tetangga mana yang sudah bisa kubaca, dan ke mana aku masih bisa mundur. Rute yang bisa dipertahankan biasanya rute yang bisa kau perpendek.
 
 ## Pertanyaan umum
 
 ### Bisakah semua kota dicapai lewat laut?
 
-Tidak. Hanya kota yang peta sambungkan lewat jalur laut yang bisa dicapai lewat laut; kota di pedalaman hanya bisa dicapai lewat batas darat. Tanda pesisir di latar saja tidak cukup: Yodongseong berada di pesisir tetapi hanya tersambung lewat darat.
+Tidak. Hanya kota yang peta sambungkan lewat jalur laut yang bisa dicapai lewat laut; kota di pedalaman hanya bisa dicapai lewat batas darat. Tanda pesisir di latar saja tidak cukup: Yodong berada di pesisir tetapi hanya tersambung lewat darat.
 
 ### Mengapa pasukan sebuah kota tidak terlihat?
 
-Di papan dengan kabut menyala dan permainan masih berjalan, kau bisa melihat pasukan kota milikmu, kota yang kau kirimi mata-mata, dan tetangga yang tersambung langsung ke kotamu lewat darat atau jalur laut.
+Di papan dengan kabut menyala dan permainan masih berjalan, kau bisa melihat pasukan kota milikmu, kota tempat salah satu mata-matamu sedang bertugas, dan tetangga yang tersambung langsung ke kotamu lewat darat atau jalur laut.
 
 ## Akhir kata
 
