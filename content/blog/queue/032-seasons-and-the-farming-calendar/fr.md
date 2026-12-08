@@ -8,11 +8,11 @@ copy_review: pending
 translation_of: en
 ---
 
-Deux horloges comptent quand vous préparez une campagne dans Iltonggi. La saison suit la date réelle et peut affecter un combat quand le temps réel influe sur les affrontements. Les règles d'hiver, de mousson et de grand froid pour recruter, les renforts automatiques et les longs déplacements suivent les tours numérotés de chaque acte. Ce guide indique quelle horloge consulter avant de bouger. Les valeurs viennent du développement et peuvent changer.
+Deux horloges comptent quand vous préparez une campagne dans Iltonggi. La saison suit la date réelle et peut affecter un combat quand la météo réelle influe sur les affrontements. Les règles d'hiver, de mousson et de grand froid pour recruter, les renforts automatiques et les longs déplacements suivent les tours numérotés de chaque acte. Ce guide indique quelle horloge consulter avant de bouger. Les valeurs viennent du développement et peuvent changer.
 
 ## Une saison change un peu un combat
 
-Dans une partie où le temps réel influe sur les combats, la saison de la ville attaquée s'ajoute aux modificateurs de combat. La saison d'hiver donne −4 % à une attaque sans équipement contre le froid et +2 % à la défense. À l'Acte 3, les villes du nord désignées reçoivent un modificateur de 0,7× au recrutement et aux renforts automatiques s'ils sont activés, pendant les deux derniers tours de chaque cycle de six. L'Acte 11 applique le même modificateur de troupes dans les villes désignées hors de votre patrie pendant le grand froid.
+Dans une partie où la météo réelle influe sur les combats, la saison de la ville attaquée s'ajoute aux modificateurs de combat. La saison d'hiver donne −4 % à une attaque sans équipement contre le froid et +2 % à la défense. À l'Acte 3, les villes du nord désignées reçoivent un modificateur de 0,7× au recrutement et aux renforts automatiques s'ils sont activés, pendant les deux derniers tours de chaque cycle de six. L'Acte 11 applique le même modificateur de troupes dans les villes désignées hors de votre patrie pendant le grand froid.
 
 ## L'hiver coupe le recrutement et les renforts d'une région
 
@@ -26,7 +26,7 @@ Pendant la saison des pluies de l’acte 4 et le grand froid de l’acte 11, les
 
 ### La saison change-t-elle la carte ?
 
-Ces effets ne changent ni le terrain ni les liens entre les villes. La date réelle fournit la saison utilisée pour les modificateurs de combat quand le temps réel influe sur les combats. Les règles de tours de l'acte peuvent changer combien de troupes vous recrutez ou recevez en renfort, et jusqu'où vous pouvez les déplacer.
+Ces effets ne changent ni le terrain ni les liens entre les villes. La date réelle fournit la saison utilisée pour les modificateurs de combat quand la météo réelle influe sur les combats. Les règles de tours de l'acte peuvent changer combien de troupes vous recrutez ou recevez en renfort, et jusqu'où vous pouvez les déplacer.
 
 ### Faut-il toujours attaquer en été ?
 
