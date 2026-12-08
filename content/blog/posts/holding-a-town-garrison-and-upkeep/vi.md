@@ -3,9 +3,10 @@ title: Giữ thành: quân đồn trú và cái giá của tuyến quá dài
 description: Quân đồn trú làm gì ở Iltonggi, vì sao tuyến mỏng đứt, và cách xét một thành xa.
 slug: holding-a-town-garrison-and-upkeep
 lang: vi
-date: 2026-12-07
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-08
+published: 2026-12-08T12:38:00+09:00
 ---
 
 Giữ thành khó hơn chiếm thành. Iltonggi cho thấy rõ cần gì để trụ được. Thứ làm mất đất hiếm khi là quân địch lớn hơn: mà là tuyến mỏng trải quá xa. Bài này nói về quân đồn trú làm gì, vì sao tuyến mỏng đứt, và cách xét một thành xa. Các con số là của bản đang phát triển và có thể thay đổi.

@@ -3,9 +3,10 @@ title: Eine Stadt halten: Besatzung und der Preis einer überdehnten Linie
 description: Was eine Besatzung in Iltonggi leistet, warum eine dünne Linie reißt und wie du eine ferne Stadt beurteilst.
 slug: holding-a-town-garrison-and-upkeep
 lang: de
-date: 2026-12-07
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-08
+published: 2026-12-08T12:38:00+09:00
 ---
 
 Eine Stadt zu halten ist schwerer, als sie zu nehmen. Iltonggi zeigt klar, was dafür nötig ist. Was Land kostet, ist selten ein größeres Heer: es ist eine dünne, zu weit verteilte Linie. Hier geht es darum, was eine Besatzung leistet, warum eine dünne Linie reißt und wie du eine ferne Stadt beurteilst. Die Werte stammen aus der Entwicklung und können sich ändern.

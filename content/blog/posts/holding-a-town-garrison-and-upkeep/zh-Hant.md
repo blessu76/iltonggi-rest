@@ -3,9 +3,10 @@ title: 守住一座城：守軍與攤得太薄的戰線
 description: 在 Iltonggi 中守軍能做什麼、薄戰線為何會斷，以及如何判斷遠方的城。
 slug: holding-a-town-garrison-and-upkeep
 lang: zh-Hant
-date: 2026-12-07
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-08
+published: 2026-12-08T12:38:00+09:00
 ---
 
 守城比攻城難。Iltonggi 讓守住一座城需要什麼一目了然。丟掉領地，通常不是輸給更大的軍隊，而是輸給攤得太遠的單薄戰線。本文談守軍的作用、薄戰線為何斷，以及如何判斷一座遠方的城。數字來自開發中版本，可能變動。

@@ -4,8 +4,17 @@
   <link href="https://iltonggi.ipe.rest/journal/"/>
   <link rel="self" type="application/atom+xml" href="https://iltonggi.ipe.rest/blog/atom.xml"/>
   <id>https://iltonggi.ipe.rest/journal/</id>
-  <updated>2026-12-07T13:22:00+09:00</updated>
+  <updated>2026-12-08T12:38:00+09:00</updated>
   <subtitle>How Iltonggi is being made — one short note a day.</subtitle>
+  <entry>
+    <title>Holding a Town: Garrisons and the Cost of Spreading Thin</title>
+    <link href="https://iltonggi.ipe.rest/blog/holding-a-town-garrison-and-upkeep/"/>
+    <id>https://iltonggi.ipe.rest/blog/holding-a-town-garrison-and-upkeep/</id>
+    <published>2026-12-08T12:38:00+09:00</published>
+    <updated>2026-12-08T12:38:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>What a garrison does in Iltonggi, why a thin line loses ground, and how to judge a far town.</summary>
+  </entry>
   <entry>
     <title>Finding Your Way Around Settings in Iltonggi</title>
     <link href="https://iltonggi.ipe.rest/blog/finding-your-way-around-settings/"/>
@@ -176,14 +185,5 @@
     <updated>2026-11-08T12:00:00+09:00</updated>
     <author><name>ipe Studio</name></author>
     <summary>A plain look at how the acts of Iltonggi have grown beyond the Korean peninsula, what the world map does, and what is still being worked on.</summary>
-  </entry>
-  <entry>
-    <title>Your First 20 Turns, Five Things to Watch Early in a Land Grab</title>
-    <link href="https://iltonggi.ipe.rest/blog/first-turns-land-grab-tips/"/>
-    <id>https://iltonggi.ipe.rest/blog/first-turns-land-grab-tips/</id>
-    <published>2026-11-07T20:35:00+09:00</published>
-    <updated>2026-11-07T20:35:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>How to use troops, actions, scouting and diplomacy in your first Iltonggi game, with a focus on the early flow.</summary>
   </entry>
 </feed>

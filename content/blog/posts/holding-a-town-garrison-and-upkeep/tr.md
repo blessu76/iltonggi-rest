@@ -3,9 +3,10 @@ title: Bir kasabayı tutmak: garnizon ve fazla uzayan hattın bedeli
 description: Iltonggi'de garnizon ne işe yarar, ince bir hat neden kopar ve uzak bir kasaba nasıl değerlendirilir.
 slug: holding-a-town-garrison-and-upkeep
 lang: tr
-date: 2026-12-07
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-08
+published: 2026-12-08T12:38:00+09:00
 ---
 
 Bir kasabayı tutmak, onu almaktan zordur. Iltonggi tutmanın ne gerektirdiğini açıkça gösterir. Toprak kaybettiren şey nadiren daha büyük bir ordudur: çok uzağa yayılmış ince bir hattır. Bu yazı garnizonun ne yaptığını, ince bir hattın neden koptuğunu ve uzak bir kasabanın nasıl değerlendirileceğini anlatır. Sayılar geliştirme aşamasındandır ve değişebilir.

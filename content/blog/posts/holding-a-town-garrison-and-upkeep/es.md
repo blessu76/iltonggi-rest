@@ -3,9 +3,10 @@ title: Sostener un pueblo: guarniciones y el precio de una línea estirada
 description: Qué hace una guarnición en Iltonggi, por qué se rompe una línea delgada y cómo juzgar un pueblo lejano.
 slug: holding-a-town-garrison-and-upkeep
 lang: es
-date: 2026-12-07
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-08
+published: 2026-12-08T12:38:00+09:00
 ---
 
 Mantener un pueblo es más difícil que tomarlo. Iltonggi deja claro qué hace falta para sostenerlo. Lo que hace perder terreno rara vez es un ejército mayor: es una línea delgada repartida demasiado lejos. Aquí van qué hace una guarnición, por qué se rompe una línea delgada y cómo juzgar un pueblo lejano. Los valores son de desarrollo y pueden cambiar.

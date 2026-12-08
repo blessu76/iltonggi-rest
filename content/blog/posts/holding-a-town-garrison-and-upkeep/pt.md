@@ -3,9 +3,10 @@ title: Manter uma cidade: guarnições e o preço de uma linha esticada
 description: O que uma guarnição faz em Iltonggi, por que uma linha fina se rompe e como julgar uma cidade distante.
 slug: holding-a-town-garrison-and-upkeep
 lang: pt
-date: 2026-12-07
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-08
+published: 2026-12-08T12:38:00+09:00
 ---
 
 Manter uma cidade é mais difícil que tomá-la. Iltonggi deixa claro o que é preciso para sustentá-la. O que faz perder terreno raramente é um exército maior: é uma linha fina espalhada longe demais. Aqui vão o que uma guarnição faz, por que uma linha fina se rompe e como julgar uma cidade distante. Os valores são de desenvolvimento e podem mudar.

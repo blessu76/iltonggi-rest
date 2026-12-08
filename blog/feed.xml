@@ -6,7 +6,15 @@
   <atom:link href="https://iltonggi.ipe.rest/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>How Iltonggi is being made — one short note a day.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 07 Dec 2026 13:22:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 12:38:00 +0900</lastBuildDate>
+  <item>
+    <title>Holding a Town: Garrisons and the Cost of Spreading Thin</title>
+    <link>https://iltonggi.ipe.rest/blog/holding-a-town-garrison-and-upkeep/</link>
+    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/holding-a-town-garrison-and-upkeep/</guid>
+    <pubDate>Tue, 08 Dec 2026 12:38:00 +0900</pubDate>
+    <dc:creator>ipe Studio</dc:creator>
+    <description>What a garrison does in Iltonggi, why a thin line loses ground, and how to judge a far town.</description>
+  </item>
   <item>
     <title>Finding Your Way Around Settings in Iltonggi</title>
     <link>https://iltonggi.ipe.rest/blog/finding-your-way-around-settings/</link>
@@ -158,14 +166,6 @@
     <pubDate>Sun, 08 Nov 2026 12:00:00 +0900</pubDate>
     <dc:creator>ipe Studio</dc:creator>
     <description>A plain look at how the acts of Iltonggi have grown beyond the Korean peninsula, what the world map does, and what is still being worked on.</description>
-  </item>
-  <item>
-    <title>Your First 20 Turns, Five Things to Watch Early in a Land Grab</title>
-    <link>https://iltonggi.ipe.rest/blog/first-turns-land-grab-tips/</link>
-    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/first-turns-land-grab-tips/</guid>
-    <pubDate>Sat, 07 Nov 2026 20:35:00 +0900</pubDate>
-    <dc:creator>ipe Studio</dc:creator>
-    <description>How to use troops, actions, scouting and diplomacy in your first Iltonggi game, with a focus on the early flow.</description>
   </item>
 </channel>
 </rss>

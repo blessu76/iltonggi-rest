@@ -3,9 +3,10 @@ title: Tenir une ville : garnisons et le prix d'une ligne étirée
 description: Ce que fait une garnison dans Iltonggi, pourquoi une ligne mince se rompt, et comment juger une ville lointaine.
 slug: holding-a-town-garrison-and-upkeep
 lang: fr
-date: 2026-12-07
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-08
+published: 2026-12-08T12:38:00+09:00
 ---
 
 Tenir une ville est plus dur que la prendre. Iltonggi montre clairement ce qu'il faut pour la garder. Ce qui fait perdre du terrain est rarement une armée plus grande : c'est une ligne mince trop étirée. Voici ce que fait une garnison, pourquoi une ligne mince se rompt, et comment juger une ville lointaine. Les valeurs viennent du développement et peuvent changer.

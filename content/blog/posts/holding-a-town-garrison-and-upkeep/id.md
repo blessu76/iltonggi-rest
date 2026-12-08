@@ -3,9 +3,10 @@ title: Menahan kota: garnisun dan harga garis yang terlalu panjang
 description: Apa yang dilakukan garnisun di Iltonggi, kenapa garis tipis putus, dan cara menilai kota yang jauh.
 slug: holding-a-town-garrison-and-upkeep
 lang: id
-date: 2026-12-07
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-08
+published: 2026-12-08T12:38:00+09:00
 ---
 
 Menahan kota lebih sulit daripada merebutnya. Iltonggi memperlihatkan dengan jelas apa yang dibutuhkan untuk menahannya. Yang membuat kehilangan wilayah jarang pasukan yang lebih besar: melainkan garis tipis yang tersebar terlalu jauh. Ini soal apa yang dilakukan garnisun, kenapa garis tipis putus, dan cara menilai kota yang jauh. Angkanya masih dalam pengembangan dan bisa berubah.
