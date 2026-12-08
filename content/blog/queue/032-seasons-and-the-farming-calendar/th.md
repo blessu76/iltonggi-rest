@@ -4,7 +4,7 @@ description: ฤดูหนาวและฤดูฝนส่งผลต่�
 slug: seasons-and-the-farming-calendar
 lang: th
 date: 2026-12-08
-copy_review: pending
+copy_review: iris 2026-12-08
 translation_of: en
 ---
 

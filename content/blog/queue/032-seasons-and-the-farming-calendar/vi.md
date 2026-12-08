@@ -4,7 +4,7 @@ description: Mùa đông và mùa mưa ảnh hưởng việc chiêu quân, tiế
 slug: seasons-and-the-farming-calendar
 lang: vi
 date: 2026-12-08
-copy_review: pending
+copy_review: iris 2026-12-08
 translation_of: en
 ---
 

@@ -4,7 +4,7 @@ description: Cómo el invierno y la estación de lluvias afectan el reclutamient
 slug: seasons-and-the-farming-calendar
 lang: es
 date: 2026-12-08
-copy_review: pending
+copy_review: iris 2026-12-08
 translation_of: en
 ---
 

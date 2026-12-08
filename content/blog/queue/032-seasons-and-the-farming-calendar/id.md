@@ -4,7 +4,7 @@ description: Bagaimana musim dingin dan musim hujan memengaruhi perekrutan, bala
 slug: seasons-and-the-farming-calendar
 lang: id
 date: 2026-12-08
-copy_review: pending
+copy_review: iris 2026-12-08
 translation_of: en
 ---
 

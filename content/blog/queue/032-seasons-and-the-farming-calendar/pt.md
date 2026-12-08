@@ -4,7 +4,7 @@ description: Como o inverno e a estação das chuvas afetam o recrutamento, os r
 slug: seasons-and-the-farming-calendar
 lang: pt
 date: 2026-12-08
-copy_review: pending
+copy_review: iris 2026-12-08
 translation_of: en
 ---
 

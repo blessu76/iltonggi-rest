@@ -4,7 +4,7 @@ description: 一統記で冬と雨期が徴兵・補充と長い行軍にどう�
 slug: seasons-and-the-farming-calendar
 lang: ja
 date: 2026-12-08
-copy_review: pending
+copy_review: iris 2026-12-08
 translation_of: en
 ---
 

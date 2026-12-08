@@ -4,7 +4,7 @@ description: 在 Iltonggi 中冬與雨季如何影響徵兵、補充與長途行
 slug: seasons-and-the-farming-calendar
 lang: zh-Hant
 date: 2026-12-08
-copy_review: pending
+copy_review: iris 2026-12-08
 translation_of: en
 ---
 

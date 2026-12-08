@@ -4,7 +4,7 @@ description: Wie Winter und Regenzeit Rekrutierung, Verstärkung und lange Märs
 slug: seasons-and-the-farming-calendar
 lang: de
 date: 2026-12-08
-copy_review: pending
+copy_review: iris 2026-12-08
 translation_of: en
 ---
 
