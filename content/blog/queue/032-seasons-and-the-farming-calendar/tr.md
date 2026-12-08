@@ -16,7 +16,7 @@ Gerçek havanın savaşı etkilediği bir oyunda, saldırılan kasabanın mevsim
 
 ## Kış bir bölgenin asker toplamasını ve takviyesini keser
 
-Gerçek takvim ile tur döngüsü iki ayrı şeydir, karıştırma. Mevsim takvimden okunur ve bir savaşa uygulanır; numaralı turlar ise bir perdeye aittir. Döngüyü saymak, soğuk ya da yağmurlu bir aralığın ne zaman geleceğini söyler, böylece soğuğun ulaşmadığı yerde asker toplamayı sürdürürsün.
+Gerçek hava koşulları oynadığın oyunda muharebeyi etkiliyorsa saldırıya uğrayan kasabanın gerçek yerel tarihine göre belirlenen mevsim, muharebe hesabına katılır. Kış veya yağmur mevsimi kurallarının ne zaman devreye gireceğini görmek için perdenin turlarını say. Kış kuralı yürürlükteyken hangi kasabalarda her zamanki gibi asker toplayabildiğine bak.
 
 ## Yağmur mevsimi uzun yürüyüşü kısaltır
 
@@ -30,7 +30,7 @@ Bu etkiler araziyi ya da kasabalar arası bağlantıları değiştirmez. Gerçek
 
 ### Yazın her zaman saldırmalı mıyım?
 
-Her zaman değil. Komşu da o zaman daha hazır olabilir ve kış kuralları yalnızca bazı bölgelere uygulanır. Kalan aksiyonlarını ve savunanın askerlerini mevsimle birlikte tart, yalnızca mevsimi değil.
+Her zaman değil. Saldırmadan önce mevsimi, kalan aksiyonlarını ve kasabayı savunan askerleri birlikte değerlendir.
 
 ## Son olarak
 

@@ -16,7 +16,7 @@ Dalam permainan yang cuaca nyatanya memengaruhi pertempuran, musim di kota yang 
 
 ## Musim dingin memotong perekrutan dan bala bantuan suatu wilayah
 
-Kalender sebenarnya dan siklus ronde adalah dua hal berbeda, jadi jangan dicampur. Musim dibaca dari kalender dan diterapkan pada pertempuran, sedangkan ronde bernomor milik sebuah babak. Menghitung siklus memberitahu kapan cuaca dingin atau hujan datang, agar kau tetap merekrut di tempat dingin tidak menjangkau.
+Jika cuaca nyata memengaruhi pertempuran dalam permainanmu, musim ditentukan berdasarkan tanggal setempat di kota yang diserang dan ikut menentukan penyesuaian dalam pertempuran. Hitung ronde dalam babak untuk mengetahui kapan aturan musim dingin atau musim hujan mulai berlaku. Saat aturan musim dingin berlaku, periksa di kota mana kau masih bisa merekrut pasukan seperti biasa.
 
 ## Musim hujan memendekkan perjalanan jauh
 
@@ -30,7 +30,7 @@ Efek ini tidak mengubah medan atau hubungan antarkota. Tanggal sebenarnya menyed
 
 ### Haruskah aku selalu menyerang di musim panas?
 
-Tidak selalu. Tetangga juga bisa lebih siap saat itu, dan aturan musim dingin hanya berlaku di sebagian wilayah. Timbang sisa aksimu dan pasukan pihak bertahan bersama musim, bukan musim saja.
+Tidak selalu. Sebelum menyerang, pertimbangkan musim, sisa aksimu, dan jumlah pasukan lawan yang bertahan.
 
 ## Akhir kata
 

@@ -16,7 +16,7 @@ Trong ván mà thời tiết thật tác động đến chiến đấu, mùa t�
 
 ## Mùa đông cắt việc chiêu quân và tiếp viện của một vùng
 
-Lịch thật và chu kỳ vòng là hai thứ khác nhau, nên đừng lẫn. Mùa đọc từ lịch và áp vào trận đánh, còn các vòng đánh số thuộc về một hồi. Đếm chu kỳ cho biết khi nào một quãng lạnh hoặc mưa tới, để bạn cứ chiêu quân ở nơi giá rét không tới.
+Nếu thời tiết ngoài đời ảnh hưởng đến giao tranh trong ván của bạn, mùa được xác định theo ngày tại thành bị tấn công và được tính vào các hệ số chiến đấu. Hãy đếm số vòng trong hồi để biết khi nào quy tắc mùa đông hoặc mùa mưa bắt đầu có hiệu lực. Khi quy tắc mùa đông có hiệu lực, hãy xem thành nào vẫn có thể chiêu quân như thường lệ.
 
 ## Mùa mưa rút ngắn chặng đường dài
 
@@ -30,7 +30,7 @@ Những hiệu ứng này không đổi địa hình hay liên kết giữa các
 
 ### Có nên luôn tấn công vào mùa hè?
 
-Không hẳn. Hàng xóm cũng có thể sẵn sàng hơn lúc đó, và quy tắc mùa đông chỉ áp cho một số vùng. Hãy cân nhắc số hành động còn lại và quân phòng thủ của đối phương cùng với mùa, chứ không chỉ mùa.
+Không phải lúc nào cũng nên đánh vào mùa hè. Trước khi tấn công, hãy cân nhắc mùa, số hành động còn lại và quân số phòng thủ của đối phương.
 
 ## Cuối cùng
 

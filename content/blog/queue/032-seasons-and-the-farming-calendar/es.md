@@ -16,7 +16,7 @@ En una partida donde el clima real afecta al combate, la estación del pueblo at
 
 ## El invierno recorta el reclutamiento y los refuerzos de una región
 
-El calendario real y el ciclo de rondas son dos cosas distintas, así que no las mezcles. Una estación se lee del calendario y se aplica a una lucha, mientras que las rondas numeradas pertenecen a un acto. Contar el ciclo te dice cuándo llega un tramo frío o lluvioso, para que sigas reclutando donde el frío no llega.
+Si el tiempo meteorológico real influye en el combate en tu partida, la estación que marca la fecha real en el pueblo atacado se tiene en cuenta al calcular los modificadores de combate. Cuenta las rondas del acto para saber cuándo entran en vigor las reglas de invierno o del monzón. Cuando se aplique una regla de invierno, comprueba en qué pueblos puedes seguir reclutando al ritmo habitual.
 
 ## La estación de lluvias acorta la larga marcha
 
@@ -30,7 +30,7 @@ Estos efectos no cambian el terreno ni las conexiones entre pueblos. La fecha re
 
 ### ¿Debo atacar siempre en verano?
 
-No siempre. Un vecino también puede estar más listo entonces, y las reglas de invierno solo se aplican a algunas regiones. Pesan más las acciones que te quedan y las tropas del defensor que la estación por sí sola.
+No siempre. Antes de atacar, ten en cuenta la estación, las acciones que te quedan y las tropas que defienden el pueblo.
 
 ## Para terminar
 

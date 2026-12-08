@@ -16,7 +16,7 @@ Numa partida em que o clima real afeta o combate, a estação da cidade atacada 
 
 ## O inverno corta o recrutamento e os reforços de uma região
 
-O calendário real e o ciclo de rodadas são duas coisas diferentes, então não os misture. Uma estação é lida do calendário e aplicada a uma luta, enquanto as rodadas numeradas pertencem a um ato. Contar o ciclo diz quando chega um trecho frio ou chuvoso, para você seguir recrutando onde o frio não alcança.
+Se o clima real afeta o combate na sua partida, a estação indicada pela data real na cidade atacada entra no cálculo dos modificadores de combate. Conte as rodadas do ato para saber quando entram em vigor as regras de inverno ou da estação das chuvas. Quando uma regra de inverno estiver em vigor, confira em quais cidades você ainda pode recrutar no ritmo habitual.
 
 ## A estação das chuvas encurta a longa marcha
 
@@ -30,7 +30,7 @@ Esses efeitos não mudam o terreno nem as ligações entre cidades. A data real 
 
 ### Devo atacar sempre no verão?
 
-Nem sempre. Um vizinho também pode estar mais pronto então, e as regras de inverno só se aplicam a algumas regiões. Pese mais as ações que ainda tem e as tropas do defensor do que a estação sozinha.
+Nem sempre. Antes de atacar, leve em conta a estação, as ações que ainda restam e as tropas que defendem a cidade.
 
 ## Para terminar
 

@@ -15,11 +15,11 @@ In a match where real weather affects combat, the season at the town under attac
 
 ## Winter cuts a region's recruiting and reinforcements
 
-The real calendar and the round cycle are two different things, so keep them apart. A season is read from the calendar and applied to a fight, while the numbered rounds belong to an act. Counting the cycle tells you when a cold or rainy stretch is coming, so you can keep recruiting where the cold does not reach.
+The real date determines the season at the town under attack. It contributes to combat modifiers when real weather affects combat in your match. Count the act’s rounds to see when its winter or monsoon rules take effect. If a winter rule is active, check which towns can still recruit at their usual rate.
 
 ## The rainy season shortens the long march
 
-In Act 4's monsoon and Act 11's deep winter, long moves are capped at two tiles during the last two rounds of each six-round cycle. If your match normally lets you move three tiles, wait until both restricted rounds are over, then check the route through your own towns and your remaining actions. Act 3's rounds 5–6 and 11–12 are examples of the same six-round cycle.
+In Act 4’s monsoon and Act 11’s deep winter, long moves are capped at two tiles during the last two rounds of each six-round cycle. If your match normally lets you move three tiles, wait until both restricted rounds are over, then check the route through your own towns and your remaining actions. Act 3’s rounds 5–6 and 11–12 are examples of the same six-round cycle.
 
 ## FAQ
 
@@ -29,7 +29,7 @@ These effects do not change the land or the links between towns. The actual date
 
 ### Should I always attack in summer?
 
-Not always. A neighbour can be readier then too, and the winter rules apply to only some regions. Weigh the actions you have left and the defender's troops alongside the season, not the season alone.
+Not always. Before you attack, consider the season, the actions you have left and the defender’s troops.
 
 ## Finally
 

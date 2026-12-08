@@ -16,7 +16,7 @@ In einer Partie, in der echtes Wetter den Kampf berührt, fließt die Jahreszeit
 
 ## Winter schneidet Rekrutierung und Verstärkung einer Region
 
-Der echte Kalender und der Rundenzyklus sind zwei verschiedene Dinge, verwechsle sie nicht. Eine Jahreszeit wird aus dem Kalender gelesen und auf einen Kampf angewendet, während die nummerierten Runden zu einem Akt gehören. Den Zyklus zu zählen sagt dir, wann ein kalter oder regnerischer Abschnitt kommt, damit du weiter rekrutierst, wo die Kälte nicht hinreicht.
+Wenn das reale Wetter in deiner Partie den Kampf beeinflusst, geht die Jahreszeit am Ort der angegriffenen Stadt in die Kampfmodifikatoren ein. Sie richtet sich nach dem dortigen Datum. Zähle die Runden des Akts, um zu wissen, wann die Regeln für Winter oder Regenzeit greifen. Gilt eine Winterregel, prüfe, in welchen Städten du wie gewohnt rekrutieren kannst.
 
 ## Die Regenzeit verkürzt den langen Marsch
 
@@ -30,7 +30,7 @@ Diese Effekte ändern weder das Gelände noch die Verbindungen zwischen den Stä
 
 ### Sollte ich immer im Sommer angreifen?
 
-Nicht immer. Ein Nachbar mag dann auch bereiter sein, und die Winterregeln gelten nur für manche Regionen. Wäge die verbleibenden Aktionen und die Truppen des Verteidigers genauso ab wie die Jahreszeit, nicht die Jahreszeit allein.
+Nicht immer. Berücksichtige vor dem Angriff die Jahreszeit, deine verbleibenden Aktionen und die Truppen, die die Stadt verteidigen.
 
 ## Zum Schluss
 

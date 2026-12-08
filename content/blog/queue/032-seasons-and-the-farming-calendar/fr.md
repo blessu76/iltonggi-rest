@@ -16,11 +16,11 @@ Dans une partie où le temps réel influe sur les combats, la saison de la ville
 
 ## L'hiver coupe le recrutement et les renforts d'une région
 
-Le calendrier réel et le cycle des tours sont deux choses différentes, ne les confondez pas. Une saison se lit dans le calendrier et s'applique à un combat, tandis que les tours numérotés appartiennent à un acte. Compter le cycle vous dit quand arrive une période froide ou pluvieuse, pour continuer à recruter là où le froid n'atteint pas.
+Si la météo réelle influe sur les combats dans votre partie, la saison déterminée par la date locale de la ville attaquée entre dans le calcul des modificateurs de combat. Comptez les tours de l’acte pour savoir quand les règles d’hiver ou de mousson entrent en vigueur. Lorsqu’une règle d’hiver s’applique, vérifiez dans quelles villes vous pouvez encore recruter au rythme habituel.
 
 ## La saison des pluies raccourcit la longue marche
 
-Pendant la saison des pluies de l'acte 4 et le grand froid de l'acte 11, les longs déplacements sont limités à deux cases lors des deux derniers tours de chaque cycle de six. Si votre partie vous permet normalement d'avancer de trois cases, attendez la fin de ces deux tours, puis vérifiez le passage par vos propres villes et les actions qui vous restent. Les tours 5–6 et 11–12 de l'acte 3 illustrent le même cycle.
+Pendant la saison des pluies de l’acte 4 et le grand froid de l’acte 11, les longs déplacements sont limités à deux cases lors des deux derniers tours de chaque cycle de six. Si votre partie vous permet normalement d’avancer de trois cases, attendez la fin de ces deux tours, puis vérifiez le passage par vos propres villes et les actions qui vous restent. Les tours 5–6 et 11–12 de l’acte 3 illustrent le même cycle.
 
 ## Questions fréquentes
 
@@ -30,7 +30,7 @@ Ces effets ne changent ni le terrain ni les liens entre les villes. La date rée
 
 ### Faut-il toujours attaquer en été ?
 
-Pas toujours. Un voisin peut aussi être plus prêt alors, et les règles d'hiver ne s'appliquent qu'à certaines régions. Pesez les actions qui vous restent et les troupes du défenseur autant que la saison, pas la saison seule.
+Pas toujours. Avant d’attaquer, tenez compte de la saison, des actions qui vous restent et des troupes qui défendent la ville.
 
 ## Enfin
 
