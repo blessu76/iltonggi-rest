@@ -1,6 +1,6 @@
 ---
 title: Les saisons d'une campagne : hiver, mousson et longue marche
-description: Comment l'hiver et la saison des pluies touchent le ravitaillement et les longues marches dans Iltonggi, et comment planifier autour d'eux.
+description: Comment l'hiver et la saison des pluies touchent le recrutement, les renforts et les longues marches dans Iltonggi, et comment planifier autour d'eux.
 slug: seasons-and-the-farming-calendar
 lang: fr
 date: 2026-12-08
@@ -8,30 +8,30 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi n'a pas d'horloge d'hiver à surveiller à la seconde, mais la saison touche tout de même une campagne. Une saison relève ou baisse un peu une attaque, et dans certains actes davantage : l'hiver coupe les troupes qu'une région peut rassembler, et la saison des pluies raccourcit une longue marche. Ce texte rassemble où l'année touche la partie et comment planifier autour d'elle. Les valeurs viennent du développement et peuvent changer.
+Deux horloges comptent quand vous préparez une campagne dans Iltonggi. La saison suit la date réelle et peut affecter un combat quand le temps réel influe sur les affrontements. Les règles d'hiver, de mousson et de grand froid pour recruter, les renforts automatiques et les longs déplacements suivent les tours numérotés de chaque acte. Ce guide indique quelle horloge consulter avant de bouger. Les valeurs viennent du développement et peuvent changer.
 
 ## Une saison change un peu un combat
 
-Dans une partie où l'effet de combat lié au temps réel est activé, la saison à la destination, lue à partir de la date réelle, s'applique au combat. La saison d'hiver donne −4 % à une attaque sans équipement contre le froid et +2 % à la défense. À l'Acte 3, les tours cinq et six puis onze et douze appliquent un facteur de 0,7× au recrutement et au renfort automatique dans les villes du nord désignées. Pendant la saison des pluies de l'Acte 4, les deux derniers tours de chaque six réduisent un long déplacement à deux cases. Dans l'hiver profond de l'Acte 11, un long déplacement tombe aussi à deux cases, et les villes désignées hors de votre patrie subissent la pénalité de renfort hivernal.
+Dans une partie où le temps réel influe sur les combats, la saison de la ville attaquée s'ajoute aux modificateurs de combat. La saison d'hiver donne −4 % à une attaque sans équipement contre le froid et +2 % à la défense. À l'Acte 3, les villes du nord désignées reçoivent un modificateur de 0,7× au recrutement et aux renforts automatiques s'ils sont activés, pendant les deux derniers tours de chaque cycle de six. L'Acte 11 applique le même modificateur de troupes dans les villes désignées hors de votre patrie pendant le grand froid.
 
-## L'hiver peut couper le ravitaillement d'une région
+## L'hiver coupe le recrutement et les renforts d'une région
 
 Le calendrier réel et le cycle des tours sont deux choses différentes, ne les confondez pas. Une saison se lit dans le calendrier et s'applique à un combat, tandis que les tours numérotés appartiennent à un acte. Compter le cycle vous dit quand arrive une période froide ou pluvieuse, pour continuer à recruter là où le froid n'atteint pas.
 
 ## La saison des pluies raccourcit la longue marche
 
-Pendant la saison des pluies de l'Acte 4 et l'hiver profond de l'Acte 11, un déplacement de trois cases attend la fin du tour concerné de cet acte ; vérifiez le tour actuel avant de bouger. Les tours cinq et six puis onze et douze de l'Acte 3 sont des exemples de ce cycle de six tours. L'habitude qui couvre tout cela est simple : avant une longue poussée, vérifiez le tour actuel.
+Pendant la saison des pluies de l'acte 4 et le grand froid de l'acte 11, les longs déplacements sont limités à deux cases lors des deux derniers tours de chaque cycle de six. Si votre partie vous permet normalement d'avancer de trois cases, attendez la fin de ces deux tours, puis vérifiez le passage par vos propres villes et les actions qui vous restent. Les tours 5–6 et 11–12 de l'acte 3 illustrent le même cycle.
 
 ## Questions fréquentes
 
 ### La saison change-t-elle la carte ?
 
-Elle change ce que l'année prend à vos villes plus que la carte elle-même. La terre reste, mais le rassemblement d'une région et la portée d'une marche lointaine montent et descendent avec les tours de l'acte, donc vérifiez le tour actuel avant de bouger.
+Ces effets ne changent ni le terrain ni les liens entre les villes. La date réelle fournit la saison utilisée pour les modificateurs de combat quand le temps réel influe sur les combats. Les règles de tours de l'acte peuvent changer combien de troupes vous recrutez ou recevez en renfort, et jusqu'où vous pouvez les déplacer.
 
 ### Faut-il toujours attaquer en été ?
 
-Pas toujours. Un voisin peut aussi être plus prêt alors, et l'hiver ne coupe que certaines régions. Pesez les actions qui vous restent et les troupes du défenseur autant que la saison, pas la saison seule.
+Pas toujours. Un voisin peut aussi être plus prêt alors, et les règles d'hiver ne s'appliquent qu'à certaines régions. Pesez les actions qui vous restent et les troupes du défenseur autant que la saison, pas la saison seule.
 
 ## Enfin
 
-Planifiez une campagne selon la saison et selon la route, et vos troupes arriveront là où elles peuvent tenir plus souvent qu'à leur tour.
+Planifiez une campagne selon la saison et selon la route, et vos troupes pourront souvent arriver là où elles peuvent tenir.

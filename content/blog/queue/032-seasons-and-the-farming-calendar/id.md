@@ -1,6 +1,6 @@
 ---
 title: Musim sebuah kampanye: musim dingin, monsun, dan perjalanan jauh
-description: Bagaimana musim dingin dan musim hujan memengaruhi pasokan dan perjalanan jauh di Iltonggi, dan cara merencanakan di sekitarnya.
+description: Bagaimana musim dingin dan musim hujan memengaruhi perekrutan, bala bantuan, dan perjalanan jauh di Iltonggi, dan cara merencanakan di sekitarnya.
 slug: seasons-and-the-farming-calendar
 lang: id
 date: 2026-12-08
@@ -8,30 +8,30 @@ copy_review: pending
 translation_of: en
 ---
 
-Iltonggi tidak punya jam musim dingin yang harus kau awasi tiap detik, tetapi waktu dalam setahun tetap menjangkau sebuah kampanye. Sebuah musim menaikkan atau menurunkan serangan sedikit, dan di sebagian babak lebih banyak: musim dingin memotong pasukan yang bisa dikumpulkan suatu wilayah, dan musim hujan memendekkan perjalanan jauh. Ini soal di mana tahun menyentuh permainan dan cara merencanakan di sekitarnya. Angkanya masih dalam pengembangan dan bisa berubah.
+Ada dua kalender yang penting saat menyusun kampanye di Iltonggi. Musim mengikuti tanggal sebenarnya dan bisa memengaruhi pertempuran ketika cuaca nyata memengaruhi pertempuran. Aturan musim dingin, monsun, dan dingin ekstrem untuk merekrut, bala bantuan otomatis, dan perpindahan jauh mengikuti ronde bernomor tiap babak. Panduan ini menunjukkan kalender mana yang perlu kau periksa sebelum bergerak. Angkanya masih dalam pengembangan dan bisa berubah.
 
 ## Sebuah musim mengubah pertempuran sedikit
 
-Dalam permainan dengan efek pertempuran cuaca nyata dinyalakan, musim di tujuan, dibaca dari tanggal sebenarnya, diterapkan pada pertempuran. Musim dingin memberi serangan tanpa perlengkapan dingin −4% dan pertahanan +2%. Di Babak 3, giliran lima dan enam serta sebelas dan dua belas menerapkan faktor 0,7× pada perekrutan dan bala bantuan otomatis di kota utara yang ditunjuk. Di musim hujan Babak 4, dua giliran terakhir dari setiap enam memotong perpindahan jauh menjadi dua petak. Di musim dingin parah Babak 11, perpindahan jauh juga turun menjadi dua petak, dan kota yang ditunjuk di luar tanah airmu menerima penalti bala bantuan musim dingin.
+Dalam permainan yang cuaca nyatanya memengaruhi pertempuran, musim di kota yang diserang ikut menambah pengubah pertempuran. Musim dingin memberi serangan tanpa perlengkapan dingin −4% dan pertahanan +2%. Di Babak 3, kota utara yang ditunjuk mendapat pengubah 0,7× untuk perekrutan dan bala bantuan otomatis jika diaktifkan, selama dua ronde terakhir dalam setiap siklus enam ronde. Babak 11 menerapkan pengubah pasukan yang sama di kota yang ditunjuk di luar tanah air selama musim dingin ekstrem.
 
-## Musim dingin bisa memotong pasokan suatu wilayah
+## Musim dingin memotong perekrutan dan bala bantuan suatu wilayah
 
-Kalender sebenarnya dan siklus giliran adalah dua hal berbeda, jadi jangan dicampur. Musim dibaca dari kalender dan diterapkan pada pertempuran, sedangkan giliran bernomor milik sebuah babak. Menghitung siklus memberitahu kapan cuaca dingin atau hujan datang, agar kau tetap merekrut di tempat dingin tidak menjangkau.
+Kalender sebenarnya dan siklus ronde adalah dua hal berbeda, jadi jangan dicampur. Musim dibaca dari kalender dan diterapkan pada pertempuran, sedangkan ronde bernomor milik sebuah babak. Menghitung siklus memberitahu kapan cuaca dingin atau hujan datang, agar kau tetap merekrut di tempat dingin tidak menjangkau.
 
 ## Musim hujan memendekkan perjalanan jauh
 
-Di musim hujan Babak 4 dan musim dingin parah Babak 11, perpindahan tiga petak menunggu sampai giliran terkait babak itu selesai; periksa giliran saat ini sebelum bergerak. Giliran lima dan enam serta sebelas dan dua belas Babak 3 adalah contoh siklus enam giliran ini. Kebiasaan yang menutup semua ini sederhana: sebelum dorongan jauh, periksa giliran saat ini.
+Pada musim hujan Babak 4 dan musim dingin ekstrem Babak 11, perpindahan jauh dibatasi hingga dua petak pada dua ronde terakhir dalam setiap siklus enam ronde. Jika biasanya kau bisa bergerak tiga petak, tunggu sampai kedua ronde itu berakhir. Setelah itu, periksa rute melalui kota-kotamu sendiri dan sisa aksimu. Ronde 5–6 dan 11–12 di Babak 3 adalah contoh siklus yang sama.
 
 ## Pertanyaan umum
 
 ### Apakah musim mengubah peta?
 
-Yang berubah lebih pada apa yang diambil tahun dari kotamu daripada petanya. Tanahnya tetap, tetapi cara suatu wilayah mengumpulkan pasukan dan jangkauan perjalanan jauh naik turun mengikuti giliran babak, jadi periksa giliran saat ini sebelum bergerak.
+Efek ini tidak mengubah medan atau hubungan antarkota. Tanggal sebenarnya menyediakan musim yang dipakai untuk pengubah pertempuran saat cuaca nyata memengaruhi pertempuran. Aturan ronde babak bisa mengubah berapa banyak pasukan yang kau rekrut atau terima sebagai bala bantuan, dan seberapa jauh kau bisa memindahkannya.
 
 ### Haruskah aku selalu menyerang di musim panas?
 
-Tidak selalu. Tetangga juga bisa lebih siap saat itu, dan musim dingin hanya memotong sebagian wilayah. Timbang sisa aksimu dan pasukan pihak bertahan bersama musim, bukan musim saja.
+Tidak selalu. Tetangga juga bisa lebih siap saat itu, dan aturan musim dingin hanya berlaku di sebagian wilayah. Timbang sisa aksimu dan pasukan pihak bertahan bersama musim, bukan musim saja.
 
 ## Akhir kata
 
-Susun kampanye menurut musim dan jalan, dan pasukanmu lebih sering tiba di tempat yang bisa mereka pertahankan.
+Susun kampanye menurut musim dan jalan, dan pasukanmu akan sering bisa tiba di tempat yang bisa mereka pertahankan.
