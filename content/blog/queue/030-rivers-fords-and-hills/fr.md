@@ -4,34 +4,34 @@ description: Ce que signifient une côte et la vision autour d'une ville dans Il
 slug: rivers-fords-and-hills
 lang: fr
 date: 2026-12-06
-copy_review: pending
+copy_review: iris 2026-12-07
 translation_of: en
 ---
 
-La carte d'Iltonggi n'est pas faite que des villes à prendre. Une ville se relie à ses voisines par un bord de terre ou par une route de mer que la carte marque, et sur un plateau où le brouillard est activé, ce que vous voyez des villes voisines est limité. Une route qui semble courte peut coûter plus d'actions et de troupes qu'une plus longue. Ce texte rassemble ce qu'une côte fait à une campagne et comment lire le plateau avant de bouger. Les valeurs viennent du développement et peuvent changer.
+La carte d'Iltonggi n'est pas faite que des villes à prendre. Une ville se relie à ses voisines par un bord de terre ou par une route de mer que la carte marque, et sur un plateau où le brouillard est activé et la partie en cours, ce que vous voyez des villes voisines est limité. Une route qui semble courte peut coûter plus d'actions et de troupes qu'une plus longue. Ce texte rassemble ce qu'une côte fait à une campagne et comment lire le plateau avant de bouger. Les valeurs viennent du développement et peuvent changer.
 
 ## Une côte est une porte autant qu'un mur
 
-Une ville marquée côtière n'est pas reliée à l'eau pour autant ; une route de mer est une liaison que la carte dessine, et elle s'affiche à part du littoral du fond. Au premier acte, par exemple, Mujin et Tamna sont reliés par une route de mer. Quand vous partez vers une ville côtière, distinguez le littoral du fond des liaisons que la carte dessine vraiment. Un déplacement entre villes voisines coûte une action, et un déplacement long par votre propre terre coûte deux.
+Une ville marquée côtière n'est pas reliée à l'eau pour autant ; une route de mer est une liaison que la carte dessine, et elle s'affiche à part du littoral du fond. Au premier acte, par exemple, Mujin et Tamna sont reliés par une route de mer. Quand vous partez vers une ville côtière, distinguez le littoral du fond des liaisons que la carte dessine vraiment. Transférer des troupes vers une ville voisine que vous contrôlez coûte une action. Quand le jeu autorise un déplacement plus long par vos propres villes, il coûte deux actions.
 
 ## Ce que vous voyez, et ce que vous ne voyez pas
 
-Sur un plateau où le brouillard est activé, vous ne voyez jamais tout le plateau. Vos propres villes et toute ville où vous avez un espion sont pleinement connues. Une ville reliée à une des vôtres par terre ou par mer ne montre que qui la possède, combien de troupes elle tient et quel général s'y trouve. Une ville où vous avez envoyé un espion vous en montre davantage. Tout ce qui est plus loin reste caché jusqu'à ce qu'une chose le révèle. Ainsi votre carte est un centre petit et clair, un anneau que vous pouvez lire, et du brouillard au-delà.
+Lorsque la partie est en cours et que le brouillard est actif, les informations visibles varient selon la ville. Vous pouvez consulter les détails des villes que vous contrôlez et de celles où l’un de vos espions est en mission. Dans les autres villes directement reliées aux vôtres par terre ou par mer, vous voyez qui les contrôle et les effectifs quand le jeu les indique. Ailleurs, le brouillard masque ces informations.
 
 ## Planifier une route tenable
 
-Une route n'est pas seulement comment arriver, mais comment rester. Un déplacement entre deux villes voisines coûte une action, et un déplacement long par votre propre terre coûte deux ; pousser loin amincit les villes de l'arrière. Avant de marcher, posez trois questions : quelles villes la carte relie-t-elle aux miennes par terre ou par une route de mer marquée, quels voisins puis-je déjà lire, et où puis-je encore reculer. Une route tenable est souvent une route que vous pouvez raccourcir.
+En choisissant votre itinéraire, pensez aussi à la façon de tenir la position à l’arrivée. Transférer des troupes vers une ville voisine que vous contrôlez coûte une action. Quand le jeu autorise un déplacement plus long par vos propres villes, il coûte deux actions. Avant de marcher, repérez les villes directement reliées aux vôtres par terre ou par une route maritime indiquée, les informations que vous avez sur elles et vos possibilités de repli. Vérifiez aussi combien de troupes resteront dans la ville de départ.
 
 ## Questions fréquentes
 
 ### Peut-on rejoindre toutes les villes par la mer ?
 
-Non. Seules les villes que la carte relie par une route de mer se rejoignent par la mer ; une ville intérieure ne se rejoint que par un bord de terre. La marque côtière du fond ne suffit pas à elle seule : Yodongseong est sur la côte mais ne se relie que par terre.
+Seules les villes reliées par une route maritime indiquée sur la carte sont accessibles par la mer. Dans le premier acte, Yodong est une ville côtière dont toutes les liaisons passent par la terre.
 
 ### Pourquoi ne vois-je pas les troupes d'une ville ?
 
-Vous ne lisez que les villes que vous tenez, les villes où vous avez un espion et les voisins reliés directement à votre terre ou par une route de mer. Tout le reste est brouillard jusqu'à ce qu'un coup d'œil ou un espion le révèle.
+Lorsque la partie est en cours et que le brouillard est actif, vous pouvez consulter les effectifs des villes que vous contrôlez, des villes où l’un de vos espions est en mission et des villes directement reliées aux vôtres par terre ou par mer.
 
 ## Enfin
 
-Lisez la côte et le brouillard avant les villes, et la campagne devient plus courte et moins chère. Chaque carte est dessinée un peu autrement : fiez-vous au plateau que vous voyez.
+Observer la côte et le brouillard avant de marcher peut vous éviter des déplacements inutiles. Chaque carte est dessinée un peu autrement : fiez-vous au plateau que vous voyez.

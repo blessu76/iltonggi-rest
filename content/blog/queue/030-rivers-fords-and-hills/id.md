@@ -4,34 +4,34 @@ description: Apa arti garis pantai dan penglihatan di sekitar kota di Iltonggi, 
 slug: rivers-fords-and-hills
 lang: id
 date: 2026-12-06
-copy_review: pending
+copy_review: iris 2026-12-07
 translation_of: en
 ---
 
-Peta Iltonggi bukan hanya kota yang bisa kau rebut. Sebuah kota tersambung ke tetangganya lewat batas darat atau jalur laut yang ditandai peta, dan di papan dengan kabut menyala, apa yang kau lihat dari kota di sekitarmu terbatas. Rute yang tampak pendek tetap bisa memakan lebih banyak aksi dan pasukan daripada rute yang lebih panjang. Tulisan ini merangkum apa yang dilakukan garis pantai terhadap kampanye dan cara membaca papan sebelum bergerak. Angka-angkanya masih dalam pengembangan dan bisa berubah.
+Peta Iltonggi bukan hanya kota yang bisa kau rebut. Sebuah kota tersambung ke tetangganya lewat batas darat atau jalur laut yang ditandai peta, dan di papan dengan kabut menyala dan permainan masih berjalan, apa yang kau lihat dari kota di sekitarmu terbatas. Rute yang tampak pendek tetap bisa memakan lebih banyak aksi dan pasukan daripada rute yang lebih panjang. Tulisan ini merangkum apa yang dilakukan garis pantai terhadap kampanye dan cara membaca papan sebelum bergerak. Angka-angkanya masih dalam pengembangan dan bisa berubah.
 
 ## Pesisir adalah pintu sekaligus dinding
 
-Kota yang ditandai pesisir tidak otomatis terhubung ke air; jalur laut adalah sambungan yang digambar peta, dan ditampilkan terpisah dari garis pantai di latar. Di babak pertama, misalnya, Mujin dan Tamna tersambung lewat jalur laut. Saat menuju kota pesisir, bedakan garis pantai di latar dari sambungan yang benar-benar digambar peta. Gerak antara tetangga memakan satu aksi, dan gerak jauh lewat tanah sendiri memakan dua.
+Kota yang ditandai pesisir tidak otomatis terhubung ke air; jalur laut adalah sambungan yang digambar peta, dan ditampilkan terpisah dari garis pantai di latar. Di babak pertama, misalnya, Mujin dan Tamna tersambung lewat jalur laut. Saat menuju kota pesisir, bedakan garis pantai di latar dari sambungan yang benar-benar digambar peta. Memindahkan pasukan ke kota milikmu yang bertetangga memerlukan satu aksi. Jika perpindahan yang lebih jauh melalui kota-kota milikmu tersedia, biayanya dua aksi.
 
 ## Apa yang terlihat dan yang tidak
 
-Di papan dengan kabut menyala, kau tak pernah melihat seluruh papan. Kota milikmu dan kota yang kau sisipi mata-mata diketahui sepenuhnya. Kota yang tersambung ke kotamu lewat darat atau laut hanya menunjukkan siapa pemiliknya, berapa pasukannya, dan jenderal mana yang ada di sana. Kota yang kau kirimi mata-mata menunjukkan lebih banyak. Yang lebih jauh tetap tersembunyi sampai sesuatu mengungkapnya. Jadi petamu adalah pusat kecil yang terang, satu lingkaran yang bisa kau baca, dan kabut di luarnya.
+Selama permainan berlangsung dan kabut masih berlaku, informasi yang terlihat berbeda dari satu kota ke kota lain. Kamu bisa melihat informasi terperinci di kota milikmu dan di kota tempat salah satu mata-matamu sedang bertugas. Di kota lain yang terhubung langsung ke kotamu lewat darat atau laut, kamu bisa melihat siapa yang menguasainya dan jumlah pasukannya jika angka itu ditampilkan. Di kota lainnya, informasi itu tertutup kabut.
 
 ## Menyusun rute yang bisa dipertahankan
 
-Rute bukan hanya cara tiba, tetapi cara bertahan. Gerak antara dua kota bertetangga memakan satu aksi, dan gerak jauh lewat tanah sendiri memakan dua; mendorong jauh membuat kota di belakang menipis. Sebelum bergerak, tanyakan tiga hal: kota mana yang peta sambungkan ke kota milikku lewat darat atau jalur laut bertanda, tetangga mana yang sudah bisa kubaca, dan ke mana aku masih bisa mundur. Rute yang bisa dipertahankan biasanya rute yang bisa kau perpendek.
+Saat memilih rute, pikirkan juga cara bertahan setelah sampai. Memindahkan pasukan ke kota milikmu yang bertetangga memerlukan satu aksi. Jika perpindahan yang lebih jauh melalui kota-kota milikmu tersedia, biayanya dua aksi. Sebelum berangkat, periksa kota mana yang terhubung langsung ke kotamu lewat jalur darat atau jalur laut yang ditandai, apa yang bisa kamu lihat tentang kota-kota itu, dan ke mana kamu bisa mundur. Periksa juga berapa pasukan yang akan tersisa di kota asal.
 
 ## Pertanyaan umum
 
 ### Bisakah semua kota dicapai lewat laut?
 
-Tidak. Hanya kota yang peta sambungkan lewat jalur laut yang bisa dicapai lewat laut; kota di pedalaman hanya bisa dicapai lewat batas darat. Tanda pesisir di latar saja tidak cukup: Yodongseong berada di pesisir tetapi hanya tersambung lewat darat.
+Hanya kota yang dihubungkan oleh jalur laut bertanda di peta yang bisa dicapai lewat laut. Di babak pertama, Yodong berada di pesisir, tetapi semua jalur penghubungnya lewat darat.
 
 ### Mengapa pasukan sebuah kota tidak terlihat?
 
-Kau hanya membaca kota yang kau kuasai, kota yang kau sisipi mata-mata, dan tetangga yang tersambung langsung ke tanahmu atau lewat jalur laut. Sisanya kabut sampai satu lihatan atau mata-mata mengungkapnya.
+Selama permainan berlangsung dan kabut masih berlaku, kamu hanya bisa melihat jumlah pasukan di kota milikmu, kota tempat salah satu mata-matamu sedang bertugas, dan kota yang terhubung langsung ke kotamu lewat darat atau laut.
 
 ## Akhir kata
 
-Bacalah pesisir dan kabut sebelum kota, dan kampanye menjadi lebih pendek dan lebih murah. Tiap peta digambar sedikit berbeda, jadi percayai papan yang kau lihat.
+Membaca garis pantai dan kabut sebelum berangkat bisa membantumu menghindari perpindahan yang tidak perlu. Tiap peta digambar sedikit berbeda, jadi percayai papan yang kau lihat.

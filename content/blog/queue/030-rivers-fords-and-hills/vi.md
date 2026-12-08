@@ -4,34 +4,34 @@ description: Bờ biển và tầm nhìn quanh một thị trấn nghĩa là gì
 slug: rivers-fords-and-hills
 lang: vi
 date: 2026-12-06
-copy_review: pending
+copy_review: iris 2026-12-07
 translation_of: en
 ---
 
-Bản đồ Iltonggi không chỉ là những thị trấn bạn chiếm được. Mỗi thị trấn nối với hàng xóm bằng biên giới đất liền hoặc bằng đường biển mà bản đồ đánh dấu, và trên một bàn cờ có bật sương mù, những gì bạn thấy về các thị trấn quanh mình thì có hạn. Một tuyến trông ngắn vẫn có thể tốn nhiều hành động và quân hơn tuyến dài. Bài này gom lại điều bờ biển làm với một chiến dịch và cách đọc bàn cờ trước khi di chuyển. Các con số là của bản đang phát triển và có thể thay đổi.
+Bản đồ Iltonggi không chỉ là những thị trấn bạn chiếm được. Mỗi thị trấn nối với thị trấn lân cận bằng biên giới đất liền hoặc bằng đường biển mà bản đồ đánh dấu, và trên một bàn cờ có bật sương mù và ván đang diễn ra, những gì bạn thấy về các thị trấn quanh mình thì có hạn. Một tuyến trông ngắn vẫn có thể tốn nhiều hành động và quân hơn tuyến dài. Bài này gom lại điều bờ biển làm với một chiến dịch và cách đọc bàn cờ trước khi di chuyển. Các con số là của bản đang phát triển và có thể thay đổi.
 
 ## Bờ biển vừa là cửa vừa là tường
 
-Một thị trấn được đánh dấu là ven biển không tự nối với đường nước; đường biển là một kết nối do bản đồ vẽ ra, và được hiển thị tách khỏi đường bờ biển ở nền. Chẳng hạn ở hồi một, Mujin và Tamna nối với nhau bằng đường biển. Khi tới một thị trấn ven biển, hãy phân biệt đường bờ ở nền với những kết nối mà bản đồ thật sự vẽ ra. Đi giữa hai thị trấn kề nhau tốn một hành động, còn đi xa qua đất của mình tốn hai.
+Một thị trấn được đánh dấu là ven biển không tự nối với đường nước; đường biển là một kết nối do bản đồ vẽ ra, và được hiển thị tách khỏi đường bờ biển ở nền. Chẳng hạn ở hồi một, Mujin và Tamna nối với nhau bằng đường biển. Khi tới một thị trấn ven biển, hãy phân biệt đường bờ ở nền với những kết nối mà bản đồ thật sự vẽ ra. Chuyển quân đến một thị trấn liền kề do bạn kiểm soát tốn một hành động. Khi có thể chuyển quân xa hơn qua các thị trấn của mình, bạn cần hai hành động.
 
 ## Bạn thấy gì và không thấy gì
 
-Trên một bàn cờ có bật sương mù, bạn không bao giờ thấy toàn bộ bàn cờ. Thị trấn của bạn và bất kỳ thị trấn nào bạn có gián điệp đều biết trọn vẹn. Một thị trấn nối với thị trấn của bạn bằng đường bộ hay đường biển chỉ cho thấy ai sở hữu, bao nhiêu quân và tướng nào ở đó. Một thị trấn bạn đã phái gián điệp tới cho thấy nhiều hơn. Những nơi xa hơn vẫn ẩn cho tới khi có gì đó lộ ra. Vậy nên bản đồ của bạn là một trung tâm nhỏ sáng, một vòng bạn đọc được, và sương mù phía ngoài.
+Khi ván đấu đang diễn ra và sương mù còn hiệu lực, thông tin bạn thấy tùy vào từng thị trấn. Bạn có thể xem thông tin chi tiết ở thị trấn mình kiểm soát và ở nơi gián điệp của mình đang làm nhiệm vụ. Với các thị trấn khác nối trực tiếp với thị trấn của bạn bằng đường bộ hoặc đường biển, bạn thấy bên nào kiểm soát và số quân nếu trò chơi hiển thị con số đó. Ở những nơi còn lại, sương mù che các thông tin này.
 
 ## Chọn tuyến giữ được
 
-Tuyến không chỉ là cách tới mà là cách trụ. Đi giữa hai thị trấn kề nhau tốn một hành động, đi xa qua đất của mình tốn hai; đẩy xa làm thị trấn phía sau mỏng đi. Trước khi hành quân, hỏi ba điều: bản đồ nối thị trấn nào của tôi bằng đường bộ hay đường biển có đánh dấu, hàng xóm nào tôi đã đọc được, và tôi còn rút về đâu. Một tuyến giữ được thường là tuyến bạn có thể rút ngắn.
+Khi chọn đường đi, hãy tính cả cách giữ vị trí sau khi tới nơi. Chuyển quân đến một thị trấn liền kề do bạn kiểm soát tốn một hành động. Khi có thể chuyển quân xa hơn qua các thị trấn của mình, bạn cần hai hành động. Trước khi hành quân, hãy xem thị trấn nào nối trực tiếp với thị trấn của bạn bằng đường bộ hoặc đường biển được đánh dấu, bạn biết được gì về các thị trấn đó và có thể rút về đâu. Hãy kiểm tra cả số quân sẽ ở lại thị trấn xuất phát.
 
 ## Câu hỏi thường gặp
 
 ### Mọi thị trấn đều tới được bằng đường biển sao?
 
-Không. Chỉ thị trấn mà bản đồ nối bằng đường biển mới tới được bằng đường biển; thị trấn nội địa chỉ tới được qua biên giới đất liền. Dấu ven biển ở nền tự nó không đủ: Yodongseong ở ven biển nhưng chỉ nối bằng đường bộ.
+Chỉ những thị trấn có đường biển được đánh dấu nối tới mới có thể tiếp cận bằng đường biển. Trên bản đồ hồi một, Yodong nằm ven biển nhưng chỉ có kết nối đường bộ.
 
 ### Vì sao tôi không thấy quân của một thị trấn?
 
-Bạn chỉ đọc được thị trấn bạn giữ, thị trấn bạn có gián điệp, và hàng xóm nối trực tiếp với đất của bạn hoặc bằng đường biển. Còn lại là sương mù cho tới khi một cái nhìn hay gián điệp lộ ra.
+Khi ván đấu đang diễn ra và sương mù còn hiệu lực, bạn chỉ có thể xem số quân tại các thị trấn mình kiểm soát, các thị trấn nơi gián điệp của mình đang làm nhiệm vụ và các thị trấn nối trực tiếp với thị trấn của mình bằng đường bộ hoặc đường biển.
 
 ## Cuối cùng
 
-Đọc bờ biển và sương mù trước thị trấn, chiến dịch sẽ ngắn và rẻ hơn. Mỗi bản đồ vẽ một khác, nên hãy tin vào bàn cờ trước mắt.
+Xem đường bờ biển và vùng sương mù trước khi hành quân có thể giúp bạn tránh những lượt di chuyển không cần thiết. Mỗi bản đồ vẽ một khác, nên hãy tin vào bàn cờ trước mắt.

@@ -4,34 +4,34 @@ description: Qué significan una costa y la visión alrededor de un pueblo en Il
 slug: rivers-fords-and-hills
 lang: es
 date: 2026-12-06
-copy_review: pending
+copy_review: iris 2026-12-07
 translation_of: en
 ---
 
-El mapa de Iltonggi no son solo los pueblos que puedes tomar. Un pueblo se une a sus vecinos por un borde de tierra o por una ruta de mar que el mapa marca, y en un tablero con niebla activada, lo que ves de los pueblos vecinos es limitado. Una ruta que parece corta puede costar más acciones y más tropas que una más larga. Este texto reúne lo que una costa hace a una campaña y cómo leer el tablero antes de moverte. Los valores son de desarrollo y pueden cambiar.
+El mapa de Iltonggi no son solo los pueblos que puedes tomar. Un pueblo se une a sus vecinos por un borde de tierra o por una ruta de mar que el mapa marca, y en un tablero con la niebla activada y la partida en curso, lo que ves de los pueblos vecinos es limitado. Una ruta que parece corta puede costar más acciones y más tropas que una más larga. Este texto reúne lo que una costa hace a una campaña y cómo leer el tablero antes de moverte. Los valores son de desarrollo y pueden cambiar.
 
 ## Una costa es una puerta y también un muro
 
-Que un pueblo esté marcado como costero no lo une por sí solo al agua; una ruta de mar es una conexión que dibuja el mapa, y aparece aparte del litoral del fondo. En el primer acto, por ejemplo, Mujin y Tamna están unidos por una ruta de mar. Cuando vayas hacia un pueblo costero, distingue el litoral del fondo de las conexiones que el mapa dibuja de verdad. Un movimiento entre vecinos cuesta una acción, y un movimiento largo por tu propia tierra cuesta dos.
+Que un pueblo esté marcado como costero no lo une por sí solo al agua; una ruta de mar es una conexión que dibuja el mapa, y aparece aparte del litoral del fondo. En el primer acto, por ejemplo, Mujin y Tamna están unidos por una ruta de mar. Cuando vayas hacia un pueblo costero, distingue el litoral del fondo de las conexiones que el mapa dibuja de verdad. Trasladar tropas a un pueblo vecino que controlas cuesta una acción. Cuando el juego permite un traslado más largo por tus propios pueblos, cuesta dos acciones.
 
 ## Qué puedes ver y qué no
 
-En un tablero con niebla activada, nunca ves todo el tablero. Tus propios pueblos y cualquier pueblo donde tengas un espía se conocen por completo. Un pueblo unido a uno tuyo por tierra o por mar muestra solo quién lo posee, cuántas tropas tiene y qué general está allí. Un pueblo al que has enviado un espía te muestra más. Todo lo más lejano queda oculto hasta que algo lo revele. Así, tu mapa es un centro pequeño y claro, un anillo que puedes leer y niebla más allá.
+Si la partida sigue en curso y la niebla está activa, la información visible depende del pueblo. Puedes consultar información detallada en los pueblos que controlas y en aquellos donde uno de tus espías está cumpliendo una misión. En los demás pueblos conectados directamente con los tuyos por tierra o por mar, puedes ver quién los controla y el número de tropas cuando aparece indicado. En el resto, la niebla oculta esos datos.
 
 ## Planear una ruta sostenible
 
-Una ruta no es solo cómo llegas, sino cómo te quedas. Un movimiento entre dos pueblos vecinos cuesta una acción, y un movimiento largo por tu propia tierra cuesta dos; empujar lejos deja flacos los pueblos de atrás. Antes de marchar, pregunta tres cosas: a cuáles de mis pueblos el mapa une por tierra o por una ruta de mar marcada, qué vecinos ya puedo leer y hacia dónde puedo retirarme. Una ruta sostenible suele ser una ruta que puedes acortar.
+Al elegir una ruta, piensa también en cómo defender tu posición al llegar. Trasladar tropas a un pueblo vecino que controlas cuesta una acción. Cuando el juego permite un traslado más largo por tus propios pueblos, cuesta dos acciones. Antes de marchar, comprueba qué pueblos están conectados directamente con los tuyos por tierra o por una ruta marítima señalada, qué información ves de ellos y adónde puedes retirarte. Comprueba también cuántas tropas quedarán en el pueblo de partida.
 
 ## Preguntas frecuentes
 
 ### ¿Se puede llegar por mar a todos los pueblos?
 
-No. Solo los pueblos que el mapa une por una ruta de mar se alcanzan por mar; a un pueblo interior solo se llega por un borde de tierra. La marca costera del fondo no basta por sí sola: Yodongseong está en la costa pero solo se une por tierra.
+Solo se puede llegar por mar a los pueblos conectados por una ruta marítima marcada en el mapa. En el primer acto, Yodong está en la costa, pero todas sus conexiones son por tierra.
 
 ### ¿Por qué no veo las tropas de un pueblo?
 
-Solo lees los pueblos que sostienes, los pueblos donde tienes un espía y los vecinos unidos directamente a tu tierra o por una ruta de mar. Todo lo demás es niebla hasta que una mirada o un espía lo revele.
+Si la partida sigue en curso y la niebla está activa, solo puedes consultar el número de tropas de los pueblos que controlas, de aquellos donde uno de tus espías está cumpliendo una misión y de los que están conectados directamente con los tuyos por tierra o por mar.
 
 ## Para terminar
 
-Lee la costa y la niebla antes que los pueblos y la campaña se vuelve más corta y barata. Cada mapa se dibuja algo distinto, así que confía en el tablero que ves.
+Leer la costa y la niebla antes de marchar puede ahorrarte movimientos innecesarios. Cada mapa se dibuja algo distinto, así que confía en el tablero que ves.

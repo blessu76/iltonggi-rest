@@ -4,34 +4,34 @@ description: Was eine Küste und die Sicht um eine Stadt in Iltonggi bedeuten, u
 slug: rivers-fords-and-hills
 lang: de
 date: 2026-12-06
-copy_review: pending
+copy_review: iris 2026-12-07
 translation_of: en
 ---
 
-Die Karte in Iltonggi sind nicht nur die Städte, die du nehmen kannst. Eine Stadt ist mit ihren Nachbarn über eine Landgrenze oder über einen von der Karte markierten Seeweg verbunden, und auf einem Brett mit eingeschaltetem Nebel ist begrenzt, was du von den Städten um dich siehst. Eine kurz wirkende Route kann trotzdem mehr Aktionen und Truppen kosten als eine lange. Dieser Text sammelt, was eine Küste mit einem Feldzug macht und wie du das Brett vor dem Zug liest. Die Werte stammen aus der Entwicklung und können sich ändern.
+Die Karte in Iltonggi zeigt mehr als die Städte, die du erobern kannst. Eine Stadt ist mit ihren Nachbarn über eine Landgrenze oder über einen von der Karte markierten Seeweg verbunden, und auf einem Brett mit eingeschaltetem Nebel und laufender Partie ist begrenzt, was du von den Städten um dich siehst. Eine kurz wirkende Route kann trotzdem mehr Aktionen und Truppen kosten als eine lange. Dieser Text sammelt, was eine Küste mit einem Feldzug macht und wie du das Brett vor dem Zug liest. Die Werte stammen aus der Entwicklung und können sich ändern.
 
 ## Eine Küste ist eine Tür und auch eine Mauer
 
-Eine als Küste markierte Stadt ist nicht automatisch ans Wasser gebunden; ein Seeweg ist eine Verbindung, die die Karte zeichnet, und er wird getrennt von der Küstenlinie im Hintergrund gezeigt. Im ersten Akt sind zum Beispiel Mujin und Tamna durch einen Seeweg verbunden. Wenn du zu einer Küstenstadt ziehst, unterscheide die Küstenlinie im Hintergrund von den Verbindungen, die die Karte tatsächlich zeichnet. Ein Zug zwischen Nachbarn kostet eine Aktion, ein weiter Zug durch eigenes Land kostet zwei.
+Eine als Küste markierte Stadt ist nicht automatisch ans Wasser gebunden; ein Seeweg ist eine Verbindung, die die Karte zeichnet, und er wird getrennt von der Küstenlinie im Hintergrund gezeigt. Im ersten Akt sind zum Beispiel Mujin und Tamna durch einen Seeweg verbunden. Wenn du zu einer Küstenstadt ziehst, unterscheide die Küstenlinie im Hintergrund von den Verbindungen, die die Karte tatsächlich zeichnet. Truppen in eine benachbarte eigene Stadt zu verlegen kostet eine Aktion. Wenn eine weiter entfernte eigene Stadt über deine Städte erreichbar ist und die Partie den Zug erlaubt, kostet er zwei Aktionen.
 
 ## Was du siehst und was nicht
 
-Auf einem Brett mit eingeschaltetem Nebel siehst du nie das ganze Brett. Deine eigenen Städte und jede Stadt, in der du einen Spion hast, sind vollständig bekannt. Eine Stadt, die über Land oder über See mit einer deiner verbunden ist, zeigt nur, wem sie gehört, wie viele Truppen sie hält und welcher General dort ist. Eine Stadt, in die du einen Spion geschickt hast, zeigt dir mehr. Alles Weiter draußen bleibt verborgen, bis etwas es aufdeckt. So ist deine Karte ein kleines helles Zentrum, ein Ring, den du lesen kannst, und Nebel dahinter.
+Solange die Partie läuft und der Nebel aktiv ist, hängt die Sicht von der jeweiligen Stadt ab. Detaillierte Informationen siehst du in deinen eigenen Städten und in Städten, in denen gerade einer deiner Spione im Einsatz ist. In anderen Städten, die direkt über Land oder einen Seeweg mit deinen verbunden sind, siehst du, wer sie kontrolliert und wie viele Truppen dort stehen, sofern das Spiel eine Zahl anzeigt. In den übrigen Städten verbirgt der Nebel diese Angaben.
 
 ## Eine haltbare Route planen
 
-Eine Route ist nicht nur der Weg hin, sondern das Bleiben. Ein Zug zwischen zwei Nachbarstädten kostet eine Aktion, ein weiter Zug durch eigenes Land kostet zwei; weit zu drücken macht die Städte dahinter dünn. Frage vor dem Marsch drei Dinge: welche meiner Städte die Karte über Land oder über einen markierten Seeweg mit mir verbindet, welche Nachbarn ich schon lesen kann und wohin ich noch zurückweichen kann. Eine haltbare Route ist meist eine, die du verkürzen kannst.
+Überlege bei der Routenwahl auch, wie du die Position nach der Ankunft hältst. Truppen in eine benachbarte eigene Stadt zu verlegen kostet eine Aktion. Wenn eine weiter entfernte eigene Stadt über deine Städte erreichbar ist und die Partie den Zug erlaubt, kostet er zwei Aktionen. Prüfe vor dem Marsch, welche Städte über Land oder einen markierten Seeweg direkt mit deinen Städten verbunden sind, was du über sie weißt und wohin du dich zurückziehen kannst. Prüfe auch, wie viele Truppen in der Ausgangsstadt bleiben.
 
 ## Häufige Fragen
 
 ### Sind alle Städte über See erreichbar?
 
-Nein. Nur Städte, die die Karte über einen Seeweg verbindet, sind über See erreichbar; eine Binnenstadt ist nur über eine Landgrenze zu erreichen. Die Küstenmarkierung im Hintergrund genügt allein nicht: Yodongseong liegt an der Küste, ist aber nur über Land verbunden.
+Über See erreichst du Städte, die durch einen markierten Seeweg verbunden sind. Im ersten Akt liegt Yodong an der Küste, hat aber ausschließlich Landverbindungen.
 
 ### Warum sehe ich die Truppen einer Stadt nicht?
 
-Du liest nur die Städte, die du hältst, die Städte, in denen du einen Spion hast, und die Nachbarn, die direkt an dein Land grenzen oder über einen Seeweg verbunden sind. Alles andere ist Nebel, bis ein Blick oder ein Spion es aufdeckt.
+Solange die Partie läuft und der Nebel aktiv ist, siehst du die Truppenstärke nur in deinen eigenen Städten, in Städten, in denen gerade einer deiner Spione im Einsatz ist, und in Städten, die direkt über Land oder einen Seeweg mit deinen verbunden sind.
 
 ## Zum Schluss
 
-Lies die Küste und den Nebel vor den Städten, und der Feldzug wird kürzer und billiger. Jede Karte ist etwas anders gezeichnet, also vertraue dem Brett, das du siehst.
+Wenn du Küste und Nebel vor dem Marsch prüfst, kannst du unnötige Züge vermeiden. Jede Karte ist etwas anders gezeichnet, also vertraue dem Brett, das du siehst.
