@@ -248,7 +248,8 @@ p { margin: 0; }
 .doc__links a { min-height: 44px; display: inline-flex; align-items: center; }
 
 /* i18n */
-html:lang(ko) body { word-break: keep-all; overflow-wrap: anywhere; } /* the new iCloud wording joins iPhone·iPad and account·record with ·, which keep-all alone cannot break */
+html:lang(ko) body { word-break: keep-all; }
+html:lang(ko) .doc__body { overflow-wrap: anywhere; } /* the new iCloud wording joins iPhone·iPad and account·record with ·, which keep-all alone cannot break */
 html:lang(ja) { --font-body: "Inter", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", "Meiryo", -apple-system, sans-serif; --font-title: "Lora", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; }
 html:lang(zh) { --font-body: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, sans-serif; --font-title: "Lora", "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif; }
 html:lang(de) .h1, html:lang(vi) .h1 { overflow-wrap: anywhere; }
