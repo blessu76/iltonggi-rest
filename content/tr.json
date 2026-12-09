@@ -49,7 +49,7 @@
       {
         "h": "1. Topladığımız bilgiler — yok",
         "p": [
-          "Iltonggi (\"Uygulama\"), bağımsız geliştirici Davy Kim (ipe Studio) tarafından işletilen bir mobil oyundur. Uygulamada hesap veya oturum açma yoktur; adınız, e-postanız, iletişim bilgileriniz, konumunuz veya cihaz tanımlayıcılarınız gibi hiçbir kişisel bilgiyi toplamaz ve herhangi bir sunucuya göndermez. Oyun ilerlemeniz ve ayarlarınız yalnızca cihazınızda saklanır ve Uygulamayı sildiğinizde silinir. Oyunda seçtiğiniz takma ad ve oyun kayıtlarınız yalnızca cihazınızda saklanır; bize gönderilmez ve tarafımızca toplanmaz.",
+          "Iltonggi (\"Uygulama\"), bağımsız geliştirici Davy Kim (ipe Studio) tarafından işletilen bir mobil oyundur. Uygulamada hesap veya oturum açma yoktur; adınız, e-postanız, iletişim bilgileriniz, konumunuz veya cihaz tanımlayıcılarınız gibi hiçbir kişisel bilgiyi toplamaz ve herhangi bir sunucuya göndermez. Oyun ilerlemeniz ve ayarlarınız varsayılan olarak cihazınızda saklanır ve Uygulamayı sildiğinizde silinir. iPhone ve iPad'de ilerleme, aynı Apple hesabıyla iCloud üzerinden cihazlarınız arasında sürer; diğer cihazlarda yalnızca o cihazda kalır. Oyunda seçtiğiniz takma ad ve oyun kayıtlarınız yalnızca cihazınızda saklanır; bize gönderilmez ve tarafımızca toplanmaz.",
           "Uygulamada reklam, analiz veya izleme SDK'sı bulunmaz."
         ]
       },
@@ -130,7 +130,7 @@
       {
         "h": "3. Hizmetin niteliği",
         "p": [
-          "Uygulamanın temel özellikleri çevrimdışı çalışır; interneti yalnızca isteğe bağlı olarak hava durumunu göstermek için kullanır (indirilemezse açık hava gösterilir). Oyun verileri cihazınızda saklanır. Cihaz değiştirirseniz, Uygulamayı silerseniz veya cihazınızı sıfırlarsanız veriler kaybolabilir ve bunları geri getiremeyebiliriz."
+          "Uygulamanın temel özellikleri çevrimdışı çalışır; interneti yalnızca isteğe bağlı olarak hava durumunu göstermek için kullanır (indirilemezse açık hava gösterilir). Oyun verileri cihazınızda saklanır ve iPhone ile iPad'de aynı Apple hesabıyla iCloud üzerinden cihazlarınız arasında sürer. iCloud kullanmıyorsanız ya da diğer cihazlarda, yalnızca o cihazda kalır. Cihaz değiştirirseniz, Uygulamayı silerseniz veya cihazınızı sıfırlarsanız veriler kaybolabilir ve bunları geri getiremeyebiliriz."
         ]
       },
       {
@@ -176,7 +176,7 @@
     "faq": [
       [
         "İlerlemem nerede kaydediliyor?",
-        "Yalnızca cihazınızda. Uygulamayı silerseniz veya cihaz değiştirirseniz kaybolabilir."
+        "Cihazınızda saklanır. iPhone ve iPad'de ilerleme, aynı Apple hesabıyla iCloud üzerinden cihazlarınız arasında sürer; diğer cihazlarda yalnızca o cihazda kalır. Ayrıca Game Center skor tablolarında diğer oyuncularla yarışabilirsiniz."
       ],
       [
         "Android sürümü var mı?",

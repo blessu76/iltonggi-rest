@@ -49,7 +49,7 @@
       {
         "h": "1. Information we collect — none",
         "p": [
-          "Iltonggi (\"the App\") is a mobile game operated by an individual developer, Davy Kim (ipe Studio). The App has no accounts or sign-in, and it does not collect or send to any server any personal information such as your name, email, contact details, location or device identifiers. Your game progress and settings are stored only on your device and are deleted when you delete the App. Any nickname you choose in the game and your game records are stored only on your device and are not sent to or collected by us.",
+          "Iltonggi (\"the App\") is a mobile game operated by an individual developer, Davy Kim (ipe Studio). The App has no accounts or sign-in, and it does not collect or send to any server any personal information such as your name, email, contact details, location or device identifiers. Your game progress and settings are stored on your device by default, and are deleted when you delete the App. On iPhone and iPad, progress carries over between your devices through iCloud with the same Apple account; on other devices it stays only on the device. Any nickname you choose in the game and your game records are stored only on your device and are not sent to or collected by us.",
           "The App contains no advertising, analytics or tracking SDKs."
         ]
       },
@@ -130,7 +130,7 @@
       {
         "h": "3. Nature of the service",
         "p": [
-          "The App's core features work offline; it uses the internet only, optionally, to show the weather (if it cannot be downloaded, clear weather is shown). Game data is stored on your device. Data may be lost if you change devices, delete the App or reset your device, and we may not be able to restore it."
+          "The App's core features work offline; it uses the internet only, optionally, to show the weather (if it cannot be downloaded, clear weather is shown). Game data is stored on your device, and on iPhone and iPad it carries over between your devices through iCloud with the same Apple account. If you do not use iCloud, or on other devices, it stays only on the device. Data may be lost if you change devices, delete the App or reset your device, and we may not be able to restore it."
         ]
       },
       {
@@ -176,7 +176,7 @@
     "faq": [
       [
         "Where is my progress saved?",
-        "Only on your device. It may be lost if you delete the App or switch devices."
+        "It is stored on your device. On iPhone and iPad, progress carries over between your devices through iCloud with the same Apple account; on other devices it stays only on the device. You can also compete with other players on Game Center scoreboards."
       ],
       [
         "Is there an Android version?",

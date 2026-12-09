@@ -49,7 +49,7 @@
       {
         "h": "1. Informasi yang kami kumpulkan — tidak ada",
         "p": [
-          "Iltonggi (“Aplikasi”) adalah game mobile yang dioperasikan oleh pengembang perorangan, Davy Kim (ipe Studio). Aplikasi tidak memiliki akun atau proses masuk, dan tidak mengumpulkan maupun mengirim ke server mana pun informasi pribadi seperti nama, email, kontak, lokasi, atau pengenal perangkat. Progres game dan pengaturan Anda hanya disimpan di perangkat Anda dan akan terhapus saat Anda menghapus Aplikasi. Nama panggilan yang Anda tetapkan di dalam game dan catatan permainan Anda hanya disimpan di perangkat Anda; kami tidak menerima maupun mengumpulkannya.",
+          "Iltonggi (“Aplikasi”) adalah game mobile yang dioperasikan oleh pengembang perorangan, Davy Kim (ipe Studio). Aplikasi tidak memiliki akun atau proses masuk, dan tidak mengumpulkan maupun mengirim ke server mana pun informasi pribadi seperti nama, email, kontak, lokasi, atau pengenal perangkat. Progres game dan pengaturan Anda disimpan di perangkat Anda secara default dan akan terhapus saat Anda menghapus Aplikasi. Di iPhone dan iPad, progres berlanjut antar perangkat Anda melalui iCloud dengan akun Apple yang sama; di perangkat lain, progres hanya tersimpan di perangkat itu. Nama panggilan yang Anda tetapkan di dalam game dan catatan permainan Anda hanya disimpan di perangkat Anda; kami tidak menerima maupun mengumpulkannya.",
           "Aplikasi tidak berisi iklan, analitik, maupun SDK pelacakan."
         ]
       },
@@ -130,7 +130,7 @@
       {
         "h": "3. Sifat layanan",
         "p": [
-          "Fitur inti Aplikasi berjalan secara offline; internet hanya digunakan, secara opsional, untuk menampilkan cuaca (jika tidak dapat diunduh, cuaca cerah akan ditampilkan). Data game disimpan di perangkat Anda. Data dapat hilang jika Anda berganti perangkat, menghapus Aplikasi, atau mengatur ulang perangkat, dan kami mungkin tidak dapat memulihkannya."
+          "Fitur inti Aplikasi berjalan secara offline; internet hanya digunakan, secara opsional, untuk menampilkan cuaca (jika tidak dapat diunduh, cuaca cerah akan ditampilkan). Data game disimpan di perangkat Anda dan, di iPhone dan iPad, berlanjut antar perangkat Anda melalui iCloud dengan akun Apple yang sama. Jika Anda tidak memakai iCloud, atau di perangkat lain, data hanya tersimpan di perangkat itu. Data dapat hilang jika Anda berganti perangkat, menghapus Aplikasi, atau mengatur ulang perangkat, dan kami mungkin tidak dapat memulihkannya."
         ]
       },
       {
@@ -176,7 +176,7 @@
     "faq": [
       [
         "Di mana progres saya disimpan?",
-        "Hanya di perangkat Anda. Progres dapat hilang jika Anda menghapus Aplikasi atau berganti perangkat."
+        "Progres disimpan di perangkat Anda. Di iPhone dan iPad, progres berlanjut antar perangkat Anda melalui iCloud dengan akun Apple yang sama; di perangkat lain, progres hanya tersimpan di perangkat itu. Anda juga dapat bersaing dengan pemain lain di papan peringkat Game Center."
       ],
       [
         "Apakah ada versi Android?",

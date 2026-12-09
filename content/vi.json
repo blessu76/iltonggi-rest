@@ -49,7 +49,7 @@
       {
         "h": "1. Thông tin chúng tôi thu thập — không có",
         "p": [
-          "Iltonggi (\"Ứng dụng\") là game di động do một nhà phát triển cá nhân, Davy Kim (ipe Studio), vận hành. Ứng dụng không có tài khoản hay đăng nhập, và không thu thập hoặc gửi đến bất kỳ máy chủ nào các thông tin cá nhân như tên, email, thông tin liên lạc, vị trí hay mã định danh thiết bị. Tiến trình chơi và cài đặt của bạn chỉ được lưu trên thiết bị của bạn và sẽ bị xóa khi bạn xóa Ứng dụng. Biệt danh bạn đặt trong trò chơi và các bản ghi của bạn chỉ được lưu trên thiết bị của bạn; chúng tôi không nhận hay thu thập chúng.",
+          "Iltonggi (\"Ứng dụng\") là game di động do một nhà phát triển cá nhân, Davy Kim (ipe Studio), vận hành. Ứng dụng không có tài khoản hay đăng nhập, và không thu thập hoặc gửi đến bất kỳ máy chủ nào các thông tin cá nhân như tên, email, thông tin liên lạc, vị trí hay mã định danh thiết bị. Tiến trình chơi và cài đặt của bạn được lưu trên thiết bị của bạn theo mặc định và sẽ bị xóa khi bạn xóa Ứng dụng. Trên iPhone và iPad, tiến trình được tiếp nối giữa các thiết bị của bạn qua iCloud với cùng một tài khoản Apple; trên các thiết bị khác, tiến trình chỉ nằm trên thiết bị đó. Biệt danh bạn đặt trong trò chơi và các bản ghi của bạn chỉ được lưu trên thiết bị của bạn; chúng tôi không nhận hay thu thập chúng.",
           "Ứng dụng không chứa quảng cáo, công cụ phân tích hay SDK theo dõi."
         ]
       },
@@ -130,7 +130,7 @@
       {
         "h": "3. Bản chất của dịch vụ",
         "p": [
-          "Các tính năng cốt lõi của Ứng dụng hoạt động ngoại tuyến; Ứng dụng chỉ sử dụng internet một cách tùy chọn để hiển thị thời tiết (nếu không tải được, thời tiết quang đãng sẽ được hiển thị). Dữ liệu trò chơi được lưu trên thiết bị của bạn. Dữ liệu có thể bị mất nếu bạn đổi thiết bị, xóa Ứng dụng hoặc đặt lại thiết bị, và chúng tôi có thể không khôi phục được."
+          "Các tính năng cốt lõi của Ứng dụng hoạt động ngoại tuyến; Ứng dụng chỉ sử dụng internet một cách tùy chọn để hiển thị thời tiết (nếu không tải được, thời tiết quang đãng sẽ được hiển thị). Dữ liệu trò chơi được lưu trên thiết bị của bạn và, trên iPhone và iPad, được tiếp nối giữa các thiết bị của bạn qua iCloud với cùng một tài khoản Apple. Nếu bạn không dùng iCloud, hoặc trên các thiết bị khác, dữ liệu chỉ nằm trên thiết bị đó. Dữ liệu có thể bị mất nếu bạn đổi thiết bị, xóa Ứng dụng hoặc đặt lại thiết bị, và chúng tôi có thể không khôi phục được."
         ]
       },
       {
@@ -176,7 +176,7 @@
     "faq": [
       [
         "Tiến trình chơi của tôi được lưu ở đâu?",
-        "Chỉ trên thiết bị của bạn. Tiến trình có thể bị mất nếu bạn xóa Ứng dụng hoặc đổi thiết bị."
+        "Tiến trình được lưu trên thiết bị của bạn. Trên iPhone và iPad, tiến trình được tiếp nối giữa các thiết bị của bạn qua iCloud với cùng một tài khoản Apple; trên các thiết bị khác, tiến trình chỉ nằm trên thiết bị đó. Bạn cũng có thể tranh tài cùng người chơi khác trên bảng xếp hạng Game Center."
       ],
       [
         "Có phiên bản Android không?",

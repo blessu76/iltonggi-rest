@@ -49,7 +49,7 @@
       {
         "h": "1. Informations collectées — aucune",
         "p": [
-          "Iltonggi (« l'Application ») est un jeu mobile exploité par un développeur indépendant, Davy Kim (ipe Studio). L'Application n'a ni compte ni connexion, et ne collecte ni n'envoie à aucun serveur de données personnelles telles que votre nom, e-mail, coordonnées, localisation ou identifiants d'appareil. Votre progression et vos réglages sont stockés uniquement sur votre appareil et sont supprimés lorsque vous supprimez l'Application. Le pseudo que vous choisissez dans le jeu et vos données de partie sont stockés uniquement sur votre appareil ; nous ne les recevons ni ne les collectons.",
+          "Iltonggi (« l'Application ») est un jeu mobile exploité par un développeur indépendant, Davy Kim (ipe Studio). L'Application n'a ni compte ni connexion, et ne collecte ni n'envoie à aucun serveur de données personnelles telles que votre nom, e-mail, coordonnées, localisation ou identifiants d'appareil. Votre progression et vos réglages sont stockés sur votre appareil par défaut et sont supprimés lorsque vous supprimez l'Application. Sur iPhone et iPad, la progression se poursuit entre vos appareils via iCloud avec le même compte Apple ; sur les autres appareils, elle reste uniquement sur l'appareil. Le pseudo que vous choisissez dans le jeu et vos données de partie sont stockés uniquement sur votre appareil ; nous ne les recevons ni ne les collectons.",
           "L'Application ne contient aucune publicité, aucun outil d'analyse ni aucun SDK de suivi."
         ]
       },
@@ -130,7 +130,7 @@
       {
         "h": "3. Nature du service",
         "p": [
-          "Les fonctions essentielles de l'Application fonctionnent hors ligne ; elle n'utilise Internet que de façon facultative, pour afficher la météo (si elle ne peut pas être téléchargée, un temps dégagé est affiché). Les données de jeu sont stockées sur votre appareil. Des données peuvent être perdues si vous changez d'appareil, supprimez l'Application ou réinitialisez votre appareil, et nous ne pourrons peut-être pas les restaurer."
+          "Les fonctions essentielles de l'Application fonctionnent hors ligne ; elle n'utilise Internet que de façon facultative, pour afficher la météo (si elle ne peut pas être téléchargée, un temps dégagé est affiché). Les données de jeu sont stockées sur votre appareil et, sur iPhone et iPad, se poursuivent entre vos appareils via iCloud avec le même compte Apple. Si vous n'utilisez pas iCloud, ou sur d'autres appareils, elles restent uniquement sur l'appareil. Des données peuvent être perdues si vous changez d'appareil, supprimez l'Application ou réinitialisez votre appareil, et nous ne pourrons peut-être pas les restaurer."
         ]
       },
       {
@@ -176,7 +176,7 @@
     "faq": [
       [
         "Où est enregistrée ma progression ?",
-        "Uniquement sur votre appareil. Elle peut être perdue si vous supprimez l'Application ou changez d'appareil."
+        "Elle est stockée sur votre appareil. Sur iPhone et iPad, la progression se poursuit entre vos appareils via iCloud avec le même compte Apple ; sur les autres appareils, elle reste uniquement sur l'appareil. Vous pouvez aussi vous mesurer aux autres joueurs dans les classements Game Center."
       ],
       [
         "Existe-t-il une version Android ?",

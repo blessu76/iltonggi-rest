@@ -49,7 +49,7 @@
       {
         "h": "1. Informações que coletamos — nenhuma",
         "p": [
-          "O Iltonggi (“o App”) é um jogo mobile operado por um desenvolvedor independente, Davy Kim (ipe Studio). O App não tem contas nem login e não coleta nem envia a nenhum servidor qualquer informação pessoal, como nome, e-mail, dados de contato, localização ou identificadores do dispositivo. O progresso do jogo e as configurações ficam armazenados apenas no seu dispositivo e são apagados quando você exclui o App. O apelido que você definir no jogo e os seus registros de partida ficam armazenados apenas no seu dispositivo; nós não os recebemos nem os coletamos.",
+          "O Iltonggi (“o App”) é um jogo mobile operado por um desenvolvedor independente, Davy Kim (ipe Studio). O App não tem contas nem login e não coleta nem envia a nenhum servidor qualquer informação pessoal, como nome, e-mail, dados de contato, localização ou identificadores do dispositivo. O progresso do jogo e as configurações ficam armazenados no seu dispositivo por padrão e são apagados quando você exclui o App. No iPhone e no iPad, o progresso continua entre os seus dispositivos pelo iCloud com a mesma conta Apple; em outros dispositivos, ele fica apenas no dispositivo. O apelido que você definir no jogo e os seus registros de partida ficam armazenados apenas no seu dispositivo; nós não os recebemos nem os coletamos.",
           "O App não contém publicidade, análise de dados nem SDKs de rastreamento."
         ]
       },
@@ -130,7 +130,7 @@
       {
         "h": "3. Natureza do serviço",
         "p": [
-          "Os recursos principais do App funcionam offline; ele usa a internet apenas, de forma opcional, para mostrar o clima (se não for possível baixá-lo, é exibido tempo limpo). Os dados do jogo ficam armazenados no seu dispositivo. Os dados podem ser perdidos se você trocar de dispositivo, excluir o App ou restaurar o dispositivo, e talvez não consigamos recuperá-los."
+          "Os recursos principais do App funcionam offline; ele usa a internet apenas, de forma opcional, para mostrar o clima (se não for possível baixá-lo, é exibido tempo limpo). Os dados do jogo ficam armazenados no seu dispositivo e, no iPhone e no iPad, continuam entre os seus dispositivos pelo iCloud com a mesma conta Apple. Se você não usar o iCloud, ou em outros dispositivos, eles ficam apenas no dispositivo. Os dados podem ser perdidos se você trocar de dispositivo, excluir o App ou restaurar o dispositivo, e talvez não consigamos recuperá-los."
         ]
       },
       {
@@ -176,7 +176,7 @@
     "faq": [
       [
         "Onde meu progresso é salvo?",
-        "Apenas no seu dispositivo. Ele pode ser perdido se você excluir o App ou trocar de dispositivo."
+        "Ele fica no seu dispositivo. No iPhone e no iPad, o progresso continua entre os seus dispositivos pelo iCloud com a mesma conta Apple; em outros dispositivos, ele fica apenas no dispositivo. Você também pode competir com outros jogadores nos rankings do Game Center."
       ],
       [
         "Existe versão para Android?",

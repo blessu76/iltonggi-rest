@@ -49,7 +49,7 @@
       {
         "h": "1. Información que recopilamos: ninguna",
         "p": [
-          "Iltonggi («la App») es un juego móvil operado por un desarrollador independiente, Davy Kim (ipe Studio). La App no tiene cuentas ni inicio de sesión, y no recopila ni envía a ningún servidor información personal como tu nombre, correo electrónico, datos de contacto, ubicación o identificadores del dispositivo. Tu progreso y tus ajustes se guardan solo en tu dispositivo y se eliminan al borrar la App. El apodo que elijas en el juego y tus registros de partida se guardan únicamente en tu dispositivo; no los enviamos ni los recopilamos.",
+          "Iltonggi («la App») es un juego móvil operado por un desarrollador independiente, Davy Kim (ipe Studio). La App no tiene cuentas ni inicio de sesión, y no recopila ni envía a ningún servidor información personal como tu nombre, correo electrónico, datos de contacto, ubicación o identificadores del dispositivo. Tu progreso y tus ajustes se guardan en tu dispositivo de forma predeterminada y se eliminan al borrar la App. En iPhone y iPad, el progreso se mantiene entre tus dispositivos a través de iCloud con la misma cuenta de Apple; en otros dispositivos se queda solo en el dispositivo. El apodo que elijas en el juego y tus registros de partida se guardan únicamente en tu dispositivo; no los enviamos ni los recopilamos.",
           "La App no contiene publicidad, analítica ni SDK de seguimiento."
         ]
       },
@@ -130,7 +130,7 @@
       {
         "h": "3. Naturaleza del servicio",
         "p": [
-          "Las funciones principales de la App funcionan sin conexión; solo usa internet, de forma opcional, para mostrar el tiempo (si no se puede descargar, se muestra tiempo despejado). Los datos de juego se guardan en tu dispositivo. Los datos pueden perderse si cambias de dispositivo, eliminas la App o restableces tu dispositivo, y es posible que no podamos recuperarlos."
+          "Las funciones principales de la App funcionan sin conexión; solo usa internet, de forma opcional, para mostrar el tiempo (si no se puede descargar, se muestra tiempo despejado). Los datos de juego se guardan en tu dispositivo y, en iPhone y iPad, se mantienen entre tus dispositivos a través de iCloud con la misma cuenta de Apple. Si no usas iCloud, o en otros dispositivos, se quedan solo en el dispositivo. Los datos pueden perderse si cambias de dispositivo, eliminas la App o restableces tu dispositivo, y es posible que no podamos recuperarlos."
         ]
       },
       {
@@ -176,7 +176,7 @@
     "faq": [
       [
         "¿Dónde se guarda mi progreso?",
-        "Solo en tu dispositivo. Puede perderse si eliminas la App o cambias de dispositivo."
+        "Se guarda en tu dispositivo. En iPhone y iPad, el progreso se mantiene entre tus dispositivos a través de iCloud con la misma cuenta de Apple; en otros dispositivos se queda solo en el dispositivo. También puedes competir con otros jugadores en las clasificaciones de Game Center."
       ],
       [
         "¿Hay versión para Android?",
