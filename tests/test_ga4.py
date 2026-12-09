@@ -108,7 +108,7 @@ class Ga4(unittest.TestCase):
         "ko": "게임 안에서 정한 닉네임과 기록은 기기에만 저장되며 회사로 전송·수집하지 않습니다.",
         "en": "Any nickname you choose in the game and your game records are stored only on your device and are not sent to or collected by us.",
         "ja": "ゲーム内で設定したニックネームや記録は端末内にのみ保存され、当社に送信・収集されることはありません。",
-        "zh-Hant": "你在遊戲中設定的暱稱與遊戲紀錄僅儲存在你的裝置上,不會傳送給我們,我們也不會蒐集。",
+        "zh-Hant": "您在遊戲中設定的暱稱與遊戲紀錄僅儲存在您的裝置上,不會傳送給我們,我們也不會蒐集。",
         "es": "El apodo que elijas en el juego y tus registros de partida se guardan únicamente en tu dispositivo; no los enviamos ni los recopilamos.",
         "pt-BR": "O apelido que você definir no jogo e os seus registros de partida ficam armazenados apenas no seu dispositivo; nós não os recebemos nem os coletamos.",
         "id": "Nama panggilan yang Anda tetapkan di dalam game dan catatan permainan Anda hanya disimpan di perangkat Anda; kami tidak menerima maupun mengumpulkannya.",
