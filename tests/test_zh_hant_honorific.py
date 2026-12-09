@@ -15,12 +15,18 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import build_site as bs  # noqa: E402
 
 PLAIN = "你"  # the plain second person the site's copy must not use
+POLITE = "您"  # the polite second person the site's copy should use
 
 # Fragments where 你 is part of a proper noun, a quotation or a game line — none today.
+# These are cut out of each string before the plain-you check, so any 你 left behind still fails.
 ALLOWED_IN_CONTENT = ()
 
 # Pages built from content/zh-Hant.json that carry the site's own copy (not article prose).
 CORE_PAGES = ("zh-Hant/index.html", "zh-Hant/support/index.html")
+
+# One 您 per place the honorific fix touched: a feature card, and privacy sections 1, 3 and 5.
+def _privacy_section(zh, n):
+    return "".join(zh["privacy"]["sections"][n - 1]["p"])
 
 
 def content_strings():
@@ -44,14 +50,24 @@ def content_strings():
 class ContentHonorific(unittest.TestCase):
     def test_zh_hant_content_has_no_plain_you(self):
         for path, text in content_strings():
-            if any(ok in text for ok in ALLOWED_IN_CONTENT):
-                continue
+            remainder = text
+            for ok in ALLOWED_IN_CONTENT:
+                remainder = remainder.replace(ok, "")
             with self.subTest(path=path):
-                self.assertNotIn(PLAIN, text, "%s still addresses the reader with 你" % path)
+                self.assertNotIn(PLAIN, remainder, "%s still addresses the reader with 你" % path)
 
     def test_zh_hant_content_keeps_the_polite_you(self):
-        joined = "".join(t for _, t in content_strings())
-        self.assertIn("您", joined, "the polite 您 should stay")
+        """The honorific fix must be real: 您 sits in the feature card and privacy sections 1, 3 and 5."""
+        zh = json.loads((ROOT / "content" / "zh-Hant.json").read_text(encoding="utf-8"))
+        places = [
+            ("feature[2]", zh["features"][2][1]),
+            ("privacy section 1", _privacy_section(zh, 1)),
+            ("privacy section 3", _privacy_section(zh, 3)),
+            ("privacy section 5", _privacy_section(zh, 5)),
+        ]
+        for where, text in places:
+            with self.subTest(where=where):
+                self.assertIn(POLITE, text, "%s should address the reader politely with 您" % where)
 
     def test_twelve_language_json_still_shares_keys(self):
         """Guard the invariant the honorific fix relies on: only the copy changed, not the shape."""
@@ -70,8 +86,8 @@ class BuiltPagesHonorific(unittest.TestCase):
             with self.subTest(rel=rel):
                 self.assertNotIn(PLAIN, self.files[rel], "%s still shows 你 to the reader" % rel)
 
-    def test_privacy_strings_never_reach_a_page(self):
-        """The privacy copy is only a stub here (legal routes live on ipe.rest), so no 你 leaks either way."""
+    def test_all_zh_hant_pages_have_no_plain_you(self):
+        """Every built zh-Hant page outside blog and journal prose shows no 你 to the reader."""
         for rel, text in self.files.items():
             if rel.endswith(".html") and rel.split("/")[0] == "zh-Hant" and "blog" not in rel and "journal" not in rel:
                 with self.subTest(rel):
