@@ -3,9 +3,10 @@ title: 遠征的季節：冬、雨季與長途行軍
 description: 在 Iltonggi 中冬與雨季如何影響徵兵、補充與長途行軍，以及怎麼順著規劃。
 slug: seasons-and-the-farming-calendar
 lang: zh-Hant
-date: 2026-12-08
 copy_review: iris 2026-12-08
 translation_of: en
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 Iltonggi 有兩個規劃遠征時要看的曆法。從真實日期讀出的季節，會在天候真實反映到戰鬥的對局裡影響戰鬥。適用於徵兵、自動補充與長途移動的冬、雨季、嚴冬規則，則依每一幕固定的回合週期運作。知道現在適用哪一條規則，就更容易規劃下一步移動。數字來自開發中版本，可能變動。

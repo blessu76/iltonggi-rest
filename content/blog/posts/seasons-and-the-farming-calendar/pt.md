@@ -3,9 +3,10 @@ title: As estações de uma campanha: inverno, monção e a longa marcha
 description: Como o inverno e a estação das chuvas afetam o recrutamento, os reforços e as marchas longas em Iltonggi, e como planejar em torno deles.
 slug: seasons-and-the-farming-calendar
 lang: pt
-date: 2026-12-08
 copy_review: iris 2026-12-08
 translation_of: en
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 Em Iltonggi há dois relógios que importam ao planejar uma campanha. A estação segue a data real e pode afetar uma luta quando o clima real afeta o combate. As regras de inverno, monção e frio extremo para recrutar, reforços automáticos e movimentos longos seguem as rodadas numeradas de cada ato. Este guia mostra qual relógio olhar antes de se mover. Os valores são de desenvolvimento e podem mudar.

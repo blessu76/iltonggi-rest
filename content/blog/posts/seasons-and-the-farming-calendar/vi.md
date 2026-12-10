@@ -3,9 +3,10 @@ title: Các mùa của một chiến dịch: đông, mưa và chặng đường 
 description: Mùa đông và mùa mưa ảnh hưởng việc chiêu quân, tiếp viện và những chặng hành quân dài ở Iltonggi thế nào, và cách lập kế hoạch quanh chúng.
 slug: seasons-and-the-farming-calendar
 lang: vi
-date: 2026-12-08
 copy_review: iris 2026-12-08
 translation_of: en
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 Có hai cuốn lịch cần để ý khi lập một chiến dịch ở Iltonggi. Mùa theo ngày thật và có thể ảnh hưởng một trận đánh khi thời tiết thật tác động đến chiến đấu. Các quy tắc mùa đông, mùa mưa và rét đậm cho việc chiêu quân, tiếp viện tự động và di chuyển xa chạy theo vòng đánh số của mỗi hồi. Bài này cho biết nên xem cuốn lịch nào trước khi di chuyển. Các con số là của bản đang phát triển và có thể thay đổi.

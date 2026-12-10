@@ -3,9 +3,10 @@ title: Musim sebuah kampanye: musim dingin, monsun, dan perjalanan jauh
 description: Bagaimana musim dingin dan musim hujan memengaruhi perekrutan, bala bantuan, dan perjalanan jauh di Iltonggi, dan cara merencanakan di sekitarnya.
 slug: seasons-and-the-farming-calendar
 lang: id
-date: 2026-12-08
 copy_review: iris 2026-12-08
 translation_of: en
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 Ada dua kalender yang penting saat menyusun kampanye di Iltonggi. Musim mengikuti tanggal sebenarnya dan bisa memengaruhi pertempuran ketika cuaca nyata memengaruhi pertempuran. Aturan musim dingin, monsun, dan dingin ekstrem untuk merekrut, bala bantuan otomatis, dan perpindahan jauh mengikuti ronde bernomor tiap babak. Panduan ini menunjukkan kalender mana yang perlu kau periksa sebelum bergerak. Angkanya masih dalam pengembangan dan bisa berubah.

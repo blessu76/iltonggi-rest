@@ -3,9 +3,10 @@ title: Die Jahreszeiten eines Feldzugs: Winter, Monsun und der lange Marsch
 description: Wie Winter und Regenzeit Rekrutierung, Verstärkung und lange Märsche in Iltonggi berühren, und wie du darum herum planst.
 slug: seasons-and-the-farming-calendar
 lang: de
-date: 2026-12-08
 copy_review: iris 2026-12-08
 translation_of: en
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 In Iltonggi zählen beim Planen eines Feldzugs zwei Uhren. Die Jahreszeit folgt dem echten Datum und kann einen Kampf beeinflussen, wenn echtes Wetter den Kampf berührt. Die Regeln für Winter, Monsun und strenge Kälte zum Rekrutieren, für automatische Verstärkung und weite Bewegungen folgen den nummerierten Runden des jeweiligen Akts. Dieser Leitfaden zeigt, welche Uhr du vor dem Ziehen prüfen solltest. Die Werte stammen aus der Entwicklung und können sich ändern.

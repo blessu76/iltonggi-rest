@@ -6,7 +6,15 @@
   <atom:link href="https://iltonggi.ipe.rest/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>How Iltonggi is being made — one short note a day.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 09 Dec 2026 15:09:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 13:55:00 +0900</lastBuildDate>
+  <item>
+    <title>Seasons of a Campaign: Winter, Monsoon and the Long March</title>
+    <link>https://iltonggi.ipe.rest/blog/seasons-and-the-farming-calendar/</link>
+    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/seasons-and-the-farming-calendar/</guid>
+    <pubDate>Thu, 10 Dec 2026 13:55:00 +0900</pubDate>
+    <dc:creator>ipe Studio</dc:creator>
+    <description>How winter and the rainy season shape recruiting, reinforcements and long marches in Iltonggi, and how to plan around them.</description>
+  </item>
   <item>
     <title>Sea Lanes, Coasts and Reading the Map Before You March</title>
     <link>https://iltonggi.ipe.rest/blog/rivers-fords-and-hills/</link>
@@ -158,14 +166,6 @@
     <pubDate>Tue, 10 Nov 2026 12:00:00 +0900</pubDate>
     <dc:creator>ipe Studio</dc:creator>
     <description>Act 8 of Iltonggi, a map set on a lake in the highlands, and the lines we drew around what we would leave out of the picture.</description>
-  </item>
-  <item>
-    <title>Three Seas, and the Cliff We Found by Simulation</title>
-    <link>https://iltonggi.ipe.rest/blog/three-seas-and-the-cliff/</link>
-    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/three-seas-and-the-cliff/</guid>
-    <pubDate>Mon, 09 Nov 2026 12:00:00 +0900</pubDate>
-    <dc:creator>ipe Studio</dc:creator>
-    <description>Acts 4 to 6 in Iltonggi, and what two hundred simulated games per difficulty taught us about balance.</description>
   </item>
 </channel>
 </rss>

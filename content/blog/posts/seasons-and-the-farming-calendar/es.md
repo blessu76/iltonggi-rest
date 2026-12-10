@@ -3,9 +3,10 @@ title: Las estaciones de una campaña: invierno, monzón y la larga marcha
 description: Cómo el invierno y la estación de lluvias afectan el reclutamiento, los refuerzos y las marchas largas en Iltonggi, y cómo planear según ellos.
 slug: seasons-and-the-farming-calendar
 lang: es
-date: 2026-12-08
 copy_review: iris 2026-12-08
 translation_of: en
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 En Iltonggi hay dos relojes que importan al planear una campaña. La estación sigue la fecha real y puede afectar una lucha cuando el clima real afecta al combate. Las reglas de invierno, monzón y frío extremo para reclutar, refuerzos automáticos y movimientos largos siguen las rondas numeradas de cada acto. Esta guía muestra qué reloj mirar antes de moverte. Los valores son de desarrollo y pueden cambiar.

@@ -3,8 +3,9 @@ title: Seasons of a Campaign: Winter, Monsoon and the Long March
 description: How winter and the rainy season shape recruiting, reinforcements and long marches in Iltonggi, and how to plan around them.
 slug: seasons-and-the-farming-calendar
 lang: en
-date: 2026-12-08
 copy_review: iris 2026-12-08
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 Two clocks matter when you plan a campaign in Iltonggi. The season follows the real date and can affect a fight when real weather affects combat. Winter, monsoon and deep-winter rules for recruiting, automatic reinforcements and long moves run on each act's numbered rounds. This guide shows which clock to check before you move. Values may change during development.

@@ -3,9 +3,10 @@ title: Les saisons d'une campagne : hiver, mousson et longue marche
 description: Comment l'hiver et la saison des pluies touchent le recrutement, les renforts et les longues marches dans Iltonggi, et comment planifier autour d'eux.
 slug: seasons-and-the-farming-calendar
 lang: fr
-date: 2026-12-08
 copy_review: iris 2026-12-08
 translation_of: en
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 Deux horloges comptent quand vous préparez une campagne dans Iltonggi. La saison suit la date réelle et peut affecter un combat quand la météo réelle influe sur les affrontements. Les règles d'hiver, de mousson et de grand froid pour recruter, les renforts automatiques et les longs déplacements suivent les tours numérotés de chaque acte. Ce guide indique quelle horloge consulter avant de bouger. Les valeurs viennent du développement et peuvent changer.

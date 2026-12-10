@@ -3,9 +3,10 @@ title: Bir seferin mevsimleri: kış, muson ve uzun yürüyüş
 description: Iltonggi'de kış ve yağmur mevsiminin asker toplama, takviye ve uzun yürüyüşleri nasıl etkilediği ve çevresinde nasıl planlanacağı.
 slug: seasons-and-the-farming-calendar
 lang: tr
-date: 2026-12-08
 copy_review: iris 2026-12-08
 translation_of: en
+date: 2026-12-10
+published: 2026-12-10T13:55:00+09:00
 ---
 
 Iltonggi'de bir sefer planlarken dikkate alınacak iki takvim vardır. Mevsim gerçek tarihi izler ve gerçek hava savaşı etkilediğinde bir savaşı etkileyebilir. Asker toplama, otomatik takviye ve uzun hareketler için geçerli kış, muson ve dondurucu soğuk kuralları, her perdenin numaralı turlarını izler. Bu kılavuz hareket etmeden önce hangi takvime bakman gerektiğini gösterir. Sayılar geliştirme aşamasındandır ve değişebilir.
