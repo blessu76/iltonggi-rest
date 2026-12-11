@@ -4,8 +4,17 @@
   <link href="https://iltonggi.ipe.rest/journal/"/>
   <link rel="self" type="application/atom+xml" href="https://iltonggi.ipe.rest/blog/atom.xml"/>
   <id>https://iltonggi.ipe.rest/journal/</id>
-  <updated>2026-12-10T13:55:00+09:00</updated>
+  <updated>2026-12-11T14:10:00+09:00</updated>
   <subtitle>How Iltonggi is being made — one short note a day.</subtitle>
+  <entry>
+    <title>After the Standoff: Silla and Balhae</title>
+    <link href="https://iltonggi.ipe.rest/blog/from-standoff-to-one-kingdom/"/>
+    <id>https://iltonggi.ipe.rest/blog/from-standoff-to-one-kingdom/</id>
+    <published>2026-12-11T14:10:00+09:00</published>
+    <updated>2026-12-11T14:10:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>A short outline of what followed the end of the Three Kingdoms standoff, the background Iltonggi draws on.</summary>
+  </entry>
   <entry>
     <title>Seasons of a Campaign: Winter, Monsoon and the Long March</title>
     <link href="https://iltonggi.ipe.rest/blog/seasons-and-the-farming-calendar/"/>
@@ -176,14 +185,5 @@
     <updated>2026-11-11T12:00:00+09:00</updated>
     <author><name>ipe Studio</name></author>
     <summary>How Act 9 of Iltonggi turns a family quarrel in the Andes into a choice about which brother you stand beside.</summary>
-  </entry>
-  <entry>
-    <title>City on the Lake, What We Chose Not to Draw</title>
-    <link href="https://iltonggi.ipe.rest/blog/city-on-the-lake/"/>
-    <id>https://iltonggi.ipe.rest/blog/city-on-the-lake/</id>
-    <published>2026-11-10T12:00:00+09:00</published>
-    <updated>2026-11-10T12:00:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>Act 8 of Iltonggi, a map set on a lake in the highlands, and the lines we drew around what we would leave out of the picture.</summary>
   </entry>
 </feed>

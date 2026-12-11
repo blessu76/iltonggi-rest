@@ -3,9 +3,10 @@ title: Après l'équilibre : Silla et Balhae
 description: Un bref aperçu de ce qui suivit la fin de l'équilibre entre les trois royaumes, toile de fond d'Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: fr
-date: 2026-12-09
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi se situe sur un long morceau de l'ère des Trois Royaumes, et ses dernières décennies sont parmi les plus agitées. Ce texte parcourt la fin de cet équilibre, comme fond de ce que le jeu reprend. C'est une esquisse brève, pas une histoire complète. Iltonggi est encore en développement.

@@ -3,9 +3,10 @@ title: Sau thế giằng co: Tân La và Bột Hải
 description: Phác thảo ngắn điều đến sau khi thế giằng co ba nước kết thúc, bối cảnh mà Iltonggi lấy dùng.
 slug: from-standoff-to-one-kingdom
 lang: vi
-date: 2026-12-09
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi lấy bối cảnh một quãng dài của thời Tam Quốc, và mấy thập niên cuối thuộc những năm bận rộn nhất. Bài này lướt qua đoạn kết của thế giằng co ấy, làm nền cho điều trò chơi khai thác. Đây là nét phác ngắn, không phải sử đầy đủ. Iltonggi vẫn đang phát triển.

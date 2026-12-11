@@ -3,9 +3,10 @@ title: Tras el empate: Silla y Balhae
 description: Un esbozo breve de lo que vino tras el fin del empate entre los tres reinos, fondo que toma Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: es
-date: 2026-12-09
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi se sitúa en un largo trecho de la era de los Tres Reinos, y sus últimas décadas son de las más agitadas. Este texto recorre el final de ese empate, como fondo de lo que el juego toma. Es un esbozo breve, no una historia completa. Iltonggi aún está en desarrollo.

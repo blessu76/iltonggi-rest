@@ -3,9 +3,10 @@ title: 對峙之後：新羅與渤海
 description: 三國對峙結束之後的簡述——Iltonggi 取用的背景。
 slug: from-standoff-to-one-kingdom
 lang: zh-Hant
-date: 2026-12-09
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi 以三國時代的長時段為背景，其最後數十年是最紛忙的一段。本文帶你走過那場對峙結束的歲月，作為遊戲取材的背景。這只是簡述，不是完整歷史。Iltonggi 仍在開發中。

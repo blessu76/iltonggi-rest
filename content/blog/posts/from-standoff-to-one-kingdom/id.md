@@ -3,9 +3,10 @@ title: Selepas kebuntuan: Silla dan Balhae
 description: Rangka singkat apa yang datang selepas berakhirnya kebuntuan tiga kerajaan, latar yang diambil Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: id
-date: 2026-12-09
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi berlatar rentang panjang zaman Tiga Kerajaan, dan dasawarsa terakhirnya termasuk yang paling sibuk. Tulisan ini menelusuri akhir kebuntuan itu, sebagai latar apa yang diambil permainan. Ini rangka singkat, bukan sejarah lengkap. Iltonggi masih dalam pengembangan.

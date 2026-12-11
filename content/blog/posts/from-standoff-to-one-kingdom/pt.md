@@ -3,9 +3,10 @@ title: Depois do impasse: Silla e Balhae
 description: Um breve resumo do que veio após o fim do impasse entre os três reinos, base que Iltonggi aproveita.
 slug: from-standoff-to-one-kingdom
 lang: pt
-date: 2026-12-09
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi se passa num longo trecho da era dos Três Reinos, e as últimas décadas estão entre as mais agitadas. Este texto percorre o fim desse impasse, como fundo do que o jogo aproveita. É um esboço breve, não uma história completa. Iltonggi ainda está em desenvolvimento.

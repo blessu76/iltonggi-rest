@@ -3,9 +3,10 @@ title: Nach dem Gleichgewicht: Silla und Balhae
 description: Ein kurzer Abriss dessen, was nach dem Ende des Gleichgewichts der drei Reiche kam – Hintergrund für Iltonggi.
 slug: from-standoff-to-one-kingdom
 lang: de
-date: 2026-12-09
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi spielt über einen langen Abschnitt des Zeitalters der Drei Reiche, und seine letzten Jahrzehnte gehören zu den geschäftigsten. Dieser Text geht durch das Ende dieses Gleichgewichts, als Hintergrund dessen, was das Spiel aufgreift. Es ist ein kurzer Abriss, keine vollständige Geschichte. Iltonggi ist noch in Entwicklung.

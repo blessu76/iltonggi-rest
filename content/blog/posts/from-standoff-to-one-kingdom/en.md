@@ -3,8 +3,9 @@ title: After the Standoff: Silla and Balhae
 description: A short outline of what followed the end of the Three Kingdoms standoff, the background Iltonggi draws on.
 slug: from-standoff-to-one-kingdom
 lang: en
-date: 2026-12-09
 copy_review: iris 2026-12-06
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi is set across a long stretch of the Three Kingdoms age, and its last decades are among the busiest. This post sketches the end of that standoff, as background for what the game draws on. It is a short outline, not a full history. Iltonggi is still in development.

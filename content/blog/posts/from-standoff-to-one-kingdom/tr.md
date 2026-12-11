@@ -3,9 +3,10 @@ title: Dengenin ardından: Silla ve Balhae
 description: Üç krallığın dengesi bittikten sonra gelenin kısa özeti; Iltonggi'nin dayandığı arka plan.
 slug: from-standoff-to-one-kingdom
 lang: tr
-date: 2026-12-09
 copy_review: iris 2026-12-06
 translation_of: en
+date: 2026-12-11
+published: 2026-12-11T14:10:00+09:00
 ---
 
 Iltonggi, Üç Krallık çağının uzun bir kesitinde geçer ve son on yılları en hareketlilerindendir. Bu yazı, o dengenin sonunu oyunun neyi ödünç aldığına zemin olarak anlatır. Kısa bir taslaktır, tam bir tarih değildir. Iltonggi hâlâ geliştiriliyor.

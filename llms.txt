@@ -12,6 +12,7 @@
 - [Journal index](https://iltonggi.ipe.rest/journal/)
 - [RSS feed](https://iltonggi.ipe.rest/blog/feed.xml)
 - [Atom feed](https://iltonggi.ipe.rest/blog/atom.xml)
+- [After the Standoff: Silla and Balhae](https://iltonggi.ipe.rest/blog/from-standoff-to-one-kingdom/): A short outline of what followed the end of the Three Kingdoms standoff, the background Iltonggi draws on.
 - [Seasons of a Campaign: Winter, Monsoon and the Long March](https://iltonggi.ipe.rest/blog/seasons-and-the-farming-calendar/): How winter and the rainy season shape recruiting, reinforcements and long marches in Iltonggi, and how to plan around them.
 - [Sea Lanes, Coasts and Reading the Map Before You March](https://iltonggi.ipe.rest/blog/rivers-fords-and-hills/): What a coastline and the vision around a town mean in Iltonggi, and how to pick a route you can actually hold.
 - [Holding a Town: Garrisons and the Cost of Spreading Thin](https://iltonggi.ipe.rest/blog/holding-a-town-garrison-and-upkeep/): What a garrison does in Iltonggi, why a thin line loses ground, and how to judge a far town.
