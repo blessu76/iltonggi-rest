@@ -4,7 +4,7 @@ description: Bagaimana Iltonggi menandai giliran yang memburuk, dan apa yang har
 slug: reading-a-turn-that-goes-wrong
 lang: id
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

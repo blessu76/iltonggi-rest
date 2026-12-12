@@ -4,7 +4,7 @@ description: Một chọn lựa thiết kế ở Iltonggi: giữ quân, hành đ
 slug: why-the-numbers-stay-small
 lang: vi
 date: 2026-12-10
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

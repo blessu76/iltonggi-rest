@@ -4,7 +4,7 @@ description: Wie Iltonggi einen schiefgehenden Zug anzeigt und was man dagegen t
 slug: reading-a-turn-that-goes-wrong
 lang: de
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

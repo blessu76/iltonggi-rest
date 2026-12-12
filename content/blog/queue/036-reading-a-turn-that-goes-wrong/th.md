@@ -4,7 +4,7 @@ description: Iltonggi ส่งสัญญาณอย่างไรว่า�
 slug: reading-a-turn-that-goes-wrong
 lang: th
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

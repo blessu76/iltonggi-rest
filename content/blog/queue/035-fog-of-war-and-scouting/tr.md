@@ -4,7 +4,7 @@ description: Iltonggi'de sisin ve casusların nasıl işlediği ve neden erken b
 slug: fog-of-war-and-scouting
 lang: tr
 date: 2026-12-11
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

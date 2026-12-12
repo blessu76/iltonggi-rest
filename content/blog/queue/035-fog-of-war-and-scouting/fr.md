@@ -4,7 +4,7 @@ description: Comment marchent le brouillard et les espions dans Iltonggi, et pou
 slug: fog-of-war-and-scouting
 lang: fr
 date: 2026-12-11
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

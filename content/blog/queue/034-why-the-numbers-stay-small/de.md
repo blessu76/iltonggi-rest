@@ -4,7 +4,7 @@ description: Eine Design-Entscheidung in Iltonggi: Truppen, Aktionen und Verlust
 slug: why-the-numbers-stay-small
 lang: de
 date: 2026-12-10
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

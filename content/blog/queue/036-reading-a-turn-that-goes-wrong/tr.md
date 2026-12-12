@@ -4,7 +4,7 @@ description: Iltonggi'nin kötüye giden bir turu nasıl bildirdiği ve bu konud
 slug: reading-a-turn-that-goes-wrong
 lang: tr
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

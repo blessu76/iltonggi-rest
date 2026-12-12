@@ -4,7 +4,7 @@ description: How the fog and spies work in Iltonggi, and why a little early know
 slug: fog-of-war-and-scouting
 lang: en
 date: 2026-12-11
-copy_review: pending
+copy_review: Iris 2026-12-12
 ---
 
 In Iltonggi you never see the whole board at once. On a board with fog on, towns deep in enemy land hide in the fog until something reveals them, and that gap between what is on the map and what you know is a part of play. This post is about fog and spies, and how knowing a little earlier can be worth more than a few more troops. The values come from development and may change.

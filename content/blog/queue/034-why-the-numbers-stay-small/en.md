@@ -4,7 +4,7 @@ description: A design choice in Iltonggi: keeping troops, actions and losses in 
 slug: why-the-numbers-stay-small
 lang: en
 date: 2026-12-10
-copy_review: pending
+copy_review: Iris 2026-12-12
 ---
 
 Many strategy games grow huge numbers, and then ask you to trust a wall of them. Iltonggi goes the other way: it keeps its numbers small enough that you can hold them in your head. This post explains why, and what small numbers give a player. It describes a design choice, not a promise, and the figures come from development and may change. Iltonggi is still in development.

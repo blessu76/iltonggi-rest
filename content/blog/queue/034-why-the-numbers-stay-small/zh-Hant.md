@@ -4,7 +4,7 @@ description: Iltonggi 為何把數值壓小，以及這如何讓選擇看得見�
 slug: why-the-numbers-stay-small
 lang: zh-Hant
 date: 2026-12-10
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

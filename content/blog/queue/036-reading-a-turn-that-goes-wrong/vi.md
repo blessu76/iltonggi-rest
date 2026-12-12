@@ -4,7 +4,7 @@ description: Cách Iltonggi báo hiệu một lượt đang xấu đi, và nên 
 slug: reading-a-turn-that-goes-wrong
 lang: vi
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

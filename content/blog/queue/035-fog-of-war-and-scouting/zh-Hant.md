@@ -4,7 +4,7 @@ description: Iltonggi 中的霧與間諜，以及早知一點為何勝過幾名�
 slug: fog-of-war-and-scouting
 lang: zh-Hant
 date: 2026-12-11
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

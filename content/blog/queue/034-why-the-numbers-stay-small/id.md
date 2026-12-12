@@ -4,7 +4,7 @@ description: Pilihan desain di Iltonggi: menjaga pasukan, aksi, dan kerugian dal
 slug: why-the-numbers-stay-small
 lang: id
 date: 2026-12-10
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

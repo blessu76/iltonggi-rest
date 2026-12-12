@@ -4,7 +4,7 @@ description: Sương mù và gián điệp hoạt động thế nào ở Iltongg
 slug: fog-of-war-and-scouting
 lang: vi
 date: 2026-12-11
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

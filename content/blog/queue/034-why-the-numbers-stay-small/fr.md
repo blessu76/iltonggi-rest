@@ -4,7 +4,7 @@ description: Un choix de conception dans Iltonggi : garder troupes, actions et p
 slug: why-the-numbers-stay-small
 lang: fr
 date: 2026-12-10
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

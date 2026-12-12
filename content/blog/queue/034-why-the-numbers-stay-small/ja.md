@@ -4,7 +4,7 @@ description: 一統記が数値を小さく保つ理由と、それが選択を�
 slug: why-the-numbers-stay-small
 lang: ja
 date: 2026-12-10
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

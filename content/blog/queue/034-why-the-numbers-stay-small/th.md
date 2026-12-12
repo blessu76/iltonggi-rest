@@ -4,7 +4,7 @@ description: ทางเลือกการออกแบบใน Iltonggi 
 slug: why-the-numbers-stay-small
 lang: th
 date: 2026-12-10
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

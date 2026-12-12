@@ -4,7 +4,7 @@ description: Como o Iltonggi sinaliza um turno a correr mal, e o que fazer quant
 slug: reading-a-turn-that-goes-wrong
 lang: pt
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

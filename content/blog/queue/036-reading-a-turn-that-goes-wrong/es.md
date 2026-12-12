@@ -4,7 +4,7 @@ description: Cómo avisa Iltonggi de que un turno va mal, y qué hacer al respec
 slug: reading-a-turn-that-goes-wrong
 lang: es
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

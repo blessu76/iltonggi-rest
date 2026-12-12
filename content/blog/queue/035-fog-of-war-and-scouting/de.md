@@ -4,7 +4,7 @@ description: Wie Nebel und Spione in Iltonggi arbeiten und warum frühes Wissen 
 slug: fog-of-war-and-scouting
 lang: de
 date: 2026-12-11
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

@@ -4,7 +4,7 @@ description: Bagaimana kabut dan mata-mata bekerja di Iltonggi, dan kenapa tahu 
 slug: fog-of-war-and-scouting
 lang: id
 date: 2026-12-11
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

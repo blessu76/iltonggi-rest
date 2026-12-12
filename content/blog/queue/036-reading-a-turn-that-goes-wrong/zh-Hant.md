@@ -4,7 +4,7 @@ description: Iltonggi 在一回合傾斜時給出的信號，以及那時該做�
 slug: reading-a-turn-that-goes-wrong
 lang: zh-Hant
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

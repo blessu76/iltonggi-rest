@@ -4,7 +4,7 @@ description: Comment Iltonggi signale un tour qui tourne mal, et quoi faire.
 slug: reading-a-turn-that-goes-wrong
 lang: fr
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 

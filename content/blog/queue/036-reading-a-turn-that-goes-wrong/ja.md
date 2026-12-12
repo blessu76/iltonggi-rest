@@ -4,7 +4,7 @@ description: 一統記で手番が傾いたときにゲームが出す合図と�
 slug: reading-a-turn-that-goes-wrong
 lang: ja
 date: 2026-12-12
-copy_review: pending
+copy_review: Iris 2026-12-12
 translation_of: en
 ---
 
