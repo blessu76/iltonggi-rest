@@ -3,9 +3,10 @@ title: 數值小到能用腦子算
 description: Iltonggi 為何把數值壓小，以及這如何讓選擇看得見。
 slug: why-the-numbers-stay-small
 lang: zh-Hant
-date: 2026-12-10
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-13
+published: 2026-12-13T13:41:00+09:00
 ---
 
 許多策略遊戲把數字養得很大，再要你相信那堵數字牆。Iltonggi 反其道而行，把數值壓到你腦子裝得下的程度。本文說明為什麼，以及小數字給玩家什麼。這是設計取捨而非承諾，數值出自開發中，可能改變。Iltonggi 仍在開發中。

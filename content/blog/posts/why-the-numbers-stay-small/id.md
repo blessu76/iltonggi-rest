@@ -3,9 +3,10 @@ title: Kenapa angkanya tetap kecil, cukup dihitung di kepala
 description: Pilihan desain di Iltonggi: menjaga pasukan, aksi, dan kerugian dalam rentang yang bisa dipikirkan pemain.
 slug: why-the-numbers-stay-small
 lang: id
-date: 2026-12-10
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-13
+published: 2026-12-13T13:41:00+09:00
 ---
 
 Banyak game strategi tumbuh jadi angka raksasa lalu memintamu percaya pada dinding angka itu. Iltonggi sebaliknya: menjaga angkanya cukup kecil untuk kau simpan di kepala. Tulisan ini menjelaskan mengapa dan apa yang diberikan angka kecil. Ini pilihan desain, bukan janji, dan angkanya dari pengembangan serta bisa berubah. Iltonggi masih dalam pengembangan.

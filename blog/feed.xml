@@ -6,7 +6,15 @@
   <atom:link href="https://iltonggi.ipe.rest/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>How Iltonggi is being made — one short note a day.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 11 Dec 2026 14:10:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 13:41:00 +0900</lastBuildDate>
+  <item>
+    <title>Why the Numbers Stay Small Enough to Count in Your Head</title>
+    <link>https://iltonggi.ipe.rest/blog/why-the-numbers-stay-small/</link>
+    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/why-the-numbers-stay-small/</guid>
+    <pubDate>Sun, 13 Dec 2026 13:41:00 +0900</pubDate>
+    <dc:creator>ipe Studio</dc:creator>
+    <description>A design choice in Iltonggi: keeping troops, actions and losses in a range a player can reason about.</description>
+  </item>
   <item>
     <title>After the Standoff: Silla and Balhae</title>
     <link>https://iltonggi.ipe.rest/blog/from-standoff-to-one-kingdom/</link>
@@ -158,14 +166,6 @@
     <pubDate>Thu, 12 Nov 2026 12:00:00 +0900</pubDate>
     <dc:creator>ipe Studio</dc:creator>
     <description>Act 10 of Iltonggi has regions you cannot attack, and the reasons we turned a conquest game into a game of asking first.</description>
-  </item>
-  <item>
-    <title>Two Brothers and One Table, Choosing a Side in Act 9</title>
-    <link>https://iltonggi.ipe.rest/blog/two-brothers-one-table/</link>
-    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/two-brothers-one-table/</guid>
-    <pubDate>Wed, 11 Nov 2026 12:00:00 +0900</pubDate>
-    <dc:creator>ipe Studio</dc:creator>
-    <description>How Act 9 of Iltonggi turns a family quarrel in the Andes into a choice about which brother you stand beside.</description>
   </item>
 </channel>
 </rss>

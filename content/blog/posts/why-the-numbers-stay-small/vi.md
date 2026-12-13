@@ -3,9 +3,10 @@ title: Vì sao những con số vẫn nhỏ, đủ để tính trong đầu
 description: Một chọn lựa thiết kế ở Iltonggi: giữ quân, hành động và tổn thất trong tầm người chơi suy được.
 slug: why-the-numbers-stay-small
 lang: vi
-date: 2026-12-10
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-13
+published: 2026-12-13T13:41:00+09:00
 ---
 
 Nhiều game chiến thuật phình con số lên khổng lồ rồi bảo bạn tin vào bức tường số ấy. Iltonggi đi ngược lại: giữ con số đủ nhỏ để bạn mang trong đầu. Bài này giải thích vì sao và con số nhỏ cho người chơi điều gì. Đây là một chọn lựa thiết kế, không phải lời hứa, và các con số là của bản đang phát triển, có thể thay đổi. Iltonggi vẫn đang phát triển.

@@ -3,9 +3,10 @@ title: Por qué las cifras se quedan pequeñas, para contarlas de memoria
 description: Una decisión de diseño en Iltonggi: mantener tropas, acciones y pérdidas en un rango que el jugador pueda razonar.
 slug: why-the-numbers-stay-small
 lang: es
-date: 2026-12-10
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-13
+published: 2026-12-13T13:41:00+09:00
 ---
 
 Muchos juegos de estrategia crecen en cifras enormes y luego te piden confiar en ese muro. Iltonggi va al revés: mantiene sus números lo bastante pequeños para tenerlos en la cabeza. Este texto explica por qué y qué dan las cifras pequeñas. Describe una decisión de diseño, no una promesa, y las cifras son de desarrollo y pueden cambiar. Iltonggi aún está en desarrollo.

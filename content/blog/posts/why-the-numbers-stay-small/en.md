@@ -3,8 +3,9 @@ title: Why the Numbers Stay Small Enough to Count in Your Head
 description: A design choice in Iltonggi: keeping troops, actions and losses in a range a player can reason about.
 slug: why-the-numbers-stay-small
 lang: en
-date: 2026-12-10
 copy_review: Iris 2026-12-12
+date: 2026-12-13
+published: 2026-12-13T13:41:00+09:00
 ---
 
 Many strategy games grow huge numbers, and then ask you to trust a wall of them. Iltonggi goes the other way: it keeps its numbers small enough that you can hold them in your head. This post explains why, and what small numbers give a player. It describes a design choice, not a promise, and the figures come from development and may change. Iltonggi is still in development.

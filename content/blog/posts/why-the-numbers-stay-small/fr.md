@@ -3,9 +3,10 @@ title: Pourquoi les chiffres restent petits, assez pour les compter de tête
 description: Un choix de conception dans Iltonggi : garder troupes, actions et pertes dans un ordre que le joueur peut raisonner.
 slug: why-the-numbers-stay-small
 lang: fr
-date: 2026-12-10
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-13
+published: 2026-12-13T13:41:00+09:00
 ---
 
 Beaucoup de jeux de stratégie gonflent des nombres énormes puis vous demandent de faire confiance à ce mur. Iltonggi fait l'inverse : il garde ses nombres assez petits pour les tenir en tête. Ce texte explique pourquoi et ce que de petits nombres donnent au joueur. C'est un choix de conception, pas une promesse, et les chiffres viennent du développement et peuvent changer. Iltonggi est encore en développement.

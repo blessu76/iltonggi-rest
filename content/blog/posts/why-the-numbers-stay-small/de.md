@@ -3,9 +3,10 @@ title: Warum die Zahlen klein bleiben, klein genug für den Kopf
 description: Eine Design-Entscheidung in Iltonggi: Truppen, Aktionen und Verluste in einem Bereich halten, den der Spieler durchdenken kann.
 slug: why-the-numbers-stay-small
 lang: de
-date: 2026-12-10
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-13
+published: 2026-12-13T13:41:00+09:00
 ---
 
 Viele Strategiespiele wachsen zu riesigen Zahlen und verlangen dann Vertrauen in diese Wand. Iltonggi geht den umgekehrten Weg: Es hält die Zahlen klein genug, um sie im Kopf zu behalten. Dieser Text erklärt, warum, und was kleine Zahlen dem Spieler geben. Es ist eine Design-Wahl, kein Versprechen, und die Werte stammen aus der Entwicklung und können sich ändern. Iltonggi ist noch in Entwicklung.

@@ -3,9 +3,10 @@ title: Sayılar neden küçük kalır, kafada sayılacak kadar
 description: Iltonggi'de bir tasarım tercihi: askerleri, eylemleri ve kayıpları oyuncunun düşünebileceği bir aralıkta tutmak.
 slug: why-the-numbers-stay-small
 lang: tr
-date: 2026-12-10
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-13
+published: 2026-12-13T13:41:00+09:00
 ---
 
 Çoğu strateji oyunu sayıları devasa büyütür, sonra o duvara güvenmeni ister. Iltonggi tersini yapar: sayıları kafanda tutabileceğin kadar küçük tutar. Bu yazı nedenini ve küçük sayıların oyuncuya ne verdiğini anlatır. Bu bir tasarım tercihidir, söz değil; değerler geliştirme aşamasındandır ve değişebilir. Iltonggi hâlâ geliştiriliyor.
