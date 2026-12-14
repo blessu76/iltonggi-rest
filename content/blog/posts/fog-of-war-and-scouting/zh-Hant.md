@@ -3,9 +3,10 @@ title: 霧與間諜
 description: Iltonggi 中的霧與間諜，以及早知一點為何勝過幾名兵。
 slug: fog-of-war-and-scouting
 lang: zh-Hant
-date: 2026-12-11
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-14
+published: 2026-12-14T14:12:00+09:00
 ---
 
 Iltonggi 裡你無法一眼看盡全盤。在開啟了霧的盤面上，敵境深處的城鎮在未顯露前藏在霧中，而地圖上有的與你所知的落差，正是玩法的一部分。本文談霧與間諜，以及早知一點為何勝過幾名兵。數值出自開發中，可能改變。

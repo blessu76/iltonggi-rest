@@ -3,9 +3,10 @@ title: Nebel des Krieges und Aufklärung
 description: Wie Nebel und Spione in Iltonggi arbeiten und warum frühes Wissen besser ist als ein paar Truppen.
 slug: fog-of-war-and-scouting
 lang: de
-date: 2026-12-11
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-14
+published: 2026-12-14T14:12:00+09:00
 ---
 
 In Iltonggi siehst du nie das ganze Brett auf einmal. Auf einem Brett mit eingeschaltetem Nebel verbergen sich Städte tief im Feindesland im Nebel, bis etwas sie enthüllt, und diese Lücke zwischen dem, was auf der Karte steht, und dem, was du weißt, gehört zum Spiel. Dieser Text handelt von Nebel und Spionen und davon, dass ein wenig früher zu wissen besser ist als ein paar Truppen. Die Werte stammen aus der Entwicklung und können sich ändern.

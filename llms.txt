@@ -12,6 +12,7 @@
 - [Journal index](https://iltonggi.ipe.rest/journal/)
 - [RSS feed](https://iltonggi.ipe.rest/blog/feed.xml)
 - [Atom feed](https://iltonggi.ipe.rest/blog/atom.xml)
+- [Fog of War and Scouting](https://iltonggi.ipe.rest/blog/fog-of-war-and-scouting/): How the fog and spies work in Iltonggi, and why a little early knowledge beats a few more troops.
 - [Why the Numbers Stay Small Enough to Count in Your Head](https://iltonggi.ipe.rest/blog/why-the-numbers-stay-small/): A design choice in Iltonggi: keeping troops, actions and losses in a range a player can reason about.
 - [After the Standoff: Silla and Balhae](https://iltonggi.ipe.rest/blog/from-standoff-to-one-kingdom/): A short outline of what followed the end of the Three Kingdoms standoff, the background Iltonggi draws on.
 - [Seasons of a Campaign: Winter, Monsoon and the Long March](https://iltonggi.ipe.rest/blog/seasons-and-the-farming-calendar/): How winter and the rainy season shape recruiting, reinforcements and long marches in Iltonggi, and how to plan around them.

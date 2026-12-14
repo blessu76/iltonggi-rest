@@ -3,9 +3,10 @@ title: Savaş sisi ve keşif
 description: Iltonggi'de sisin ve casusların nasıl işlediği ve neden erken bilmenin birkaç askerden değerli olduğu.
 slug: fog-of-war-and-scouting
 lang: tr
-date: 2026-12-11
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-14
+published: 2026-12-14T14:12:00+09:00
 ---
 
 Iltonggi'de tahtanın tamamını bir anda görmezsin. Sisi açık bir tahtada düşman toprağının derinindeki kasabalar bir şey onları açana dek siste saklanır ve haritadakilerle bildiklerin arasındaki bu boşluk oyunun bir parçasıdır. Bu yazı sis ve casuslar ile biraz erken bilmenin birkaç askerden değerli olmasını anlatır. Değerler geliştirme aşamasındandır ve değişebilir.

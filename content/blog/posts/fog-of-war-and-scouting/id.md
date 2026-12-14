@@ -3,9 +3,10 @@ title: Kabut perang dan pengintaian
 description: Bagaimana kabut dan mata-mata bekerja di Iltonggi, dan kenapa tahu lebih awal lebih berharga daripada beberapa pasukan.
 slug: fog-of-war-and-scouting
 lang: id
-date: 2026-12-11
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-14
+published: 2026-12-14T14:12:00+09:00
 ---
 
 Di Iltonggi kau tidak pernah melihat seluruh papan sekaligus. Di papan dengan kabut menyala, kota di kedalaman tanah musuh tersembunyi dalam kabut sampai sesuatu menampakkannya, dan celah antara apa yang ada di peta dan apa yang kau tahu adalah bagian permainan. Tulisan ini soal kabut dan mata-mata, dan bagaimana tahu sedikit lebih awal lebih berharga daripada beberapa pasukan. Angkanya dari pengembangan dan bisa berubah.

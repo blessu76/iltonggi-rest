@@ -3,9 +3,10 @@ title: Niebla de guerra y exploración
 description: Cómo funcionan la niebla y los espías en Iltonggi, y por qué saber antes vale más que unas pocas tropas.
 slug: fog-of-war-and-scouting
 lang: es
-date: 2026-12-11
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-14
+published: 2026-12-14T14:12:00+09:00
 ---
 
 En Iltonggi nunca ves todo el tablero a la vez. En un tablero con niebla activada, los pueblos en lo profundo de tierra enemiga se esconden en la niebla hasta que algo los revela, y esa brecha entre lo que hay en el mapa y lo que sabes es parte del juego. Este texto trata de la niebla y los espías, y de cómo saber un poco antes vale más que unas pocas tropas. Los valores son de desarrollo y pueden cambiar.

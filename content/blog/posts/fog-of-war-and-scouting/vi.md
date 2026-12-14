@@ -3,9 +3,10 @@ title: Sương mù chiến tranh và trinh sát
 description: Sương mù và gián điệp hoạt động thế nào ở Iltonggi, và vì sao biết sớm hơn đáng hơn vài quân.
 slug: fog-of-war-and-scouting
 lang: vi
-date: 2026-12-11
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-14
+published: 2026-12-14T14:12:00+09:00
 ---
 
 Ở Iltonggi bạn không bao giờ thấy toàn bàn cờ cùng lúc. Trên bàn cờ có bật sương mù, các thành sâu trong đất địch ẩn trong sương đến khi có gì đó lộ ra, và khoảng cách giữa điều có trên bản đồ và điều bạn biết là một phần của cuộc chơi. Bài này nói về sương mù và gián điệp, và vì sao biết sớm hơn chút đáng hơn vài quân. Các con số là của bản đang phát triển và có thể thay đổi.

@@ -3,9 +3,10 @@ title: Névoa de guerra e exploração
 description: Como funcionam a névoa e os espiões em Iltonggi, e por que saber antes vale mais que umas poucas tropas.
 slug: fog-of-war-and-scouting
 lang: pt
-date: 2026-12-11
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-14
+published: 2026-12-14T14:12:00+09:00
 ---
 
 Em Iltonggi você nunca vê o tabuleiro inteiro de uma vez. Num tabuleiro com névoa ativada, as cidades no fundo do território inimigo se escondem na névoa até algo revelá-las, e essa brecha entre o que está no mapa e o que você sabe é parte do jogo. Este texto trata da névoa e dos espiões, e de como saber um pouco antes vale mais que umas poucas tropas. Os valores são de desenvolvimento e podem mudar.

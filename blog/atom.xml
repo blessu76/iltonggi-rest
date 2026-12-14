@@ -4,8 +4,17 @@
   <link href="https://iltonggi.ipe.rest/journal/"/>
   <link rel="self" type="application/atom+xml" href="https://iltonggi.ipe.rest/blog/atom.xml"/>
   <id>https://iltonggi.ipe.rest/journal/</id>
-  <updated>2026-12-13T13:41:00+09:00</updated>
+  <updated>2026-12-14T14:12:00+09:00</updated>
   <subtitle>How Iltonggi is being made — one short note a day.</subtitle>
+  <entry>
+    <title>Fog of War and Scouting</title>
+    <link href="https://iltonggi.ipe.rest/blog/fog-of-war-and-scouting/"/>
+    <id>https://iltonggi.ipe.rest/blog/fog-of-war-and-scouting/</id>
+    <published>2026-12-14T14:12:00+09:00</published>
+    <updated>2026-12-14T14:12:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>How the fog and spies work in Iltonggi, and why a little early knowledge beats a few more troops.</summary>
+  </entry>
   <entry>
     <title>Why the Numbers Stay Small Enough to Count in Your Head</title>
     <link href="https://iltonggi.ipe.rest/blog/why-the-numbers-stay-small/"/>
@@ -176,14 +185,5 @@
     <updated>2026-11-13T12:00:00+09:00</updated>
     <author><name>ipe Studio</name></author>
     <summary>How the nickname and the records screen in Iltonggi work, what the four scoreboards count, and what is still being prepared.</summary>
-  </entry>
-  <entry>
-    <title>Ask Before You Pass, the Landowners of Act 10</title>
-    <link href="https://iltonggi.ipe.rest/blog/ask-before-you-pass/"/>
-    <id>https://iltonggi.ipe.rest/blog/ask-before-you-pass/</id>
-    <published>2026-11-12T12:00:00+09:00</published>
-    <updated>2026-11-12T12:00:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>Act 10 of Iltonggi has regions you cannot attack, and the reasons we turned a conquest game into a game of asking first.</summary>
   </entry>
 </feed>

@@ -3,9 +3,10 @@ title: Brouillard de guerre et reconnaissance
 description: Comment marchent le brouillard et les espions dans Iltonggi, et pourquoi savoir avant vaut mieux que quelques troupes.
 slug: fog-of-war-and-scouting
 lang: fr
-date: 2026-12-11
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-14
+published: 2026-12-14T14:12:00+09:00
 ---
 
 Dans Iltonggi, vous ne voyez jamais tout le plateau d'un coup. Sur un plateau où le brouillard est activé, les villes au fond du pays ennemi se cachent dans le brouillard jusqu'à ce que quelque chose les révèle, et cet écart entre ce qui est sur la carte et ce que vous savez fait partie du jeu. Ce texte traite du brouillard et des espions, et du fait que savoir un peu plus tôt vaut mieux que quelques troupes. Les valeurs viennent du développement et peuvent changer.
