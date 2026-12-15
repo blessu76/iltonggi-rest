@@ -3,9 +3,10 @@ title: Đọc một lượt đi chệch
 description: Cách Iltonggi báo hiệu một lượt đang xấu đi, và nên làm gì.
 slug: reading-a-turn-that-goes-wrong
 lang: vi
-date: 2026-12-12
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-15
+published: 2026-12-15T12:58:00+09:00
 ---
 
 Iltonggi không giấu một lượt tồi sau bức tường số liệu. Khi có gì sai, trò chơi cố nói thẳng ra, và cái khéo là đọc được những tín hiệu ấy trước khi lượt kết thúc. Bài này gom lại điều trò chơi nói với bạn khi một lượt trệch đi và nên làm gì. Các giá trị đến từ giai đoạn phát triển và có thể thay đổi; đó là hướng đi, không phải quy tắc cố định.

@@ -3,9 +3,10 @@ title: Membaca Giliran yang Berjalan Buruk
 description: Bagaimana Iltonggi menandai giliran yang memburuk, dan apa yang harus dilakukan.
 slug: reading-a-turn-that-goes-wrong
 lang: id
-date: 2026-12-12
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-15
+published: 2026-12-15T12:58:00+09:00
 ---
 
 Iltonggi tidak menyembunyikan giliran buruk di balik dinding angka. Ketika ada yang salah, permainan berusaha mengatakannya dengan jelas, dan keahliannya ada pada membaca tanda-tanda itu sebelum giliran berakhir. Tulisan ini merangkum apa yang permainan katakan saat sebuah giliran melenceng dan apa yang harus dilakukan. Nilainya berasal dari pengembangan dan bisa berubah; ini arah, bukan aturan tetap.

@@ -3,9 +3,10 @@ title: Einen Zug lesen, der schiefgeht
 description: Wie Iltonggi einen schiefgehenden Zug anzeigt und was man dagegen tun kann.
 slug: reading-a-turn-that-goes-wrong
 lang: de
-date: 2026-12-12
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-15
+published: 2026-12-15T12:58:00+09:00
 ---
 
 Iltonggi verbirgt einen schlechten Zug nicht hinter einer Wand aus Zahlen. Wenn etwas schiefgeht, versucht das Spiel, es klar zu sagen, und die Kunst besteht darin, diese Signale zu lesen, bevor der Zug vorbei ist. Dieser Beitrag sammelt, was das Spiel dir sagt, wenn ein Zug kippt, und was dagegen hilft. Die Werte stammen aus der Entwicklung und können sich ändern; es ist eine Richtung, keine feste Regel.

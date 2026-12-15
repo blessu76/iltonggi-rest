@@ -3,9 +3,10 @@ title: Ler um turno que corre mal
 description: Como o Iltonggi sinaliza um turno a correr mal, e o que fazer quanto a isso.
 slug: reading-a-turn-that-goes-wrong
 lang: pt
-date: 2026-12-12
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-15
+published: 2026-12-15T12:58:00+09:00
 ---
 
 O Iltonggi não esconde um turno mau atrás de um muro de números. Quando algo corre mal, o jogo procura dizê-lo com clareza, e a perícia está em ler esses sinais antes de o turno acabar. Este artigo reúne o que o jogo te diz quando um turno se torce e o que fazer quanto a isso. Os valores vêm do desenvolvimento e podem mudar; é uma orientação, não uma regra fixa.

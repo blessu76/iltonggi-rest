@@ -3,8 +3,9 @@ title: Reading a Turn That Goes Wrong
 description: How Iltonggi signals a turn going badly, and what to do about it.
 slug: reading-a-turn-that-goes-wrong
 lang: en
-date: 2026-12-12
 copy_review: Iris 2026-12-12
+date: 2026-12-15
+published: 2026-12-15T12:58:00+09:00
 ---
 
 Iltonggi does not hide a bad turn behind a wall of numbers. When something goes wrong, the game tries to say so plainly, and the skill is in reading those signals before the turn is over. This post gathers what the game tells you when a turn slips and what to do about it. The values come from development and may change, and it is a direction, not a fixed rule.

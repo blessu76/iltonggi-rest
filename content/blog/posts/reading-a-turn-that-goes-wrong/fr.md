@@ -3,9 +3,10 @@ title: Lire un tour qui tourne mal
 description: Comment Iltonggi signale un tour qui tourne mal, et quoi faire.
 slug: reading-a-turn-that-goes-wrong
 lang: fr
-date: 2026-12-12
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-15
+published: 2026-12-15T12:58:00+09:00
 ---
 
 Iltonggi ne cache pas un mauvais tour derrière un mur de chiffres. Quand quelque chose va mal, le jeu cherche à le dire clairement, et l'art consiste à lire ces signaux avant la fin du tour. Cet article rassemble ce que le jeu vous dit quand un tour dérape et quoi faire. Les valeurs viennent du développement et peuvent changer ; c'est une orientation, pas une règle fixe.

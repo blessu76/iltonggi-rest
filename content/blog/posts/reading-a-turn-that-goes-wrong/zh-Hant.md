@@ -3,9 +3,10 @@ title: 讀懂走壞的一回合
 description: Iltonggi 在一回合傾斜時給出的信號，以及那時該做什麼。
 slug: reading-a-turn-that-goes-wrong
 lang: zh-Hant
-date: 2026-12-12
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-15
+published: 2026-12-15T12:58:00+09:00
 ---
 
 Iltonggi 不把走壞的一回合藏在數字牆後。當哪裡出錯，遊戲會盡量明白說出，而在一回合結束前讀懂那些信號，正是本事所在。本文整理一回合走壞時遊戲告訴你什麼，以及那時該做什麼。數值出自開發中，可能改變，是方向而非定規。

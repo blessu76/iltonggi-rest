@@ -3,9 +3,10 @@ title: Kötü Giden Bir Turu Okumak
 description: Iltonggi'nin kötüye giden bir turu nasıl bildirdiği ve bu konuda ne yapılacağı.
 slug: reading-a-turn-that-goes-wrong
 lang: tr
-date: 2026-12-12
 copy_review: Iris 2026-12-12
 translation_of: en
+date: 2026-12-15
+published: 2026-12-15T12:58:00+09:00
 ---
 
 Iltonggi kötü bir turu bir sayı duvarının arkasına saklamaz. Bir şey ters gittiğinde oyun bunu açıkça söylemeye çalışır ve hüner, tur bitmeden bu işaretleri okumaktır. Bu yazı, bir tur kaydığında oyunun sana ne söylediğini ve bu konuda ne yapılacağını bir araya getirir. Değerler geliştirmeden gelir ve değişebilir; bu bir yön, sabit bir kural değil.

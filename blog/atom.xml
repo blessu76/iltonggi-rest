@@ -4,8 +4,17 @@
   <link href="https://iltonggi.ipe.rest/journal/"/>
   <link rel="self" type="application/atom+xml" href="https://iltonggi.ipe.rest/blog/atom.xml"/>
   <id>https://iltonggi.ipe.rest/journal/</id>
-  <updated>2026-12-14T14:12:00+09:00</updated>
+  <updated>2026-12-15T12:58:00+09:00</updated>
   <subtitle>How Iltonggi is being made — one short note a day.</subtitle>
+  <entry>
+    <title>Reading a Turn That Goes Wrong</title>
+    <link href="https://iltonggi.ipe.rest/blog/reading-a-turn-that-goes-wrong/"/>
+    <id>https://iltonggi.ipe.rest/blog/reading-a-turn-that-goes-wrong/</id>
+    <published>2026-12-15T12:58:00+09:00</published>
+    <updated>2026-12-15T12:58:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>How Iltonggi signals a turn going badly, and what to do about it.</summary>
+  </entry>
   <entry>
     <title>Fog of War and Scouting</title>
     <link href="https://iltonggi.ipe.rest/blog/fog-of-war-and-scouting/"/>
@@ -176,14 +185,5 @@
     <updated>2026-11-14T14:15:00+09:00</updated>
     <author><name>ipe Studio</name></author>
     <summary>We compared Iltonggi&#x27;s kings, ships and fortress art with murals and excavated objects, and wrote down what did not match.</summary>
-  </entry>
-  <entry>
-    <title>A Name and a Record, Nicknames and the Scoreboard</title>
-    <link href="https://iltonggi.ipe.rest/blog/a-name-and-a-record/"/>
-    <id>https://iltonggi.ipe.rest/blog/a-name-and-a-record/</id>
-    <published>2026-11-13T12:00:00+09:00</published>
-    <updated>2026-11-13T12:00:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>How the nickname and the records screen in Iltonggi work, what the four scoreboards count, and what is still being prepared.</summary>
   </entry>
 </feed>
