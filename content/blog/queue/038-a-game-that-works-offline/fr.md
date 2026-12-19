@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-21
 copy_review: Iris 2026-12-19
 ---
----
 
 Si vous ouvrez un jeu dans le métro ou dans un avion et qu'un écran de connexion vous barre la route, ce jeu n'a pas été conçu pour un moment libre. Iltonggi est fait pour marcher sans compte et sans connexion, en gardant ses fonctions essentielles même sans aucun internet. Cet article note ce que ce choix signifie et ce qui ne s'ajoute qu'en ligne. Le jeu est encore en développement et les détails peuvent changer.
 

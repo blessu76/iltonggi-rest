@@ -6,7 +6,6 @@ lang: en
 date: 2026-12-20
 copy_review: Iris 2026-12-19
 ---
----
 
 Seasons move across the map in Iltonggi, but the in-game calendar is not the only thing that sets them. When the app is online it downloads the real weather for each region, and that value is added to combat modifiers. This post records where that weather comes from, where it is used, and what it becomes when it cannot be fetched. The values come from development and may change, and they are a direction, not a fixed rule.
 

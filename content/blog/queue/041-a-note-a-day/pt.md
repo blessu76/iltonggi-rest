@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-24
 copy_review: Iris 2026-12-19
 ---
----
 
 A coisa que mais se adia ao fazer um jogo é anotar o que se fez. O eu de amanhã esquece metade do que hoje foi consertado. Por isso este diário escreve uma nota curta por dia. Este artigo registra quais são essas regras e como uma nota sai em muitos idiomas ao mesmo tempo. O próprio diário também ainda está sendo feito.
 

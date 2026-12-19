@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-23
 copy_review: Iris 2026-12-19
 ---
----
 
 Vários números movem uma partida no Iltonggi, mas os que decidem cada turno resumem-se a dois: as tropas com que podes lutar agora e a riqueza que podes gastar em vez delas ou por cima. Este artigo regista de onde vêm esses dois números, para onde vão e porque olhar só para um tende a fazer-te perder a partida. Os valores vêm do desenvolvimento e podem mudar; são uma orientação, não uma regra fixa.
 

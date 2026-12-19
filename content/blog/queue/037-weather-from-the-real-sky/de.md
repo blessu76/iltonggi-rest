@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-20
 copy_review: Iris 2026-12-19
 ---
----
 
 Über die Karte von Iltonggi ziehen die Jahreszeiten, doch der Spielkalender ist nicht das Einzige, was sie festlegt. Wenn die App online ist, lädt sie das reale Wetter jeder Region, und dieser Wert wird den Kampfmodifikatoren hinzugefügt. Dieser Beitrag hält fest, woher dieses Wetter kommt, wo es genutzt wird und was daraus wird, wenn es nicht geladen werden kann. Die Werte stammen aus der Entwicklung und können sich ändern; es ist eine Richtung, keine feste Regel.
 

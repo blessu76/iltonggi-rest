@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-23
 copy_review: Iris 2026-12-19
 ---
----
 
 Ada beberapa angka yang menggerakkan pertandingan di Iltonggi, tetapi yang menentukan tiap giliran akhirnya dua: pasukan yang bisa kau pakai bertempur sekarang, dan harta yang bisa kau belanjakan sebagai gantinya atau tambahannya. Tulisan ini mencatat dari mana kedua angka itu berasal, ke mana perginya, dan mengapa melihat hanya satu cenderung membuatmu kalah. Nilainya berasal dari pengembangan dan bisa berubah; ini arah, bukan aturan tetap.
 

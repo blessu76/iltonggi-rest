@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-21
 copy_review: Iris 2026-12-19
 ---
----
 
 Bila kau membuka permainan di kereta bawah tanah atau di pesawat lalu layar masuk menghadang, permainan itu tidak dirancang untuk waktu senggang. Iltonggi sedang dibuat agar berjalan tanpa akun dan tanpa masuk, dengan fitur intinya tetap hidup tanpa internet sama sekali. Tulisan ini mencatat apa arti pilihan itu dan apa yang hanya ditambahkan saat kau daring. Permainan masih dalam pengembangan dan perinciannya bisa berubah.
 

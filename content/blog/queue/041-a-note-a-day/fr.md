@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-24
 copy_review: Iris 2026-12-19
 ---
----
 
 Ce qu'on remet le plus souvent à plus tard en fabriquant un jeu, c'est de noter ce qu'on a fait. Le moi de demain oublie la moitié de ce qui a été corrigé aujourd'hui. C'est pourquoi ce journal écrit une note courte par jour. Cet article consigne quelles sont ces règles et comment une note paraît en plusieurs langues à la fois. Le journal lui-même est encore en cours de fabrication.
 

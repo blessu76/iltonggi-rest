@@ -6,7 +6,6 @@ lang: en
 date: 2026-12-23
 copy_review: Iris 2026-12-19
 ---
----
 
 Several numbers move a match in Iltonggi, but the ones that decide each turn come down to two: the troops you can fight with now, and the wealth you can spend instead or on top. This post records where those two numbers come from, where they go, and why watching only one tends to lose a match. The values come from development and may change, and they are a direction, not a fixed rule.
 

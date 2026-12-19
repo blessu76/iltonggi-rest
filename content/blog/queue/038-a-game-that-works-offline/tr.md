@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-21
 copy_review: Iris 2026-12-19
 ---
----
 
 Metroda ya da uçakta bir oyunu açıp da önünüze bir oturum açma ekranı çıkıyorsa, o oyun kısa bir boşluk için yapılmamıştır. Iltonggi, hesap ve oturum açma olmadan, hiç internet yokken de temel özellikleri çalışır biçimde yapılıyor. Bu yazı, bu seçimin ne anlama geldiğini ve yalnızca çevrimiçiyken neyin eklendiğini kaydeder. Oyun hâlâ geliştirmede ve ayrıntılar değişebilir.
 

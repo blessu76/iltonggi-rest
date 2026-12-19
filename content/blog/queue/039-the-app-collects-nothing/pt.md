@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-22
 copy_review: Iris 2026-12-19
 ---
----
 
 Uma das coisas mais fáceis ao fazer um jogo é recolher dados por aqui e por ali. Criar uma conta, acumular registos de visitas e anotar onde cada pessoa tocou no quê parecem úteis mais tarde. O Iltonggi não seguiu esse caminho. A aplicação não recolhe nome, nem e-mail, nem localização, nem identificador de dispositivo. Este artigo regista o que essa escolha significa. O jogo ainda está em desenvolvimento.
 

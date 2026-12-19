@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-24
 copy_review: Iris 2026-12-19
 ---
----
 
 Das, was man beim Spielenbau am häufigsten aufschiebt, ist das Aufschreiben dessen, was man gemacht hat. Das Ich von morgen vergisst die Hälfte dessen, was heute repariert wurde. Deshalb schreibt dieses Journal eine kurze Notiz pro Tag. Dieser Artikel hält fest, wie diese Regeln lauten und wie eine Notiz zugleich in vielen Sprachen erscheint. Das Journal selbst entsteht noch.
 

@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-23
 copy_review: Iris 2026-12-19
 ---
----
 
 Mehrere Zahlen bewegen eine Partie in Iltonggi, doch die, die jeden Zug entscheiden, sind letzten Endes zwei: die Truppen, mit denen du jetzt kämpfen kannst, und der Reichtum, den du stattdessen oder zusätzlich ausgeben kannst. Dieser Beitrag hält fest, woher diese zwei Zahlen kommen, wohin sie gehen und warum es eine Partie meist verliert, nur eine von beiden zu betrachten. Die Werte stammen aus der Entwicklung und können sich ändern; es ist eine Richtung, keine feste Regel.
 

@@ -7,7 +7,6 @@ translation_of: ko
 date: 2026-12-20
 copy_review: Iris 2026-12-19
 ---
----
 
 Di atas peta Iltonggi musim berganti, tetapi kalender dalam permainan bukan satu-satunya yang menentukannya. Saat aplikasi daring, ia mengunduh cuaca nyata tiap wilayah, dan nilai itu ditambahkan ke pengubah pertempuran. Tulisan ini mencatat dari mana cuaca itu berasal, di mana dipakai, dan apa jadinya bila gagal diunduh. Nilainya berasal dari pengembangan dan bisa berubah; ini arah, bukan aturan tetap.
 
