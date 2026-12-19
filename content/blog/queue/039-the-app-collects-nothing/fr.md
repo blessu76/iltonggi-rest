@@ -5,6 +5,8 @@ slug: the-app-collects-nothing
 lang: fr
 translation_of: ko
 date: 2026-12-22
+copy_review: Iris 2026-12-19
+---
 ---
 
 L'une des choses les plus faciles quand on fait un jeu est de collecter des données çà et là. Créer un compte, accumuler des journaux de visite et noter où chacun a touché quoi semblent utiles plus tard. Iltonggi n'a pas suivi cette route. L'application ne collecte ni nom, ni e-mail, ni position, ni identifiant d'appareil. Cet article note ce que ce choix signifie. Le jeu est encore en développement.

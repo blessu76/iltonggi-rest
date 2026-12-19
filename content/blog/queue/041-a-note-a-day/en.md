@@ -4,6 +4,8 @@ description: The rules of the journal that records how Iltonggi is made, one sho
 slug: a-note-a-day
 lang: en
 date: 2026-12-24
+copy_review: Iris 2026-12-19
+---
 ---
 
 The easiest thing to put off while making a game is writing down what you made. Tomorrow's self forgets half of what today fixed. So this journal writes one short note a day. This post records what those rules are and how a note goes out in many languages at once. The journal itself is still being made, too.

@@ -5,6 +5,8 @@ slug: a-note-a-day
 lang: tr
 translation_of: ko
 date: 2026-12-24
+copy_review: Iris 2026-12-19
+---
 ---
 
 Bir oyun yaparken en çok ertelenen şey, yaptığını yazıya dökmektir. Yarınki ben, bugün düzeltilenin yarısını unutur. Bu yüzden bu günlük günde bir kısa not yazar. Bu yazı, bu kuralların ne olduğunu ve bir notun birçok dilde nasıl birlikte yayımlandığını kaydeder. Günlüğün kendisi de hâlâ yapım aşamasında.

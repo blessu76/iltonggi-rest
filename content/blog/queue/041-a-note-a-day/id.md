@@ -5,6 +5,8 @@ slug: a-note-a-day
 lang: id
 translation_of: ko
 date: 2026-12-24
+copy_review: Iris 2026-12-19
+---
 ---
 
 Hal yang paling sering ditunda saat membuat game adalah mencatat apa yang sudah dibuat. Diri kita besok melupakan separuh dari yang hari ini diperbaiki. Karena itu jurnal ini menulis satu catatan singkat setiap hari. Artikel ini mencatat apa aturannya dan bagaimana sebuah catatan terbit dalam banyak bahasa sekaligus. Jurnalnya sendiri pun masih dalam pengerjaan.

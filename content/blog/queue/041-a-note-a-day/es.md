@@ -5,6 +5,8 @@ slug: a-note-a-day
 lang: es
 translation_of: ko
 date: 2026-12-24
+copy_review: Iris 2026-12-19
+---
 ---
 
 Lo que más se aplaza al hacer un juego es anotar lo que uno ha hecho. El yo de mañana olvida la mitad de lo que hoy se arregló. Por eso este diario escribe una nota breve al día. Este artículo anota cuáles son esas reglas y cómo una nota sale en muchos idiomas a la vez. El propio diario también se está haciendo todavía.

@@ -5,6 +5,8 @@ slug: a-game-that-works-offline
 lang: vi
 translation_of: ko
 date: 2026-12-21
+copy_review: Iris 2026-12-19
+---
 ---
 
 Nếu bạn mở một trò chơi trên tàu điện hay máy bay mà một màn hình đăng nhập chắn ngang, thì trò chơi ấy không được làm cho một khoảng thời gian rảnh. Iltonggi đang được làm để chạy mà không cần tài khoản và không cần đăng nhập, giữ các tính năng cốt lõi chạy dù không có internet. Bài này ghi lại lựa chọn đó nghĩa là gì và điều gì chỉ được thêm vào khi bạn trực tuyến. Trò chơi vẫn đang trong giai đoạn phát triển và chi tiết có thể thay đổi.

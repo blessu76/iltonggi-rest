@@ -5,6 +5,8 @@ slug: a-note-a-day
 lang: vi
 translation_of: ko
 date: 2026-12-24
+copy_review: Iris 2026-12-19
+---
 ---
 
 Điều dễ bị trì hoãn nhất khi làm một trò chơi là ghi lại việc mình đã làm. Bản thân của ngày mai sẽ quên đi một nửa những gì hôm nay đã sửa. Vì thế nhật ký này viết ngắn gọn, mỗi ngày một ghi chú. Bài này ghi lại những quy tắc ấy là gì, và một ghi chú ra mắt đồng thời bằng nhiều thứ tiếng như thế nào. Bản thân nhật ký cũng vẫn đang được làm.

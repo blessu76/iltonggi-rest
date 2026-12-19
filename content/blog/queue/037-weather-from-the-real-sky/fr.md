@@ -5,6 +5,8 @@ slug: weather-from-the-real-sky
 lang: fr
 translation_of: ko
 date: 2026-12-20
+copy_review: Iris 2026-12-19
+---
 ---
 
 Sur la carte d'Iltonggi, les saisons passent, mais le calendrier du jeu n'est pas la seule chose qui les fixe. Quand l'application est en ligne, elle télécharge la météo réelle de chaque région, et cette valeur s'ajoute aux modificateurs de combat. Cet article note d'où vient cette météo, où elle sert, et ce qu'elle devient quand on ne peut pas l'obtenir. Les valeurs viennent du développement et peuvent changer ; c'est une orientation, pas une règle fixe.
