@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>來自真實天空的天氣 — 成為戰鬥規則的氣象 — 一統記</title>
+<meta name="description" content="一統記如何取得各地真實天氣並當作戰鬥修正，以及取不到天氣時的規則。">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#24312b">
+<link rel="canonical" href="https://iltonggi.ipe.rest/zh-Hant/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="en" href="https://iltonggi.ipe.rest/en/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="ko" href="https://iltonggi.ipe.rest/ko/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="ja" href="https://iltonggi.ipe.rest/ja/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="zh-Hant" href="https://iltonggi.ipe.rest/zh-Hant/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="es" href="https://iltonggi.ipe.rest/es/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="pt-BR" href="https://iltonggi.ipe.rest/pt-BR/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="fr" href="https://iltonggi.ipe.rest/fr/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="de" href="https://iltonggi.ipe.rest/de/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="id" href="https://iltonggi.ipe.rest/id/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="th" href="https://iltonggi.ipe.rest/th/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="vi" href="https://iltonggi.ipe.rest/vi/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="tr" href="https://iltonggi.ipe.rest/tr/blog/weather-from-the-real-sky/">
+<link rel="alternate" hreflang="x-default" href="https://iltonggi.ipe.rest/blog/weather-from-the-real-sky/">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=a7fbd6aa">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=f2dc827c">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c0a49163">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="一統記">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="來自真實天空的天氣 — 成為戰鬥規則的氣象 — 一統記">
+<meta property="og:description" content="一統記如何取得各地真實天氣並當作戰鬥修正，以及取不到天氣時的規則。">
+<meta property="og:url" content="https://iltonggi.ipe.rest/zh-Hant/blog/weather-from-the-real-sky/">
+<meta property="og:image" content="https://iltonggi.ipe.rest/assets/blog/hero-seasons.webp?v=71787672">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="來自真實天空的天氣 — 成為戰鬥規則的氣象">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="來自真實天空的天氣 — 成為戰鬥規則的氣象 — 一統記">
+<meta name="twitter:description" content="一統記如何取得各地真實天氣並當作戰鬥修正，以及取不到天氣時的規則。">
+<meta name="twitter:image:alt" content="來自真實天空的天氣 — 成為戰鬥規則的氣象">
+<meta name="twitter:image" content="https://iltonggi.ipe.rest/assets/blog/hero-seasons.webp?v=71787672">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=509fea55">
+<link rel="alternate" type="application/rss+xml" title="一統記開發日誌 (RSS)" href="/blog/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="一統記開發日誌 (Atom)" href="/blog/atom.xml">
+<meta property="article:published_time" content="2026-12-20T17:07:00+09:00">
+<meta property="article:modified_time" content="2026-12-20T17:07:00+09:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/weather-from-the-real-sky/#post", "headline": "來自真實天空的天氣 — 成為戰鬥規則的氣象", "description": "一統記如何取得各地真實天氣並當作戰鬥修正，以及取不到天氣時的規則。", "datePublished": "2026-12-20T17:07:00+09:00", "dateModified": "2026-12-20T17:07:00+09:00", "inLanguage": "zh-Hant", "url": "https://iltonggi.ipe.rest/zh-Hant/blog/weather-from-the-real-sky/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iltonggi.ipe.rest/zh-Hant/blog/weather-from-the-real-sky/"}, "image": [{"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/blog/hero-seasons.webp?v=71787672", "width": 1200, "height": 630}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"}, "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "isPartOf": {"@type": "Blog", "name": "一統記開發日誌", "url": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, "about": {"@type": "VideoGame", "name": "一統記", "alternateName": ["Iltonggi", "일통기", "一統記"], "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game", "url": "https://iltonggi.ipe.rest/zh-Hant/", "publisher": {"@id": "https://ipe.rest/#organization"}}, "articleSection": "開發日誌", "wordCount": 907}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "一統記", "item": "https://iltonggi.ipe.rest/zh-Hant/"}, {"@type": "ListItem", "position": 2, "name": "開發日誌", "item": "https://iltonggi.ipe.rest/zh-Hant/journal/"}, {"@type": "ListItem", "position": 3, "name": "來自真實天空的天氣 — 成為戰鬥規則的氣象", "item": "https://iltonggi.ipe.rest/zh-Hant/blog/weather-from-the-real-sky/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntityOfPage": {"@id": "https://iltonggi.ipe.rest/zh-Hant/blog/weather-from-the-real-sky/"}, "mainEntity": [{"@type": "Question", "name": "取不到天氣會影響遊戲嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。核心功能離線也能運作，天氣只在連線時選擇性使用。取不到時只會顯示晴朗。"}}, {"@type": "Question", "name": "應用程式會傳送我的位置嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。應用程式不傳送位置資訊，也不會直接連上氣象提供者。它只下載我們已蒐集好的公開檔案。"}}, {"@type": "Question", "name": "大家都看到同樣的天氣嗎？", "acceptedAnswer": {"@type": "Answer", "text": "會。公開檔案每小時蒐集 24 座城鎮的天氣，所有使用者都相同。"}}]}</script>
+<script>(function(){if(/[?&]app=1(&|$)/.test(location.search))return;var GA_ID='G-XG4BH800J0';var h=location.hostname;if(location.protocol==='file:'||h==='localhost'||h==='127.0.0.1'||h==='0.0.0.0'||h==='::1'||h==='[::1]')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('js',new Date());window.gtag('config',GA_ID);function track(e){if(e.type==='auxclick'&&e.button!==1)return;var a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a)return;var h=a.hostname;if(h==='ipe.rest'||/\.ipe\.rest$/.test(h))return;window.gtag('event','outbound_click',{link_url:a.href,link_domain:h,transport_type:'beacon'})}document.addEventListener('click',track);document.addEventListener('auxclick',track)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#content">跳到正文</a>
+<header class="site-header">
+  <div class="site-header__inner container">
+    <a class="brand" href="/zh-Hant/" aria-label="一統記首頁">
+      <span class="seal" aria-hidden="true"></span>
+      <span class="brand__text">
+        <span class="brand__name">一統記</span>
+        <span class="brand__sub">ipe studio</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主要連結">
+      <a href="/zh-Hant/journal/">開發日誌</a>
+      <a href="/zh-Hant/support/">支援</a>
+    </nav>
+    <select class="lang-select" aria-label="語言" data-cur="/zh-Hant"><option value="/en" lang="en">English</option><option value="/ko" lang="ko">한국어</option><option value="/ja" lang="ja">日本語</option><option value="/zh-Hant" lang="zh-Hant" selected>繁體中文</option><option value="/es" lang="es">Español</option><option value="/pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr" lang="fr">Français</option><option value="/de" lang="de">Deutsch</option><option value="/id" lang="id">Bahasa Indonesia</option><option value="/th" lang="th">ไทย</option><option value="/vi" lang="vi">Tiếng Việt</option><option value="/tr" lang="tr">Türkçe</option></select>
+  </div>
+</header>
+<script>(function(){var s=document.querySelector('.lang-select');if(!s)return;s.addEventListener('change',function(){var o=s.options[s.selectedIndex],cur=s.getAttribute('data-cur');["ipe_lang", "iltonggi-lang"].forEach(function(k){try{localStorage.setItem(k,o.lang)}catch(e){}});location.href=s.hasAttribute('data-home')?o.value+'/':o.value+location.pathname.slice(cur.length)+location.search+location.hash;});})();</script>
+
+<main id="content">
+  <article class="doc">
+    <div class="container doc__body post">
+      <p class="kicker">// blog · No. 37</p>
+      <h1>來自真實天空的天氣 — 成為戰鬥規則的氣象</h1>
+      <p class="meta"><time datetime="2026-12-20T17:07:00+09:00" data-ipe-time>2026-12-20 17:07 KST</time></p>
+      <p class="meta ai-note">本文由 AI 翻譯。 <a href="/ko/blog/weather-from-the-real-sky/" hreflang="ko">閱讀原文</a></p>
+      <figure class="post__hero"><img src="/assets/blog/hero-seasons.webp?v=71787672" alt="來自真實天空的天氣 — 成為戰鬥規則的氣象" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></figure>
+      <div class="post__body">
+<p>一統記的地圖上四季流轉，但決定季節的並不只有遊戲內的曆法。應用程式在連線時會下載各地真實天氣，該數值會加進戰鬥修正。本文記錄這份天氣從何而來、用在哪裡，以及取不到時會變成什麼。數值出自開發中，可能改變，是方向而非定規。</p>
+<h2>天氣從何而來</h2>
+<p>應用程式連線時，會下載放在 iltonggi.ipe.rest 的一份公開檔案。這份檔案蒐集了遊戲中 24 座城鎮的天氣，每小時更新一次。應用程式不會直接連上氣象提供者，而是我們先取得資料，再以同一份檔案分送給所有人。因此同一時刻看著同一座城鎮的兩個人，會看到相同天氣。氣象資料來源為 MET Norway，以開放授權提供。</p>
+<h2>天氣做了什麼</h2>
+<p>天氣不是背景圖，而是規則的一部分。在真實天氣會影響戰鬥的對局中，被攻擊城鎮當日天氣會加進戰鬥修正。例如冬季的季節修正，對沒有禦寒裝備的攻擊不利、對防禦有利。這意味著風雨之日與晴朗之日，即便兵力相同也可能有不同結果。不過這不是能翻轉勝負的力量，而是加進既有計算的一個數值。</p>
+<h2>取不到天氣的時候</h2>
+<p>天氣是選用的。遊戲的核心功能離線也能運作，天氣只在連線時、而且是選擇性地使用。若取不到檔案，遊戲會顯示晴朗並照常運作。離線或檔案過舊時也一樣。最後收到的天氣會暫存在裝置上，刪除應用程式時一併消失。就算沒有天氣，也不會讓你玩不下去。</p>
+<h2>季節與天氣是不同層</h2>
+<p>季節與天氣來自不同地方。季節由真實日期決定，該季節會加進被攻擊城鎮的修正。天氣則由公開檔案決定。所以冬天可能晴朗，夏天可能下雨。兩個數值各自計算，再合成一個戰鬥修正。何者較重難以事先斷言，且可能因對局而異。</p>
+<h2>常見問題</h2>
+<h3>取不到天氣會影響遊戲嗎？</h3>
+<p>不會。核心功能離線也能運作，天氣只在連線時選擇性使用。取不到時只會顯示晴朗。</p>
+<h3>應用程式會傳送我的位置嗎？</h3>
+<p>不會。應用程式不傳送位置資訊，也不會直接連上氣象提供者。它只下載我們已蒐集好的公開檔案。</p>
+<h3>大家都看到同樣的天氣嗎？</h3>
+<p>會。公開檔案每小時蒐集 24 座城鎮的天氣，所有使用者都相同。</p>
+<h2>最後</h2>
+<p>我們把天氣放進規則，是因為同一張地圖在天空不同時會變成另一場對局。不過我們把它壓得很輕。天氣只讓對局微微傾斜，不會代替你決定勝負。</p>
+<p>// 今日的天空不是背景，而是規則的一行。</p>
+      </div>
+      <nav class="post-nav" aria-label="更多文章"><ul><li>← 上一篇: <a href="/zh-Hant/blog/reading-a-turn-that-goes-wrong/">讀懂走壞的一回合</a></li></ul></nav>
+      <section class="post-more"><h2>更多文章</h2><ul><li><a href="/zh-Hant/blog/fog-of-war-and-scouting/">霧與間諜</a></li><li><a href="/zh-Hant/blog/why-the-numbers-stay-small/">數值小到能用腦子算</a></li><li><a href="/zh-Hant/blog/from-standoff-to-one-kingdom/">對峙之後：新羅與渤海</a></li></ul></section>
+      <div class="doc__links"><a href="/zh-Hant/journal/">← 返回開發日誌</a></div>
+    </div>
+  </article>
+</main>
+<script>/* ipe-localtime v2 · 정본 ipe-rest/shared/ipe-localtime.js · 사본은 바이트 그대로 */
+/* time[data-ipe-time] 의 datetime(+09:00)을 보는 기기 시간대로 바꿔 보인다. 실패하면 정적 KST 글자를 그대로 둔다. */
+/* v2: 오프셋 없는/잘못된 datetime 은 건너뜀 · 그레고리력·라틴 숫자 고정 */
+(function () {
+  try {
+    var zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    var names = { 'Asia/Seoul': 'KST', 'Asia/Tokyo': 'JST' };
+    var ok = /^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?([+-]\d\d:?\d\d|Z)$/;
+    var fmt = new Intl.DateTimeFormat(document.documentElement.lang || 'en', {
+      calendar: 'gregory', numberingSystem: 'latn',
+      year: 'numeric', month: 'short', day: 'numeric',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZoneName: 'short'
+    });
+    var els = document.querySelectorAll('time[data-ipe-time]');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      try {
+        if (el.hasAttribute('data-ipe-time-done')) continue;
+        var raw = (el.getAttribute('datetime') || '').trim();
+        if (!ok.test(raw)) continue;
+        var d = new Date(raw.replace(/([+-]\d\d)(\d\d)$/, '$1:$2'));
+        if (isNaN(d.getTime())) continue;
+        var text = fmt.formatToParts(d).map(function (p) {
+          return p.type === 'timeZoneName' && names[zone] ? names[zone] : p.value;
+        }).join('');
+        if (!el.getAttribute('title')) el.setAttribute('title', el.textContent.trim());
+        el.textContent = text;
+        el.setAttribute('data-ipe-time-done', '');
+      } catch (e) {}
+    }
+  } catch (e) {}
+})();</script>
+
+<footer class="site-footer">
+  <div class="site-footer__inner container">
+    <div>
+      <p class="h3">ipe Studio</p>
+      <p class="site-footer__meta"><span>iltonggi.ipe.rest</span><span>ipe.haven@gmail.com</span></p>
+      <p class="site-footer__credit">Weather data: <a href="https://www.met.no/en" rel="noopener">MET Norway</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>)</p>
+    </div>
+    <nav class="footer-links" aria-label="法律資訊連結">
+      <a href="https://ipe.rest/legal/privacy/">隱私權政策</a>
+      <a href="https://ipe.rest/legal/terms/">使用條款</a>
+      <a href="/zh-Hant/journal/">開發日誌</a>
+      <a href="/zh-Hant/support/">支援</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

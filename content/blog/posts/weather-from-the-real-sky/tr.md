@@ -4,8 +4,9 @@ description: Iltonggi'nin her bölgenin gerçek havasını indirip savaş deği�
 slug: weather-from-the-real-sky
 lang: tr
 translation_of: ko
-date: 2026-12-20
 copy_review: Iris 2026-12-19
+date: 2026-12-20
+published: 2026-12-20T17:07:00+09:00
 ---
 
 Iltonggi'nin haritasında mevsimler geçer, ama mevsimleri belirleyen yalnızca oyun içi takvim değildir. Uygulama çevrimiçiyken her bölgenin gerçek havasını indirir ve bu değer savaş değiştiricilerine eklenir. Bu yazı, bu havanın nereden geldiğini, nerede kullanıldığını ve alınamadığında neye dönüştüğünü kaydeder. Değerler geliştirmeden gelir ve değişebilir; bu bir yön, sabit bir kural değil.

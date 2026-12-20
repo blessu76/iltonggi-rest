@@ -4,8 +4,9 @@ description: Cách Iltonggi tải thời tiết thật của từng vùng và d�
 slug: weather-from-the-real-sky
 lang: vi
 translation_of: ko
-date: 2026-12-20
 copy_review: Iris 2026-12-19
+date: 2026-12-20
+published: 2026-12-20T17:07:00+09:00
 ---
 
 Trên bản đồ Iltonggi, bốn mùa trôi qua, nhưng lịch trong trò chơi không phải thứ duy nhất định ra chúng. Khi ứng dụng trực tuyến, nó tải thời tiết thật của từng vùng, và giá trị đó được cộng vào bổ trợ giao chiến. Bài này ghi lại thời tiết ấy đến từ đâu, dùng ở đâu, và trở thành gì khi không tải được. Các giá trị đến từ giai đoạn phát triển và có thể thay đổi; đó là hướng đi, không phải quy tắc cố định.

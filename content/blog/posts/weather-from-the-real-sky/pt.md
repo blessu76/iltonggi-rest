@@ -4,8 +4,9 @@ description: Como o Iltonggi obtém o tempo real de cada região e o usa como mo
 slug: weather-from-the-real-sky
 lang: pt
 translation_of: ko
-date: 2026-12-20
 copy_review: Iris 2026-12-19
+date: 2026-12-20
+published: 2026-12-20T17:07:00+09:00
 ---
 
 Sobre o mapa do Iltonggi passam as estações, mas o calendário do jogo não é a única coisa que as define. Quando a aplicação está online, descarrega o tempo real de cada região, e esse valor é somado aos modificadores de combate. Este artigo regista de onde vem esse tempo, onde é usado e no que se torna quando não pode ser obtido. Os valores vêm do desenvolvimento e podem mudar; são uma orientação, não uma regra fixa.

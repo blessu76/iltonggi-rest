@@ -4,8 +4,9 @@ description: Wie Iltonggi das reale Wetter jeder Region lädt und als Kampfmodif
 slug: weather-from-the-real-sky
 lang: de
 translation_of: ko
-date: 2026-12-20
 copy_review: Iris 2026-12-19
+date: 2026-12-20
+published: 2026-12-20T17:07:00+09:00
 ---
 
 Über die Karte von Iltonggi ziehen die Jahreszeiten, doch der Spielkalender ist nicht das Einzige, was sie festlegt. Wenn die App online ist, lädt sie das reale Wetter jeder Region, und dieser Wert wird den Kampfmodifikatoren hinzugefügt. Dieser Beitrag hält fest, woher dieses Wetter kommt, wo es genutzt wird und was daraus wird, wenn es nicht geladen werden kann. Die Werte stammen aus der Entwicklung und können sich ändern; es ist eine Richtung, keine feste Regel.

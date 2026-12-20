@@ -4,8 +4,9 @@ description: Cómo Iltonggi descarga el tiempo real de cada región y lo usa com
 slug: weather-from-the-real-sky
 lang: es
 translation_of: ko
-date: 2026-12-20
 copy_review: Iris 2026-12-19
+date: 2026-12-20
+published: 2026-12-20T17:07:00+09:00
 ---
 
 Sobre el mapa de Iltonggi pasan las estaciones, pero el calendario del juego no es lo único que las fija. Cuando la app está en línea descarga el tiempo real de cada región, y ese valor se suma a los modificadores de combate. Este artículo recoge de dónde viene ese tiempo, dónde se usa y en qué se convierte cuando no se puede obtener. Los valores proceden del desarrollo y pueden cambiar; son una orientación, no una regla fija.
