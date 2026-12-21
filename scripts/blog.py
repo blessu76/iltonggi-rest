@@ -156,6 +156,8 @@ def check_post_files(d, slug, published=True, *, allow_incomplete_queue=False):
                 errors.append("%s: `published` day != `date`" % w)
         elif pub:
             errors.append("%s: queued posts must not have `published:` (publish_blog.py stamps it)" % w)
+        if not published and not allow_incomplete_queue and not copy_review_ok(meta):
+            errors.append("%s: missing `copy_review` (need `<name> YYYY-MM-DD`; the reviewer adds it before publish)" % w)
         try:
             render_body(body)
         except BlogError as ex:
@@ -647,7 +649,7 @@ def queue_publishable(d, root):
     """
     slug = re.sub(r"^\d+-", "", d.name)
     try:
-        files = check_post_files(d, slug, published=False)
+        files = check_post_files(d, slug, published=False, allow_incomplete_queue=True)
     except BlogError as ex:
         return slug, [str(ex)]
     reasons = []
@@ -688,7 +690,7 @@ def main(argv=None):
         for d in entries:
             slug = re.sub(r"^\d+-", "", d.name) if kind == "queue" else d.name
             try:
-                files = check_post_files(d, slug, published=published, allow_incomplete_queue=not published)
+                files = check_post_files(d, slug, published=published, allow_incomplete_queue=True)
                 for lang, (meta, body) in files.items():
                     for prob in lint((d / (lang + ".md")).read_text(encoding="utf-8")):
                         raise BlogError("%s.md: %s" % (lang, prob))

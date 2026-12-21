@@ -1,0 +1,42 @@
+---
+title: Apa yang dilakukan di giliran pertama: urutannya
+description: Apa yang dilihat di giliran pertama di Iltonggi dan dalam urutan apa, dan mengapa pengintaian serta perekrutan lebih dulu.
+slug: the-first-turn-checklist
+lang: id
+translation_of: ko
+date: 2026-12-27
+---
+
+Giliran pertama adalah giliran terpenting di papan. Belum ada yang ditentukan, dan apa yang dilakukan lebih dulu di sini mengubah bentuk sepuluh giliran berikutnya. Papan pertama di Iltonggi dijaga pendek, 20 giliran, dan dua ronde pertama aman dari serangan. Tulisan ini tentang cara memakai kelonggaran singkat itu, dan apa yang dilihat di giliran pertama dalam urutan apa. Angkanya dari tahap pengembangan dan bisa berubah.
+
+## Periksa kelonggaran dulu
+
+Hal pertama yang dilakukan di giliran pertama adalah tidak terburu-buru. Dua ronde pertama aman, jadi kita bisa mempelajari layar dan aturan tanpa takut diserang. Ada juga misi panduan dan layar aturan untuk pemula, jadi lebih baik membacanya sekali sebelum menekan serang. Menghabiskan dua ronde aman tanpa berbuat apa-apa itu sayang, tetapi tidak perlu juga mempertaruhkan segalanya di situ.
+
+## Kumpulkan pasukan
+
+Di Iltonggi, pasukan tidak bertambah sendiri tiap giliran. Termasuk ibu kota, pasukan hanya bertambah lewat perekrutan. Jumlah yang ditarik sekaligus makin banyak bila penduduknya padat, rakyatnya senang, dan kotanya berkembang, jadi merekrut di kota besar lebih efisien. Perekrutan di giliran pertama lebih murah daripada banyak perekrutan kemudian. Menumpuk pasukan selama masih aman memberi lebih banyak pilihan saat keadaan jadi berbahaya.
+
+## Lihat sekeliling
+
+Langkah ketiga adalah pengintaian. Di papan berkabut, kota sendiri dan kota tempat mata-mata kita berada terlihat penuh, dan kota yang tersambung langsung dengan kota kita hanya memperlihatkan pemilik dan pasukannya. Di sebelah sana tertutup. Sekali melihat memakai satu aksi dan sedikit risiko, tetapi sekali melihat itu bisa menyelamatkan satu perjalanan. Mengetahui siapa tetangga kita di giliran pertama membuat jelas ke mana membidik dulu.
+
+## Pertanyaan umum
+
+### Bolehkah langsung menyerang di giliran pertama?
+
+Dua ronde pertama aman, jadi sedikit alasan untuk terburu-buru. Memakainya untuk mengumpulkan pasukan dan melihat sekeliling berbuah kemudian.
+
+### Di mana merekrut?
+
+Pasukan hanya bertambah lewat perekrutan, termasuk ibu kota. Makin padat, makin disukai, dan makin berkembang kotanya, makin banyak ditarik sekaligus.
+
+### Wajibkah mengintai?
+
+Tidak wajib, tetapi dianjurkan. Biaya sekali melihat bisa menyelamatkan satu perjalanan.
+
+## Terakhir
+
+Urutan giliran pertama tidak sulit. Jangan terburu-buru; kumpulkan pasukan; lihat sekeliling. Selesaikan ketiganya dalam dua ronde aman dan kita masih punya pilihan saat papan menjadi berbahaya.
+
+// Satu penilaian di giliran pertama kembali sebagai kelonggaran di giliran terakhir.
