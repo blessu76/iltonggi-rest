@@ -5,13 +5,14 @@ slug: alliance-and-betrayal
 lang: es
 translation_of: ko
 date: 2026-12-28
+copy_review: Iris 2026-12-22
 ---
 
 El cálculo más difícil en un juego de conquista es no pelear contra varios rivales a la vez. Iltonggi tiene diplomacia para aliviar esa carga. Puedes ofrecer tributo a un vecino para ganar buena voluntad, y cuando sube lo suficiente puedes formar una alianza. Una alianza es fuerza, pero no es gratis. Esta nota trata de cómo se forman y acaban las alianzas, de cómo ayuda la coordinación y de qué queda al romper una alianza. Los valores son de desarrollo y pueden cambiar.
 
 ## Del tributo a la alianza
 
-El primer paso de la diplomacia es el tributo. Ofrece tributo a un vecino para ganar buena voluntad, y cuando sube lo bastante puedes proponer una alianza. En desarrollo, una alianza cuesta unas dos rondas de tributo. Solo puedes mantener alianza con un país a la vez, y tiene una duración, así que al pasar los turnos restantes aparece un aviso de que ha terminado. No es una promesa eterna, sino una que se mantiene un tiempo fijado.
+El primer paso de la diplomacia es el tributo. Ofrece tributo a un vecino para ganar buena voluntad, y cuando sube lo bastante se acepta una propuesta de alianza. En desarrollo, una alianza cuesta unas dos rondas de tributo. Solo puedes mantener alianza con un país a la vez, y tiene una duración, así que al pasar los turnos restantes aparece un aviso de que ha terminado. No es una promesa eterna, sino una que se mantiene un tiempo fijado.
 
 ## La coordinación es golpear juntos
 
@@ -19,7 +20,7 @@ El valor de una alianza se ve en la coordinación. Si un aliado atacó al mismo 
 
 ## Qué deja romperla
 
-Puedes romper una alianza tú mismo. Pero cuesta. La buena voluntad con el viejo aliado baja mucho, y la buena voluntad con otros países también baja. Y un país al que has traicionado no volverá a tomar tu mano. Una promesa rota una vez se queda en la memoria de ese país. Que una promesa rota no es gratis, el juego lo guarda como un precio así.
+Puedes romper una alianza tú mismo. Pero cuesta. La buena voluntad con el viejo aliado baja mucho, y la buena voluntad con otros países también baja. Y todos los países se resisten a tomar la mano de quien ha roto una alianza. Cada ruptura hace más difícil que se acepten las propuestas de alianza, y el registro se queda hasta que termina el tablero. Que una promesa rota no es gratis, el juego lo guarda como un precio así.
 
 ## Preguntas frecuentes
 

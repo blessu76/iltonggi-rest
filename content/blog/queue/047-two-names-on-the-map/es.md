@@ -1,46 +1,47 @@
 ---
-title: Dos nombres en el mapa, el antiguo y el de hoy
-description: Cada villa del mapa de Iltonggi lleva dos nombres. Cuánto del nombre antiguo se conserva y cómo se pone a su lado el nombre que lee el lector de hoy.
+title: Dos nombres en el mapa: por qué solo está el antiguo
+description: Los nombres de las villas del mapa de Iltonggi son los de su época. Por qué no se escriben a su lado los topónimos actuales y cómo se llevan los nombres a cada idioma.
 slug: two-names-on-the-map
 lang: es
 translation_of: ko
 date: 2026-12-30
+copy_review: Iris 2026-12-22
 ---
 
-Dibuja un mapa del período de los Tres Reinos y la cuestión de los nombres aparece en seguida. Cómo llamaba la gente a un lugar entonces y cómo llamamos hoy a esa tierra no son lo mismo. Iltonggi no elige entre ambos; pone dos nombres en cada villa. El nombre antiguo y el nombre de hoy. Esta nota trata de cómo se reparte su uso. Los valores vienen del desarrollo y pueden cambiar.
+Al dibujar un mapa de los Tres Reinos, el problema de los nombres aparece enseguida. Los nombres que usaba la gente de entonces difieren de los que usamos hoy para esa tierra. En el mapa de Iltonggi, cada villa lleva un solo nombre, el de su época: Gungnae, Hanseong, Pyeongyang. Esta nota recoge por qué elegimos los nombres antiguos, cómo se tratan los nombres actuales y cómo se llevan los nombres a cada idioma. La grafía de los nombres está en desarrollo y puede cambiar.
 
-## El nombre antiguo sostiene la época del tablero
+## Los nombres antiguos guardan la época del tablero
 
-El nombre antiguo sostiene cuándo está ambientado un tablero. Un tablero del siglo cuarto y uno del sexto cubren la misma tierra con dueños distintos. Si los nombres de las villas se mantienen, un lugar que hoy es tierra de otro país puede llamarse con el nombre que tenía entonces. Así el nombre antiguo no es adorno, sino una marca que fija la época. No todos los nombres antiguos sobreviven, eso sí. Muchos lugares no tienen registro.
+Un nombre antiguo guarda cuándo transcurre el tablero. Un tablero del siglo IV y uno del siglo VI tienen dueños distintos aun sobre la misma tierra. Llamar a una villa por su nombre de entonces permite ver incluso lugares que hoy pertenecen a otro país con los ojos de esa época. Por eso un nombre antiguo no es adorno, sino una marca que sujeta la época.
 
-## El nombre de hoy es para el lector actual
+## Los nombres actuales no se escriben en el mapa
 
-Con solo nombres antiguos, quien vive hoy apenas puede saber dónde queda un lugar. Por eso se pone a su lado el nombre de hoy. El nombre de hoy es una guía. Indica más o menos dónde está la villa en el mapa y a qué región de hoy corresponde. Quien no conoce el nombre antiguo puede adivinarlo por el de hoy, y quien no conoce el de hoy se encuentra con el habla de aquella época a través del antiguo.
+Con solo nombres antiguos, a quien vive hoy le cuesta saber dónde está un lugar. Aun así, no escribimos los nombres actuales en el mapa. Dos nombres juntos en una pantalla pequeña hacen el mapa ruidoso, y un nombre tapa fácilmente al otro. En cambio, las villas están colocadas más o menos en su lugar real, de modo que quien conozca la forma de la península de Corea puede adivinar dónde queda una villa. Cómo añadir los nombres actuales aún no está decidido.
 
-## Cómo se reparten los dos
+## Cómo se llevan los nombres a cada idioma
 
-Pesar ambos nombres por igual vuelve ruidoso el mapa. Así se dividen un nombre que se muestra grande y otro que se pone pequeño al lado. Donde manda la época del tablero, va el nombre antiguo; donde manda encontrar el camino, va el nombre de hoy. Cuál manda depende de dónde se use. La regla es una: que un nombre no borre al otro.
+Cuando juegas en un idioma distinto del coreano, los nombres de reinos, reyes y villas se llevan a ese idioma para mostrarlos. El japonés y el chino los escriben en kanji (Gungnae como 国内城), y los demás idiomas en alfabeto latino según la Romanización Revisada del coreano (Gungnae, Hanseong). Los nombres guardados siguen en coreano y solo cambian en pantalla. Esta tabla de nombres aún es un borrador, antes de la revisión de hablantes nativos.
 
-## Comprobar un nombre
+## Comprobar los nombres
 
-Un nombre antiguo no es de fiar por serlo. Cuanto más antiguo el registro, más maneras hay de escribirlo, y a veces se disputa cuál pertenece a la época. Por eso, antes de incluir un nombre, se comprueba su fuente, y lo dudoso se marca dudoso. Un solo nombre equivocado tambalea la época de todo el tablero. Esa comprobación aún no ha terminado.
+No todo nombre antiguo es fiable. Cuanto más antiguo el registro, más formas tiene un nombre, y a veces se discute cuál pertenece a esa época. Por eso comprobamos las fuentes antes de poner un nombre. Un nombre equivocado sacude la época de todo el tablero. Esta comprobación aún no ha terminado.
 
 ## Preguntas frecuentes
 
-### ¿Por qué no fijar un solo nombre?
+### ¿Por qué no se escriben a su lado los nombres actuales?
 
-Elige uno y el otro desaparece. Elige el antiguo y el lector de hoy se pierde; elige el de hoy y la época del tablero se difumina. Por eso se conservan ambos.
+Dos nombres juntos en una pantalla pequeña hacen el mapa difícil de leer. Pusimos primero el nombre antiguo que guarda la época del tablero, y aún estamos pensando cómo añadir los nombres actuales.
 
-### ¿Y una villa sin nombre antiguo?
+### ¿Cómo se ven los nombres en otros idiomas?
 
-Un lugar sin registro se queda con su nombre de hoy, y recibe uno antiguo si se confirma. Un nombre que falta no se inventa.
+En japonés y chino aparecen en kanji, y en otros idiomas en alfabeto latino según la Romanización Revisada del coreano. Aún es un borrador, antes de la revisión de hablantes nativos.
 
-### ¿Son correctos los dos nombres?
+### ¿Son seguros todos los nombres antiguos?
 
-El antiguo sigue los registros de su época, el de hoy sigue el uso actual. Los criterios difieren, así que ambos pueden ser correctos.
+No. Algunos nombres se escriben distinto de un registro a otro, así que la comprobación de fuentes sigue en curso.
 
-## Por último
+## Para terminar
 
-Un nombre en el mapa señala una tierra y, a la vez, decide con los ojos de qué época se mira esa tierra. Iltonggi pone dos nombres en cada villa para sostener la época sin que el lector de hoy pierda el camino.
+Un nombre en el mapa señala un lugar y, a la vez, decide con qué ojos y desde qué época se ve ese lugar. Iltonggi pone nombres antiguos en el mapa para guardar la época del tablero. Que el lector de hoy no se pierda es una tarea que aún queda.
 
-// Para conservar un nombre hay que poner otro a su lado.
+// Elegir un nombre es elegir desde qué época verás esa tierra.

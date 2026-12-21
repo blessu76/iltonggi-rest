@@ -1,42 +1,43 @@
 ---
-title: Cómo crece un general: por qué nos centramos en uno solo
-description: Cómo crece un general en Iltonggi y por qué centrarse en un líder al principio supera repartir la experiencia entre muchos.
+title: Cómo crece una carta de general: por qué primero una sola
+description: Cómo crecen las cartas de general en Iltonggi, y por qué al principio es mejor hacer crecer una carta que repartir la experiencia entre varias.
 slug: growing-a-general
 lang: es
 translation_of: ko
 date: 2026-12-26
+copy_review: Iris 2026-12-22
 ---
 
-En Iltonggi, las tropas son un número, pero quien mueve ese número es un general. Un general no es fuerte desde el principio. Luchando, defendiendo y a veces retirándose, un líder crece poco a poco. Esta nota trata del orden en que crece un general y de por qué al principio conviene centrarse en uno antes que repartir la experiencia entre muchos. Los valores son de desarrollo y pueden cambiar.
+En Iltonggi las tropas son un número, pero lo que mueve ese número es un general. Cada general de un tablero tiene bonificaciones fijas de ataque y defensa y no crece dentro de una partida. Lo que crece de partida en partida es la carta de general. Esta nota trata del orden en que crece una carta de general y de por qué al principio es mejor concentrarse en una carta que repartir entre varias. Los valores son de desarrollo y pueden cambiar.
 
 ## Qué hace un general
 
-Un general entra en el cálculo de la batalla y de la defensa. Las mismas tropas pueden terminar una lucha de forma distinta según quién las lidere. Una ciudad con general también aporta fuerza a su defensa. Así, dónde colocas a un general pesa tanto como dónde colocas tropas. Una ciudad sin general se acerca a una sola línea en el mapa.
+Los generales cuentan en la batalla y en la defensa. Un ataque dirigido por un general golpea más fuerte, y una ciudad con un general resiste mejor. Por eso dónde colocas a un general pesa tanto como dónde colocas las tropas. Cuando una ciudad cae, su general se retira a una ciudad tuya vecina y, si no tiene adónde retirarse, cae.
 
-## La experiencia se apila en un solo lugar
+## El crecimiento se acumula en la carta
 
-La fuerza de un general viene de las luchas que ha atravesado. Reparte líderes entre muchas ciudades y cada uno pasa por poco, así que ninguno crece mucho. Concentra la lucha en un líder, en cambio, y ese cambia a la vista. El tablero es corto y los turnos son limitados, así que hacer claramente fuerte a un general da un resultado más nítido que subir un poco a todos.
+Solo llevas una carta de general a cada partida y la sientas como rey o como general. La experiencia se liquida con los resultados de la partida cuando esta termina. Las ciudades tomadas, las batallas resistidas, las capitales enemigas conquistadas y la unificación se convierten en experiencia, y al acumularse la carta sube de nivel y puedes añadir a sus estadísticas. La caja de cartas tiene dos huecos por defecto. Si llevas varias cartas por turnos, cada una crece solo un poco; si llevas siempre la misma, esa carta cambia de forma visible. Como solo usas una carta por partida, hacer crecer bien una primero da el resultado más claro.
 
 ## Cuándo repartir
 
-Centrarse no siempre es lo correcto. Cuando el frente se alarga y hay más ciudades que sostener, un general no lo cubre todo. Entonces conviene criar a un segundo líder junto al primero, para ayudar al que ya creció. El orden importa. Primero un líder fiable, después un segundo que lo respalde. Si eliges varios desde el principio, ninguno será fuerte cuando acabe el tablero.
+Concentrar no siempre es lo correcto. Cada tablero encaja con una carta distinta, y una sola carta difícilmente puede con todos. Entonces es mejor hacer crecer una carta que ya creció junto con una segunda para otros tableros. El orden importa: primero una carta segura, luego otra que la respalde. Si alternas varias cartas desde el principio, durante mucho tiempo ninguna se vuelve fuerte.
 
 ## Preguntas frecuentes
 
-### ¿Cómo se hace más fuerte un general?
+### ¿Cómo se hacen más fuertes los generales?
 
-Atravesando las luchas y defensas que ese líder dirige. Dejado quieto en cualquier ciudad, un líder no crece bien.
+Las bonificaciones de los generales de un tablero son fijas. Lo que crece es la carta de general, que recibe experiencia de los resultados de la partida cuando esta termina.
 
-### ¿Por qué centrarse en un general?
+### ¿Por qué concentrarse en una carta?
 
-Porque el tablero es corto y los turnos limitados. Hacer claramente fuerte a un líder da un resultado más nítido que subir un poco a varios.
+Porque solo puedes llevar una carta a cada partida. Hacer crecer bien una da un resultado más claro que subir varias un poco cada una.
 
-### ¿No debería criar a varios nunca?
+### ¿No puedo hacer crecer varias cartas?
 
-Cuando el frente se alarga, deberías. Pero el buen orden es criar antes al primer líder y luego al segundo a su lado.
+Cuando los tableros se diversifican, deberías. Pero es mejor el orden: primero la primera carta y luego la segunda a su lado.
 
-## Por último
+## Para terminar
 
-Un general es lo que ata un nombre y una experiencia a las tropas. El mismo número vale distinto según quién lo lidere. Centrar las primeras luchas en un líder basta para llegar a la parte final del tablero con alguien a quien confiarlo todo.
+Un general da nombre a las tropas, y una carta de general lleva la experiencia de una partida a la siguiente. El mismo número vale distinto según quién lo dirija. Concentrar las primeras partidas en una carta basta para tener, en los tableros siguientes, una carta en la que confiar.
 
-// Criar grande a un general vuelve como sostener muchas ciudades después.
+// Hacer crecer mucho una carta vuelve más tarde como resistir a lo largo de muchos tableros.

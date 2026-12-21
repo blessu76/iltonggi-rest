@@ -1,42 +1,43 @@
 ---
-title: Leer el terreno antes de marchar: ríos y colinas
-description: Cómo los ríos, las colinas y las rutas marítimas cambian una marcha en Iltonggi, y qué mirar en el mapa antes de salir.
+title: Leer el terreno antes de marchar: líneas y rutas marítimas
+description: Cómo las líneas y las rutas marítimas que unen las ciudades deciden una marcha en Iltonggi, y qué mirar primero en el mapa antes de salir.
 slug: reading-the-land-before-you-march
 lang: es
 translation_of: ko
 date: 2026-12-25
+copy_review: Iris 2026-12-22
 ---
 
-El mapa de Iltonggi no es un fondo, sino el reglamento. A dónde puedes ir y cuántos pasos cuesta, dónde te ven y dónde te ocultas, lo fija la forma del terreno. Un mismo ejército cuesta distinto según cómo cruces un río, y según subas una colina o la rodees. Esta nota trata de qué mirar en el mapa antes de salir y de cómo los ríos y las colinas cambian el costo de una marcha. Los valores son de desarrollo y pueden cambiar.
+En el mapa de Iltonggi, la regla es la línea que une una ciudad con otra. A dónde puedes ir y cuántas acciones cuesta lo deciden esas líneas, y lo que ves y lo que queda oculto lo decide cuánto toca una ciudad a las tuyas. Los ríos y montañas dibujados en el mapa muestran el carácter del terreno; no son reglas que bloqueen o frenen una ruta. Esta nota trata de qué mirar primero en el mapa antes de salir. Los valores son de desarrollo y pueden cambiar.
 
-## El terreno decide la ruta
+## Las líneas deciden la ruta
 
-Las ciudades se conectan por rutas terrestres donde se tocan, o por rutas marítimas que el mapa dibuja. Dos ciudades que parecen cercanas pueden no tener ruta alguna, y dos que parecen lejanas pueden unirse en línea recta por mar. Ver una costa no convierte una ciudad en puerto: la línea de costa dibujada y las conexiones reales son cosas distintas. Así que antes de tocar para marchar, revisa qué líneas salen de la ciudad donde estás.
+Las ciudades se unen por caminos de tierra o por rutas marítimas que el mapa dibuja. Dos ciudades que parecen cercanas pueden no tener camino entre ellas, y una que parece lejana puede alcanzarse directamente por mar. Ver una costa no significa que haya una ruta marítima. Las costas, ríos y montañas del fondo son algo distinto de las conexiones que el mapa traza de verdad. Así que, antes de tocar para marchar, comprueba primero hacia dónde salen líneas desde la ciudad que tienes. Solo puedes atacar una ciudad vecina unida a la tuya directamente por una línea.
 
-## Un río es una puerta, no un muro
+## Lo que ves lo decide el contacto
 
-Un río no corta la marcha. Donde el mapa marca un vado, puedes cruzar. La cuestión es si conoces el vado. En un tablero con niebla, las ciudades que tienes y aquellas donde está tu espía se ven por completo, y una ciudad unida directamente a la tuya solo muestra a su dueño y sus tropas. Un vado más allá queda cubierto hasta que alguien mire o el espía lo revele. Por eso una campaña junto a un río puede decidirse menos por reunir tropas que por saber dónde está el vado.
+La niebla se levanta según el contacto con tus ciudades, no según la forma del terreno. Tus ciudades y las ciudades donde está tu espía se ven en detalle, y una ciudad vecina unida directamente a la tuya solo muestra a su dueño, sus tropas y si hay un general. Lo que hay más allá queda cubierto hasta que envías un espía. Por eso una campaña lejana puede decidirse menos por reunir tropas que por saber primero qué hay más allá del camino.
 
-## Una colina se come el tiempo
+## Un movimiento largo cuesta una acción más
 
-Una colina no bloquea una ruta tanto como la alarga. Dos ciudades con una colina en medio pueden parecer cercanas, pero la ruta que de verdad las une se desvía hacia un lado. Mover tropas a una ciudad propia vecina cuesta una acción, y un movimiento más largo que pasa por una de tus ciudades cuesta dos. Así, una sola colina puede comerse una acción más. En un tablero donde las acciones son limitadas, esa diferencia vale tanto como un reconocimiento o una ronda de reclutamiento. Al planear una campaña, mira cuántas acciones usa junto a cuántos turnos tarda.
+Mover tropas a una ciudad tuya vecina cuesta una acción, y moverlas dos o tres casillas a través de tus ciudades cuesta dos. Un movimiento solo avanza por tu propio territorio; si hay una ciudad ajena en medio, no puedes moverte por ese camino. En un tablero con acciones limitadas, una acción vale lo que una mirada o un reclutamiento. Al planear una campaña, pon «cuántas acciones» junto a «cuántos turnos».
 
 ## Preguntas frecuentes
 
-### ¿Nunca puedo cruzar un río?
+### ¿No puedo cruzar un río o una montaña?
 
-Puedes cruzar donde se marca un vado. Solo tienes que saber dónde está, y el mapa decide dónde quedan los vados.
+Los ríos y montañas son dibujos del mapa y no bloquean ninguna ruta. Si puedes ir lo decide que haya una línea trazada entre las ciudades.
 
-### ¿Por qué una ciudad cercana toma el camino largo?
+### ¿Por qué no puedo ir directo a una ciudad cercana?
 
-Si una colina o el agua queda entre dos ciudades, la ruta real se desvía. Por muy cerca que parezcan, sin una línea dibujada no puedes ir por ahí.
+Si ninguna línea une las dos ciudades, no puedes ir por ahí. Tienes que rodear a través de otra ciudad unida por una línea.
 
-### ¿Puedo marchar sin explorar?
+### ¿Puedo marchar sin reconocimiento?
 
-Sí. Pero al cruzar la niebla avanzas sin saber qué espera. El costo de una mirada puede salvar una campaña entera.
+Puedes. Pero entrar en la niebla es ir sin saber qué espera allí. El costo de una mirada puede salvar toda una campaña.
 
-## Por último
+## Para terminar
 
-Marchar es mover tropas y leer el mapa a la vez. El río decide dónde cruzas; las colinas, cuánto rodeas. Comprobar las líneas que salen de tu ciudad, los vados y el camino de vuelta antes de salir basta para recortar movimientos inútiles.
+Una marcha mueve tropas y, a la vez, lee el mapa. Las líneas deciden a dónde puedes ir; el contacto decide lo que ves. Comprobar una vez, antes de salir, las líneas y rutas marítimas de tus ciudades y lo que hay más allá de la niebla basta para reducir los movimientos en vano.
 
 // Un turno dedicado a leer el terreno suele volver como varios turnos ahorrados.

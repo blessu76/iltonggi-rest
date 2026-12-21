@@ -5,13 +5,14 @@ slug: alliance-and-betrayal
 lang: pt
 translation_of: ko
 date: 2026-12-28
+copy_review: Iris 2026-12-22
 ---
 
 O cálculo mais difícil numa disputa de território é não lutar contra vários rivais ao mesmo tempo. Iltonggi tem a diplomacia para aliviar essa carga. Você pode oferecer tributo a um vizinho para ganhar boa vontade, e quando ela sobe o bastante pode formar uma aliança. Uma aliança é força, mas não é gratuita. Esta nota trata de como as alianças se formam e terminam, de como a coordenação ajuda e do que resta quando se rompe uma aliança. Os valores vêm do desenvolvimento e podem mudar.
 
 ## Do tributo à aliança
 
-O primeiro passo da diplomacia é o tributo. Ofereça tributo a um vizinho para ganhar boa vontade, e quando ela sobe o suficiente pode propor uma aliança. Em desenvolvimento, uma aliança custa cerca de duas rodadas de tributo. Você só pode manter aliança com um país por vez, e ela tem duração, então ao passar os turnos restantes surge um aviso de que terminou. Não é uma promessa eterna, mas uma mantida por um tempo fixado.
+O primeiro passo da diplomacia é o tributo. Ofereça tributo a um vizinho para ganhar boa vontade, e quando ela sobe o suficiente uma proposta de aliança é aceita. Em desenvolvimento, uma aliança custa cerca de duas rodadas de tributo. Você só pode manter aliança com um país por vez, e ela tem duração, então ao passar os turnos restantes surge um aviso de que terminou. Não é uma promessa eterna, mas uma mantida por um tempo fixado.
 
 ## Coordenação é bater juntos
 
@@ -19,7 +20,7 @@ O valor de uma aliança aparece na coordenação. Se um aliado atacou o mesmo pa
 
 ## O que romper deixa
 
-Você pode romper uma aliança você mesmo. Mas custa. A boa vontade com o velho aliado cai muito, e a boa vontade com outros países também cai. E um país que você traiu não pegará sua mão de novo. Uma promessa rompida uma vez fica na memória daquele país. Que uma promessa rompida não é gratuita, o jogo guarda como um preço assim.
+Você pode romper uma aliança você mesmo. Mas custa. A boa vontade com o velho aliado cai muito, e a boa vontade com outros países também cai. E todos os países relutam em pegar a mão de quem rompeu uma aliança. Cada rompimento torna mais difícil que propostas de aliança sejam aceitas, e o registro fica até o fim do tabuleiro. Que uma promessa rompida não é gratuita, o jogo guarda como um preço assim.
 
 ## Perguntas frequentes
 

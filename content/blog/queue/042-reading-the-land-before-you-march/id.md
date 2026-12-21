@@ -1,42 +1,43 @@
 ---
-title: Membaca tanah sebelum berbaris: sungai dan perbukitan
-description: Bagaimana sungai, perbukitan, dan jalur laut mengubah perjalanan di Iltonggi, dan apa yang dilihat di peta sebelum berangkat.
+title: Membaca tanah sebelum berbaris: garis dan jalur laut
+description: Bagaimana garis dan jalur laut yang menghubungkan kota menentukan barisan di Iltonggi, dan apa yang dilihat dulu di peta sebelum berangkat.
 slug: reading-the-land-before-you-march
 lang: id
 translation_of: ko
 date: 2026-12-25
+copy_review: Iris 2026-12-22
 ---
 
-Peta di Iltonggi bukan latar, melainkan aturan. Ke mana bisa pergi dan berapa langkah biayanya, di mana terlihat dan di mana tersembunyi, semua ditentukan bentuk tanahnya. Pasukan yang sama biayanya berbeda tergantung cara menyeberangi sungai, dan apakah menanjak bukit atau memutarinya. Tulisan ini tentang apa yang dilihat di peta sebelum berangkat, dan bagaimana sungai serta bukit mengubah biaya perjalanan. Angkanya dari tahap pengembangan dan bisa berubah.
+Di peta Iltonggi, yang menjadi aturan adalah garis yang menghubungkan satu kota dengan kota lain. Ke mana kita bisa pergi dan berapa aksi yang terpakai ditentukan oleh garis itu, dan apa yang terlihat serta apa yang tersembunyi ditentukan oleh seberapa dekat sebuah kota bersentuhan dengan kota kita. Sungai dan gunung yang tergambar di peta menunjukkan suasana tanahnya; keduanya bukan aturan yang menghalangi atau memperlambat jalur. Tulisan ini tentang apa yang dilihat dulu di peta sebelum berangkat. Angka-angkanya nilai pengembangan dan bisa berubah.
 
-## Tanah menentukan jalur
+## Garis menentukan jalur
 
-Kota terhubung lewat jalur darat di tempat bersentuhan, atau lewat jalur laut yang digambar peta. Dua kota yang tampak dekat bisa tak punya jalur sama sekali, dan dua yang tampak jauh bisa tersambung lurus lewat laut. Melihat garis pantai tak membuat kota jadi pelabuhan: garis pantai yang digambar dan sambungan sebenarnya adalah dua hal berbeda. Jadi sebelum menekan baris, periksa dulu garis mana yang keluar dari kota tempat kita berdiri.
+Kota-kota terhubung lewat jalan darat, atau lewat jalur laut yang digambar peta. Dua kota yang tampak dekat bisa saja tak punya jalan di antaranya, dan kota yang tampak jauh bisa dicapai langsung lewat laut. Melihat garis pantai tidak berarti ada jalur laut di sana. Garis pantai, sungai, dan gunung di latar berbeda dengan sambungan yang benar-benar digambar peta. Jadi sebelum menekan berbaris, periksa dulu ke mana garis membentang dari kota yang kita pegang. Serangan hanya bisa dilakukan ke kota tetangga yang tersambung langsung oleh garis.
 
-## Sungai itu pintu, bukan dinding
+## Yang terlihat ditentukan oleh persentuhan
 
-Sungai tidak memutus perjalanan. Di tempat peta menandai penyeberangan, kita bisa menyeberang. Persoalannya apakah kita tahu penyeberangannya. Di papan berkabut, kota yang kita miliki dan kota tempat mata-mata kita berada terlihat penuh, dan kota yang tersambung langsung dengan kota kita hanya memperlihatkan pemilik dan pasukannya. Penyeberangan di sebelah sana tetap tertutup sampai ada yang melihat atau mata-mata mengungkapnya. Jadi perjalanan yang menyentuh sungai bisa ditentukan bukan oleh mengumpulkan pasukan, melainkan oleh tahu di mana penyeberangannya.
+Kabut tersingkap menurut persentuhan dengan kota kita, bukan menurut bentuk tanah. Kota sendiri dan kota tempat mata-mata kita berada terlihat rinci, dan kota tetangga yang tersambung langsung dengan kota kita hanya memperlihatkan pemilik, pasukan, dan ada tidaknya jenderal. Yang lebih jauh tetap tertutup sampai kita mengirim mata-mata ke sana. Karena itu perjalanan jauh bisa lebih ditentukan oleh mengetahui dulu apa yang ada di balik jalan daripada oleh mengumpulkan pasukan.
 
-## Bukit memakan waktu
+## Perpindahan jauh memakai satu aksi lagi
 
-Bukit tidak begitu memblokir jalur melainkan memperpanjangnya. Dua kota yang dipisah bukit bisa tampak dekat, tetapi jalur yang benar-benar menghubungkannya berbelok ke samping. Memindah pasukan ke kota sendiri yang bersebelahan memakai satu aksi, dan perpindahan lebih jauh lewat salah satu kota sendiri memakai dua. Jadi satu bukit bisa memakan satu aksi lebih. Di papan yang aksinya terbatas, selisih itu bernilai sebesar satu pengintaian atau satu putaran perekrutan. Saat merencanakan perjalanan, lihat berapa aksi yang dipakai berdampingan dengan berapa giliran yang dibutuhkan.
+Memindahkan pasukan ke kota sendiri yang bertetangga memakai satu aksi, dan memindahkannya dua atau tiga petak lewat kota-kota sendiri memakai dua aksi. Perpindahan hanya bisa lewat wilayah sendiri, jadi bila ada kota milik pihak lain di tengah, kita tak bisa pindah lewat jalan itu. Di papan dengan aksi terbatas, satu aksi senilai satu kali melihat atau satu kali merekrut. Saat merencanakan perjalanan, taruh "berapa aksi" di samping "berapa giliran".
 
 ## Pertanyaan umum
 
-### Apakah sungai tak pernah bisa diseberangi?
+### Apakah sungai atau gunung tidak bisa dilewati?
 
-Bisa, di tempat penyeberangan ditandai. Kita hanya perlu tahu letaknya, dan peta yang menentukan di mana penyeberangannya.
+Sungai dan gunung adalah gambar di peta dan tidak menghalangi jalur. Bisa tidaknya pergi ditentukan oleh ada tidaknya garis di antara kota-kota itu.
 
-### Mengapa kota yang dekat malah jauh jalannya?
+### Mengapa kota yang dekat tidak bisa dituju langsung?
 
-Jika bukit atau air berada di antara dua kota, jalur sebenarnya berbelok. Sedekat apa pun tampaknya, tanpa garis yang digambar kita tak bisa lewat situ.
+Kalau tidak ada garis yang menghubungkan kedua kota, jalan itu tidak bisa dilalui. Kita harus memutar lewat kota lain yang tersambung garis.
 
-### Bisakah berbaris tanpa mengintai?
+### Bolehkah berbaris tanpa pengintaian?
 
-Bisa. Tetapi menembus kabut, kita maju tanpa tahu apa yang menunggu. Biaya sekali melihat bisa menyelamatkan satu perjalanan.
+Boleh. Tetapi masuk ke kabut berarti pergi tanpa tahu apa yang menunggu. Biaya sekali melihat bisa menyelamatkan satu perjalanan.
 
-## Terakhir
+## Akhirnya
 
-Berbaris adalah memindah pasukan sekaligus membaca peta. Sungai menentukan di mana menyeberang; bukit menentukan sejauh mana memutar. Memeriksa garis dari kota sendiri, penyeberangan, dan jalan pulang sebelum berangkat sudah cukup mengurangi gerakan sia-sia.
+Berbaris berarti memindahkan pasukan sekaligus membaca peta. Garis menentukan ke mana kita bisa pergi; persentuhan menentukan apa yang terlihat. Memeriksa sekali, sebelum berangkat, garis dan jalur laut dari kota kita serta apa yang ada di balik kabut sudah cukup untuk mengurangi perpindahan yang sia-sia.
 
 // Satu giliran untuk membaca tanah biasanya kembali sebagai beberapa giliran yang dihemat.

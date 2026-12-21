@@ -1,42 +1,43 @@
 ---
-title: Bagaimana jenderal tumbuh: fokus pada satu orang
-description: Bagaimana jenderal tumbuh di Iltonggi, dan mengapa fokus pada satu pemimpin di awal lebih baik daripada membagi pengalaman ke banyak orang.
+title: Bagaimana satu kartu jenderal tumbuh: fokus pada satu kartu dulu
+description: Bagaimana kartu jenderal tumbuh di Iltonggi, dan mengapa di awal lebih baik membesarkan satu kartu daripada membagi pengalaman ke banyak kartu.
 slug: growing-a-general
 lang: id
 translation_of: ko
 date: 2026-12-26
+copy_review: Iris 2026-12-22
 ---
 
-Di Iltonggi, pasukan adalah angka, tetapi yang menggerakkan angka itu adalah jenderal. Jenderal tidak kuat sejak awal. Berperang, bertahan, dan kadang mundur, seorang pemimpin tumbuh sedikit demi sedikit. Tulisan ini tentang urutan seorang jenderal tumbuh, dan mengapa di awal fokus pada satu orang lebih baik daripada membagi pengalaman rata ke banyak orang. Angkanya dari tahap pengembangan dan bisa berubah.
+Di Iltonggi pasukan adalah angka, tetapi yang menggerakkan angka itu adalah jenderal. Setiap jenderal di papan punya bonus serang dan bertahan yang tetap, dan tidak tumbuh di dalam satu pertandingan. Yang tumbuh dari pertandingan ke pertandingan adalah kartu jenderal. Tulisan ini tentang urutan tumbuhnya kartu jenderal, dan mengapa di awal lebih baik fokus pada satu kartu daripada membaginya ke beberapa. Angka-angkanya nilai pengembangan dan bisa berubah.
 
 ## Apa yang dilakukan jenderal
 
-Jenderal masuk ke perhitungan pertempuran dan pertahanan. Pasukan yang sama bisa mengakhiri pertarungan secara berbeda tergantung siapa yang memimpin. Kota yang punya jenderal juga menambah kekuatan pertahanannya. Jadi di mana kita menempatkan jenderal sama beratnya dengan di mana kita menempatkan pasukan. Kota tanpa jenderal lebih dekat ke satu garis di peta.
+Jenderal ikut dihitung dalam pertempuran dan pertahanan. Serangan yang dipimpin jenderal lebih kuat, dan kota yang dijaga jenderal bertahan lebih baik. Jadi di mana jenderal ditempatkan sama beratnya dengan di mana pasukan ditempatkan. Bila kota jatuh, jenderalnya mundur ke kota sendiri yang bertetangga, dan bila tak ada tempat mundur, ia gugur.
 
-## Pengalaman menumpuk di satu tempat
+## Pertumbuhan menumpuk di kartu
 
-Kekuatan jenderal berasal dari pertarungan yang dilalui pemimpin itu. Sebar pemimpin ke banyak kota dan masing-masing hanya melalui sedikit, sehingga tak ada yang tumbuh besar. Sebaliknya, pusatkan pertarungan pada satu pemimpin, dan orang itu berubah nyata. Papan itu pendek dan giliran terbatas, jadi membuat satu jenderal jelas kuat memberi hasil lebih tajam daripada menaikkan semua sedikit.
+Kita hanya membawa satu kartu jenderal ke tiap pertandingan dan menempatkannya sebagai raja atau jenderal. Pengalaman dihitung dari hasil pertandingan saat pertandingan berakhir. Kota yang direbut, pertempuran yang dipertahankan, ibu kota musuh yang ditaklukkan, dan penyatuan menjadi pengalaman, dan bila menumpuk, kartu naik level dan kemampuannya bisa ditambah. Kotak kartu punya dua slot secara bawaan. Bawa beberapa kartu bergantian dan masing-masing hanya tumbuh sedikit; bawa satu kartu terus dan kartu itu berubah nyata. Karena hanya satu kartu dipakai per pertandingan, membesarkan satu kartu dengan sungguh-sungguh dulu memberi hasil yang lebih jelas.
 
-## Kapan harus menyebar
+## Kapan membagi
 
-Fokus tidak selalu benar. Saat garis depan memanjang dan kota yang harus dijaga bertambah, satu jenderal tak sanggup menutup semuanya. Saat itulah besarkan pemimpin kedua di samping yang pertama, untuk membantu yang sudah tumbuh. Urutan itu penting. Pertama satu orang yang bisa diandalkan, lalu yang kedua untuk menopangnya. Pilih beberapa sejak awal dan tak satu pun kuat saat papan berakhir.
+Fokus tidak selalu benar. Tiap papan cocok dengan kartu yang berbeda, dan satu kartu sulit menanggung semua papan. Saat itu lebih baik membesarkan satu kartu yang sudah tumbuh bersama kartu kedua untuk papan lain. Urutannya penting: dulu satu kartu yang pasti, lalu satu lagi untuk menopangnya. Bila sejak awal bergantian memakai banyak kartu, lama sekali tak satu pun menjadi kuat.
 
 ## Pertanyaan umum
 
-### Bagaimana jenderal jadi lebih kuat?
+### Bagaimana jenderal menjadi lebih kuat?
 
-Dengan melalui pertarungan dan pertahanan yang dipimpin orang itu. Dibiarkan diam di kota mana pun, pemimpin tak tumbuh dengan baik.
+Bonus jenderal di papan sudah tetap. Yang tumbuh adalah kartu jenderal, yang menerima pengalaman dari hasil pertandingan saat pertandingan berakhir.
 
-### Mengapa fokus pada satu jenderal?
+### Mengapa fokus pada satu kartu?
 
-Karena papan itu pendek dan giliran terbatas. Membuat satu pemimpin jelas kuat memberi hasil lebih tajam daripada menaikkan beberapa sedikit.
+Karena hanya satu kartu yang bisa dibawa ke tiap pertandingan. Membesarkan satu kartu dengan sungguh-sungguh memberi hasil lebih jelas daripada menaikkan beberapa kartu sedikit-sedikit.
 
-### Tidak bolehkah membesarkan beberapa?
+### Bolehkah membesarkan beberapa kartu?
 
-Saat garis depan memanjang, sebaiknya begitu. Tetapi urutan yang baik adalah besarkan pemimpin pertama dulu, lalu yang kedua di sampingnya.
+Bila papan makin beragam, sebaiknya begitu. Tetapi urutannya lebih baik: kartu pertama dulu, lalu kartu kedua di sampingnya.
 
-## Terakhir
+## Akhirnya
 
-Jenderal adalah yang mengikat nama dan pengalaman pada pasukan. Angka yang sama bernilai berbeda tergantung siapa yang memimpinnya. Memusatkan beberapa pertarungan awal pada satu pemimpin sudah cukup untuk menyisakan, di akhir papan, satu orang yang bisa dipercaya untuk apa pun.
+Jenderal memberi nama pada pasukan, dan kartu jenderal membawa pengalaman dari satu pertandingan ke pertandingan berikutnya. Angka yang sama bernilai berbeda tergantung siapa yang memimpin. Memfokuskan beberapa pertandingan awal pada satu kartu sudah cukup untuk memiliki kartu yang bisa dipercaya di papan-papan berikutnya.
 
-// Membesarkan satu jenderal kembali sebagai menjaga banyak kota kelak.
+// Membesarkan satu kartu dengan sungguh-sungguh kembali kelak sebagai daya tahan di banyak papan.

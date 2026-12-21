@@ -1,42 +1,43 @@
 ---
-title: Ler o terreno antes de marchar: rios e colinas
-description: Como rios, colinas e rotas marítimas mudam uma marcha em Iltonggi, e o que olhar no mapa antes de partir.
+title: Ler o terreno antes de marchar: linhas e rotas marítimas
+description: Como as linhas e as rotas marítimas que ligam as cidades decidem uma marcha em Iltonggi, e o que olhar primeiro no mapa antes de partir.
 slug: reading-the-land-before-you-march
 lang: pt
 translation_of: ko
 date: 2026-12-25
+copy_review: Iris 2026-12-22
 ---
 
-O mapa de Iltonggi não é um fundo, é o regulamento. Aonde você pode ir e quantos passos custa, onde é visto e onde se esconde, é a forma do terreno que decide. O mesmo exército custa diferente conforme você cruza um rio, e conforme sobe uma colina ou a contorna. Esta nota trata do que olhar no mapa antes de partir e de como rios e colinas mudam o custo de uma marcha. Os valores vêm do desenvolvimento e podem mudar.
+No mapa de Iltonggi, a regra é a linha que liga uma cidade a outra. Aonde você pode ir e quantas ações custa, são essas linhas que decidem, e o que você vê e o que fica escondido depende de quanto uma cidade toca as suas. Os rios e montanhas desenhados no mapa mostram o clima do terreno; não são regras que bloqueiam ou atrasam uma rota. Esta nota trata do que olhar primeiro no mapa antes de partir. Os valores vêm do desenvolvimento e podem mudar.
 
-## O terreno decide a rota
+## As linhas decidem a rota
 
-As cidades se ligam por rotas terrestres onde se tocam, ou por rotas marítimas que o mapa desenha. Duas cidades que parecem próximas podem não ter rota alguma, e duas que parecem distantes podem se ligar em linha reta pelo mar. Ver uma costa não faz de uma cidade um porto: a linha de costa desenhada e as ligações reais são coisas distintas. Então, antes de tocar para marchar, confira quais linhas saem da cidade onde você está.
+As cidades se ligam por caminhos de terra ou por rotas marítimas que o mapa desenha. Duas cidades que parecem próximas podem não ter caminho entre si, e uma que parece distante pode ser alcançada direto pelo mar. Ver uma costa não significa que ali haja uma rota marítima. As costas, rios e montanhas do fundo são diferentes das ligações que o mapa realmente traça. Por isso, antes de tocar para marchar, confira primeiro para onde saem linhas da cidade que você tem. Você só pode atacar uma cidade vizinha ligada à sua diretamente por uma linha.
 
-## Um rio é uma porta, não um muro
+## O que você vê depende do contato
 
-Um rio não corta a marcha. Onde o mapa marca uma passagem, você pode cruzar. A questão é se você conhece a passagem. Num tabuleiro com névoa, as cidades que você tem e aquelas onde está seu espião são vistas por inteiro, e uma cidade ligada diretamente à sua mostra apenas o dono e as tropas. Uma passagem mais além fica coberta até alguém olhar ou o espião revelar. Por isso uma campanha junto a um rio se decide menos por juntar tropas do que por saber onde está a passagem.
+A névoa se dissipa pelo contato com as suas cidades, não pela forma do terreno. Suas cidades e as cidades onde está seu espião são vistas em detalhe, e uma cidade vizinha ligada diretamente à sua mostra apenas o dono, as tropas e se há um general. O que fica além permanece coberto até você enviar um espião. Por isso uma campanha distante pode ser decidida menos por reunir tropas do que por saber primeiro o que há além do caminho.
 
-## Uma colina come o tempo
+## Um movimento longo custa uma ação a mais
 
-Uma colina não bloqueia tanto uma rota quanto a alonga. Duas cidades com uma colina no meio podem parecer próximas, mas a rota que de fato as liga desvia para o lado. Mover tropas para uma cidade sua vizinha custa uma ação, e um movimento mais longo que passa por uma de suas cidades custa duas. Assim, uma só colina pode comer uma ação a mais. Num tabuleiro onde as ações são limitadas, essa diferença vale tanto quanto um reconhecimento ou uma rodada de recrutamento. Ao planejar uma campanha, veja quantas ações ela usa junto de quantos turnos leva.
+Mover tropas para uma cidade sua vizinha custa uma ação, e movê-las duas ou três casas passando por suas cidades custa duas. Um movimento só segue pelo seu próprio território; se houver uma cidade alheia no meio, você não pode mover por esse caminho. Num tabuleiro com ações limitadas, uma ação vale um olhar ou um recrutamento. Ao planejar uma campanha, ponha "quantas ações" ao lado de "quantos turnos".
 
 ## Perguntas frequentes
 
-### Nunca posso cruzar um rio?
+### Não posso atravessar um rio ou uma montanha?
 
-Você pode cruzar onde há uma passagem marcada. Só precisa saber onde ela está, e o mapa decide onde ficam as passagens.
+Rios e montanhas são desenhos do mapa e não bloqueiam nenhuma rota. Se você pode ir depende de haver uma linha traçada entre as cidades.
 
-### Por que uma cidade próxima toma o caminho longo?
+### Por que não posso ir direto a uma cidade próxima?
 
-Se uma colina ou a água fica entre duas cidades, a rota real desvia. Por mais próximas que pareçam, sem uma linha desenhada você não passa por ali.
+Se nenhuma linha liga as duas cidades, você não pode ir por ali. É preciso contornar por outra cidade ligada por uma linha.
 
-### Posso marchar sem explorar?
+### Posso marchar sem reconhecimento?
 
-Pode. Mas ao cruzar a névoa você avança sem saber o que espera. O custo de um olhar pode salvar uma campanha inteira.
+Pode. Mas entrar na névoa é ir sem saber o que espera lá. O custo de um olhar pode salvar uma campanha inteira.
 
 ## Por fim
 
-Marchar é mover tropas e ler o mapa ao mesmo tempo. O rio decide onde você cruza; as colinas, quanto você contorna. Conferir as linhas que saem da sua cidade, as passagens e o caminho de volta antes de partir já basta para cortar movimentos inúteis.
+Uma marcha move tropas e, ao mesmo tempo, lê o mapa. As linhas decidem aonde você pode ir; o contato decide o que você vê. Conferir uma vez, antes de partir, as linhas e rotas marítimas das suas cidades e o que há além da névoa já basta para reduzir movimentos em vão.
 
 // Um turno gasto lendo o terreno costuma voltar como vários turnos poupados.

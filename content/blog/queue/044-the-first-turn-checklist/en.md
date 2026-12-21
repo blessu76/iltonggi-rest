@@ -4,6 +4,7 @@ description: What to look at on a first turn in Iltonggi and in what order, and 
 slug: the-first-turn-checklist
 lang: en
 date: 2026-12-27
+copy_review: Iris 2026-12-22
 ---
 
 The first turn is the most important turn on the board. Nothing is decided yet, and what you do first here reshapes the next ten turns. The first board in Iltonggi is kept short at 20 turns, and the first two rounds are safe from attack. This note is about how to use that brief slack, and what to look at on a first turn in what order. Values come from development and may change.
@@ -14,11 +15,11 @@ The first thing to do on a first turn is not to hurry. The first two rounds are 
 
 ## Gather troops
 
-In Iltonggi, troops do not grow on their own each turn. Including the capital, troops grow only through recruitment. The number drawn at once is larger the more populous, the better-liked, and the more developed the town, so recruiting at a big city is more efficient. A first-turn recruitment is cheaper than many later ones. Stacking troops while it is safe leaves you more options once it turns dangerous.
+In Iltonggi, troops do not grow on their own each turn. Including the capital, troops grow only through recruitment. The number drawn at once is larger the more populous, the better-liked, and the more developed the town, so recruiting at a big city is more efficient. Towns start with their population full, so the earlier you recruit, the more you draw at once. Stacking troops while it is safe leaves you more options once it turns dangerous.
 
 ## Look around
 
-The third step is scouting. On a board with fog, your own towns and the town your spy is in are seen in full, and a town joined directly to yours shows only its owner and the troops on it. Beyond that it is covered. One look costs one action and a little risk, but that one look can save a whole campaign. Knowing who your neighbours are on the first turn makes it clear where to aim first.
+The third step is scouting. In the fog, your own towns and the town your spy is in are seen in full, and a town joined directly to yours shows only its owner, its troops, and whether a general is there. Beyond that it is covered. A spy must first be trained for a little gold, and training takes one action and a couple of turns. Once trained, sending it costs one more action, with a small risk of being caught. So start training on the first turn, and the spy can go out just as the two safe rounds end. That one look can save a whole campaign, and knowing what lies past your neighbours makes it clear where to aim first.
 
 ## FAQ
 
@@ -32,7 +33,7 @@ Troops grow only through recruitment, the capital included. The more populous, b
 
 ### Is scouting required?
 
-Not required, but advised. The cost of one look can save a whole campaign.
+Not required, but advised. Training a spy takes a couple of turns, so it is good to start it on the first turn.
 
 ## Finally
 

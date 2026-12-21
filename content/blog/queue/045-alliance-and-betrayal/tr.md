@@ -5,13 +5,14 @@ slug: alliance-and-betrayal
 lang: tr
 translation_of: ko
 date: 2026-12-28
+copy_review: Iris 2026-12-22
 ---
 
 Bir toprak kapma oyununda en zor hesap, birkaç rakiple aynı anda savaşmamaktır. Iltonggi'de bu yükü hafifleten diplomasi var. Bir komşuya haraç sunup iyi niyet biriktirebilirsin ve yeterince yükselince ittifak kurabilirsin. İttifak güçtür, ama bedava değildir. Bu not, ittifakların nasıl kurulup bittiği, eşgüdümün nasıl yardımcı olduğu ve ittifak bozulunca geriye ne kaldığı üzerinedir. Değerler geliştirme aşamasındandır ve değişebilir.
 
 ## Haraçtan ittifaka
 
-Diplomasinin ilk adımı haraçtır. Bir komşuya iyi niyet biriktirmek için haraç sun; yeterince yükselince ittifak önerebilirsin. Geliştirmede bir ittifak yaklaşık iki tur haraç ister. Bir ittifakı aynı anda yalnızca bir ülkeyle tutabilirsin ve bir süresi vardır, kalan turlar geçince bittiğine dair bir haber çıkar. Sonsuz bir söz değil, belirli bir süre tutulan bir sözdür.
+Diplomasinin ilk adımı haraçtır. Bir komşuya iyi niyet biriktirmek için haraç sun; yeterince yükselince ittifak önerin kabul edilir. Geliştirmede bir ittifak yaklaşık iki tur haraç ister. Bir ittifakı aynı anda yalnızca bir ülkeyle tutabilirsin ve bir süresi vardır, kalan turlar geçince bittiğine dair bir haber çıkar. Sonsuz bir söz değil, belirli bir süre tutulan bir sözdür.
 
 ## Eşgüdüm birlikte kapı çalmaktır
 
@@ -19,7 +20,7 @@ Bir ittifakın değeri eşgüdümde görünür. Bir müttefik son tur içinde ay
 
 ## Bozmanın bıraktığı
 
-İttifakı kendin bozabilirsin. Ama bedeli var. Eski müttefikle iyi niyet çok düşer, diğer ülkelerle iyi niyet de düşer. Ve ihanet ettiğin bir ülke elini bir daha tutmaz. Bir kez kırılan söz o ülkenin belleğinde kalır. Kırılan sözün bedava olmadığını oyun böyle bir bedel olarak saklar.
+İttifakı kendin bozabilirsin. Ama bedeli var. Eski müttefikle iyi niyet çok düşer, diğer ülkelerle iyi niyet de düşer. Ve bütün ülkeler, bir ittifakı bozanın elini tutmaya isteksiz olur. Her bozma, ittifak önerilerinin kabul edilmesini zorlaştırır ve bu kayıt tahta bitene kadar kalır. Kırılan sözün bedava olmadığını oyun böyle bir bedel olarak saklar.
 
 ## Sık sorulan sorular
 

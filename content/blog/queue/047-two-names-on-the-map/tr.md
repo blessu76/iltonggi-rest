@@ -1,46 +1,47 @@
 ---
-title: Haritada iki ad, eskisi ve şimdiki
-description: Iltonggi haritasındaki her kasaba iki ad taşır. Eski adın ne kadarı korunur ve bugünün okurunun bildiği ad yanına nasıl konur.
+title: Haritada iki ad: neden yalnızca eskisi orada
+description: Iltonggi haritasındaki şehir adları kendi çağlarının adlarıdır. Bugünkü yer adlarının neden yanlarına yazılmadığı ve adların her dile nasıl aktarıldığı.
 slug: two-names-on-the-map
 lang: tr
 translation_of: ko
 date: 2026-12-30
+copy_review: Iris 2026-12-22
 ---
 
-Üç Krallık döneminin haritasını çizin, ad sorunu hemen gelir. İnsanların o zaman bir yere ne dediği ile bizim bugün o toprağa ne dediğimiz aynı değildir. Iltonggi ikisi arasında seçim yapmaz; her kasabaya iki ad koyar. Eski ad ve şimdiki ad. Bu not, ikisinin kullanımının nasıl bölündüğü üzerinedir. Değerler geliştirme aşamasındandır ve değişebilir.
+Üç Krallık'ın haritasını çizerken ad sorunu hemen çıkar. O zaman insanların kullandığı adlar, bugün aynı topraklar için kullandığımız adlardan farklıdır. Iltonggi haritasında her şehir yalnızca bir ad taşır, kendi çağının adını: Gungnae, Hanseong, Pyeongyang. Bu not, eski adları neden seçtiğimizi, bugünkü adların nasıl ele alındığını ve adların her dile nasıl aktarıldığını kayda geçiriyor. Adların yazımı geliştirme aşamasındadır ve değişebilir.
 
-## Eski ad tahtanın dönemini tutar
+## Eski adlar tahtanın çağını tutar
 
-Eski ad, bir tahtanın ne zaman geçtiğini tutar. Dördüncü yüzyıl tahtası ile altıncı yüzyıl tahtası aynı toprağı farklı sahiplerle kaplar. Kasaba adları olduğu gibi kalırsa, bugün başka bir ülkenin toprağı olan bir yer, o zamanki adıyla anılabilir. Yani eski ad süs değil, dönemi çivileyen bir işarettir. Ne var ki her eski ad kalmaz. Birçok yerin kaydı kalmamıştır.
+Eski bir ad, tahtanın ne zaman geçtiğini tutar. Dördüncü yüzyıldan bir tahta ile altıncı yüzyıldan bir tahta, aynı toprak üzerinde bile farklı sahiplere sahiptir. Bir şehri o zamanki adıyla anmak, bugün başka bir ülkeye ait yerleri bile o çağın gözüyle görmeyi sağlar. Bu yüzden eski bir ad süs değil, çağı tutan bir işarettir.
 
-## Şimdiki ad bugünün okuru içindir
+## Bugünkü adlar haritada yazılı değil
 
-Yalnızca eski adlarla, bugün yaşayan biri bir yerin nerede olduğunu pek bilemez. Bu yüzden şimdiki ad yanına konur. Şimdiki ad bir yol göstericidir. Kasabanın haritada aşağı yukarı nerede olduğunu ve bugünün hangi bölgesine denk geldiğini söyler. Eski adı bilmeyen, şimdikinden tahmin edebilir; şimdikini bilmeyen de eski adla o dönemin diline rastlar.
+Yalnızca eski adlarla, bugün yaşayan biri bir yerin nerede olduğunu kestirmekte zorlanır. Yine de bugünkü adları haritaya yazmıyoruz. Küçük bir ekranda yan yana iki ad haritayı kalabalıklaştırır ve bir ad ötekini kolayca örter. Bunun yerine şehirler aşağı yukarı gerçek yerlerine yerleştirildi; böylece Kore Yarımadası'nın biçimini bilen biri bir şehrin nerede olduğunu tahmin edebilir. Bugünkü adların nasıl ekleneceği henüz kararlaştırılmadı.
 
-## İkisi nasıl bölünür
+## Adlar her dile nasıl aktarılır
 
-İki adı eşit tartmak haritayı gürültülü yapar. Bu yüzden büyük gösterilen ad ile yanına küçük konan ad ayrılır. Tahtanın döneminin öne çıktığı yerde eski ad durur; yol bulmanın öne çıktığı yerde şimdiki ad. Hangisinin öne çıktığı, adın nerede kullanıldığına bağlıdır. Kural birdir: bir ad diğerini silmesin.
+Korece dışında bir dilde oynadığında krallıkların, kralların ve şehirlerin adları gösterim için o dile aktarılır. Japonca ve Çince bunları kanjiyle yazar (Gungnae için 国内城), öteki diller ise Korece Gözden Geçirilmiş Romanizasyon'a göre Latin harfleriyle yazar (Gungnae, Hanseong). Saklanan adlar Korece kalır ve yalnızca ekranda değişir. Bu ad tablosu, ana dili konuşanların incelemesinden önceki bir taslaktır.
 
-## Bir adı doğrulamak
+## Adları doğrulamak
 
-Eski bir ada yalnızca eski olduğu için güvenilmez. Kayıt eskidikçe adın yazılışları çoğalır ve bazen hangisinin o döneme ait olduğu tartışılır. Bu yüzden ad eklenmeden önce kaynağı doğrulanır ve kesin olmayan kesin değil diye işaretlenir. Tek bir yanlış ad bütün tahtanın dönemini sarsar. Bu doğrulama henüz bitmedi.
+Her eski ad güvenilir değildir. Kayıt ne kadar eskiyse bir adın o kadar çok biçimi olur ve bazen hangisinin o çağa ait olduğu tartışılır. Bu yüzden bir adı koymadan önce kaynakları doğruluyoruz. Yanlış bir ad, bütün tahtanın çağını sarsar. Bu doğrulama henüz bitmedi.
 
 ## Sık sorulan sorular
 
-### Neden tek bir ad belirlemiyoruz?
+### Bugünkü adlar neden yanına yazılmıyor?
 
-Birini seçin, diğeri kaybolur. Eski adı seçin, bugünün okuru yolunu kaybeder; şimdikini seçin, tahtanın dönemi bulanır. Bu yüzden ikisi de tutulur.
+Küçük bir ekranda yan yana iki ad haritayı okumayı zorlaştırır. Önce tahtanın çağını tutan eski adı koyduk; bugünkü adların nasıl ekleneceğini hâlâ düşünüyoruz.
 
-### Eski adı olmayan bir kasaba ne olacak?
+### Adlar başka dillerde nasıl görünür?
 
-Kaydı olmayan yer şimdiki adıyla kalır ve doğrulanırsa bir eski ad kazanır. Eksik bir ad uydurulmaz.
+Japonca ve Çincede kanjiyle, öteki dillerde Korece Gözden Geçirilmiş Romanizasyon'a göre Latin harfleriyle görünür. Ana dili konuşanların incelemesinden önceki bir taslaktır.
 
-### İki ad da doğru mu?
+### Bütün eski adlar kesin mi?
 
-Eski ad kendi döneminin kayıtlarına, şimdiki ad bugünün kullanımına uyar. Ölçütler farklıdır, yani ikisi de doğru olabilir.
+Hayır. Bazı adlar kayıttan kayda farklı yazılır, bu yüzden kaynak doğrulaması sürüyor.
 
 ## Son olarak
 
-Haritadaki bir ad bir toprağa işaret eder ve aynı zamanda o toprağın hangi dönemin gözüyle görüldüğünü belirler. Iltonggi her kasabaya iki ad koyar ki dönem korunsun ve bugünün okuru yolunu kaybetmesin.
+Haritadaki bir ad bir yeri gösterir ve aynı zamanda o yerin hangi çağın gözüyle görüleceğini belirler. Iltonggi tahtanın çağını tutmak için haritaya eski adlar koyuyor. Bugünün okurunun yolunu kaybetmemesini sağlamak ise hâlâ yapılacak bir ödev.
 
-// Bir adı korumak için yanına bir başka ad koymak gerekir.
+// Bir ad seçmek, o toprağı hangi çağdan göreceğini seçmektir.

@@ -5,13 +5,14 @@ slug: alliance-and-betrayal
 lang: fr
 translation_of: ko
 date: 2026-12-28
+copy_review: Iris 2026-12-22
 ---
 
 Le calcul le plus difficile dans un jeu de conquête est de ne pas combattre plusieurs rivaux à la fois. Iltonggi dispose de la diplomatie pour alléger cette charge. Tu peux offrir un tribut à un voisin pour gagner sa bienveillance, et quand elle monte assez tu peux former une alliance. Une alliance est une force, mais elle n'est pas gratuite. Cette note porte sur la façon dont les alliances se forment et se terminent, sur l'aide qu'apporte la coordination, et sur ce qui reste quand on rompt une alliance. Les valeurs viennent du développement et peuvent changer.
 
 ## Du tribut à l'alliance
 
-Le premier pas de la diplomatie est le tribut. Offre un tribut à un voisin pour gagner sa bienveillance, et quand elle monte suffisamment tu peux proposer une alliance. En développement, une alliance demande environ deux tours de tribut. Tu ne peux en tenir qu'avec un seul pays à la fois, et elle a une durée : passé les tours restants, un message annonce qu'elle a pris fin. Ce n'est pas une promesse éternelle, mais une promesse tenue un temps fixé.
+Le premier pas de la diplomatie est le tribut. Offre un tribut à un voisin pour gagner sa bienveillance, et quand elle monte suffisamment une proposition d'alliance est acceptée. En développement, une alliance demande environ deux tours de tribut. Tu ne peux en tenir qu'avec un seul pays à la fois, et elle a une durée : passé les tours restants, un message annonce qu'elle a pris fin. Ce n'est pas une promesse éternelle, mais une promesse tenue un temps fixé.
 
 ## La coordination, c'est frapper ensemble
 
@@ -19,7 +20,7 @@ La valeur d'une alliance se voit dans la coordination. Si un allié a attaqué l
 
 ## Ce que la rupture laisse
 
-Tu peux rompre une alliance toi-même. Mais cela coûte. La bienveillance du vieil allié chute fortement, et celle des autres pays baisse aussi. Et un pays que tu as trahi ne reprendra pas ta main. Une promesse rompue une fois reste dans la mémoire de ce pays. Qu'une promesse rompue n'est pas gratuite, le jeu le garde comme un prix, ainsi.
+Tu peux rompre une alliance toi-même. Mais cela coûte. La bienveillance du vieil allié chute fortement, et celle des autres pays baisse aussi. Et tous les pays hésitent à reprendre la main de qui a rompu une alliance. Chaque rupture rend plus difficile l'acceptation des propositions d'alliance, et la trace reste jusqu'à la fin du plateau. Qu'une promesse rompue n'est pas gratuite, le jeu le garde comme un prix, ainsi.
 
 ## Questions fréquentes
 

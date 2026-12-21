@@ -211,24 +211,31 @@ class Blog(unittest.TestCase):
         finally:
             shutil.rmtree(tmp)
 
-    def test_settings_waits_for_missing_translations(self):
-        """A draft whose th/tr/zh-Hant files are missing is skipped by the publisher, not a hard error (2026-12-22)."""
+    def test_settings_waits_for_missing_translations_and_reviews(self):
         with tempfile.TemporaryDirectory() as tmp:
             slug = "finding-your-way-around-settings"
             queue = Path(tmp) / "content" / "blog" / "queue"
             folder = "029-" + slug
-            post = write_post(queue, folder, slug, langs=blog.LEGACY_LANGS)
-            original = {p.name: p.read_bytes() for p in post.iterdir()}
-            args = ["--root", tmp, "--no-git", "--at", "2026-12-03T13:00:00+09:00"]
-            for mode in (["--dry-run"], []):
-                output = io.StringIO()
-                with redirect_stderr(output):
-                    self.assertEqual(pb.main(args + mode), pb.NO_PUBLISHABLE_RC)
-                for lang in blog.EXTRA_LANGS:
-                    self.assertIn(lang + ".md", output.getvalue())
-                self.assertIn(": missing", output.getvalue())
-                self.assertEqual({p.name: p.read_bytes() for p in post.iterdir()}, original)
-                self.assertFalse((queue.parent / "posts").exists())
+            for missing_files in (True, False):
+                with self.subTest(missing_files=missing_files):
+                    if missing_files:
+                        post = write_post(queue, folder, slug, langs=blog.LEGACY_LANGS)
+                    else:
+                        post = write_post(queue, folder, slug, langs=blog.EXTRA_LANGS)
+                        for lang in blog.EXTRA_LANGS:
+                            path = post / (lang + ".md")
+                            path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", ""), encoding="utf-8")
+                    original = {p.name: p.read_bytes() for p in post.iterdir()}
+                    args = ["--root", tmp, "--no-git", "--at", "2026-12-03T13:00:00+09:00"]
+                    for mode in (["--dry-run"], []):
+                        output = io.StringIO()
+                        with redirect_stderr(output):
+                            self.assertEqual(pb.main(args + mode), pb.NO_PUBLISHABLE_RC)
+                        for lang in blog.EXTRA_LANGS:
+                            self.assertIn(lang + ".md", output.getvalue())
+                        self.assertIn(": missing" if missing_files else "missing `copy_review`", output.getvalue())
+                        self.assertEqual({p.name: p.read_bytes() for p in post.iterdir()}, original)
+                        self.assertFalse((queue.parent / "posts").exists())
 
     def test_publish_refuses_unreviewed_languages(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -238,13 +245,13 @@ class Blog(unittest.TestCase):
                 path = post / (lang + ".md")
                 path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", replacement), encoding="utf-8")
             write_post(queue, "002-second", "second")
-            with self.assertRaisesRegex(blog.BlogError, r"ko\.md: missing `copy_review`.*zh-Hant\.md: missing `copy_review`"):
+            with self.assertRaisesRegex(blog.BlogError, r"missing `copy_review` \(need `<name> YYYY-MM-DD`\): ko\.md, zh-Hant\.md"):
                 pb.validate(post, "first", tmp)
             args = ["--root", tmp, "--no-git", "--at", "2026-11-27T13:00:00+09:00"]
             # A --slug run only looks at that post: it is unpublishable, so the walk fails (never a silent skip).
             self.assertEqual(pb.main(args + ["--dry-run", "--slug", "first"]), pb.NO_PUBLISHABLE_RC)
             self.assertEqual(pb.main(args + ["--slug", "first", "--force"]), pb.NO_PUBLISHABLE_RC)
-            # Without --slug the unreviewed head does not block the reviewed post behind it.
+            # Without --slug the unfinished head does not block the reviewed post behind it.
             self.assertEqual(pb.main(args + ["--no-skips"]), pb.NO_PUBLISHABLE_RC)  # --no-skips: a skipped post is a failure
             self.assertEqual(pb.main(args), 0)
             self.assertTrue(post.is_dir())
@@ -329,17 +336,17 @@ class Blog(unittest.TestCase):
             self.assertFalse(blog.copy_review_ok({"copy_review": bad}), bad)
         with tempfile.TemporaryDirectory() as tmp:
             q = Path(tmp) / "content" / "blog" / "queue"
-            post = write_post(q, "030-pending", "pending")                  # complete draft, copy_review replaced below
+            post = write_post(q, "030-pending", "pending")
             (post / "th.md").write_text(
-                (post / "th.md").read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", ""),
+                (post / "th.md").read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", "copy_review: 검수 대기\n"),
                 encoding="utf-8")
             write_post(q, "031-ready", "ready")
             err = io.StringIO()
             with redirect_stderr(err):
                 rc = pb.main(["--root", tmp, "--no-git", "--at", "2026-12-06T13:00:00+09:00"])
-            self.assertEqual(rc, 0)                                           # the unreviewed draft is skipped, not fatal
+            self.assertEqual(rc, 0)                                           # the placeholder post is skipped, not fatal
             self.assertIn("skipping 030-pending", err.getvalue())
-            self.assertIn("copy_review", err.getvalue())
+            self.assertIn("missing `copy_review`", err.getvalue())
             self.assertTrue(post.is_dir())
             self.assertTrue((q.parent / "posts" / "ready" / "en.md").is_file())
             self.assertFalse((q.parent / "posts" / "pending").exists())
@@ -517,37 +524,21 @@ class SkippedState(unittest.TestCase):
         self.assertNotIn("ops", p.parts)                                    # never inside the repo tree
         self.assertEqual(p, Path.home() / ".ipe" / "queue" / "iltonggi" / "blog-skipped.txt")
 
-    def test_queue_without_copy_review_is_a_draft_not_an_error(self):
-        """A queued post with no `copy_review` (review note pending) is a draft: the lint and publisher only warn/skip.
-
-        The web repo (2026-12-22) queues drafts whose copy_review is added by the reviewer before publish, so a missing
-        review note on a complete draft must not red the lint; the publisher still skips it (not publishable yet), and a
-        real structure error in the same draft must still fail the lint.
-        """
-        self.assertFalse(blog.copy_review_ok({"copy_review": ""}))
+    def test_lint_flags_translation_missing_head_as_skip_not_publishable(self):
+        """W1: a head missing its th/tr/zh-Hant files must not be reported publishable; a complete post behind it is."""
         with tempfile.TemporaryDirectory() as tmp:
             q = Path(tmp) / "content" / "blog" / "queue"
-            post = write_post(q, "042-draft", "draft")
-            for lang in blog.LANGS:
-                path = post / (lang + ".md")
-                path.write_text(path.read_text(encoding="utf-8").replace("copy_review: iris 2026-10-29\n", ""), encoding="utf-8")
-            files = blog.check_post_files(post, "draft", published=False, allow_incomplete_queue=True)
-            self.assertEqual(len(files), len(blog.LANGS))                  # the draft allowance lets a review note be missing
-            with patch.object(blog, "BLOG", q.parent):
-                out, err = io.StringIO(), io.StringIO()
-                with redirect_stdout(out), redirect_stderr(err):
-                    self.assertEqual(blog.main(), 0)                       # a draft without review is not a lint failure
-            self.assertIn("ok  queue/042-draft", out.getvalue())
-            self.assertIn("no publishable post", out.getvalue())           # but the publisher would skip it
-            # A real structure error (slug mismatch) in that same draft must still fail the lint.
-            bad = post / "th.md"
-            bad.write_text(bad.read_text(encoding="utf-8").replace("slug: draft\n", "slug: other\n"), encoding="utf-8")
+            write_post(q, "029-head", "head", langs=blog.LEGACY_LANGS)      # missing th/tr/zh-Hant
+            write_post(q, "030-next", "next")
             with patch.object(blog, "BLOG", q.parent):
                 out = io.StringIO()
                 with redirect_stdout(out):
-                    self.assertEqual(blog.main(), 1)
-            self.assertIn("BAD queue/042-draft", out.getvalue())
-            self.assertIn("th.md: slug 'other' != folder slug 'draft'", out.getvalue())
+                    self.assertEqual(blog.main(), 0)
+            text = out.getvalue()
+            self.assertIn("029-head would be skipped", text)
+            self.assertIn("missing", text)
+            self.assertIn("030-next is publishable", text)
+            self.assertNotIn("029-head is publishable", text)
 
     def test_skip_state_out_of_repo_git_regression(self):
         """C1: two real ticks over a local bare remote. day1 skips a queued post and must leave NO skip file in the repo

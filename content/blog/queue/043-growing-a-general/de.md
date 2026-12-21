@@ -1,42 +1,43 @@
 ---
-title: Wie ein General wächst: warum nur einer zählt
-description: Wie ein General in Iltonggi wächst, und warum es früh besser ist, sich auf einen Anführer zu stützen, als Erfahrung auf viele zu verteilen.
+title: Wie eine Generalskarte wächst: warum zuerst nur eine zählt
+description: Wie Generalskarten in Iltonggi wachsen und warum es früh besser ist, eine Karte aufzubauen, als Erfahrung auf viele zu verteilen.
 slug: growing-a-general
 lang: de
 translation_of: ko
 date: 2026-12-26
+copy_review: Iris 2026-12-22
 ---
 
-In Iltonggi sind Truppen eine Zahl, doch es ist ein General, der diese Zahl bewegt. Ein General ist nicht von Anfang an stark. Kämpfend, haltend und manchmal weichend wächst ein Anführer Stück für Stück. Diese Notiz handelt von der Reihenfolge, in der ein General wächst, und davon, warum es früh besser ist, sich auf einen zu stützen, als Erfahrung gleichmäßig auf viele zu verteilen. Die Werte stammen aus der Entwicklung und können sich ändern.
+In Iltonggi sind Truppen eine Zahl, doch was diese Zahl bewegt, ist ein General. Jeder General auf einem Brett hat feste Angriffs- und Verteidigungsboni und wächst innerhalb einer Partie nicht. Was über Partien hinweg wächst, ist die Generalskarte. Diese Notiz handelt davon, in welcher Reihenfolge eine Generalskarte wächst und warum es früh besser ist, sich auf eine Karte zu stützen, als auf viele zu verteilen. Die Werte stammen aus der Entwicklung und können sich ändern.
 
 ## Was ein General tut
 
-Ein General geht in die Berechnung von Schlacht und Verteidigung ein. Dieselben Truppen können einen Kampf je nach Anführer anders beenden. Eine Stadt mit General verleiht auch ihrer Verteidigung Stärke. Wo du einen General aufstellst, wiegt also so viel wie die Frage, wo du Truppen aufstellst. Eine Stadt ohne General ist eher eine einzelne Linie auf der Karte.
+Generäle zählen in Kampf und Verteidigung. Ein Angriff unter einem General trifft härter, und eine Stadt mit einem General hält besser. Wo du einen General aufstellst, wiegt daher so viel wie, wo du Truppen aufstellst. Fällt eine Stadt, zieht sich ihr General in eine benachbarte eigene Stadt zurück, und ohne Rückzugsort fällt er.
 
-## Erfahrung sammelt sich an einem Ort
+## Wachstum sammelt sich auf der Karte
 
-Die Stärke eines Generals kommt aus den Kämpfen, die dieser Anführer durchgemacht hat. Verteilst du Anführer auf viele Städte, macht jeder nur ein wenig durch, und keiner wächst groß. Bündelst du die Kämpfe dagegen auf einen Anführer, verändert sich dieser sichtbar. Ein Brett ist kurz und die Züge sind begrenzt, also gibt ein klar starker General ein schärferes Ergebnis als alle ein wenig zu heben.
+Du nimmst nur eine Generalskarte in eine Partie mit und setzt sie als König oder als General ein. Die Erfahrung wird am Ende der Partie aus ihren Ergebnissen abgerechnet. Eroberte Städte, gehaltene Kämpfe, eingenommene feindliche Hauptstädte und die Einigung werden zu Erfahrung, und sammelt sie sich an, steigt die Karte im Level und du kannst ihre Werte erhöhen. Der Kartenkasten hat standardmäßig zwei Plätze. Nimmst du mehrere Karten abwechselnd mit, wächst jede nur ein wenig; nimmst du immer dieselbe, wird diese Karte deutlich anders. Da du nur eine Karte pro Partie nutzt, bringt es das klarere Ergebnis, zuerst eine richtig aufzubauen.
 
-## Wann man verteilt
+## Wann verteilen
 
-Sich zu bündeln ist nicht immer richtig. Wird die Front länger und sind mehr Städte zu halten, deckt ein General nicht alles ab. Dann ist es Zeit, einen zweiten Anführer neben dem ersten aufzuziehen, um dem zu helfen, der schon gewachsen ist. Die Reihenfolge zählt. Zuerst ein verlässlicher Anführer, dann ein zweiter zur Stütze. Wählst du von Anfang an mehrere, ist keiner stark, wenn das Brett endet.
+Bündeln ist nicht immer richtig. Jedes Brett passt zu einer anderen Karte, und eine Karte kann kaum jedes Brett tragen. Dann ist es besser, eine bereits gewachsene Karte zusammen mit einer zweiten für andere Bretter wachsen zu lassen. Die Reihenfolge zählt: zuerst eine sichere Karte, dann eine, die sie stützt. Wechselst du von Anfang an zwischen mehreren Karten, wird lange keine von ihnen stark.
 
-## Häufige Fragen
+## FAQ
 
-### Wie wird ein General stärker?
+### Wie werden Generäle stärker?
 
-Indem er die Kämpfe und Verteidigungen durchläuft, die dieser Anführer führt. Bleibt er einfach in einer Stadt sitzen, wächst er nicht gut.
+Die Boni der Generäle auf einem Brett sind fest. Was wächst, ist die Generalskarte, die am Ende der Partie aus deren Ergebnissen Erfahrung erhält.
 
-### Warum sich auf einen General stützen?
+### Warum auf eine Karte bündeln?
 
-Weil das Brett kurz und die Züge begrenzt sind. Einen Anführer klar stark zu machen, gibt ein schärferes Ergebnis, als mehrere ein wenig zu heben.
+Weil du nur eine Karte in eine Partie mitnehmen kannst. Eine richtig aufzubauen bringt ein klareres Ergebnis, als mehrere je ein wenig anzuheben.
 
-### Sollte ich nie mehrere aufziehen?
+### Darf ich nicht mehrere Karten aufbauen?
 
-Wird die Front lang, solltest du. Doch die gute Reihenfolge ist, zuerst den ersten Anführer aufzuziehen und dann den zweiten an seiner Seite.
+Sobald die Bretter vielfältiger werden, solltest du das. Besser ist aber die Reihenfolge: zuerst die erste Karte, dann die zweite daneben.
 
 ## Zum Schluss
 
-Ein General ist das, was einen Namen und Erfahrung an Truppen bindet. Dieselbe Zahl ist je nach Anführer unterschiedlich viel wert. Die ersten Kämpfe auf einen Anführer zu bündeln reicht, um am Ende des Bretts eine Person zu haben, der du alles anvertrauen kannst.
+Ein General gibt Truppen einen Namen, und eine Generalskarte trägt Erfahrung von einer Partie in die nächste. Dieselbe Zahl ist unterschiedlich viel wert, je nachdem, wer sie führt. Die ersten Partien auf eine Karte zu bündeln genügt, um für spätere Bretter eine Karte zu haben, der du vertrauen kannst.
 
-// Einen General groß zu ziehen, kommt später als Halten vieler Städte zurück.
+// Eine Karte groß zu machen, kommt später als Durchhalten über viele Bretter zurück.

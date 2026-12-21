@@ -1,41 +1,42 @@
 ---
-title: How One General Grows: Why We Focus on a Single Leader First
-description: How a general grows in Iltonggi, and why focusing on one leader early beats spreading experience thin across many.
+title: How One General Card Grows: Why We Focus on a Single Card First
+description: How general cards grow in Iltonggi, and why it is better early on to build up one card than to spread experience across several.
 slug: growing-a-general
 lang: en
 date: 2026-12-26
+copy_review: Iris 2026-12-22
 ---
 
-In Iltonggi, troops are a number, but it is a general who moves that number. A general is not strong from the start. Fighting, holding, and sometimes withdrawing, a leader grows little by little. This note is about the order in which one general grows, and why early on it beats handing experience out evenly to many. Values come from development and may change.
+In Iltonggi troops are a number, but what moves that number is a general. Each general on a board has set attack and defence bonuses and does not grow within a match. What grows across matches is the general card. This note is about the order in which a general card grows, and why early on it is better to focus on one card than to share among several. Values come from development and may change.
 
 ## What a general does
 
-A general enters the calculation of battle and defence. The same troops can end a fight differently depending on who leads them. A town with a general also lends strength to its defence. So where you place a general weighs as much as where you place troops. A town without one is closer to a single line on the map.
+Generals count in battle and defence. An attack led by a general hits harder, and a town with a general holds better. So where you place a general weighs as much as where you place troops. When a town falls, its general retreats to a neighbouring town of yours, and with nowhere to retreat, falls.
 
-## Experience piles up in one place
+## Growth builds up on the card
 
-A general's strength comes from the fights that leader has been through. Spread leaders across many towns and each goes through a little, so none grows much. Focus the fighting on one leader, by contrast, and that one changes visibly. A board is short and turns are limited, so making one general clearly strong gives a sharper result than raising everyone a little.
+You take only one general card into a match and seat it as king or as a general. Experience is settled from the match's results when the match ends. Towns taken, battles held, enemy capitals captured, and unification become experience, and as it builds up the card levels up and you can add to its stats. The card box has two slots by default. Take several cards in turn and each grows only a little; keep taking one and that card becomes clearly different. Since you use only one card per match, building one up properly first gives the clearer result.
 
-## When to spread out
+## When to share
 
-Focusing is not always right. As the front grows longer and more towns must be held, one general cannot cover it all. That is the time to raise a second leader beside the first, to help the one you already grew. Order matters. First one reliable leader, then a second to back them up. Pick several from the start and none of them is strong by the time the board ends.
+Focusing is not always right. Each board suits a different card, and one card can hardly carry every board. Then it is better to grow one card that has already grown together with a second card for other boards. The order matters: first one sure card, then one to back it up. Rotate several cards from the start and for a long time none of them becomes strong.
 
 ## FAQ
 
-### How does a general grow stronger?
+### How do generals get stronger?
 
-By going through the fights and defences that leader leads. Left sitting in some town, a leader does not grow well.
+The bonuses of the generals on a board are set. What grows is the general card, which earns experience from the match's results when the match ends.
 
-### Why focus on one general?
+### Why focus on one card?
 
-Because the board is short and turns are limited. Making one leader clearly strong gives a sharper result than raising several a little.
+Because you can take only one card into a match. Building one up properly gives a clearer result than raising several a little each.
 
-### Should I never raise several?
+### Can I not grow several cards?
 
-When the front grows long, you should. But the good order is to grow the first leader first, then raise the second alongside.
+Once boards vary, you should. But it is better to grow the first card first, then grow the second alongside it.
 
 ## Finally
 
-A general is what binds a name and experience to troops. The same number is worth different amounts depending on who leads it. Focusing the first few fights on one leader is enough to leave you, late in the board, with one person you can trust with anything.
+A general gives troops a name, and a general card carries experience from one match to the next. The same number is worth different amounts depending on who leads it. Focusing the first few matches on one card is enough to give you a card you can trust in the later boards.
 
-// Growing one general big comes back as holding many towns later.
+// Growing one card big comes back later as holding out across many boards.

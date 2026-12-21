@@ -5,6 +5,7 @@ slug: the-first-turn-checklist
 lang: vi
 translation_of: ko
 date: 2026-12-27
+copy_review: Iris 2026-12-22
 ---
 
 Lượt đầu là lượt quan trọng nhất trên ván. Chưa có gì được định, và việc bạn làm trước ở đây đổi hình dạng mười lượt sau. Ván đầu trong Iltonggi được giữ ngắn ở 20 lượt, và hai vòng đầu không bị tấn công. Bài này nói về cách dùng khoảng dư ngắn ấy, và ở lượt đầu nên xem gì theo thứ tự nào. Các con số là giá trị đang phát triển và có thể thay đổi.
@@ -15,11 +16,11 @@ Việc đầu tiên ở lượt đầu là đừng vội. Hai vòng đầu an to
 
 ## Gom quân
 
-Trong Iltonggi, quân không tự tăng mỗi lượt. Kể cả kinh đô, quân chỉ tăng nhờ chiêu mộ. Số lấy một lần càng nhiều khi thành đông dân, lòng dân tốt và được phát triển, nên chiêu quân ở thành lớn hiệu quả hơn. Một lần chiêu quân ở lượt đầu rẻ hơn nhiều lần về sau. Tích quân khi còn an toàn cho bạn nhiều lựa chọn hơn khi tình hình nguy hiểm.
+Trong Iltonggi, quân không tự tăng mỗi lượt. Kể cả kinh đô, quân chỉ tăng nhờ chiêu mộ. Số lấy một lần càng nhiều khi thành đông dân, lòng dân tốt và được phát triển, nên chiêu quân ở thành lớn hiệu quả hơn. Các thành bắt đầu với dân số đầy, nên chiêu quân càng sớm thì một lần lấy được càng nhiều. Tích quân khi còn an toàn cho bạn nhiều lựa chọn hơn khi tình hình nguy hiểm.
 
 ## Nhìn quanh
 
-Bước thứ ba là trinh sát. Trên ván có sương mù, thành của bạn và thành có gián điệp hiện đầy đủ, còn thành nối thẳng với thành bạn chỉ cho thấy chủ và quân số. Xa hơn thì bị che. Một lần nhìn tốn một hành động và chút rủi ro, nhưng lần nhìn ấy có thể cứu cả một chiến dịch. Biết hàng xóm là ai ở lượt đầu giúp rõ nên nhắm đâu trước.
+Bước thứ ba là trinh sát. Trong sương mù, thành của bạn và thành có gián điệp hiện đầy đủ, còn thành nối thẳng với thành bạn chỉ cho thấy chủ, quân số và có tướng hay không. Xa hơn thì bị che. Gián điệp phải được đào tạo trước bằng một ít vàng, việc đào tạo tốn một hành động và vài lượt. Đào tạo xong, gửi đi tốn thêm một hành động, kèm chút rủi ro bị phát hiện. Nếu bắt đầu đào tạo ở lượt đầu, gián điệp có thể lên đường đúng lúc hai vòng an toàn kết thúc. Lần nhìn ấy có thể cứu cả một chiến dịch, và biết bên kia hàng xóm có gì giúp rõ nên nhắm đâu trước.
 
 ## Câu hỏi thường gặp
 
@@ -33,7 +34,7 @@ Quân chỉ tăng nhờ chiêu mộ, kể cả kinh đô. Thành càng đông d�
 
 ### Trinh sát có bắt buộc không?
 
-Không bắt buộc, nhưng nên làm. Cái giá một lần nhìn có thể cứu cả một chiến dịch.
+Không bắt buộc, nhưng nên làm. Đào tạo gián điệp mất vài lượt, nên tốt nhất là bắt đầu từ lượt đầu.
 
 ## Cuối cùng
 

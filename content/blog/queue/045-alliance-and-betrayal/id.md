@@ -5,13 +5,14 @@ slug: alliance-and-betrayal
 lang: id
 translation_of: ko
 date: 2026-12-28
+copy_review: Iris 2026-12-22
 ---
 
 Perhitungan tersulit dalam perebutan wilayah adalah tidak melawan beberapa pihak sekaligus. Iltonggi punya diplomasi untuk meringankan beban itu. Kita bisa memberi upeti kepada tetangga untuk mengumpulkan kerukunan, dan bila cukup tinggi bisa membentuk aliansi. Aliansi itu kekuatan, tetapi tidak gratis. Tulisan ini tentang bagaimana aliansi terbentuk dan berakhir, bagaimana koordinasi membantu, dan apa yang tersisa saat kita melanggar aliansi. Angkanya dari tahap pengembangan dan bisa berubah.
 
 ## Dari upeti ke aliansi
 
-Langkah pertama diplomasi adalah upeti. Beri upeti kepada tetangga untuk mengumpulkan kerukunan, dan bila cukup naik kita bisa mengusulkan aliansi. Dalam pengembangan, aliansi butuh sekitar dua putaran upeti. Kita hanya bisa beraliansi dengan satu negeri sekaligus, dan ada durasinya, jadi setelah giliran tersisa habis muncul kabar bahwa aliansi berakhir. Bukan janji abadi, melainkan janji yang bertahan selama waktu tertentu.
+Langkah pertama diplomasi adalah upeti. Beri upeti kepada tetangga untuk mengumpulkan kerukunan, dan bila cukup naik usulan aliansi akan diterima. Dalam pengembangan, aliansi butuh sekitar dua putaran upeti. Kita hanya bisa beraliansi dengan satu negeri sekaligus, dan ada durasinya, jadi setelah giliran tersisa habis muncul kabar bahwa aliansi berakhir. Bukan janji abadi, melainkan janji yang bertahan selama waktu tertentu.
 
 ## Koordinasi berarti mengetuk bersama
 
@@ -19,7 +20,7 @@ Nilai aliansi tampak pada koordinasi. Bila pihak sekutu menyerang negeri yang sa
 
 ## Yang tersisa saat dilanggar
 
-Kita bisa melanggar aliansi sendiri. Tetapi ada harganya. Kerukunan dengan sekutu lama turun banyak, dan kerukunan dengan negeri lain juga turun. Dan negeri yang pernah kita khianati tak mau lagi mengulurkan tangan. Janji yang dilanggar sekali tetap ada di ingatan negeri itu. Bahwa melanggar janji tidak gratis, begitulah permainan menyimpannya sebagai harga.
+Kita bisa melanggar aliansi sendiri. Tetapi ada harganya. Kerukunan dengan sekutu lama turun banyak, dan kerukunan dengan negeri lain juga turun. Dan semua negeri enggan berjabat tangan lagi dengan pihak yang pernah melanggar aliansi. Tiap pelanggaran membuat usulan aliansi makin sulit diterima, dan catatannya tetap ada sampai papan berakhir. Bahwa melanggar janji tidak gratis, begitulah permainan menyimpannya sebagai harga.
 
 ## Pertanyaan umum
 

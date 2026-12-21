@@ -5,13 +5,14 @@ slug: playing-in-the-margins-of-a-day
 lang: vi
 translation_of: ko
 date: 2026-12-29
+copy_review: Iris 2026-12-22
 ---
 
 Iltonggi không phải trò chơi ngồi lâu, mà là trò chơi lấy ra trong những khoảng trống của một ngày. Trên xe buýt, khi xếp hàng, vài phút trước khi ngủ. Những lúc ấy hay bị ngắt. Có cuộc gọi đến, đến bến, chuyển sang ứng dụng khác. Bài này nói về việc một ván được canh ngắn đến đâu, với giả định rằng nó sẽ bị cắt. Các con số là giá trị đang phát triển và có thể thay đổi.
 
-## Một ván là hai mươi lượt
+## Bàn đầu tiên là hai mươi lượt
 
-Bàn đầu tiên được đặt ở hai mươi lượt. Thay vì kéo dài số lượt, người ta thu hẹp việc làm được trong một lượt. Nên một ván không dài ra. Hai mươi lượt không phải độ dài buộc ta ngồi bám lấy; đó là độ dài có thể lấp qua vài khoảng trống ngắn. Vào ngày không có chút thời gian nào, có thể rút ngắn hơn nữa, và điều đó đang được xem xét.
+Bàn đầu tiên được đặt ở hai mươi lượt, các bàn sau là ba mươi hoặc bốn mươi lượt tùy độ khó. Thay vì kéo dài số lượt, người ta thu hẹp việc làm được trong một lượt. Nên một ván không dài ra. Hai mươi lượt không phải độ dài buộc ta ngồi bám lấy; đó là độ dài có thể lấp qua vài khoảng trống ngắn. Vào ngày không có chút thời gian nào, có thể rút ngắn hơn nữa, và điều đó đang được xem xét.
 
 ## Có thể buông tay bất cứ lúc nào
 
@@ -23,7 +24,7 @@ Việc làm được trong một lượt có hạn. Gom quân, đi một bước
 
 ## Không phải nhớ đã dừng ở đâu
 
-Người ta hay dừng giữa chừng khi chơi. Bắt họ ghi lại đã tới đâu mỗi lần thì thành bài tập chứ không còn là chơi. Ở Iltonggi, tiến độ được lưu trên thiết bị, và trên iPhone cùng iPad nó tiếp nối giữa các thiết bị trong cùng tài khoản. Buông tay ở bến rồi tiếp ở nhà, và nó bắt đầu từ chỗ ta đang ở.
+Người ta hay dừng giữa chừng khi chơi. Bắt họ ghi lại đã tới đâu mỗi lần thì thành bài tập chứ không còn là chơi. Ở Iltonggi, tiến độ được lưu trên thiết bị, và trên iPhone cùng iPad, nếu đăng nhập iCloud bằng cùng một Apple ID, nó còn tiếp nối giữa các thiết bị. Buông tay ở bến rồi tiếp ở nhà, và nó bắt đầu từ chỗ ta đang ở.
 
 ## Còn phải kiểm chứng
 
@@ -41,7 +42,7 @@ Cử chỉ kết thúc không kết quả và bản đồ vẫn như cũ. Mở l
 
 ### Có phải ghi lại đã tới đâu không?
 
-Không. Tiến độ được lưu trên thiết bị, và cùng tài khoản thì tiếp nối giữa các thiết bị.
+Không. Tiến độ được lưu trên thiết bị, và trên iPhone cùng iPad còn tiếp nối giữa các thiết bị qua iCloud với cùng một Apple ID. Trên Android, tiến độ chỉ lưu trên thiết bị đó.
 
 ## Cuối cùng
 

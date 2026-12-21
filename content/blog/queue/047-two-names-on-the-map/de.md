@@ -1,46 +1,47 @@
 ---
-title: Zwei Namen auf der Karte, der alte und der heutige
-description: Jeder Ort auf der Karte von Iltonggi trägt zwei Namen. Wie weit der alte bewahrt wird und wie der Name, den heutige Leser kennen, daneben gesetzt wird.
+title: Zwei Namen auf der Karte: warum nur der alte darauf steht
+description: Die Ortsnamen auf der Karte von Iltonggi sind die Namen ihrer Zeit. Warum die heutigen Ortsnamen nicht daneben stehen und wie Namen in jede Sprache übertragen werden.
 slug: two-names-on-the-map
 lang: de
 translation_of: ko
 date: 2026-12-30
+copy_review: Iris 2026-12-22
 ---
 
-Zeichne eine Karte der Zeit der Drei Reiche, und die Frage der Namen kommt sofort. Wie die Menschen einen Ort damals nannten und wie wir dieses Land heute nennen, ist nicht dasselbe. Iltonggi wählt nicht zwischen beiden; es setzt zwei Namen auf jeden Ort. Den alten Namen und den heutigen. Diese Notiz handelt davon, wie ihr Gebrauch geteilt wird. Die Werte stammen aus der Entwicklung und können sich ändern.
+Zeichnet man eine Karte der Drei Reiche, kommt sofort die Frage der Namen auf. Die Namen, die Menschen damals benutzten, unterscheiden sich von denen, mit denen wir dieses Land heute nennen. Auf der Karte von Iltonggi trägt jeder Ort nur einen Namen, den Namen seiner Zeit: Gungnae, Hanseong, Pyeongyang. Diese Notiz hält fest, warum wir die alten Namen gewählt haben, wie heutige Namen behandelt werden und wie Namen in jede Sprache übertragen werden. Die Schreibweise der Namen ist in Entwicklung und kann sich ändern.
 
-## Der alte Name hält die Epoche des Bretts
+## Alte Namen bewahren die Zeit des Bretts
 
-Der alte Name hält fest, wann ein Brett spielt. Ein Brett des vierten und eines des sechsten Jahrhunderts decken dasselbe Land unter anderen Herren. Bleiben die Ortsnamen, kann ein Ort, der heute Land eines anderen Staates ist, noch mit dem damaligen Namen genannt werden. Der alte Name ist also kein Schmuck, sondern ein Zeichen, das die Epoche festnagelt. Nicht jeder alte Name überlebt jedoch. Viele Orte haben keine Aufzeichnung mehr.
+Ein alter Name bewahrt, wann das Brett spielt. Ein Brett im 4. Jahrhundert und eines im 6. Jahrhundert haben selbst auf demselben Land andere Herren. Nennt man einen Ort mit seinem damaligen Namen, sieht man auch Orte, die heute zu einem anderen Land gehören, mit den Augen jener Zeit. Ein alter Name ist darum kein Schmuck, sondern ein Zeichen, das die Zeit festhält.
 
-## Der heutige Name ist für den heutigen Leser
+## Heutige Namen stehen nicht auf der Karte
 
-Nur mit alten Namen kann ein heute Lebender kaum erkennen, wo ein Ort liegt. Daher wird der heutige Name daneben gesetzt. Der heutige Name ist ein Wegweiser. Er sagt ungefähr, wo der Ort auf der Karte liegt und welche Region von heute er ist. Wer den alten Namen nicht kennt, kann ihn aus dem heutigen erraten, und wer den heutigen nicht kennt, begegnet in dem alten der Sprache jener Zeit.
+Mit nur alten Namen ist es für heute lebende Menschen schwer zu erkennen, wo ein Ort liegt. Trotzdem haben wir die heutigen Namen nicht auf die Karte geschrieben. Zwei Namen nebeneinander auf einem kleinen Bildschirm machen die Karte unruhig, und ein Name verdeckt leicht den anderen. Stattdessen liegen die Orte ungefähr an ihrer wirklichen Stelle, sodass jeder, der die Form der Koreanischen Halbinsel kennt, erraten kann, wo ein Ort liegt. Wie heutige Namen ergänzt werden, ist noch nicht entschieden.
 
-## Wie die beiden geteilt werden
+## Wie Namen in jede Sprache übertragen werden
 
-Beide Namen gleich zu gewichten macht die Karte laut. So werden ein groß gezeigter und ein klein daneben gesetzter Name geschieden. Wo die Epoche des Bretts führt, steht der alte Name; wo das Finden des Weges führt, der heutige. Welcher führt, hängt davon ab, wo der Name dient. Die Regel ist eine: dass ein Name den anderen nicht auslöscht.
+Spielst du in einer anderen Sprache als Koreanisch, werden die Namen von Reichen, Königen und Orten für die Anzeige in diese Sprache übertragen. Japanisch und Chinesisch schreiben sie in Kanji (Gungnae als 国内城), die übrigen Sprachen in Lateinschrift nach der Revidierten Romanisierung des Koreanischen (Gungnae, Hanseong). Gespeichert bleiben die Namen auf Koreanisch; sie ändern sich nur auf dem Bildschirm. Diese Namenstabelle ist noch ein Entwurf vor der Prüfung durch Muttersprachler.
 
-## Einen Namen prüfen
+## Die Namen prüfen
 
-Ein alter Name ist nicht schon deshalb zu trauen. Je älter die Aufzeichnung, desto mehr Schreibweisen gibt es, und manchmal ist strittig, welche zur Epoche gehört. Daher wird vor dem Eintrag die Quelle geprüft, und Unsicheres als unsicher gekennzeichnet. Ein einziger falscher Name erschüttert die Epoche des ganzen Bretts. Diese Prüfung ist nicht abgeschlossen.
+Nicht jedem alten Namen kann man trauen. Je älter die Aufzeichnung, desto mehr Schreibweisen hat ein Name, und manchmal ist umstritten, welche zu jener Zeit gehört. Darum prüfen wir Quellen, bevor wir einen Namen aufnehmen. Ein falscher Name bringt die Zeit des ganzen Bretts ins Wanken. Diese Prüfung ist noch nicht abgeschlossen.
 
-## Häufige Fragen
+## FAQ
 
-### Warum nicht einen einzigen Namen festlegen?
+### Warum stehen die heutigen Namen nicht daneben?
 
-Wähle den einen, und der andere verschwindet. Wähle den alten, und der heutige Leser verirrt sich; wähle den heutigen, und die Epoche des Bretts verwischt. Daher bleiben beide.
+Zwei Namen nebeneinander auf einem kleinen Bildschirm machen die Karte schwer lesbar. Wir haben zuerst den alten Namen gesetzt, der die Zeit des Bretts bewahrt, und überlegen noch, wie heutige Namen ergänzt werden.
 
-### Und ein Ort ohne alten Namen?
+### Wie sehen Namen in anderen Sprachen aus?
 
-Ein Ort ohne Aufzeichnung bleibt unter seinem heutigen Namen und erhält einen alten, wenn einer bestätigt wird. Ein fehlender Name wird nicht erfunden.
+Auf Japanisch und Chinesisch erscheinen sie in Kanji, in anderen Sprachen in Lateinschrift nach der Revidierten Romanisierung des Koreanischen. Es ist noch ein Entwurf vor der Prüfung durch Muttersprachler.
 
-### Sind beide Namen richtig?
+### Sind alle alten Namen sicher?
 
-Der alte folgt den Aufzeichnungen seiner Epoche, der heutige dem heutigen Gebrauch. Die Maßstäbe sind verschieden, also können beide richtig sein.
+Nein. Manche Namen sind von Aufzeichnung zu Aufzeichnung verschieden geschrieben, daher dauert die Prüfung der Quellen noch an.
 
 ## Zum Schluss
 
-Ein Name auf der Karte zeigt auf ein Land und entscheidet zugleich, mit den Augen welcher Epoche dieses Land gesehen wird. Iltonggi setzt zwei Namen auf jeden Ort, damit die Epoche gewahrt bleibt, ohne dass der heutige Leser den Weg verliert.
+Ein Name auf der Karte zeigt auf einen Ort und entscheidet zugleich, mit wessen Augen und aus welcher Zeit dieser Ort gesehen wird. Iltonggi setzt alte Namen auf die Karte, um die Zeit des Bretts zu bewahren. Dafür zu sorgen, dass sich heutige Leser nicht verirren, ist eine Aufgabe, die noch bleibt.
 
-// Um einen Namen zu bewahren, muss man einen anderen daneben setzen.
+// Einen Namen zu wählen heißt zu wählen, aus welcher Zeit man dieses Land sieht.

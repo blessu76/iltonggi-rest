@@ -1,42 +1,43 @@
 ---
-title: Lire le terrain avant de marcher : rivières et collines
-description: Comment rivières, collines et routes maritimes changent une marche dans Iltonggi, et quoi regarder sur la carte avant de partir.
+title: Lire le terrain avant de marcher : lignes et routes maritimes
+description: Comment les lignes et les routes maritimes qui relient les villes décident d'une marche dans Iltonggi, et ce qu'il faut regarder d'abord sur la carte avant de partir.
 slug: reading-the-land-before-you-march
 lang: fr
 translation_of: ko
 date: 2026-12-25
+copy_review: Iris 2026-12-22
 ---
 
-Dans Iltonggi, la carte n'est pas un décor, c'est le règlement. Où tu peux aller et combien de pas cela coûte, où l'on te voit et où tu te caches, tout est fixé par la forme du terrain. Une même armée coûte différemment selon la façon de traverser une rivière, et selon qu'on passe par-dessus une colline ou qu'on la contourne. Cette note porte sur ce qu'il faut regarder sur la carte avant de partir et sur la façon dont rivières et collines changent le coût d'une marche. Les valeurs viennent du développement et peuvent changer.
+Sur la carte d'Iltonggi, la règle, c'est la ligne qui relie une ville à une autre. Où tu peux aller et combien d'actions cela coûte, ce sont ces lignes qui le décident, et ce que tu vois et ce qui reste caché dépend de la façon dont une ville touche les tiennes. Les rivières et les montagnes dessinées sur la carte montrent l'allure du terrain ; ce ne sont pas des règles qui bloquent ou ralentissent une route. Cette note porte sur ce qu'il faut regarder d'abord sur la carte avant de partir. Les valeurs viennent du développement et peuvent changer.
 
-## Le terrain décide de la route
+## Les lignes décident de la route
 
-Les villes se relient par des routes terrestres là où elles se touchent, ou par des routes maritimes que la carte dessine. Deux villes qui semblent proches peuvent n'avoir aucune route, et deux qui semblent lointaines peuvent se rejoindre tout droit par la mer. Voir une côte ne fait pas d'une ville un port : la ligne de côte dessinée et les liaisons réelles sont deux choses distinctes. Avant de toucher pour marcher, vérifie donc quelles lignes partent de la ville où tu te trouves.
+Les villes sont reliées par des routes terrestres ou par des routes maritimes que la carte trace. Deux villes qui semblent proches peuvent n'avoir aucune route entre elles, et une ville qui semble lointaine peut être atteinte directement par la mer. Voir une côte ne veut pas dire qu'il y a une route maritime. Les côtes, rivières et montagnes de l'arrière-plan sont autre chose que les liaisons que la carte trace vraiment. Avant de toucher pour marcher, vérifie donc d'abord où partent les lignes depuis la ville que tu tiens. Tu ne peux attaquer qu'une ville voisine reliée directement à la tienne par une ligne.
 
-## Une rivière est une porte, pas un mur
+## Ce que tu vois dépend du contact
 
-Une rivière ne coupe pas une marche. Là où la carte marque un gué, tu peux traverser. La question est de savoir où est le gué. Sur un plateau avec brouillard, les villes que tu tiens et celles où se trouve ton espion se voient en entier, et une ville reliée directement à la tienne ne montre que son propriétaire et ses troupes. Un gué plus loin reste couvert jusqu'à ce que quelqu'un regarde ou que l'espion le révèle. Une campagne au bord d'une rivière se décide donc moins en rassemblant des troupes qu'en sachant où est le gué.
+Le brouillard se lève selon le contact avec tes villes, pas selon la forme du terrain. Tes villes et celles où se trouve ton espion se voient en détail, et une ville voisine reliée directement à la tienne ne montre que son propriétaire, ses troupes et la présence ou non d'un général. Au-delà, tout reste couvert jusqu'à ce que tu y envoies un espion. Une campagne lointaine peut donc se jouer moins sur le rassemblement des troupes que sur le fait de savoir d'abord ce qu'il y a au-delà de la route.
 
-## Une colline dévore le temps
+## Un long déplacement coûte une action de plus
 
-Une colline ne bloque pas tant une route qu'elle ne l'allonge. Deux villes séparées par une colline peuvent sembler proches, mais la route qui les relie vraiment s'écarte de côté. Déplacer des troupes vers une ville voisine qui t'appartient coûte une action, et un déplacement plus long passant par une de tes villes en coûte deux. Une seule colline peut donc dévorer une action de plus. Sur un plateau où les actions sont limitées, cet écart vaut autant qu'un repérage ou qu'une levée de troupes. Quand tu planifies une campagne, regarde le nombre d'actions utilisées à côté du nombre de tours.
+Déplacer des troupes vers une de tes villes voisines coûte une action, et les déplacer à deux ou trois cases en passant par tes villes en coûte deux. Un déplacement ne suit que ton propre territoire : si une ville étrangère se trouve entre les deux, tu ne peux pas passer par là. Sur un plateau où les actions sont limitées, une action vaut un regard ou un recrutement. En planifiant une campagne, mets « combien d'actions » à côté de « combien de tours ».
 
-## Questions fréquentes
+## FAQ
 
-### Ne puis-je jamais traverser une rivière ?
+### Je ne peux pas franchir une rivière ou une montagne ?
 
-Tu peux traverser là où un gué est marqué. Il faut simplement savoir où il est, et c'est la carte qui décide où se trouvent les gués.
+Les rivières et les montagnes sont des dessins sur la carte et ne bloquent aucune route. Pouvoir y aller dépend de la présence d'une ligne entre les villes.
 
-### Pourquoi une ville proche prend-elle le chemin long ?
+### Pourquoi ne puis-je pas aller directement à une ville proche ?
 
-Si une colline ou l'eau se trouve entre deux villes, la route réelle s'écarte. Si proches qu'elles paraissent, sans ligne dessinée tu ne peux pas passer par là.
+Si aucune ligne ne relie les deux villes, tu ne peux pas passer par là. Il faut faire le tour par une autre ville reliée par une ligne.
 
-### Puis-je marcher sans explorer ?
+### Puis-je marcher sans reconnaissance ?
 
-Oui. Mais en franchissant le brouillard, tu avances sans savoir ce qui t'attend. Le coût d'un regard peut sauver toute une campagne.
+Oui. Mais entrer dans le brouillard, c'est y aller sans savoir ce qui attend. Le coût d'un regard peut sauver toute une campagne.
 
 ## Pour finir
 
-Marcher, c'est déplacer des troupes et lire la carte en même temps. La rivière décide où tu traverses ; les collines, de combien tu contournes. Vérifier les lignes qui partent de ta ville, les gués et le chemin du retour avant de partir suffit à réduire les déplacements inutiles.
+Une marche déplace des troupes et, en même temps, lit la carte. Les lignes décident où tu peux aller ; le contact décide ce que tu vois. Vérifier une fois, avant de partir, les lignes et routes maritimes de tes villes et ce qu'il y a au-delà du brouillard suffit à réduire les déplacements inutiles.
 
 // Un tour passé à lire le terrain revient le plus souvent en plusieurs tours gagnés.

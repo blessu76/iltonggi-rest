@@ -5,6 +5,7 @@ slug: the-first-turn-checklist
 lang: tr
 translation_of: ko
 date: 2026-12-27
+copy_review: Iris 2026-12-22
 ---
 
 İlk tur, tahtadaki en önemli turdur. Henüz hiçbir şey belirlenmemiştir ve burada önce ne yaptığın sonraki on turun biçimini değiştirir. Iltonggi'deki ilk tahta 20 turla kısa tutulur ve ilk iki raunt saldırıdan güvendedir. Bu not, bu kısa nefes payının nasıl kullanılacağı ve ilk turda neye hangi sırayla bakılacağı üzerinedir. Değerler geliştirme aşamasındandır ve değişebilir.
@@ -15,11 +16,11 @@ date: 2026-12-27
 
 ## Asker topla
 
-Iltonggi'de asker her turda kendiliğinden artmaz. Başkent dahil, asker yalnızca asker toplamayla artar. Bir seferde çıkan sayı, şehir ne kadar kalabalık, sevilen ve gelişmişse o kadar çoktur, bu yüzden büyük bir şehirde toplamak daha verimlidir. İlk turdaki bir toplama, sonraki birçok toplamadan daha ucuza gelir. Güvenliyken asker yığmak, tehlike çıktığında daha çok seçenek bırakır.
+Iltonggi'de asker her turda kendiliğinden artmaz. Başkent dahil, asker yalnızca asker toplamayla artar. Bir seferde çıkan sayı, şehir ne kadar kalabalık, sevilen ve gelişmişse o kadar çoktur, bu yüzden büyük bir şehirde toplamak daha verimlidir. Şehirler nüfusu dolu olarak başlar, bu yüzden ne kadar erken toplarsan bir seferde o kadar çok asker çekersin. Güvenliyken asker yığmak, tehlike çıktığında daha çok seçenek bırakır.
 
 ## Çevrene bak
 
-Üçüncü adım keşiftir. Sisin olduğu bir tahtada, kendi şehirlerin ve casusunun bulunduğu şehir tümüyle görünür; doğrudan senin şehrine bağlı bir şehir ise yalnızca sahibini ve askerlerini gösterir. Ötesi kapalıdır. Bir bakış bir eylem ve biraz risk tutar, ama o bakış bütün bir seferi kurtarabilir. İlk turda komşularının kim olduğunu bilmek, önce nereyi hedefleyeceğini netleştirir.
+Üçüncü adım keşiftir. Siste, kendi şehirlerin ve casusunun bulunduğu şehir tümüyle görünür; doğrudan senin şehrine bağlı bir şehir ise yalnızca sahibini, askerlerini ve general olup olmadığını gösterir. Ötesi kapalıdır. Bir casus önce biraz altınla eğitilmelidir; eğitim bir eylem ve birkaç tur tutar. Eğitildikten sonra onu göndermek bir eylem daha tutar ve yakalanma riski küçüktür. Eğitime ilk turda başlarsan casus, iki güvenli tur biterken yola çıkabilir. O bakış bütün bir seferi kurtarabilir ve komşularının ötesinde ne olduğunu bilmek, önce nereyi hedefleyeceğini netleştirir.
 
 ## Sık sorulan sorular
 
@@ -33,7 +34,7 @@ Asker yalnızca toplamayla artar, başkent dahil. Bir şehir ne kadar kalabalık
 
 ### Keşif zorunlu mu?
 
-Zorunlu değil, ama önerilir. Bir bakışın bedeli bütün bir seferi kurtarabilir.
+Zorunlu değil, ama önerilir. Bir casusu eğitmek birkaç tur sürer, bu yüzden ilk turda başlamak iyidir.
 
 ## Son olarak
 

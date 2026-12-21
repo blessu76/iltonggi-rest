@@ -1,42 +1,43 @@
 ---
-title: Đọc địa thế trước khi hành quân: sông và đồi
-description: Sông, đồi và đường biển tạo khác biệt gì cho một cuộc hành quân ở Iltonggi, và nên xem gì trên bản đồ trước khi lên đường.
+title: Đọc địa thế trước khi hành quân: đường nối và đường biển
+description: Những đường nối và đường biển giữa các thành quyết định một cuộc hành quân trong Iltonggi ra sao, và nên nhìn gì trên bản đồ trước khi xuất phát.
 slug: reading-the-land-before-you-march
 lang: vi
 translation_of: ko
 date: 2026-12-25
+copy_review: Iris 2026-12-22
 ---
 
-Bản đồ trong Iltonggi không phải phông nền mà là luật chơi. Đi được đến đâu, tốn bao nhiêu bước, chỗ nào bị thấy và chỗ nào ẩn được, đều do hình dạng địa thế quyết định. Cùng một đạo quân, chi phí khác nhau tùy cách vượt sông, và tùy việc trèo qua hay vòng quanh một quả đồi. Bài này nói về việc nên xem gì trên bản đồ trước khi lên đường, và sông cùng đồi thay đổi chi phí hành quân thế nào. Các con số là giá trị đang phát triển và có thể thay đổi.
+Trên bản đồ Iltonggi, luật là đường nối một thành với thành khác. Bạn đi được tới đâu và tốn bao nhiêu hành động là do những đường này quyết định; còn thấy được gì và cái gì bị che thì tùy vào thành đó tiếp giáp với thành của bạn đến đâu. Sông núi vẽ trên bản đồ cho thấy không khí của vùng đất; chúng không phải luật chặn hay làm chậm một con đường. Ghi chú này bàn về việc nên nhìn gì trên bản đồ trước khi xuất phát. Các con số lấy từ giai đoạn phát triển và có thể thay đổi.
 
-## Địa thế quyết định đường đi
+## Đường nối quyết định lối đi
 
-Các thành nối với nhau bằng đường bộ nơi chúng giáp nhau, hoặc bằng đường biển do bản đồ vẽ ra. Hai thành trông gần nhau có thể không có đường nào, và hai thành trông xa nhau có thể nối thẳng bằng đường biển. Thấy đường bờ biển không có nghĩa nơi ấy là cảng: đường bờ vẽ nền và các kết nối thực sự là hai chuyện khác nhau. Nên trước khi bấm hành quân, hãy xem những đường nào tỏa ra từ thành bạn đang đứng.
+Các thành nối với nhau bằng đường bộ hoặc đường biển mà bản đồ vẽ ra. Hai thành trông gần nhau có thể không có đường giữa chúng, còn một thành trông xa lại có thể tới thẳng bằng đường biển. Thấy bờ biển không có nghĩa là ở đó có đường biển. Bờ biển, sông và núi ở nền khác với những đường nối mà bản đồ thật sự vạch ra. Vì vậy trước khi chạm để hành quân, hãy xem trước thành bạn đang giữ có đường nối đi về những hướng nào. Bạn chỉ có thể tấn công thành láng giềng nối thẳng với thành của mình bằng một đường.
 
-## Sông là cửa, không phải tường
+## Thấy gì do tiếp giáp quyết định
 
-Sông không cắt đứt cuộc hành quân. Ở nơi bản đồ đánh dấu lối vượt, bạn có thể qua sông. Vấn đề là bạn có biết lối vượt ấy không. Trên ván có sương mù, các thành bạn giữ và thành có gián điệp của bạn hiện đầy đủ, còn thành nối thẳng với thành bạn chỉ cho thấy chủ sở hữu và quân số. Lối vượt xa hơn vẫn bị che đến khi có người nhìn hoặc gián điệp tiết lộ. Vậy nên một chiến dịch ven sông có thể được định đoạt ít bởi việc gom quân hơn là bởi việc biết lối vượt ở đâu.
+Sương mù tan không phải theo hình thế địa hình, mà theo sự tiếp giáp với thành của bạn. Thành của bạn và thành có gián điệp hiện chi tiết, còn thành láng giềng nối thẳng với thành bạn chỉ cho thấy chủ, quân số và có tướng hay không. Xa hơn thì vẫn bị che cho đến khi bạn gửi gián điệp. Vì thế một chiến dịch xa có thể được quyết định không phải bởi gom quân, mà bởi biết trước bên kia con đường có gì.
 
-## Đồi ngốn thời gian
+## Di chuyển xa tốn thêm một hành động
 
-Đồi không chặn đường cho bằng làm đường dài ra. Hai thành cách nhau một quả đồi trông có thể gần, nhưng con đường thực sự nối chúng lại vòng sang bên. Chuyển quân đến thành mình liền kề tốn một hành động, còn di chuyển xa hơn qua một trong các thành của mình tốn hai. Vậy một quả đồi có thể ngốn thêm một hành động. Trên ván mà hành động có hạn, khoảng cách ấy đáng giá bằng một lần trinh sát hay một đợt chiêu quân. Khi lên kế hoạch chiến dịch, hãy xem số hành động dùng đến bên cạnh số lượt phải mất.
+Dời quân sang một thành láng giềng của bạn tốn một hành động, còn dời hai ba bước qua các thành của bạn tốn hai. Di chuyển chỉ đi qua lãnh thổ của chính bạn; nếu giữa đường có thành của người khác thì không thể dời quân theo lối đó. Trên một ván có số hành động giới hạn, một hành động đáng giá một lần nhìn hay một lần chiêu quân. Khi lên kế hoạch chiến dịch, hãy đặt "bao nhiêu hành động" cạnh "bao nhiêu lượt".
 
 ## Câu hỏi thường gặp
 
-### Sông thì không bao giờ vượt được sao?
+### Không thể vượt sông hay núi sao?
 
-Vượt được ở nơi có đánh dấu lối vượt. Bạn chỉ cần biết nó ở đâu, và bản đồ quyết định lối vượt nằm ở đâu.
+Sông và núi là hình vẽ của bản đồ và không chặn con đường nào. Đi được hay không tùy vào giữa các thành có vạch đường nối hay không.
 
-### Vì sao thành gần mà lại đi đường xa?
+### Vì sao không thể đi thẳng tới thành gần?
 
-Nếu có đồi hoặc nước ở giữa hai thành, con đường thật sẽ vòng sang bên. Dù trông gần đến đâu, không có đường vẽ ra thì không đi lối đó được.
+Nếu không có đường nối giữa hai thành thì không thể đi qua đó. Bạn phải vòng qua một thành khác có đường nối.
 
 ### Có thể hành quân mà không trinh sát không?
 
-Được. Nhưng bước qua sương mù, bạn đi mà không biết điều gì đang chờ. Cái giá của một lần nhìn có thể cứu cả một chiến dịch.
+Có thể. Nhưng đi vào sương mù là đi mà không biết thứ gì đang chờ ở đó. Cái giá một lần nhìn có thể cứu cả một chiến dịch.
 
 ## Cuối cùng
 
-Hành quân là vừa chuyển quân vừa đọc bản đồ. Sông quyết định bạn vượt ở đâu; đồi quyết định bạn vòng bao xa. Chỉ cần xem những đường tỏa ra từ thành mình, các lối vượt và đường về trước khi lên đường là đã bớt được nhiều di chuyển vô ích.
+Hành quân vừa dời quân vừa đọc bản đồ. Đi được tới đâu do đường nối quyết định, thấy được gì do tiếp giáp quyết định. Trước khi xuất phát, chỉ cần xem một lần đường nối và đường biển của các thành mình cùng những gì ở bên kia sương mù là đủ để bớt những bước đi uổng.
 
 // Một lượt dành để đọc địa thế thường trở lại thành vài lượt tiết kiệm được.

@@ -5,6 +5,7 @@ slug: the-first-turn-checklist
 lang: es
 translation_of: ko
 date: 2026-12-27
+copy_review: Iris 2026-12-22
 ---
 
 El primer turno es el más importante del tablero. Nada está decidido aún, y lo que hagas primero aquí cambia la forma de los diez turnos siguientes. El primer tablero de Iltonggi se mantiene corto, en 20 turnos, y las dos primeras rondas están a salvo de ataques. Esta nota trata de cómo usar ese breve margen y de qué mirar en un primer turno y en qué orden. Los valores son de desarrollo y pueden cambiar.
@@ -15,11 +16,11 @@ Lo primero que hay que hacer en un primer turno es no apurarse. Las dos primeras
 
 ## Reúne tropas
 
-En Iltonggi, las tropas no crecen solas cada turno. Incluida la capital, las tropas crecen solo por reclutamiento. Cuanto más poblada, mejor valorada y más desarrollada la ciudad, más se extrae de una vez, así que reclutar en una ciudad grande es más eficiente. Un reclutamiento en el primer turno cuesta menos que muchos posteriores. Acumular tropas mientras es seguro te deja más opciones cuando se vuelva peligroso.
+En Iltonggi, las tropas no crecen solas cada turno. Incluida la capital, las tropas crecen solo por reclutamiento. Cuanto más poblada, mejor valorada y más desarrollada la ciudad, más se extrae de una vez, así que reclutar en una ciudad grande es más eficiente. Las ciudades empiezan con la población llena, así que cuanto antes reclutes, más se extrae de una vez. Acumular tropas mientras es seguro te deja más opciones cuando se vuelva peligroso.
 
 ## Mira alrededor
 
-El tercer paso es el reconocimiento. En un tablero con niebla, tus ciudades y la ciudad donde está tu espía se ven por completo, y una ciudad unida directamente a la tuya solo muestra a su dueño y sus tropas. Más allá queda cubierto. Una mirada cuesta una acción y algo de riesgo, pero esa mirada puede salvar toda una campaña. Saber quiénes son tus vecinos en el primer turno deja claro a quién apuntar primero.
+El tercer paso es el reconocimiento. En la niebla, tus ciudades y la ciudad donde está tu espía se ven por completo, y una ciudad unida directamente a la tuya solo muestra a su dueño, sus tropas y si hay un general. Más allá queda cubierto. Un espía primero debe entrenarse con un poco de oro, y el entrenamiento cuesta una acción y un par de turnos. Una vez entrenado, enviarlo cuesta otra acción, con un pequeño riesgo de ser descubierto. Si empiezas el entrenamiento en el primer turno, el espía puede salir justo cuando terminan las dos rondas seguras. Esa mirada puede salvar toda una campaña, y saber qué hay más allá de tus vecinos deja claro a quién apuntar primero.
 
 ## Preguntas frecuentes
 
@@ -33,7 +34,7 @@ Las tropas crecen solo por reclutamiento, la capital incluida. Cuanto más pobla
 
 ### ¿Es obligatorio explorar?
 
-No es obligatorio, pero es aconsejable. El costo de una mirada puede salvar toda una campaña.
+No es obligatorio, pero es aconsejable. Entrenar un espía lleva un par de turnos, así que conviene empezarlo en el primer turno.
 
 ## Por último
 

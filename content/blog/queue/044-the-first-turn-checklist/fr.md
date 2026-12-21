@@ -5,6 +5,7 @@ slug: the-first-turn-checklist
 lang: fr
 translation_of: ko
 date: 2026-12-27
+copy_review: Iris 2026-12-22
 ---
 
 Le premier tour est le tour le plus important du plateau. Rien n'est encore décidé, et ce que tu fais d'abord ici remodèle les dix tours suivants. Le premier plateau d'Iltonggi est gardé court, en 20 tours, et les deux premières manches sont à l'abri des attaques. Cette note porte sur la façon d'employer ce bref répit et sur ce qu'il faut regarder à un premier tour, dans quel ordre. Les valeurs viennent du développement et peuvent changer.
@@ -15,11 +16,11 @@ La première chose à faire à un premier tour est de ne pas se presser. Les deu
 
 ## Rassemble des troupes
 
-Dans Iltonggi, les troupes ne croissent pas d'elles-mêmes chaque tour. Capitale comprise, les troupes ne croissent que par le recrutement. Plus la ville est peuplée, mieux considérée et plus développée, plus on en tire d'un coup, donc recruter dans une grande ville est plus efficace. Un recrutement au premier tour coûte moins que beaucoup de recrutements plus tard. Empiler des troupes pendant que c'est sûr te laisse plus d'options une fois que cela devient dangereux.
+Dans Iltonggi, les troupes ne croissent pas d'elles-mêmes chaque tour. Capitale comprise, les troupes ne croissent que par le recrutement. Plus la ville est peuplée, mieux considérée et plus développée, plus on en tire d'un coup, donc recruter dans une grande ville est plus efficace. Les villes commencent avec leur population pleine, donc plus tu recrutes tôt, plus tu en tires d'un coup. Empiler des troupes pendant que c'est sûr te laisse plus d'options une fois que cela devient dangereux.
 
 ## Regarde autour
 
-La troisième étape est la reconnaissance. Sur un plateau avec brouillard, tes villes et celle où se trouve ton espion se voient en entier, et une ville reliée directement à la tienne ne montre que son propriétaire et ses troupes. Au-delà, c'est couvert. Un regard coûte une action et un peu de risque, mais ce regard peut sauver toute une campagne. Savoir qui sont tes voisins au premier tour éclaire où viser d'abord.
+La troisième étape est la reconnaissance. Dans le brouillard, tes villes et celle où se trouve ton espion se voient en entier, et une ville reliée directement à la tienne ne montre que son propriétaire, ses troupes et la présence ou non d'un général. Au-delà, c'est couvert. Un espion doit d'abord être formé contre un peu d'or, et la formation coûte une action et quelques tours. Une fois formé, l'envoyer coûte une action de plus, avec un petit risque d'être repéré. Lance la formation au premier tour, et l'espion pourra partir juste quand les deux manches sûres s'achèvent. Ce regard peut sauver toute une campagne, et savoir ce qu'il y a au-delà de tes voisins éclaire où viser d'abord.
 
 ## Questions fréquentes
 
@@ -33,7 +34,7 @@ Les troupes ne croissent que par le recrutement, capitale comprise. Plus la vill
 
 ### La reconnaissance est-elle obligatoire ?
 
-Pas obligatoire, mais conseillée. Le coût d'un regard peut sauver toute une campagne.
+Pas obligatoire, mais conseillée. Former un espion prend quelques tours, mieux vaut donc la lancer au premier tour.
 
 ## Pour finir
 

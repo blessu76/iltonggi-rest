@@ -1,46 +1,47 @@
 ---
-title: Deux noms sur la carte, l'ancien et l'actuel
-description: Chaque bourg de la carte d'Iltonggi porte deux noms. Jusqu'où l'ancien est conservé et comment celui que lit le lecteur d'aujourd'hui est placé à côté.
+title: Deux noms sur la carte : pourquoi seul l'ancien y figure
+description: Les noms des bourgs sur la carte d'Iltonggi sont ceux de leur époque. Pourquoi les noms de lieux actuels ne sont pas écrits à côté, et comment les noms sont portés dans chaque langue.
 slug: two-names-on-the-map
 lang: fr
 translation_of: ko
 date: 2026-12-30
+copy_review: Iris 2026-12-22
 ---
 
-Dessinez une carte de la période des Trois Royaumes et la question des noms surgit aussitôt. Comment on appelait un lieu alors et comment nous appelons cette terre aujourd'hui ne sont pas la même chose. Iltonggi ne choisit pas entre les deux ; il met deux noms sur chaque bourg. Le nom ancien et le nom d'aujourd'hui. Cette note porte sur la façon de répartir leur usage. Les valeurs viennent du développement et peuvent changer.
+Dès qu'on dessine une carte des Trois Royaumes, la question des noms se pose. Les noms qu'employaient les gens d'alors diffèrent de ceux que nous donnons aujourd'hui à cette terre. Sur la carte d'Iltonggi, chaque bourg ne porte qu'un nom, celui de son époque : Gungnae, Hanseong, Pyeongyang. Cette note consigne pourquoi nous avons choisi les noms anciens, comment les noms actuels sont traités, et comment les noms sont portés dans chaque langue. La graphie des noms est en développement et peut changer.
 
-## Le nom ancien tient l'époque du plateau
+## Les noms anciens gardent l'époque du plateau
 
-Le nom ancien tient le moment où se situe un plateau. Un plateau du quatrième siècle et un du sixième couvrent la même terre sous des maîtres différents. Si les noms des bourgs restent, un lieu devenu aujourd'hui terre d'un autre pays peut encore être nommé comme alors. Le nom ancien n'est donc pas un ornement, mais une marque qui fixe l'époque. Tous les noms anciens ne survivent pas, cependant. Beaucoup de lieux n'ont plus de trace.
+Un nom ancien garde le moment où se joue le plateau. Un plateau du IVe siècle et un plateau du VIe siècle ont des maîtres différents, même sur la même terre. Appeler un bourg par son nom d'alors permet de voir, avec les yeux de cette époque, même des lieux qui appartiennent aujourd'hui à un autre pays. Un nom ancien n'est donc pas un ornement, mais une marque qui retient l'époque.
 
-## Le nom d'aujourd'hui est pour le lecteur actuel
+## Les noms actuels ne sont pas écrits sur la carte
 
-Avec seulement des noms anciens, qui vit aujourd'hui voit mal où se trouve un lieu. Aussi le nom d'aujourd'hui est-il placé à côté. Le nom d'aujourd'hui est un repère. Il indique à peu près où se situe le bourg sur la carte et à quelle région d'aujourd'hui il correspond. Qui ignore le nom ancien peut le deviner par celui d'aujourd'hui, et qui ignore celui d'aujourd'hui rencontre la langue de cette époque par l'ancien.
+Avec seulement les noms anciens, il est difficile pour qui vit aujourd'hui de savoir où se trouve un lieu. Pourtant, nous n'avons pas écrit les noms actuels sur la carte. Deux noms côte à côte sur un petit écran rendent la carte bruyante, et un nom en cache facilement un autre. À la place, les bourgs sont placés à peu près à leur emplacement réel, si bien que quiconque connaît la forme de la péninsule coréenne peut deviner où se trouve un bourg. La façon d'ajouter les noms actuels n'est pas encore décidée.
 
-## Comment les deux se répartissent
+## Comment les noms sont portés dans chaque langue
 
-Peser les deux noms également rend la carte bruyante. On distingue donc un nom montré grand et un nom posé petit à côté. Là où l'époque du plateau mène, va le nom ancien ; là où trouver le chemin mène, va le nom d'aujourd'hui. Lequel mène dépend de l'endroit où le nom sert. La règle est une : qu'un nom n'efface pas l'autre.
+Quand tu joues dans une autre langue que le coréen, les noms des royaumes, des rois et des bourgs sont portés dans cette langue pour l'affichage. Le japonais et le chinois les écrivent en kanji (Gungnae devient 国内城), et les autres langues en alphabet latin selon la romanisation révisée du coréen (Gungnae, Hanseong). Les noms enregistrés restent en coréen et ne changent qu'à l'écran. Cette table de noms est encore un brouillon, avant relecture par des locuteurs natifs.
 
-## Vérifier un nom
+## Vérifier les noms
 
-Un nom ancien n'est pas digne de foi du seul fait qu'il est ancien. Plus la source est ancienne, plus le nom s'écrit de façons diverses, et il arrive qu'on dispute laquelle appartient à l'époque. Aussi, avant d'inscrire un nom, on vérifie sa source, et ce qui est incertain est marqué incertain. Un seul nom faux ébranle l'époque de tout le plateau. Cette vérification n'est pas terminée.
+Tous les noms anciens ne sont pas fiables. Plus un document est ancien, plus un nom s'y écrit de façons diverses, et il arrive qu'on dispute laquelle appartient à cette époque. Nous vérifions donc les sources avant de placer un nom. Un seul nom erroné ébranle l'époque de tout le plateau. Cette vérification n'est pas encore terminée.
 
-## Questions fréquentes
+## FAQ
 
-### Pourquoi ne pas fixer un seul nom ?
+### Pourquoi les noms actuels ne sont-ils pas écrits à côté ?
 
-Choisissez l'un et l'autre disparaît. Choisissez l'ancien et le lecteur d'aujourd'hui se perd ; choisissez celui d'aujourd'hui et l'époque du plateau se brouille. Les deux sont donc gardés.
+Deux noms côte à côte sur un petit écran rendent la carte difficile à lire. Nous avons d'abord placé le nom ancien, qui garde l'époque du plateau, et réfléchissons encore à la façon d'ajouter les noms actuels.
 
-### Et un bourg sans nom ancien ?
+### À quoi ressemblent les noms dans les autres langues ?
 
-Un lieu sans trace reste sous son nom d'aujourd'hui, et reçoit un nom ancien s'il est confirmé. Un nom manquant n'est pas inventé.
+En japonais et en chinois, ils apparaissent en kanji, et dans les autres langues en alphabet latin selon la romanisation révisée du coréen. C'est encore un brouillon, avant relecture par des locuteurs natifs.
 
-### Les deux noms sont-ils justes ?
+### Tous les noms anciens sont-ils sûrs ?
 
-L'ancien suit les sources de son époque, celui d'aujourd'hui suit l'usage actuel. Les critères diffèrent, donc les deux peuvent être justes.
+Non. Certains noms s'écrivent différemment d'un document à l'autre, et la vérification des sources se poursuit.
 
-## Enfin
+## Pour finir
 
-Un nom sur la carte désigne une terre et, en même temps, décide par les yeux de quelle époque cette terre est vue. Iltonggi met deux noms sur chaque bourg pour tenir l'époque sans que le lecteur d'aujourd'hui perde le chemin.
+Un nom sur la carte désigne un lieu, et décide aussi avec quels yeux, et depuis quelle époque, ce lieu est vu. Iltonggi place des noms anciens sur la carte pour garder l'époque du plateau. Faire en sorte que le lecteur d'aujourd'hui ne s'y perde pas reste un devoir à faire.
 
-// Pour garder un nom, il faut en poser un autre à côté.
+// Choisir un nom, c'est choisir depuis quelle époque on regardera cette terre.

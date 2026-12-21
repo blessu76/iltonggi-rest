@@ -4,13 +4,14 @@ description: On the bus, in a line, a few minutes before sleep. How Iltonggi siz
 slug: playing-in-the-margins-of-a-day
 lang: en
 date: 2026-12-29
+copy_review: Iris 2026-12-22
 ---
 
 Iltonggi is not a game you sit down with for a long stretch; it is a game you take out in the gaps of a day. On the bus, standing in a line, in the few minutes before sleep. Those times get interrupted. A call comes in, your stop arrives, you switch to another app. This note is about how short a match is kept, on the assumption that it will be cut off. Values come from development and may change.
 
-## A match is twenty turns
+## The first board is twenty turns
 
-The first board is set at twenty turns. Rather than stretching the turn count, what fits in one turn was narrowed. So a match does not grow long. Twenty turns is not a length that demands you hold on sitting down; it is a length you can fill across several short gaps. On a day with no time at all, it could be cut shorter still, and that is something we are looking at.
+The first board is set at twenty turns, and later boards are thirty or forty turns depending on difficulty. Rather than stretching the turn count, what fits in one turn was narrowed. So a match does not grow long. Twenty turns is not a length that demands you hold on sitting down; it is a length you can fill across several short gaps. On a day with no time at all, it could be cut shorter still, and that is something we are looking at.
 
 ## You can let go at any time
 
@@ -22,7 +23,7 @@ What fits in a turn is limited. Gather troops, make one move, take one look, abo
 
 ## You do not have to remember where you stopped
 
-People stop often while playing. Make them write down how far they got every time, and it becomes homework rather than play. In Iltonggi progress is saved on the device, and on iPhone and iPad it carries between devices under the same account. Let go at your stop and pick it up again at home, and it starts from where you were.
+People stop often while playing. Make them write down how far they got every time, and it becomes homework rather than play. In Iltonggi progress is saved on the device, and on iPhone and iPad, if you are signed in to iCloud with the same Apple ID, it also carries between devices. Let go at your stop and pick it up again at home, and it starts from where you were.
 
 ## Still to check
 
@@ -40,7 +41,7 @@ The gesture ends with no result and the map stays as it was. Open it again and y
 
 ### Do I have to note down how far I got?
 
-No. Progress is saved on the device, and under the same account it carries between devices.
+No. Progress is saved on the device, and on iPhone and iPad it also carries between devices through iCloud under the same Apple ID. On Android it is saved on that device only.
 
 ## Finally
 

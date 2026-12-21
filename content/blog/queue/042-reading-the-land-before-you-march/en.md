@@ -1,41 +1,42 @@
 ---
-title: Reading the Land Before You March: Rivers and Hills
-description: How rivers, hills, and sea routes make a difference when marching in Iltonggi, and what to look at on the map before setting out.
+title: Reading the Land Before You March: Lines and Sea Routes
+description: How the lines and sea routes joining towns shape a march in Iltonggi, and what to look at on the map before setting out.
 slug: reading-the-land-before-you-march
 lang: en
 date: 2026-12-25
+copy_review: Iris 2026-12-22
 ---
 
-The map in Iltonggi is not a backdrop; it is the rulebook. Where you can go and how many steps it takes, where you are seen and where you stay hidden, are set by the shape of the land. The same army costs different amounts depending on how you cross a river, and whether you go over a hill or around it. This note is about what to look at on the map before setting out, and how rivers and hills change the cost of a march. Values come from development and may change.
+On the map in Iltonggi, the rule is the line that joins one town to another. Where you can go and how many actions it takes is set by those lines, and what you see and what stays hidden is set by how closely a town touches yours. The rivers and mountains drawn on the map show the feel of the land; they are not rules that block or slow a route. This note is about what to look at on the map before setting out. Values come from development and may change.
 
-## The land decides the route
+## Lines decide the route
 
-Towns connect by overland routes where they touch, or by sea routes the map draws. Two towns that look close may have no route at all, and two that look far apart may be joined straight by sea. A coastline in sight does not make a town a port: the drawn shoreline and the actual connections are different things. So before you tap to march, check which lines run out from the town you are standing in.
+Towns are joined by roads over land, or by sea routes the map draws for you. Two towns that look close may have no road between them, and a town that looks far may be reached directly by sea. Seeing a coastline does not mean there is a sea route there. The coastlines, rivers, and mountains in the background are a different thing from the links the map actually draws. So before you tap to march, first check where the lines run from the town you hold now. You can only attack a neighbouring town joined to yours directly by a line.
 
-## A river is a door, not a wall
+## Touching decides what you see
 
-A river does not cut a march off. Where the map marks a crossing, you can cross. The question is whether you know the crossing. On a board with fog, the towns you hold and the towns your spy is in are seen in full, and a town joined directly to yours shows only its owner and the troops on it. A crossing beyond that stays covered until someone looks or the spy reveals it. So a campaign that touches a river can be decided less by gathering troops than by knowing where the crossing is.
+Fog lifts by how a town touches yours, not by the shape of the land. Towns you hold and towns your spy is in are seen in detail, and a neighbouring town joined directly to yours shows only its owner, its troops, and whether a general is there. Beyond that stays covered until you send a spy in. So a distant campaign can be decided less by gathering troops than by knowing first what lies past the road ahead.
 
-## A hill eats time
+## A long move costs one more action
 
-A hill does not block a route so much as lengthen it. Two towns with a hill between them may look close, but the route that actually connects them bends around to the side. Moving troops to an adjacent home town costs one action, and a longer move that passes through one of your towns costs two. So a single hill can eat one more action. On a board where actions are limited, that gap is worth as much as one scouting trip or one round of recruitment. When you plan a campaign, look at how many actions it uses right alongside how many turns it takes.
+Moving troops to a neighbouring town of your own costs one action, and moving them two or three steps away through your own towns costs two. A move runs only along your own land, so if someone else's town sits in between, you cannot move that way. On a board where actions are limited, one action is worth one look or one recruitment. When planning a campaign, set "how many actions" beside "how many turns."
 
 ## FAQ
 
-### Can I never cross a river?
+### Can I not pass a river or a mountain?
 
-You can cross where a crossing is marked. You just have to know where it is, and the map decides where the crossings lie.
+Rivers and mountains are pictures on the map and do not block a route. Whether you can go is decided by whether a line is drawn between the towns.
 
-### Why does a nearby town take the long way?
+### Why can't I go straight to a town that is close?
 
-If a hill or water sits between two towns, the real route bends around. However close they look, if there is no drawn line you cannot take that way.
+If no line joins the two towns, you cannot go that way. You have to go around through another town that a line does join.
 
 ### Can I march without scouting?
 
-Yes. But stepping past the fog, you go not knowing what waits. The cost of one look can save a whole campaign.
+You can. But going into the fog means going without knowing what waits there. The cost of one look can save a whole campaign.
 
 ## Finally
 
-To march is to move troops and to read the map at the same time. The river decides where you cross; the hills decide how far around you go. Checking the lines out of your town, the crossings, and the way back before you leave is enough to cut wasted movement.
+A march moves troops, and at the same time it reads the map. Lines decide where you can go; touching decides what you see. Checking once, before setting out, the lines and sea routes from your towns and what lies past the fog is enough to cut down on wasted moves.
 
 // A turn spent reading the land usually comes back as several turns saved.

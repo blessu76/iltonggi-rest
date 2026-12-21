@@ -5,13 +5,14 @@ slug: playing-in-the-margins-of-a-day
 lang: pt
 translation_of: ko
 date: 2026-12-29
+copy_review: Iris 2026-12-22
 ---
 
 O Iltonggi não é um jogo para sentar por muito tempo, mas um jogo que se tira nos intervalos do dia. No ônibus, numa fila, nos minutos antes de dormir. Esses momentos são interrompidos. Chega uma ligação, chega sua parada, você troca de aplicativo. Esta nota é sobre o quão curta uma partida é mantida, supondo que vai ser cortada. Os valores vêm do desenvolvimento e podem mudar.
 
-## Uma partida tem vinte turnos
+## O primeiro tabuleiro tem vinte turnos
 
-O primeiro tabuleiro está fixado em vinte turnos. Em vez de esticar o número de turnos, estreitou-se o que cabe em um turno. Assim uma partida não fica longa. Vinte turnos não é uma duração que exija você se segurar sentado; é uma que se pode preencher ao longo de vários intervalos curtos. Num dia sem tempo nenhum, ela poderia ser encurtada ainda mais, e isso estamos observando.
+O primeiro tabuleiro está fixado em vinte turnos, e os seguintes têm trinta ou quarenta conforme a dificuldade. Em vez de esticar o número de turnos, estreitou-se o que cabe em um turno. Assim uma partida não fica longa. Vinte turnos não é uma duração que exija você se segurar sentado; é uma que se pode preencher ao longo de vários intervalos curtos. Num dia sem tempo nenhum, ela poderia ser encurtada ainda mais, e isso estamos observando.
 
 ## Você pode soltar a qualquer momento
 
@@ -23,7 +24,7 @@ O que cabe num turno é limitado. Reunir tropas, fazer um movimento, dar uma olh
 
 ## Você não precisa lembrar onde parou
 
-As pessoas param muitas vezes enquanto jogam. Faça-as anotar até onde chegaram a cada vez, e vira tarefa em vez de jogo. No Iltonggi o progresso é salvo no aparelho e, no iPhone e no iPad, passa entre aparelhos com a mesma conta. Solte na sua parada e retome em casa, e ele começa de onde você estava.
+As pessoas param muitas vezes enquanto jogam. Faça-as anotar até onde chegaram a cada vez, e vira tarefa em vez de jogo. No Iltonggi o progresso é salvo no aparelho e, no iPhone e no iPad, também passa entre aparelhos se você estiver conectado ao iCloud com o mesmo ID Apple. Solte na sua parada e retome em casa, e ele começa de onde você estava.
 
 ## Ainda a verificar
 
@@ -41,7 +42,7 @@ O gesto termina sem resultado e o mapa fica como estava. Abra de novo e você co
 
 ### Preciso anotar até onde cheguei?
 
-Não. O progresso é salvo no aparelho e, com a mesma conta, passa entre aparelhos.
+Não. O progresso é salvo no aparelho e, no iPhone e no iPad, também passa entre aparelhos pelo iCloud com o mesmo ID Apple. No Android, fica salvo só naquele aparelho.
 
 ## Por fim
 

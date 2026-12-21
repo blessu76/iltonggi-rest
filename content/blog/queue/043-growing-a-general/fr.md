@@ -1,42 +1,43 @@
 ---
-title: Comment grandit un général : viser un seul chef
-description: Comment grandit un général dans Iltonggi, et pourquoi se concentrer tôt sur un chef vaut mieux que répartir l'expérience entre plusieurs.
+title: Comment grandit une carte de général : pourquoi d'abord une seule
+description: Comment grandissent les cartes de général dans Iltonggi, et pourquoi il vaut mieux, au début, faire grandir une carte que répartir l'expérience entre plusieurs.
 slug: growing-a-general
 lang: fr
 translation_of: ko
 date: 2026-12-26
+copy_review: Iris 2026-12-22
 ---
 
-Dans Iltonggi, les troupes sont un nombre, mais c'est un général qui meut ce nombre. Un général n'est pas fort dès le départ. En combattant, en tenant, et parfois en reculant, un chef grandit peu à peu. Cette note porte sur l'ordre dans lequel un général grandit et sur les raisons pour lesquelles, au début, mieux vaut se concentrer sur un seul que répartir l'expérience entre plusieurs. Les valeurs viennent du développement et peuvent changer.
+Dans Iltonggi, les troupes sont un nombre, mais ce qui fait bouger ce nombre, c'est un général. Chaque général d'un plateau a des bonus d'attaque et de défense fixes et ne grandit pas au cours d'une partie. Ce qui grandit d'une partie à l'autre, c'est la carte de général. Cette note porte sur l'ordre dans lequel une carte de général grandit, et sur pourquoi il vaut mieux, au début, se concentrer sur une carte plutôt que répartir entre plusieurs. Les valeurs viennent du développement et peuvent changer.
 
 ## Ce que fait un général
 
-Un général entre dans le calcul de la bataille et de la défense. Les mêmes troupes peuvent finir un combat autrement selon qui les commande. Une ville pourvue d'un général apporte aussi de la force à sa défense. Aussi, l'endroit où tu places un général pèse autant que celui où tu places des troupes. Une ville sans général se rapproche d'une simple ligne sur la carte.
+Les généraux comptent dans la bataille et la défense. Une attaque menée par un général frappe plus fort, et une ville avec un général tient mieux. Où tu places un général pèse donc autant que où tu places tes troupes. Quand une ville tombe, son général se replie vers une de tes villes voisines et, sans endroit où se replier, il tombe.
 
-## L'expérience s'accumule en un seul lieu
+## La croissance s'accumule sur la carte
 
-La force d'un général vient des combats qu'il a traversés. Disperse les chefs entre plusieurs villes et chacun n'en traverse qu'un peu, si bien qu'aucun ne grandit beaucoup. Concentre les combats sur un seul chef, au contraire, et celui-là change visiblement. Le plateau est court et les tours sont limités, donc rendre un général nettement fort donne un résultat plus net qu'élever un peu tout le monde.
+Tu n'emmènes qu'une carte de général dans une partie et tu l'installes comme roi ou comme général. L'expérience est réglée à la fin de la partie selon ses résultats. Les villes prises, les combats tenus, les capitales ennemies prises et l'unification deviennent de l'expérience, et en s'accumulant, elle fait monter la carte de niveau et te permet d'ajouter à ses caractéristiques. La boîte de cartes a deux emplacements par défaut. Emmène plusieurs cartes à tour de rôle et chacune ne grandit qu'un peu ; emmène toujours la même et cette carte change nettement. Comme tu n'utilises qu'une carte par partie, bien en faire grandir une d'abord donne le résultat le plus clair.
 
 ## Quand répartir
 
-Se concentrer n'est pas toujours juste. Quand le front s'allonge et qu'il faut tenir plus de villes, un seul général ne couvre pas tout. C'est le moment d'élever un second chef auprès du premier, pour aider celui qui a déjà grandi. L'ordre compte. D'abord un chef fiable, ensuite un second pour l'épauler. Choisis-en plusieurs dès le début et aucun ne sera fort au moment où le plateau s'achève.
+Se concentrer n'est pas toujours juste. Chaque plateau convient à une carte différente, et une seule carte peut difficilement porter tous les plateaux. Il vaut alors mieux faire grandir une carte déjà grandie avec une deuxième pour d'autres plateaux. L'ordre compte : d'abord une carte sûre, puis une autre pour la soutenir. Alterne plusieurs cartes dès le départ et, longtemps, aucune ne deviendra forte.
 
-## Questions fréquentes
+## FAQ
 
-### Comment un général devient-il plus fort ?
+### Comment les généraux deviennent-ils plus forts ?
 
-En traversant les combats et les défenses que ce chef mène. Laisse-le immobile dans une ville et il ne grandit pas bien.
+Les bonus des généraux d'un plateau sont fixes. Ce qui grandit, c'est la carte de général, qui reçoit de l'expérience selon les résultats de la partie à sa fin.
 
-### Pourquoi se concentrer sur un général ?
+### Pourquoi se concentrer sur une carte ?
 
-Parce que le plateau est court et les tours limités. Rendre un chef nettement fort donne un résultat plus net qu'élever un peu plusieurs.
+Parce que tu ne peux emmener qu'une carte par partie. En faire bien grandir une donne un résultat plus clair que d'en monter plusieurs un peu chacune.
 
-### Faut-il ne jamais en élever plusieurs ?
+### Ne puis-je pas faire grandir plusieurs cartes ?
 
-Quand le front s'allonge, il le faut. Mais le bon ordre est d'élever d'abord le premier chef, puis le second à ses côtés.
+Quand les plateaux se diversifient, tu le devrais. Mais mieux vaut l'ordre : d'abord la première carte, puis la deuxième à côté.
 
 ## Pour finir
 
-Un général est ce qui lie un nom et une expérience aux troupes. Le même nombre vaut différemment selon qui le commande. Concentrer les premiers combats sur un chef suffit à te laisser, vers la fin du plateau, une personne à qui tout confier.
+Un général donne un nom aux troupes, et une carte de général porte l'expérience d'une partie à la suivante. Le même nombre vaut différemment selon qui le mène. Concentrer les premières parties sur une carte suffit pour avoir, dans les plateaux suivants, une carte à laquelle te fier.
 
-// Élever grand un général revient plus tard à tenir beaucoup de villes.
+// Faire grandir une carte en grand revient plus tard en endurance sur bien des plateaux.

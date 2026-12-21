@@ -5,6 +5,7 @@ slug: the-first-turn-checklist
 lang: id
 translation_of: ko
 date: 2026-12-27
+copy_review: Iris 2026-12-22
 ---
 
 Giliran pertama adalah giliran terpenting di papan. Belum ada yang ditentukan, dan apa yang dilakukan lebih dulu di sini mengubah bentuk sepuluh giliran berikutnya. Papan pertama di Iltonggi dijaga pendek, 20 giliran, dan dua ronde pertama aman dari serangan. Tulisan ini tentang cara memakai kelonggaran singkat itu, dan apa yang dilihat di giliran pertama dalam urutan apa. Angkanya dari tahap pengembangan dan bisa berubah.
@@ -15,11 +16,11 @@ Hal pertama yang dilakukan di giliran pertama adalah tidak terburu-buru. Dua ron
 
 ## Kumpulkan pasukan
 
-Di Iltonggi, pasukan tidak bertambah sendiri tiap giliran. Termasuk ibu kota, pasukan hanya bertambah lewat perekrutan. Jumlah yang ditarik sekaligus makin banyak bila penduduknya padat, rakyatnya senang, dan kotanya berkembang, jadi merekrut di kota besar lebih efisien. Perekrutan di giliran pertama lebih murah daripada banyak perekrutan kemudian. Menumpuk pasukan selama masih aman memberi lebih banyak pilihan saat keadaan jadi berbahaya.
+Di Iltonggi, pasukan tidak bertambah sendiri tiap giliran. Termasuk ibu kota, pasukan hanya bertambah lewat perekrutan. Jumlah yang ditarik sekaligus makin banyak bila penduduknya padat, rakyatnya senang, dan kotanya berkembang, jadi merekrut di kota besar lebih efisien. Kota dimulai dengan penduduk penuh, jadi makin awal merekrut, makin banyak yang ditarik sekaligus. Menumpuk pasukan selama masih aman memberi lebih banyak pilihan saat keadaan jadi berbahaya.
 
 ## Lihat sekeliling
 
-Langkah ketiga adalah pengintaian. Di papan berkabut, kota sendiri dan kota tempat mata-mata kita berada terlihat penuh, dan kota yang tersambung langsung dengan kota kita hanya memperlihatkan pemilik dan pasukannya. Di sebelah sana tertutup. Sekali melihat memakai satu aksi dan sedikit risiko, tetapi sekali melihat itu bisa menyelamatkan satu perjalanan. Mengetahui siapa tetangga kita di giliran pertama membuat jelas ke mana membidik dulu.
+Langkah ketiga adalah pengintaian. Di dalam kabut, kota sendiri dan kota tempat mata-mata kita berada terlihat penuh, dan kota yang tersambung langsung dengan kota kita hanya memperlihatkan pemilik, pasukan, dan ada tidaknya jenderal. Di sebelah sana tertutup. Mata-mata harus dilatih dulu dengan sedikit emas, dan pelatihan memakai satu aksi serta beberapa giliran. Setelah terlatih, mengirimnya memakai satu aksi lagi, dengan sedikit risiko ketahuan. Jadi bila pelatihan dimulai di giliran pertama, mata-mata bisa berangkat tepat saat dua putaran aman berakhir. Sekali melihat itu bisa menyelamatkan satu perjalanan, dan mengetahui apa yang ada di balik tetangga membuat jelas ke mana membidik dulu.
 
 ## Pertanyaan umum
 
@@ -33,7 +34,7 @@ Pasukan hanya bertambah lewat perekrutan, termasuk ibu kota. Makin padat, makin 
 
 ### Wajibkah mengintai?
 
-Tidak wajib, tetapi dianjurkan. Biaya sekali melihat bisa menyelamatkan satu perjalanan.
+Tidak wajib, tetapi dianjurkan. Melatih mata-mata butuh beberapa giliran, jadi sebaiknya dimulai di giliran pertama.
 
 ## Terakhir
 

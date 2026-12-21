@@ -1,45 +1,46 @@
 ---
-title: Two names on the map, the old and the now
-description: Every town on the Iltonggi map carries two names. How much of the old name is kept, and how the name today's reader knows is set beside it.
+title: Two names on the map: why only the old name is on it
+description: Town names on the Iltonggi map are the names of their era. Why the present-day place names are not written beside them, and how names are carried into each language.
 slug: two-names-on-the-map
 lang: en
 date: 2026-12-30
+copy_review: Iris 2026-12-22
 ---
 
-Draw a map of the Three Kingdoms period and the question of names arrives at once. What people called a place then and what we call that land now are not the same. Iltonggi does not choose between them; it puts two names on each town. The old name and the name of now. This note is about how the two are divided in use. Values come from development and may change.
+Draw a map of the Three Kingdoms and the problem of names comes up at once. The names people used then differ from the names we use for that land now. On the Iltonggi map, each town carries only one name, the name of its era: Gungnae, Hanseong, Pyeongyang. This note records why we chose the old names, how present-day names are handled, and how names are carried into each language. Name spellings are in development and may change.
 
-## The old name holds the era of the board
+## Old names keep the era of the board
 
-The old name holds when a board is set. A fourth-century board and a sixth-century board cover the same land under different owners. If town names stay as they are, a place that is another country's land today can still be called by the name it had then. So the old name is not decoration but a mark that pins down the era. Not every old name survives, though. Many places have no record left.
+An old name keeps when the board is. A 4th-century board and a 6th-century board have different owners even on the same land. Calling a town by its name of that time lets you see even places that now belong to another country through the eyes of that era. So an old name is not decoration but a mark that holds the era in place.
 
-## The name of now is for today's reader
+## Present-day names are not written on the map
 
-With only old names, a person living now can hardly tell where a place is. So the name of now is set beside it. The name of now is a guide. It tells you roughly where on the map the town sits, and which region of today it is. Someone who does not know the old name can guess from the name of now, and someone who does not know the name of now meets the speech of that era through the old one.
+With only old names, people living today find it hard to tell where a place is. Even so, we did not write present-day names on the map. Two names side by side on a small screen make the map noisy, and one name easily covers another. Instead, towns are placed roughly where they really were, so anyone who knows the shape of the Korean Peninsula can guess where a town lies. How to add present-day names is not decided yet.
 
-## How the two are split
+## How names are carried into each language
 
-Weighing both names the same makes the map noisy. So a name shown large and a name set small beside it are divided. Where the era of the board leads, the old name goes; where finding the way leads, the name of now goes. Which one leads depends on where the name is used. The rule is one: keep one name from erasing the other.
+When you play in a language other than Korean, the names of kingdoms, kings, and towns are carried into that language for display. Japanese and Chinese write them in kanji (Gungnae as 国内城), and other languages write them in romanization following the Revised Romanization of Korean (Gungnae, Hanseong). The stored names stay in Korean and change only on screen. This name table is still a draft, before native-speaker review.
 
-## Checking a name
+## Checking the names
 
-An old name is not automatically to be trusted. The older the record, the more ways a name is written, and sometimes which one belongs to the era is disputed. So before a name goes in, its source is checked, and anything uncertain is marked uncertain. One wrong name rocks the era of the whole board. That checking is not finished.
+Not every old name can be trusted. The older the record, the more ways a name is written, and sometimes it is disputed which one belongs to that era. So we check sources before putting a name in. Getting one name wrong shakes the era of the whole board. This checking is not finished yet.
 
 ## FAQ
 
-### Why not settle on a single name?
+### Why are present-day names not written beside them?
 
-Choose one and the other disappears. Choose the old name and today's reader is lost; choose the name of now and the era of the board blurs. So both are kept.
+Two names side by side on a small screen make the map hard to read. We put first the old name that keeps the era of the board, and are still thinking about how to add present-day names.
 
-### What about a town with no old name?
+### How do names look in other languages?
 
-A place with no record stays under its name of now, and gains an old name if one is confirmed. A missing name is not invented.
+In Japanese and Chinese they appear in kanji, and in other languages in romanization following the Revised Romanization of Korean. It is still a draft, before native-speaker review.
 
-### Are both names correct?
+### Are all the old names certain?
 
-The old name follows the records of its era, the name of now follows today's usage. The standards differ, so both can be correct.
+No. Some names are written differently from record to record, so checking sources is still going on.
 
 ## Finally
 
-A name on the map points at a land, and at the same time decides through which era's eyes that land is seen. Iltonggi puts two names on each town so that the era is kept while today's reader does not lose the way.
+A name on the map points to a place, and it also decides through whose eyes, and from when, that place is seen. Iltonggi puts old names on the map to keep the era of the board. Keeping today's reader from getting lost is homework still to do.
 
-// To keep one name, you must set another beside it.
+// Choosing one name is choosing from when you will see that land.

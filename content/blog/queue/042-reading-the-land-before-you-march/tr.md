@@ -1,42 +1,43 @@
 ---
-title: Yürüyüşten önce araziyi okumak: nehirler ve tepeler
-description: Iltonggi'de nehirler, tepeler ve deniz yolları bir yürüyüşte neyi değiştirir ve yola çıkmadan önce haritada neye bakılır.
+title: Yürümeden önce araziyi okumak: çizgiler ve deniz yolları
+description: Iltonggi'de şehirleri bağlayan çizgilerin ve deniz yollarının bir yürüyüşü nasıl belirlediği, yola çıkmadan önce haritada ilk neye bakılacağı.
 slug: reading-the-land-before-you-march
 lang: tr
 translation_of: ko
 date: 2026-12-25
+copy_review: Iris 2026-12-22
 ---
 
-Iltonggi'de harita bir arka plan değil, kural kitabıdır. Nereye gidebileceğin ve kaç adım tutacağı, nerede görünüp nerede gizlendiğin, arazinin biçimiyle belirlenir. Aynı ordu, bir nehri nasıl geçtiğine ve bir tepeyi aşıp mı yoksa dolanıp mı gittiğine göre farklı bedel tutar. Bu not, yola çıkmadan önce haritada neye bakılacağı ve nehirlerle tepelerin bir yürüyüşün bedelini nasıl değiştirdiği üzerinedir. Değerler geliştirme aşamasındandır ve değişebilir.
+Iltonggi haritasında kural, bir şehri ötekine bağlayan çizgidir. Nereye gidebileceğini ve kaç eylem tutacağını bu çizgiler belirler; neyin görünüp neyin gizli kalacağı da bir şehrin seninkilere ne kadar değdiğine bağlıdır. Haritada çizili nehirler ve dağlar arazinin havasını gösterir; bir yolu kapatan ya da yavaşlatan kurallar değildir. Bu not, yola çıkmadan önce haritada ilk neye bakılacağını ele alıyor. Değerler geliştirme aşamasındandır ve değişebilir.
 
-## Yolu arazi belirler
+## Yolu çizgiler belirler
 
-Şehirler, birbirine değdikleri yerlerde kara yollarıyla ya da haritanın çizdiği deniz yollarıyla bağlanır. Yakın görünen iki şehirde hiç yol olmayabilir; uzak görünen ikisi ise denizden dosdoğru birleşebilir. Bir kıyı görmek bir şehri liman yapmaz: çizili kıyı çizgisi ile gerçek bağlantılar iki ayrı şeydir. Bu yüzden yürüyüşe dokunmadan önce, bulunduğun şehirden hangi çizgilerin çıktığını denetle.
+Şehirler, haritanın çizdiği kara yolları ya da deniz yollarıyla birbirine bağlanır. Yakın görünen iki şehir arasında yol olmayabilir, uzak görünen bir şehre ise denizden doğrudan gidilebilir. Bir kıyının görünmesi orada bir deniz yolu olduğu anlamına gelmez. Arka plandaki kıyılar, nehirler ve dağlar, haritanın gerçekten çizdiği bağlantılardan farklıdır. Bu yüzden yürümek için dokunmadan önce, elindeki şehirden hangi yönlere çizgi çıktığına bak. Yalnızca kendi şehrine doğrudan bir çizgiyle bağlı komşu bir şehre saldırabilirsin.
 
-## Nehir bir kapıdır, duvar değil
+## Ne gördüğünü temas belirler
 
-Nehir bir yürüyüşü kesmez. Haritanın geçit işaretlediği yerde karşıya geçebilirsin. Sorun, geçidi bilip bilmediğindir. Sisin olduğu bir tahtada, elindeki şehirler ve casusunun bulunduğu şehirler tümüyle görünür; doğrudan senin şehrine bağlı bir şehir ise yalnızca sahibini ve askerlerini gösterir. Ötedeki bir geçit, biri bakana ya da casus açığa çıkarana dek kapalı kalır. Yani bir nehre değen sefer, asker toplamaktan çok geçidin nerede olduğunu bilmekle belirlenir.
+Sis arazinin biçimiyle değil, şehirlerinle temasla kalkar. Kendi şehirlerin ve casusunun bulunduğu şehirler ayrıntılı görünür; doğrudan senin şehrine bağlı komşu bir şehir ise yalnızca sahibini, askerlerini ve general olup olmadığını gösterir. Ötesi, bir casus gönderene kadar kapalı kalır. Bu yüzden uzak bir sefer, asker toplamaktan çok yolun ötesinde ne olduğunu önce bilmekle belirlenebilir.
 
-## Bir tepe zaman yer
+## Uzun bir hareket bir eylem fazla tutar
 
-Bir tepe bir yolu engellemekten çok uzatır. Aralarında bir tepe olan iki şehir yakın görünebilir, ama onları gerçekten birleştiren yol yana kıvrılır. Askeri komşu kendi şehrine taşımak bir eylem tutar; kendi şehirlerinden birinden geçen daha uzun bir hareket ise iki. Yani tek bir tepe bir eylem fazladan yiyebilir. Eylemlerin sınırlı olduğu bir tahtada bu fark, bir keşif ya da bir asker toplama turu kadar değerlidir. Bir sefer planlarken kaç eylem kullandığına, kaç tur sürdüğünün yanında bak.
+Askerleri komşu kendi şehrine taşımak bir eylem, kendi şehirlerinden geçerek iki üç adım taşımak iki eylem tutar. Hareket yalnızca kendi toprağından geçer; arada başkasının şehri varsa o yoldan taşıyamazsın. Eylemlerin sınırlı olduğu bir tahtada bir eylem, bir bakışa ya da bir toplamaya bedeldir. Bir sefer planlarken "kaç tur"un yanına "kaç eylem"i de koy.
 
 ## Sık sorulan sorular
 
-### Bir nehri hiç geçemez miyim?
+### Nehirden ya da dağdan geçemez miyim?
 
-Geçit işaretlenen yerden geçebilirsin. Yalnızca nerede olduğunu bilmen gerekir ve geçitlerin yerini harita belirler.
+Nehirler ve dağlar haritanın çizimidir ve hiçbir yolu kapatmaz. Gidip gidemeyeceğin, şehirler arasında çizili bir çizgi olup olmadığına bağlıdır.
 
-### Yakın bir şehir neden uzun yolu tutar?
+### Yakındaki bir şehre neden doğrudan gidemiyorum?
 
-İki şehir arasında bir tepe ya da su varsa gerçek yol yana kıvrılır. Ne kadar yakın görünürse görünsün, çizili bir çizgi yoksa oradan geçemezsin.
+İki şehri bağlayan bir çizgi yoksa oradan gidemezsin. Bir çizgiyle bağlı başka bir şehrin üzerinden dolaşman gerekir.
 
 ### Keşif yapmadan yürüyebilir miyim?
 
-Evet. Ama sisin ötesine adım attığında neyin beklediğini bilmeden gidersin. Bir bakışın bedeli bütün bir seferi kurtarabilir.
+Yürüyebilirsin. Ama sise girmek, orada ne beklediğini bilmeden gitmektir. Bir bakışın bedeli bütün bir seferi kurtarabilir.
 
 ## Son olarak
 
-Yürümek askeri taşımak ve aynı anda haritayı okumaktır. Nehir nerede geçeceğini, tepeler ne kadar dolanacağını belirler. Yola çıkmadan şehrinden çıkan çizgileri, geçitleri ve dönüş yolunu denetlemek bile boşa giden hareketleri azaltır.
+Bir yürüyüş askerleri taşır ve aynı anda haritayı okur. Nereye gidebileceğini çizgiler, ne göreceğini temas belirler. Yola çıkmadan önce şehirlerinin çizgilerine, deniz yollarına ve sisin ötesine bir kez bakmak bile boşa hareketleri azaltmaya yeter.
 
 // Araziyi okumaya harcanan bir tur, çoğu kez kazanılmış birkaç tur olarak geri döner.

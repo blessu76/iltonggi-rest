@@ -5,13 +5,14 @@ slug: playing-in-the-margins-of-a-day
 lang: tr
 translation_of: ko
 date: 2026-12-29
+copy_review: Iris 2026-12-22
 ---
 
 Iltonggi uzun süre oturulan bir oyun değil, günün boşluklarında çıkarılan bir oyundur. Otobüste, kuyrukta, uyumadan önceki birkaç dakikada. Öyle zamanlar kesilir. Bir arama gelir, durağınız gelir, başka bir uygulamaya geçersiniz. Bu not, bir partinin ne kadar kısa tutulduğu üzerinedir; kesileceği varsayımıyla. Değerler geliştirme aşamasındandır ve değişebilir.
 
-## Bir parti yirmi turdur
+## İlk tahta yirmi turdur
 
-İlk tahta yirmi tura ayarlıdır. Tur sayısını uzatmak yerine bir tura sığan şey daraltıldı. Böylece bir parti uzamaz. Yirmi tur, oturup yapışmanızı gerektiren bir uzunluk değil; birkaç kısa boşluğa bölüp doldurabileceğiniz bir uzunluktur. Hiç zamanı olmayan bir günde daha da kısaltılabilir ve bunu inceliyoruz.
+İlk tahta yirmi tura ayarlıdır; sonraki tahtalar zorluğa göre otuz ya da kırk turdur. Tur sayısını uzatmak yerine bir tura sığan şey daraltıldı. Böylece bir parti uzamaz. Yirmi tur, oturup yapışmanızı gerektiren bir uzunluk değil; birkaç kısa boşluğa bölüp doldurabileceğiniz bir uzunluktur. Hiç zamanı olmayan bir günde daha da kısaltılabilir ve bunu inceliyoruz.
 
 ## İstediğiniz an bırakabilirsiniz
 
@@ -23,7 +24,7 @@ Bir tura sığan şey sınırlıdır. Asker topla, bir hareket yap, bir bak, yak
 
 ## Nerede durduğunuzu hatırlamak zorunda değilsiniz
 
-İnsanlar oynarken sık sık durur. Her seferinde nereye kadar geldiklerini yazdırırsanız, oyun değil ödev olur. Iltonggi'de ilerleme cihazda saklanır ve iPhone ile iPad'de aynı hesapla cihazlar arasında geçer. Durağınızda bırakın, evde sürdürün; kaldığınız yerden başlar.
+İnsanlar oynarken sık sık durur. Her seferinde nereye kadar geldiklerini yazdırırsanız, oyun değil ödev olur. Iltonggi'de ilerleme cihazda saklanır ve iPhone ile iPad'de aynı Apple Kimliği ile iCloud'a giriş yaptıysan cihazlar arasında da geçer. Durağınızda bırakın, evde sürdürün; kaldığınız yerden başlar.
 
 ## Hâlâ doğrulanacak
 
@@ -41,7 +42,7 @@ Hareket sonuçsuz biter ve harita olduğu gibi kalır. Yeniden açın, okuduğun
 
 ### Nereye kadar geldiğimi yazmalı mıyım?
 
-Hayır. İlerleme cihazda saklanır ve aynı hesapla cihazlar arasında geçer.
+Hayır. İlerleme cihazda saklanır; iPhone ile iPad'de aynı Apple Kimliği ile iCloud üzerinden cihazlar arasında da geçer. Android'de yalnızca o cihazda saklanır.
 
 ## Son olarak
 

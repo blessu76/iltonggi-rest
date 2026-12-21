@@ -4,13 +4,14 @@ description: How alliances form and end in Iltonggi, how coordination helps, and
 slug: alliance-and-betrayal
 lang: en
 date: 2026-12-28
+copy_review: Iris 2026-12-22
 ---
 
 The hardest calculation in a land grab is not to fight several rivals at once. Iltonggi has diplomacy to ease that load. You can offer tribute to a neighbour to build goodwill, and once it rises enough you can form an alliance. An alliance is strength, but it is not free. This note is about how alliances form and end, how coordination helps, and what remains when you break an alliance. Values come from development and may change.
 
 ## From tribute to alliance
 
-The first step of diplomacy is tribute. Offer tribute to a neighbour to build goodwill, and once goodwill rises far enough you can propose an alliance. In development, an alliance takes about two rounds of tribute. You can hold an alliance with only one country at a time, and it has a duration, so once the remaining turns pass a message says it has ended. It is not an eternal promise, but one kept for a set while.
+The first step of diplomacy is tribute. Offer tribute to a neighbour to build goodwill, and once goodwill rises far enough an alliance proposal is accepted. In development, an alliance takes about two rounds of tribute. You can hold an alliance with only one country at a time, and it has a duration, so once the remaining turns pass a message says it has ended. It is not an eternal promise, but one kept for a set while.
 
 ## Coordination is knocking together
 
@@ -18,7 +19,7 @@ The worth of an alliance shows in coordination. If an ally attacked the same cou
 
 ## What breaking leaves
 
-You can break an alliance yourself. But it costs. Goodwill with the old ally drops a great deal, and goodwill with other countries drops too. And a country you have betrayed will not take your hand again. A promise broken once stays in that country's memory. That a broken promise is not free, the game keeps as a price like this.
+You can break an alliance yourself. But it costs. Goodwill with the old ally drops a great deal, and goodwill with other countries drops too. And every country grows reluctant to take the hand of one who has broken an alliance. Each break makes alliance proposals harder to get accepted, and the record stays until the board ends. That a broken promise is not free, the game keeps as a price like this.
 
 ## FAQ
 

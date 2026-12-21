@@ -1,42 +1,43 @@
 ---
-title: Bir general nasıl büyür: neden tek kişiye yükleniyoruz
-description: Iltonggi'de bir general nasıl büyür ve başta deneyimi çoğa dağıtmak yerine tek lidere yüklemek neden daha iyidir.
+title: Bir general kartı nasıl büyür: neden önce tek karta yükleniyoruz
+description: Iltonggi'de general kartlarının nasıl büyüdüğü ve başta deneyimi birkaç karta bölmek yerine tek bir kartı büyütmenin neden daha iyi olduğu.
 slug: growing-a-general
 lang: tr
 translation_of: ko
 date: 2026-12-26
+copy_review: Iris 2026-12-22
 ---
 
-Iltonggi'de asker bir sayıdır, ama o sayıyı hareket ettiren bir generaldir. Bir general baştan güçlü değildir. Savaşarak, tutarak ve kimi zaman geri çekilerek bir lider azar azar büyür. Bu not, bir generalin hangi sırayla büyüdüğü ve başta deneyimi çoğa eşit dağıtmak yerine neden tek kişiye yüklemenin daha iyi olduğu üzerinedir. Değerler geliştirme aşamasındandır ve değişebilir.
+Iltonggi'de askerler bir sayıdır, ama o sayıyı hareket ettiren bir generaldir. Bir tahtadaki her generalin sabit saldırı ve savunma bonusları vardır ve bir parti içinde büyümez. Partiden partiye büyüyen şey general kartıdır. Bu not, bir general kartının hangi sırayla büyüdüğünü ve başta neden birkaç karta bölmek yerine tek karta yüklenmenin daha iyi olduğunu ele alıyor. Değerler geliştirme aşamasındandır ve değişebilir.
 
 ## Bir general ne yapar
 
-Bir general savaşın ve savunmanın hesabına girer. Aynı asker, kimin komuta ettiğine göre bir çatışmayı farklı bitirebilir. General bulunan bir şehir savunmasına da güç katar. Yani bir generali nereye koyduğun, askeri nereye koyduğun kadar ağır basar. Generali olmayan bir şehir, haritada tek bir çizgiye daha yakındır.
+Generaller savaşta ve savunmada sayılır. Bir generalin önderlik ettiği saldırı daha sert vurur, generali olan bir şehir daha iyi dayanır. Bu yüzden bir generali nereye koyduğun, askerleri nereye koyduğun kadar önemlidir. Bir şehir düştüğünde generalin komşu kendi şehrine çekilir; çekilecek yer yoksa düşer.
 
-## Deneyim tek yerde birikir
+## Büyüme kartta birikir
 
-Bir generalin gücü, o liderin geçtiği çatışmalardan gelir. Liderleri birçok şehre dağıtırsan her biri azıcık geçer, böylece hiçbiri çok büyümez. Buna karşılık çatışmaları tek lidere yüklersen, o kişi gözle görülür biçimde değişir. Tahta kısa ve turlar sınırlıdır, bu yüzden bir generali açıkça güçlü kılmak, herkesi biraz yükseltmekten daha net sonuç verir.
+Her partiye yalnızca bir general kartı götürürsün ve onu kral ya da general olarak yerleştirirsin. Deneyim, parti bittiğinde partinin sonuçlarıyla hesaplanır. Alınan şehirler, dayanılan savaşlar, ele geçirilen düşman başkentleri ve birleşme deneyime dönüşür; biriktikçe kartın seviyesi yükselir ve niteliklerine ekleme yapabilirsin. Kart kutusunda varsayılan olarak iki yuva vardır. Birkaç kartı sırayla götürürsen her biri az büyür; hep aynı kartı götürürsen o kart gözle görülür biçimde değişir. Her partide tek kart kullandığın için önce birini iyi büyütmek en net sonucu verir.
 
-## Ne zaman dağıtmalı
+## Ne zaman bölmeli
 
-Yüklemek her zaman doğru değildir. Cephe uzayıp tutulacak şehir çoğalınca tek general hepsini kaldıramaz. İşte o zaman, büyümüş olanın yardımına ikinci bir lideri onun yanında yetiştirmek gerekir. Sıra önemlidir. Önce güvenilir bir kişi, sonra onu destekleyecek ikinci. Baştan birkaç kişiyi seçersen, tahta bittiğinde hiçbiri güçlü olmaz.
+Yüklenmek her zaman doğru değildir. Her tahta farklı bir karta uyar ve tek bir kart hepsini karşılamakta zorlanır. O zaman büyümüş bir kartı, başka tahtalar için ikinci bir kartla birlikte büyütmek daha iyidir. Sıra önemlidir: önce güvenilir bir kart, sonra onu destekleyecek bir başkası. En baştan birkaç kartı dönüşümlü kullanırsan, uzun süre hiçbiri güçlenmez.
 
 ## Sık sorulan sorular
 
-### Bir general nasıl güçlenir?
+### Generaller nasıl güçlenir?
 
-O liderin yönettiği çatışmalardan ve savunmalardan geçerek. Herhangi bir şehirde oturup bırakılırsa iyi büyümez.
+Bir tahtadaki generallerin bonusları sabittir. Büyüyen şey general kartıdır; parti bittiğinde partinin sonuçlarından deneyim alır.
 
-### Neden tek generale yüklenir?
+### Neden tek bir karta yüklenmeli?
 
-Çünkü tahta kısa ve turlar sınırlıdır. Bir lideri açıkça güçlü kılmak, birkaçını biraz yükseltmekten daha net sonuç verir.
+Çünkü her partiye yalnızca bir kart götürebilirsin. Birini iyi büyütmek, birkaçını azar azar yükseltmekten daha net bir sonuç verir.
 
-### Birkaçını hiç yetiştirmemeli miyim?
+### Birkaç kartı büyütemez miyim?
 
-Cephe uzayınca yetiştirmelisin. Ama iyi sıra, önce ilk lideri büyütmek, sonra ikinciyi onun yanında yetiştirmektir.
+Tahtalar çeşitlendiğinde büyütmelisin. Ama sıra şöyle daha iyidir: önce ilk kart, sonra yanında ikinci kart.
 
 ## Son olarak
 
-Bir general, bir adı ve deneyimi askere bağlayan şeydir. Aynı sayı, kimin komuta ettiğine göre farklı değerdedir. İlk birkaç çatışmayı tek lidere yüklemek, tahtanın sonunda her şeyi emanet edebileceğin bir kişiyi sana bırakmaya yeter.
+Bir general askerlere bir ad verir, bir general kartı da bir partinin deneyimini bir sonrakine taşır. Aynı sayı, ona kimin önderlik ettiğine göre farklı değer taşır. İlk partileri tek bir karta yüklemek, sonraki tahtalarda güvenebileceğin bir kartın olmasına yeter.
 
-// Bir generali büyütmek, sonradan birçok şehri tutmak olarak geri döner.
+// Bir kartı iyice büyütmek, sonradan birçok tahta boyunca dayanmak olarak geri döner.

@@ -5,6 +5,7 @@ slug: the-first-turn-checklist
 lang: de
 translation_of: ko
 date: 2026-12-27
+copy_review: Iris 2026-12-22
 ---
 
 Der erste Zug ist der wichtigste Zug auf dem Brett. Noch ist nichts entschieden, und was du hier zuerst tust, formt die nächsten zehn Züge um. Das erste Brett in Iltonggi ist mit 20 Zügen kurz gehalten, und die ersten beiden Runden sind sicher vor Angriffen. Diese Notiz handelt davon, wie man diesen kurzen Spielraum nutzt, und davon, was man im ersten Zug in welcher Reihenfolge betrachtet. Die Werte stammen aus der Entwicklung und können sich ändern.
@@ -15,11 +16,11 @@ Das Erste, was man im ersten Zug tut, ist, sich nicht zu beeilen. Die ersten bei
 
 ## Truppen sammeln
 
-In Iltonggi wachsen Truppen nicht von selbst mit jedem Zug. Einschließlich der Hauptstadt wachsen Truppen nur durch Rekrutierung. Je bevölkerungsreicher, beliebter und entwickelter die Stadt, desto mehr wird auf einmal gezogen, also ist Rekrutieren in einer großen Stadt effizienter. Eine Rekrutierung im ersten Zug kostet weniger als viele spätere. Truppen zu stapeln, solange es sicher ist, lässt dir mehr Möglichkeiten, sobald es gefährlich wird.
+In Iltonggi wachsen Truppen nicht von selbst mit jedem Zug. Einschließlich der Hauptstadt wachsen Truppen nur durch Rekrutierung. Je bevölkerungsreicher, beliebter und entwickelter die Stadt, desto mehr wird auf einmal gezogen, also ist Rekrutieren in einer großen Stadt effizienter. Städte beginnen mit voller Bevölkerung, also wird umso mehr auf einmal gezogen, je früher du rekrutierst. Truppen zu stapeln, solange es sicher ist, lässt dir mehr Möglichkeiten, sobald es gefährlich wird.
 
 ## Sieh dich um
 
-Der dritte Schritt ist die Aufklärung. Auf einem Brett mit Nebel sind deine eigenen Städte und die Stadt, in der dein Spion ist, vollständig zu sehen, und eine direkt mit deiner Stadt verbundene zeigt nur ihren Besitzer und ihre Truppen. Weiter draußen ist es verdeckt. Ein Blick kostet eine Aktion und ein wenig Risiko, doch dieser Blick kann einen ganzen Feldzug retten. Zu wissen, wer deine Nachbarn sind, macht im ersten Zug klar, worauf du zuerst zielst.
+Der dritte Schritt ist die Aufklärung. Im Nebel sind deine eigenen Städte und die Stadt, in der dein Spion ist, vollständig zu sehen, und eine direkt mit deiner Stadt verbundene zeigt nur ihren Besitzer, ihre Truppen und ob ein General dort ist. Weiter draußen ist es verdeckt. Ein Spion muss zuerst für etwas Gold ausgebildet werden, und die Ausbildung kostet eine Aktion und ein paar Züge. Ist er ausgebildet, kostet das Aussenden eine weitere Aktion, mit einem kleinen Risiko, entdeckt zu werden. Beginnst du die Ausbildung im ersten Zug, kann der Spion gerade dann losziehen, wenn die zwei sicheren Runden enden. Dieser eine Blick kann einen ganzen Feldzug retten, und zu wissen, was hinter deinen Nachbarn liegt, macht klar, worauf du zuerst zielst.
 
 ## Häufige Fragen
 
@@ -33,7 +34,7 @@ Truppen wachsen nur durch Rekrutierung, die Hauptstadt eingeschlossen. Je bevöl
 
 ### Ist Aufklärung Pflicht?
 
-Keine Pflicht, aber ratsam. Der Preis eines Blicks kann einen ganzen Feldzug retten.
+Keine Pflicht, aber ratsam. Die Ausbildung eines Spions dauert ein paar Züge, also beginnst du sie am besten im ersten Zug.
 
 ## Zum Schluss
 

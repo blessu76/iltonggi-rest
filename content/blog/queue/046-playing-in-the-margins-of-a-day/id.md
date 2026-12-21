@@ -5,13 +5,14 @@ slug: playing-in-the-margins-of-a-day
 lang: id
 translation_of: ko
 date: 2026-12-29
+copy_review: Iris 2026-12-22
 ---
 
 Iltonggi bukan permainan yang dimainkan sambil duduk lama, melainkan permainan yang dikeluarkan di sela-sela hari. Di bus, saat mengantre, beberapa menit sebelum tidur. Waktu seperti itu terputus. Ada telepon masuk, halte tiba, kita berpindah aplikasi. Tulisan ini tentang seberapa singkat satu pertandingan dijaga, dengan asumsi akan terpotong. Angkanya dari tahap pengembangan dan bisa berubah.
 
-## Satu pertandingan dua puluh giliran
+## Papan pertama dua puluh giliran
 
-Papan pertama ditetapkan dua puluh giliran. Daripada memanjangkan jumlah giliran, yang dipersempit adalah apa yang muat dalam satu giliran. Jadi satu pertandingan tidak menjadi panjang. Dua puluh giliran bukan lama yang menuntut kita bertahan duduk; itu lama yang bisa diisi di beberapa sela singkat. Pada hari tanpa waktu sama sekali, bisa dipersingkat lagi, dan itu sedang kami tinjau.
+Papan pertama ditetapkan dua puluh giliran, dan papan berikutnya tiga puluh atau empat puluh giliran sesuai tingkat kesulitan. Daripada memanjangkan jumlah giliran, yang dipersempit adalah apa yang muat dalam satu giliran. Jadi satu pertandingan tidak menjadi panjang. Dua puluh giliran bukan lama yang menuntut kita bertahan duduk; itu lama yang bisa diisi di beberapa sela singkat. Pada hari tanpa waktu sama sekali, bisa dipersingkat lagi, dan itu sedang kami tinjau.
 
 ## Bisa dilepas kapan saja
 
@@ -23,7 +24,7 @@ Yang muat dalam satu giliran terbatas. Kumpulkan pasukan, bergerak sekali, melih
 
 ## Tidak perlu mengingat di mana berhenti
 
-Orang sering berhenti saat bermain. Kalau tiap kali disuruh mencatat sampai mana, itu jadi pekerjaan rumah, bukan permainan. Di Iltonggi kemajuan disimpan di perangkat, dan di iPhone serta iPad berlanjut antar perangkat dengan akun yang sama. Lepas di halte lalu lanjutkan di rumah, dan mulai dari tempat kita tadi.
+Orang sering berhenti saat bermain. Kalau tiap kali disuruh mencatat sampai mana, itu jadi pekerjaan rumah, bukan permainan. Di Iltonggi kemajuan disimpan di perangkat, dan di iPhone serta iPad juga berlanjut antar perangkat bila masuk ke iCloud dengan Apple ID yang sama. Lepas di halte lalu lanjutkan di rumah, dan mulai dari tempat kita tadi.
 
 ## Masih perlu diperiksa
 
@@ -41,7 +42,7 @@ Gerakannya berakhir tanpa hasil dan peta tetap seperti semula. Buka lagi dan kit
 
 ### Haruskah mencatat sampai mana?
 
-Tidak. Kemajuan disimpan di perangkat, dan dengan akun yang sama berlanjut antar perangkat.
+Tidak. Kemajuan disimpan di perangkat, dan di iPhone serta iPad juga berlanjut antar perangkat lewat iCloud dengan Apple ID yang sama. Di Android, kemajuan hanya disimpan di perangkat itu.
 
 ## Terakhir
 

@@ -1,46 +1,47 @@
 ---
-title: Dua nama di peta, yang lama dan yang kini
-description: Setiap kota di peta Iltonggi membawa dua nama. Sejauh mana nama lama dipertahankan, dan bagaimana nama yang dikenal pembaca masa kini disandingkan.
+title: Dua nama di peta: mengapa hanya nama lama yang ada
+description: Nama kota di peta Iltonggi adalah nama zamannya. Mengapa nama tempat masa kini tidak ditulis di sampingnya, dan bagaimana nama dialihkan ke tiap bahasa.
 slug: two-names-on-the-map
 lang: id
 translation_of: ko
 date: 2026-12-30
+copy_review: Iris 2026-12-22
 ---
 
-Menggambar peta zaman Tiga Kerajaan dan soal nama langsung muncul. Apa yang orang sebut untuk suatu tempat dulu dan apa yang kita sebut untuk tanah itu kini tidak sama. Iltonggi tidak memilih di antara keduanya; ia menaruh dua nama pada tiap kota. Nama lama dan nama kini. Tulisan ini tentang bagaimana keduanya dibagi pemakaiannya. Angkanya dari tahap pengembangan dan bisa berubah.
+Begitu menggambar peta Tiga Kerajaan, soal nama langsung muncul. Nama yang dipakai orang dulu berbeda dengan nama yang kita pakai sekarang untuk tanah itu. Di peta Iltonggi, tiap kota hanya membawa satu nama, nama zamannya: Gungnae, Hanseong, Pyeongyang. Tulisan ini mencatat mengapa kami memilih nama lama, bagaimana nama masa kini ditangani, dan bagaimana nama dialihkan ke tiap bahasa. Penulisan nama masih dalam pengembangan dan bisa berubah.
 
 ## Nama lama menjaga zaman papan
 
-Nama lama menjaga kapan sebuah papan berlangsung. Papan abad keempat dan papan abad keenam mencakup tanah yang sama dengan pemilik berbeda. Kalau nama kota tetap, tempat yang kini jadi tanah negara lain masih bisa disebut dengan nama saat itu. Jadi nama lama bukan hiasan, melainkan tanda yang mengunci zaman. Namun tidak semua nama lama bertahan. Banyak tempat tak meninggalkan catatan.
+Nama lama menjaga kapan papan itu berlangsung. Papan abad ke-4 dan papan abad ke-6 punya penguasa berbeda meski di tanah yang sama. Menyebut kota dengan namanya pada masa itu membuat kita bisa melihat tempat yang kini milik negeri lain dengan mata zaman itu. Jadi nama lama bukan hiasan, melainkan tanda yang menahan zaman.
 
-## Nama kini untuk pembaca masa kini
+## Nama masa kini tidak ditulis di peta
 
-Dengan hanya nama lama, orang yang hidup kini sulit tahu di mana suatu tempat. Maka nama kini disandingkan. Nama kini adalah penunjuk jalan. Ia memberi tahu sekitar mana kota itu di peta, dan wilayah mana hari ini. Yang tak tahu nama lama bisa menebak dari nama kini, dan yang tak tahu nama kini berjumpa bahasa zaman itu lewat nama lama.
+Dengan nama lama saja, orang masa kini sulit tahu di mana sebuah tempat. Meski begitu, kami tidak menulis nama masa kini di peta. Dua nama berdampingan di layar kecil membuat peta riuh, dan satu nama mudah menutupi nama lain. Sebagai gantinya, kota-kota diletakkan kira-kira di posisi sebenarnya, sehingga siapa pun yang tahu bentuk Semenanjung Korea bisa menebak di mana sebuah kota berada. Cara menambahkan nama masa kini belum diputuskan.
 
-## Bagaimana keduanya dibagi
+## Cara mengalihkan nama ke tiap bahasa
 
-Menimbang kedua nama sama berat membuat peta berisik. Jadi dibedakan nama yang tampil besar dan nama yang disertakan kecil. Di tempat yang mengedepankan zaman papan, nama lama dipakai; di tempat yang mengedepankan pencarian jalan, nama kini. Mana yang di depan tergantung di mana nama itu dipakai. Aturannya satu: jangan biarkan satu nama menghapus yang lain.
+Bila bermain dalam bahasa selain Korea, nama kerajaan, raja, dan kota dialihkan ke bahasa itu untuk ditampilkan. Bahasa Jepang dan Tionghoa menuliskannya dengan kanji (Gungnae menjadi 国内城), dan bahasa lain dengan huruf Latin menurut Romanisasi Revisi bahasa Korea (Gungnae, Hanseong). Nama yang disimpan tetap dalam bahasa Korea dan hanya berubah di layar. Tabel nama ini masih draf, sebelum ditinjau penutur asli.
 
-## Memeriksa sebuah nama
+## Memeriksa nama
 
-Nama lama belum tentu bisa dipercaya. Makin tua catatannya, makin banyak cara menulisnya, dan kadang diperdebatkan mana yang milik zaman itu. Jadi sebelum nama dimasukkan, sumbernya diperiksa, dan yang tak pasti ditandai tak pasti. Satu nama yang salah menggoyang zaman seluruh papan. Pemeriksaan itu belum selesai.
+Tidak semua nama lama bisa dipercaya. Makin tua catatannya, makin banyak cara sebuah nama ditulis, dan kadang diperdebatkan mana yang milik zaman itu. Karena itu kami memeriksa sumber sebelum memasukkan sebuah nama. Satu nama yang keliru mengguncang zaman seluruh papan. Pemeriksaan ini belum selesai.
 
 ## Pertanyaan umum
 
-### Mengapa tidak dipilih satu nama saja?
+### Mengapa nama masa kini tidak ditulis di sampingnya?
 
-Pilih satu, yang lain hilang. Pilih nama lama, pembaca masa kini tersesat; pilih nama kini, zaman papan kabur. Jadi keduanya disimpan.
+Dua nama berdampingan di layar kecil membuat peta sulit dibaca. Kami mendahulukan nama lama yang menjaga zaman papan, dan masih memikirkan cara menambahkan nama masa kini.
 
-### Bagaimana dengan kota tanpa nama lama?
+### Bagaimana nama terlihat dalam bahasa lain?
 
-Tempat tanpa catatan tetap dengan nama kininya, dan mendapat nama lama bila terkonfirmasi. Nama yang tak ada tidak dikarang.
+Dalam bahasa Jepang dan Tionghoa nama tampil dengan kanji, dan dalam bahasa lain dengan huruf Latin menurut Romanisasi Revisi bahasa Korea. Ini masih draf, sebelum ditinjau penutur asli.
 
-### Apakah kedua nama itu benar?
+### Apakah semua nama lama pasti?
 
-Nama lama mengikuti catatan zamannya, nama kini mengikuti pemakaian hari ini. Tolok ukurnya berbeda, jadi keduanya bisa benar.
+Tidak. Ada nama yang ditulis berbeda dari catatan ke catatan, jadi pemeriksaan sumber masih berlanjut.
 
-## Terakhir
+## Akhirnya
 
-Nama di peta menunjuk sebidang tanah, dan sekaligus menentukan dengan mata zaman mana tanah itu dilihat. Iltonggi menaruh dua nama pada tiap kota agar zaman terjaga tanpa membuat pembaca masa kini tersesat.
+Nama di peta menunjuk sebuah tempat, sekaligus menentukan dengan mata siapa, dan dari zaman kapan, tempat itu dilihat. Iltonggi menaruh nama lama di peta untuk menjaga zaman papan. Membuat pembaca masa kini tidak tersesat masih menjadi pekerjaan rumah.
 
-// Untuk menjaga satu nama, nama lain harus disandingkan.
+// Memilih satu nama berarti memilih dari zaman kapan kita akan melihat tanah itu.
