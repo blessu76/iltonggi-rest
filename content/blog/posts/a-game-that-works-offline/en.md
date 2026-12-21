@@ -3,8 +3,9 @@ title: A Game That Works Without the Internet, Why Offline Comes First
 description: How Iltonggi is built to work offline with no account, and the few things that are added only when you are online.
 slug: a-game-that-works-offline
 lang: en
-date: 2026-12-21
 copy_review: Iris 2026-12-19
+date: 2026-12-21
+published: 2026-12-21T15:23:00+09:00
 ---
 
 When you open a game on the subway or a plane and a sign-in screen blocks the way, that game was not built for a spare moment. Iltonggi is being made to work with no account and no sign-in, keeping its core features running with no internet at all. This post records what that choice means and what is added only when you are online. The game is still in development and the details may change.

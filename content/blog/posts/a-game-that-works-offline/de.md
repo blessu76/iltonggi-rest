@@ -4,8 +4,9 @@ description: Wie Iltonggi ohne Konto und offline zuerst funktioniert, und das We
 slug: a-game-that-works-offline
 lang: de
 translation_of: ko
-date: 2026-12-21
 copy_review: Iris 2026-12-19
+date: 2026-12-21
+published: 2026-12-21T15:23:00+09:00
 ---
 
 Wenn du in der U-Bahn oder im Flugzeug ein Spiel öffnest und ein Anmeldebildschirm den Weg versperrt, wurde dieses Spiel nicht für einen freien Moment gemacht. Iltonggi wird so gebaut, dass es ohne Konto und ohne Anmeldung läuft und seine Kernfunktionen ganz ohne Internet behält. Dieser Beitrag hält fest, was diese Wahl bedeutet und was nur online hinzukommt. Das Spiel ist noch in Entwicklung und die Details können sich ändern.

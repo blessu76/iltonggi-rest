@@ -4,8 +4,9 @@ description: Comment Iltonggi est conçu pour marcher hors ligne et sans compte,
 slug: a-game-that-works-offline
 lang: fr
 translation_of: ko
-date: 2026-12-21
 copy_review: Iris 2026-12-19
+date: 2026-12-21
+published: 2026-12-21T15:23:00+09:00
 ---
 
 Si vous ouvrez un jeu dans le métro ou dans un avion et qu'un écran de connexion vous barre la route, ce jeu n'a pas été conçu pour un moment libre. Iltonggi est fait pour marcher sans compte et sans connexion, en gardant ses fonctions essentielles même sans aucun internet. Cet article note ce que ce choix signifie et ce qui ne s'ajoute qu'en ligne. Le jeu est encore en développement et les détails peuvent changer.

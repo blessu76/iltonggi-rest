@@ -4,8 +4,9 @@ description: Cómo Iltonggi está hecho para funcionar sin conexión y sin cuent
 slug: a-game-that-works-offline
 lang: es
 translation_of: ko
-date: 2026-12-21
 copy_review: Iris 2026-12-19
+date: 2026-12-21
+published: 2026-12-21T15:23:00+09:00
 ---
 
 Si abres un juego en el metro o en un avión y una pantalla de inicio de sesión te corta el paso, ese juego no se hizo para un rato libre. Iltonggi se está haciendo para funcionar sin cuenta y sin inicio de sesión, manteniendo sus funciones esenciales sin conexión alguna. Este artículo recoge qué significa esa elección y qué se añade solo cuando estás en línea. El juego sigue en desarrollo y los detalles pueden cambiar.
