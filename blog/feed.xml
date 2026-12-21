@@ -6,7 +6,23 @@
   <atom:link href="https://iltonggi.ipe.rest/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>How Iltonggi is being made — one short note a day.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 12:58:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 15:23:00 +0900</lastBuildDate>
+  <item>
+    <title>A Game That Works Without the Internet, Why Offline Comes First</title>
+    <link>https://iltonggi.ipe.rest/blog/a-game-that-works-offline/</link>
+    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/a-game-that-works-offline/</guid>
+    <pubDate>Mon, 21 Dec 2026 15:23:00 +0900</pubDate>
+    <dc:creator>ipe Studio</dc:creator>
+    <description>How Iltonggi is built to work offline with no account, and the few things that are added only when you are online.</description>
+  </item>
+  <item>
+    <title>Weather From the Real Sky, Real Conditions as a Battle Rule</title>
+    <link>https://iltonggi.ipe.rest/blog/weather-from-the-real-sky/</link>
+    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/weather-from-the-real-sky/</guid>
+    <pubDate>Sun, 20 Dec 2026 17:07:00 +0900</pubDate>
+    <dc:creator>ipe Studio</dc:creator>
+    <description>How Iltonggi fetches the real weather of each region and uses it as a battle modifier, and what happens when it arrives.</description>
+  </item>
   <item>
     <title>Reading a Turn That Goes Wrong</title>
     <link>https://iltonggi.ipe.rest/blog/reading-a-turn-that-goes-wrong/</link>
@@ -150,22 +166,6 @@
     <pubDate>Mon, 16 Nov 2026 17:30:00 +0900</pubDate>
     <dc:creator>ipe Studio</dc:creator>
     <description>How Iltonggi lets you continue a game across Apple devices, and the rules we chose for when two devices disagree.</description>
-  </item>
-  <item>
-    <title>A Save File That Survives Being Broken</title>
-    <link>https://iltonggi.ipe.rest/blog/a-save-that-survives/</link>
-    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/a-save-that-survives/</guid>
-    <pubDate>Sun, 15 Nov 2026 14:00:00 +0900</pubDate>
-    <dc:creator>ipe Studio</dc:creator>
-    <description>How Iltonggi protects your progress if a save file is cut off mid-write, and how we tested it without breaking a real phone.</description>
-  </item>
-  <item>
-    <title>Checking Our Own Pictures Against the Past</title>
-    <link>https://iltonggi.ipe.rest/blog/checking-our-own-pictures/</link>
-    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/checking-our-own-pictures/</guid>
-    <pubDate>Sat, 14 Nov 2026 14:15:00 +0900</pubDate>
-    <dc:creator>ipe Studio</dc:creator>
-    <description>We compared Iltonggi&#x27;s kings, ships and fortress art with murals and excavated objects, and wrote down what did not match.</description>
   </item>
 </channel>
 </rss>

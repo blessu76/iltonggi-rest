@@ -12,6 +12,8 @@
 - [Journal index](https://iltonggi.ipe.rest/journal/)
 - [RSS feed](https://iltonggi.ipe.rest/blog/feed.xml)
 - [Atom feed](https://iltonggi.ipe.rest/blog/atom.xml)
+- [A Game That Works Without the Internet, Why Offline Comes First](https://iltonggi.ipe.rest/blog/a-game-that-works-offline/): How Iltonggi is built to work offline with no account, and the few things that are added only when you are online.
+- [Weather From the Real Sky, Real Conditions as a Battle Rule](https://iltonggi.ipe.rest/blog/weather-from-the-real-sky/): How Iltonggi fetches the real weather of each region and uses it as a battle modifier, and what happens when it arrives.
 - [Reading a Turn That Goes Wrong](https://iltonggi.ipe.rest/blog/reading-a-turn-that-goes-wrong/): How Iltonggi signals a turn going badly, and what to do about it.
 - [Fog of War and Scouting](https://iltonggi.ipe.rest/blog/fog-of-war-and-scouting/): How the fog and spies work in Iltonggi, and why a little early knowledge beats a few more troops.
 - [Why the Numbers Stay Small Enough to Count in Your Head](https://iltonggi.ipe.rest/blog/why-the-numbers-stay-small/): A design choice in Iltonggi: keeping troops, actions and losses in a range a player can reason about.

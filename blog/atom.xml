@@ -4,8 +4,26 @@
   <link href="https://iltonggi.ipe.rest/journal/"/>
   <link rel="self" type="application/atom+xml" href="https://iltonggi.ipe.rest/blog/atom.xml"/>
   <id>https://iltonggi.ipe.rest/journal/</id>
-  <updated>2026-12-15T12:58:00+09:00</updated>
+  <updated>2026-12-21T15:23:00+09:00</updated>
   <subtitle>How Iltonggi is being made — one short note a day.</subtitle>
+  <entry>
+    <title>A Game That Works Without the Internet, Why Offline Comes First</title>
+    <link href="https://iltonggi.ipe.rest/blog/a-game-that-works-offline/"/>
+    <id>https://iltonggi.ipe.rest/blog/a-game-that-works-offline/</id>
+    <published>2026-12-21T15:23:00+09:00</published>
+    <updated>2026-12-21T15:23:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>How Iltonggi is built to work offline with no account, and the few things that are added only when you are online.</summary>
+  </entry>
+  <entry>
+    <title>Weather From the Real Sky, Real Conditions as a Battle Rule</title>
+    <link href="https://iltonggi.ipe.rest/blog/weather-from-the-real-sky/"/>
+    <id>https://iltonggi.ipe.rest/blog/weather-from-the-real-sky/</id>
+    <published>2026-12-20T17:07:00+09:00</published>
+    <updated>2026-12-20T17:07:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>How Iltonggi fetches the real weather of each region and uses it as a battle modifier, and what happens when it arrives.</summary>
+  </entry>
   <entry>
     <title>Reading a Turn That Goes Wrong</title>
     <link href="https://iltonggi.ipe.rest/blog/reading-a-turn-that-goes-wrong/"/>
@@ -167,23 +185,5 @@
     <updated>2026-11-16T17:30:00+09:00</updated>
     <author><name>ipe Studio</name></author>
     <summary>How Iltonggi lets you continue a game across Apple devices, and the rules we chose for when two devices disagree.</summary>
-  </entry>
-  <entry>
-    <title>A Save File That Survives Being Broken</title>
-    <link href="https://iltonggi.ipe.rest/blog/a-save-that-survives/"/>
-    <id>https://iltonggi.ipe.rest/blog/a-save-that-survives/</id>
-    <published>2026-11-15T14:00:00+09:00</published>
-    <updated>2026-11-15T14:00:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>How Iltonggi protects your progress if a save file is cut off mid-write, and how we tested it without breaking a real phone.</summary>
-  </entry>
-  <entry>
-    <title>Checking Our Own Pictures Against the Past</title>
-    <link href="https://iltonggi.ipe.rest/blog/checking-our-own-pictures/"/>
-    <id>https://iltonggi.ipe.rest/blog/checking-our-own-pictures/</id>
-    <published>2026-11-14T14:15:00+09:00</published>
-    <updated>2026-11-14T14:15:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>We compared Iltonggi&#x27;s kings, ships and fortress art with murals and excavated objects, and wrote down what did not match.</summary>
   </entry>
 </feed>
