@@ -4,8 +4,9 @@ description: Iltonggi'nin kişisel bilgi toplamaması için neden ve nasıl kuru
 slug: the-app-collects-nothing
 lang: tr
 translation_of: ko
-date: 2026-12-22
 copy_review: Iris 2026-12-19
+date: 2026-12-22
+published: 2026-12-22T17:23:00+09:00
 ---
 
 Bir oyun yaparken en kolay işlerden biri, oradan buradan veri toplamaktır. Hesap açmak, ziyaret kayıtlarını yığmak ve kimin nereye dokunduğunu yazmak sonradan yararlı görünür. Iltonggi o yolu seçmedi. Uygulama ne isim, ne e-posta, ne konum, ne de cihaz kimliği toplar. Bu yazı, bu seçimin ne anlama geldiğini kaydeder. Oyun hâlâ geliştirmede.

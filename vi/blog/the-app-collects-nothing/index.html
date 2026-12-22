@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân — Iltonggi</title>
+<meta name="description" content="Vì sao và bằng cách nào Iltonggi được làm để không thu thập thông tin cá nhân, và trang web khác ứng dụng thế nào.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#24312b">
+<link rel="canonical" href="https://iltonggi.ipe.rest/vi/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="en" href="https://iltonggi.ipe.rest/en/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="ko" href="https://iltonggi.ipe.rest/ko/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="ja" href="https://iltonggi.ipe.rest/ja/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="zh-Hant" href="https://iltonggi.ipe.rest/zh-Hant/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="es" href="https://iltonggi.ipe.rest/es/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="pt-BR" href="https://iltonggi.ipe.rest/pt-BR/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="fr" href="https://iltonggi.ipe.rest/fr/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="de" href="https://iltonggi.ipe.rest/de/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="id" href="https://iltonggi.ipe.rest/id/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="th" href="https://iltonggi.ipe.rest/th/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="vi" href="https://iltonggi.ipe.rest/vi/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="tr" href="https://iltonggi.ipe.rest/tr/blog/the-app-collects-nothing/">
+<link rel="alternate" hreflang="x-default" href="https://iltonggi.ipe.rest/blog/the-app-collects-nothing/">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=a7fbd6aa">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=f2dc827c">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c0a49163">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Iltonggi">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân — Iltonggi">
+<meta property="og:description" content="Vì sao và bằng cách nào Iltonggi được làm để không thu thập thông tin cá nhân, và trang web khác ứng dụng thế nào.">
+<meta property="og:url" content="https://iltonggi.ipe.rest/vi/blog/the-app-collects-nothing/">
+<meta property="og:image" content="https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân — Iltonggi">
+<meta name="twitter:description" content="Vì sao và bằng cách nào Iltonggi được làm để không thu thập thông tin cá nhân, và trang web khác ứng dụng thế nào.">
+<meta name="twitter:image:alt" content="Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân">
+<meta name="twitter:image" content="https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=509fea55">
+<link rel="alternate" type="application/rss+xml" title="Quá trình làm Iltonggi (RSS)" href="/blog/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Quá trình làm Iltonggi (Atom)" href="/blog/atom.xml">
+<meta property="article:published_time" content="2026-12-22T17:23:00+09:00">
+<meta property="article:modified_time" content="2026-12-22T17:23:00+09:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "@id": "https://iltonggi.ipe.rest/vi/blog/the-app-collects-nothing/#post", "headline": "Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân", "description": "Vì sao và bằng cách nào Iltonggi được làm để không thu thập thông tin cá nhân, và trang web khác ứng dụng thế nào.", "datePublished": "2026-12-22T17:23:00+09:00", "dateModified": "2026-12-22T17:23:00+09:00", "inLanguage": "vi", "url": "https://iltonggi.ipe.rest/vi/blog/the-app-collects-nothing/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iltonggi.ipe.rest/vi/blog/the-app-collects-nothing/"}, "image": [{"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/blog/hero-general.webp?v=74f04d8f", "width": 1200, "height": 630}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"}, "publisher": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/", "logo": {"@type": "ImageObject", "url": "https://iltonggi.ipe.rest/assets/icon-512.png?v=7e0c1ed5", "width": 512, "height": 512}}, "isPartOf": {"@type": "Blog", "name": "Quá trình làm Iltonggi", "url": "https://iltonggi.ipe.rest/vi/journal/"}, "about": {"@type": "VideoGame", "name": "Iltonggi", "alternateName": ["Iltonggi", "일통기", "一統記"], "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game", "url": "https://iltonggi.ipe.rest/vi/", "publisher": {"@id": "https://ipe.rest/#organization"}}, "articleSection": "Nhật ký", "wordCount": 646}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Iltonggi", "item": "https://iltonggi.ipe.rest/vi/"}, {"@type": "ListItem", "position": 2, "name": "Nhật ký", "item": "https://iltonggi.ipe.rest/vi/journal/"}, {"@type": "ListItem", "position": 3, "name": "Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân", "item": "https://iltonggi.ipe.rest/vi/blog/the-app-collects-nothing/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "vi", "mainEntityOfPage": {"@id": "https://iltonggi.ipe.rest/vi/blog/the-app-collects-nothing/"}, "mainEntity": [{"@type": "Question", "name": "Ứng dụng có thu thập thông tin cá nhân không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Ứng dụng không thu thập thông tin cá nhân như tên, thư điện tử, vị trí hay mã định danh thiết bị, cũng không gửi gì tới máy chủ."}}, {"@type": "Question", "name": "Bên trong có quảng cáo hay mã theo dõi không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Ứng dụng không chứa quảng cáo, phân tích hay SDK theo dõi."}}, {"@type": "Question", "name": "Vậy còn trang web thì sao?", "acceptedAnswer": {"@type": "Answer", "text": "Trang web khác với ứng dụng. Trang web thu thập thống kê truy cập cơ bản qua Google Analytics. Chi tiết nằm trong chính sách quyền riêng tư."}}]}</script>
+<script>(function(){if(/[?&]app=1(&|$)/.test(location.search))return;var GA_ID='G-XG4BH800J0';var h=location.hostname;if(location.protocol==='file:'||h==='localhost'||h==='127.0.0.1'||h==='0.0.0.0'||h==='::1'||h==='[::1]')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('js',new Date());window.gtag('config',GA_ID);function track(e){if(e.type==='auxclick'&&e.button!==1)return;var a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a)return;var h=a.hostname;if(h==='ipe.rest'||/\.ipe\.rest$/.test(h))return;window.gtag('event','outbound_click',{link_url:a.href,link_domain:h,transport_type:'beacon'})}document.addEventListener('click',track);document.addEventListener('auxclick',track)})();</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Chuyển đến nội dung</a>
+<header class="site-header">
+  <div class="site-header__inner container">
+    <a class="brand" href="/vi/" aria-label="Trang chủ Iltonggi">
+      <span class="seal" aria-hidden="true"></span>
+      <span class="brand__text">
+        <span class="brand__name">Iltonggi</span>
+        <span class="brand__sub">ipe studio</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Liên kết chính">
+      <a href="/vi/journal/">Nhật ký</a>
+      <a href="/vi/support/">Hỗ trợ</a>
+    </nav>
+    <select class="lang-select" aria-label="Ngôn ngữ" data-cur="/vi"><option value="/en" lang="en">English</option><option value="/ko" lang="ko">한국어</option><option value="/ja" lang="ja">日本語</option><option value="/zh-Hant" lang="zh-Hant">繁體中文</option><option value="/es" lang="es">Español</option><option value="/pt-BR" lang="pt-BR">Português (Brasil)</option><option value="/fr" lang="fr">Français</option><option value="/de" lang="de">Deutsch</option><option value="/id" lang="id">Bahasa Indonesia</option><option value="/th" lang="th">ไทย</option><option value="/vi" lang="vi" selected>Tiếng Việt</option><option value="/tr" lang="tr">Türkçe</option></select>
+  </div>
+</header>
+<script>(function(){var s=document.querySelector('.lang-select');if(!s)return;s.addEventListener('change',function(){var o=s.options[s.selectedIndex],cur=s.getAttribute('data-cur');["ipe_lang", "iltonggi-lang"].forEach(function(k){try{localStorage.setItem(k,o.lang)}catch(e){}});location.href=s.hasAttribute('data-home')?o.value+'/':o.value+location.pathname.slice(cur.length)+location.search+location.hash;});})();</script>
+
+<main id="content">
+  <article class="doc">
+    <div class="container doc__body post">
+      <p class="kicker">// blog · No. 39</p>
+      <h1>Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân</h1>
+      <p class="meta"><time datetime="2026-12-22T17:23:00+09:00" data-ipe-time>2026-12-22 17:23 KST</time></p>
+      <p class="meta ai-note">Bài viết này do AI dịch. <a href="/ko/blog/the-app-collects-nothing/" hreflang="ko">Đọc bản gốc</a></p>
+      <figure class="post__hero"><img src="/assets/blog/hero-general.webp?v=74f04d8f" alt="Ứng dụng không thu thập gì cả, thiết kế không giữ dữ liệu cá nhân" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></figure>
+      <div class="post__body">
+<p>Một trong những việc dễ nhất khi làm trò chơi là thu thập dữ liệu chỗ này chỗ kia. Tạo tài khoản, chồng chất nhật ký truy cập, và ghi lại ai đã chạm vào đâu đều trông có ích về sau. Iltonggi đã không chọn con đường đó. Ứng dụng không thu thập tên, không thư điện tử, không vị trí và không mã định danh thiết bị. Bài này ghi lại lựa chọn ấy nghĩa là gì. Trò chơi vẫn đang trong giai đoạn phát triển.</p>
+<h2>Không tài khoản, không đăng nhập, không gửi đi</h2>
+<p>Ứng dụng không có tài khoản và không có đăng nhập. Nó không thu thập hay gửi tới bất kỳ máy chủ nào thông tin cá nhân như tên, thư điện tử, thông tin liên hệ, vị trí hay mã định danh thiết bị của bạn. Tiến trình và cài đặt của bạn được lưu trên thiết bị theo mặc định và bị xóa khi bạn xóa ứng dụng. Biệt danh bạn chọn và kỷ lục chơi của bạn chỉ được lưu trên thiết bị và không được gửi đến chúng tôi. Nếu không có gì để thu thập, thì không có gì để mất và không có gì để chúng tôi phải bảo vệ. Đó là phía chúng tôi chọn.</p>
+<h2>Không quảng cáo, phân tích hay SDK theo dõi</h2>
+<p>Ứng dụng không chứa quảng cáo, phân tích hay SDK theo dõi. Chúng tôi không đặt mã nào lén ghi lại lúc bạn chạm vào đâu. Những công cụ ấy có thể mang lại tiện lợi, nhưng cái giá là thu thập hành vi người dùng. Chúng tôi chọn không trả cái giá đó. Vì thế ứng dụng biết rất ít về người dùng và giữ nguyên như vậy.</p>
+<h2>Tệp thời tiết và nhật ký máy chủ</h2>
+<p>Thời điểm duy nhất ứng dụng dùng internet là để lấy thời tiết. Nó tải một tệp công khai duy nhất, và khi đó không gửi vị trí, mã định danh thiết bị hay dữ liệu trò chơi. Tuy nhiên, như mọi yêu cầu web thông thường, nhật ký máy chủ của bên lưu trữ có thể ghi lại địa chỉ IP thiết bị của bạn. Chúng tôi không thu thập hay dùng nhật ký đó. Điều có thể bị ghi lại và điều chúng tôi dùng là hai chuyện khác nhau.</p>
+<h2>Trang web không phải ứng dụng</h2>
+<p>Có một điều cần tách ra ở đây. Ứng dụng không thu thập gì, nhưng trang web này thu thập thống kê truy cập cơ bản qua Google Analytics. Chính trang bạn đang đọc cũng vậy. Ứng dụng và trang web làm việc khác nhau, nên luật của chúng cũng khác. Mỗi bên hoạt động thế nào đều được ghi trong chính sách quyền riêng tư.</p>
+<h2>Câu hỏi thường gặp</h2>
+<h3>Ứng dụng có thu thập thông tin cá nhân không?</h3>
+<p>Không. Ứng dụng không thu thập thông tin cá nhân như tên, thư điện tử, vị trí hay mã định danh thiết bị, cũng không gửi gì tới máy chủ.</p>
+<h3>Bên trong có quảng cáo hay mã theo dõi không?</h3>
+<p>Không. Ứng dụng không chứa quảng cáo, phân tích hay SDK theo dõi.</p>
+<h3>Vậy còn trang web thì sao?</h3>
+<p>Trang web khác với ứng dụng. Trang web thu thập thống kê truy cập cơ bản qua Google Analytics. Chi tiết nằm trong chính sách quyền riêng tư.</p>
+<h2>Cuối cùng</h2>
+<p>Một thiết kế không thu thập gì từ bỏ vài tính năng, và cùng với chúng là bớt phần trách nhiệm. Dữ liệu chúng tôi không giữ thì không thể rò rỉ và không thể mất. Việc trò chơi làm nằm gọn trong trò chơi, và nó vẫn gần như không biết gì về người dùng. Đó là hình dạng chúng tôi muốn.</p>
+<p>// Dữ liệu bạn không bao giờ giữ thì không thể rò rỉ.</p>
+      </div>
+      <nav class="post-nav" aria-label="Bài viết khác"><ul><li>← Bài trước: <a href="/vi/blog/a-game-that-works-offline/">Trò chơi chạy được khi không có internet, vì sao ưu tiên ngoại tuyến</a></li></ul></nav>
+      <section class="post-more"><h2>Bài viết khác</h2><ul><li><a href="/vi/blog/weather-from-the-real-sky/">Thời tiết từ bầu trời thật, khí tượng trở thành luật giao chiến</a></li><li><a href="/vi/blog/reading-a-turn-that-goes-wrong/">Đọc một lượt đi chệch</a></li><li><a href="/vi/blog/fog-of-war-and-scouting/">Sương mù chiến tranh và trinh sát</a></li></ul></section>
+      <div class="doc__links"><a href="/vi/journal/">← Quay lại nhật ký</a></div>
+    </div>
+  </article>
+</main>
+<script>/* ipe-localtime v2 · 정본 ipe-rest/shared/ipe-localtime.js · 사본은 바이트 그대로 */
+/* time[data-ipe-time] 의 datetime(+09:00)을 보는 기기 시간대로 바꿔 보인다. 실패하면 정적 KST 글자를 그대로 둔다. */
+/* v2: 오프셋 없는/잘못된 datetime 은 건너뜀 · 그레고리력·라틴 숫자 고정 */
+(function () {
+  try {
+    var zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    var names = { 'Asia/Seoul': 'KST', 'Asia/Tokyo': 'JST' };
+    var ok = /^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?([+-]\d\d:?\d\d|Z)$/;
+    var fmt = new Intl.DateTimeFormat(document.documentElement.lang || 'en', {
+      calendar: 'gregory', numberingSystem: 'latn',
+      year: 'numeric', month: 'short', day: 'numeric',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZoneName: 'short'
+    });
+    var els = document.querySelectorAll('time[data-ipe-time]');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      try {
+        if (el.hasAttribute('data-ipe-time-done')) continue;
+        var raw = (el.getAttribute('datetime') || '').trim();
+        if (!ok.test(raw)) continue;
+        var d = new Date(raw.replace(/([+-]\d\d)(\d\d)$/, '$1:$2'));
+        if (isNaN(d.getTime())) continue;
+        var text = fmt.formatToParts(d).map(function (p) {
+          return p.type === 'timeZoneName' && names[zone] ? names[zone] : p.value;
+        }).join('');
+        if (!el.getAttribute('title')) el.setAttribute('title', el.textContent.trim());
+        el.textContent = text;
+        el.setAttribute('data-ipe-time-done', '');
+      } catch (e) {}
+    }
+  } catch (e) {}
+})();</script>
+
+<footer class="site-footer">
+  <div class="site-footer__inner container">
+    <div>
+      <p class="h3">ipe Studio</p>
+      <p class="site-footer__meta"><span>iltonggi.ipe.rest</span><span>ipe.haven@gmail.com</span></p>
+      <p class="site-footer__credit">Weather data: <a href="https://www.met.no/en" rel="noopener">MET Norway</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>)</p>
+    </div>
+    <nav class="footer-links" aria-label="Liên kết pháp lý">
+      <a href="https://ipe.rest/legal/privacy/">Chính sách quyền riêng tư</a>
+      <a href="https://ipe.rest/legal/terms/">Điều khoản sử dụng</a>
+      <a href="/vi/journal/">Nhật ký</a>
+      <a href="/vi/support/">Hỗ trợ</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

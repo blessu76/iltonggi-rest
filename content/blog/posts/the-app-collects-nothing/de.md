@@ -4,8 +4,9 @@ description: Warum und wie Iltonggi so gebaut ist, dass es keine persönlichen D
 slug: the-app-collects-nothing
 lang: de
 translation_of: ko
-date: 2026-12-22
 copy_review: Iris 2026-12-19
+date: 2026-12-22
+published: 2026-12-22T17:23:00+09:00
 ---
 
 Eines der Leichtesten beim Entwickeln eines Spiels ist, hier und da Daten zu sammeln. Ein Konto anzulegen, Besuchsprotokolle anzuhäufen und festzuhalten, wer wohin getippt hat, scheint später nützlich. Iltonggi ist diesen Weg nicht gegangen. Die App sammelt weder Namen noch E-Mail, Standort oder Gerätekennung. Dieser Beitrag hält fest, was diese Wahl bedeutet. Das Spiel ist noch in Entwicklung.

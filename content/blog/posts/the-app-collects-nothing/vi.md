@@ -4,8 +4,9 @@ description: Vì sao và bằng cách nào Iltonggi được làm để không t
 slug: the-app-collects-nothing
 lang: vi
 translation_of: ko
-date: 2026-12-22
 copy_review: Iris 2026-12-19
+date: 2026-12-22
+published: 2026-12-22T17:23:00+09:00
 ---
 
 Một trong những việc dễ nhất khi làm trò chơi là thu thập dữ liệu chỗ này chỗ kia. Tạo tài khoản, chồng chất nhật ký truy cập, và ghi lại ai đã chạm vào đâu đều trông có ích về sau. Iltonggi đã không chọn con đường đó. Ứng dụng không thu thập tên, không thư điện tử, không vị trí và không mã định danh thiết bị. Bài này ghi lại lựa chọn ấy nghĩa là gì. Trò chơi vẫn đang trong giai đoạn phát triển.

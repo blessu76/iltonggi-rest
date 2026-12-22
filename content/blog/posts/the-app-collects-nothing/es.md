@@ -4,8 +4,9 @@ description: Por qué y cómo Iltonggi está hecho para no recoger información 
 slug: the-app-collects-nothing
 lang: es
 translation_of: ko
-date: 2026-12-22
 copy_review: Iris 2026-12-19
+date: 2026-12-22
+published: 2026-12-22T17:23:00+09:00
 ---
 
 Una de las cosas más fáciles al hacer un juego es recoger datos aquí y allá. Crear una cuenta, acumular registros de visitas y anotar dónde tocó qué cada persona parecen útiles después. Iltonggi no tomó ese camino. La app no recoge nombre, ni correo, ni ubicación, ni identificador de dispositivo. Este artículo recoge qué significa esa elección. El juego sigue en desarrollo.

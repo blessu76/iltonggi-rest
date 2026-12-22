@@ -4,8 +4,9 @@ description: Mengapa dan bagaimana Iltonggi dibuat agar tidak mengumpulkan infor
 slug: the-app-collects-nothing
 lang: id
 translation_of: ko
-date: 2026-12-22
 copy_review: Iris 2026-12-19
+date: 2026-12-22
+published: 2026-12-22T17:23:00+09:00
 ---
 
 Salah satu hal termudah saat membuat permainan adalah mengumpulkan data di sana-sini. Membuat akun, menumpuk catatan kunjungan, dan mencatat siapa menekan apa di mana semuanya tampak berguna nanti. Iltonggi tidak menempuh jalan itu. Aplikasi tidak mengumpulkan nama, surel, lokasi, maupun pengenal perangkat. Tulisan ini mencatat apa arti pilihan itu. Permainan masih dalam pengembangan.

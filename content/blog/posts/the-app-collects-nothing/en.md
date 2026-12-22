@@ -3,8 +3,9 @@ title: The App Collects Nothing, Designing Without Personal Data
 description: Why and how Iltonggi is built to collect no personal information, and how the website differs from the app.
 slug: the-app-collects-nothing
 lang: en
-date: 2026-12-22
 copy_review: Iris 2026-12-19
+date: 2026-12-22
+published: 2026-12-22T17:23:00+09:00
 ---
 
 One of the easiest things to do while making a game is to gather data here and there. Making an account, piling up visit logs, and recording where someone tapped what all look useful later. Iltonggi did not take that road. The app collects no name, no e-mail, no location and no device identifier. This post records what that choice means. The game is still in development.
