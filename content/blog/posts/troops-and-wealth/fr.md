@@ -4,8 +4,9 @@ description: Comment circulent les troupes et la richesse dans Iltonggi, à quoi
 slug: troops-and-wealth
 lang: fr
 translation_of: ko
-date: 2026-12-23
 copy_review: Iris 2026-12-19
+date: 2026-12-23
+published: 2026-12-23T15:54:00+09:00
 ---
 
 Plusieurs chiffres font bouger une partie dans Iltonggi, mais ceux qui décident chaque tour se ramènent à deux : les troupes avec lesquelles vous pouvez combattre maintenant, et la richesse que vous pouvez dépenser à leur place ou en plus. Cet article note d'où viennent ces deux chiffres, où ils vont, et pourquoi n'en regarder qu'un fait souvent perdre la partie. Les valeurs viennent du développement et peuvent changer ; c'est une orientation, pas une règle fixe.

@@ -4,8 +4,9 @@ description: Binh lực và tiền của luân chuyển thế nào trong Iltongg
 slug: troops-and-wealth
 lang: vi
 translation_of: ko
-date: 2026-12-23
 copy_review: Iris 2026-12-19
+date: 2026-12-23
+published: 2026-12-23T15:54:00+09:00
 ---
 
 Có vài con số làm nên một trận ở Iltonggi, nhưng thứ quyết định từng lượt cuối cùng là hai: binh lực bạn đánh được ngay lúc này, và tiền của bạn có thể tiêu thay hoặc tiêu thêm. Bài này ghi lại hai con số ấy đến từ đâu, đi về đâu, và vì sao chỉ nhìn một cái thường làm bạn thua trận. Các giá trị đến từ giai đoạn phát triển và có thể thay đổi; đó là hướng đi, không phải quy tắc cố định.

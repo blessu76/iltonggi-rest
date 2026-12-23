@@ -4,8 +4,9 @@ description: Iltonggi'de askerin ve servetin nasıl dolaştığı, her birinin n
 slug: troops-and-wealth
 lang: tr
 translation_of: ko
-date: 2026-12-23
 copy_review: Iris 2026-12-19
+date: 2026-12-23
+published: 2026-12-23T15:54:00+09:00
 ---
 
 Iltonggi'de bir maçı birkaç sayı hareket ettirir, ama her turu belirleyen sonunda iki tanedir: şimdi savaşabileceğin asker ve onun yerine ya da üstüne harcayabileceğin servet. Bu yazı, bu iki sayının nereden geldiğini, nereye gittiğini ve neden yalnızca birine bakmanın maçı kaybettirdiğini kaydeder. Değerler geliştirmeden gelir ve değişebilir; bu bir yön, sabit bir kural değil.
