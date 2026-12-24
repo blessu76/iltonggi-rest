@@ -87,19 +87,27 @@ robots.txt · CNAME · .nojekyll · <32 hex>.txt(IndexNow 키 파일 — 공개 
 
 경로 `/journal/`(목록·10편씩 쪽 나누기 `/journal/page/N/`) · `/blog/<slug>/`(글) · `/blog/feed.xml`(RSS, 영어판). 새 글은 본문을 12개 언어로 싣는다. 2026-11-26 이전 게시 글은 해당 언어 원고가 있으면 사용하고, 빠진 언어에는 영어 본문을 표시한다. 글마다 같은 슬러그, canonical, 12개 언어 hreflang과 x-default, JSON-LD BlogPosting을 쓴다.
 
-**새 글 한 편 = 12개 파일** `en ko ja zh-Hant es pt fr de id th vi tr` `.md` (en·ko 원문, 나머지는 `translation_of: en|ko` → 「AI 번역」 표시 + 원문 링크). front matter(한 줄씩 `키: 값`):
+**새 글 한 편 = 12개 파일** `en ko ja zh-Hant es pt fr de id th vi tr` `.md` (en·ko 원문, 나머지는 `translation_of: en|ko` → 「AI 번역」 표시 + 원문 링크). front matter(한 줄씩 `키: 값` — 파서는 `:` 뒤 줄 끝까지를 값으로 읽으므로 같은 줄에 설명·`#` 주석을 붙이지 않는다). 원문 `ko.md` 예:
 ```
 ---
-title: …
-description: …            # 한 문장
-date: 2026-10-30          # 대기열에서는 아무 날짜나 — 발행 때 오늘(KST)로 덮어씀
-slug: my-slug             # 영문 kebab, 모든 언어 같게 · 폴더 이름과 같게
-lang: ko                  # 파일 이름과 같게
-copy_review: iris 2026-12-22   # 카피 검수 표기 — `<이름> YYYY-MM-DD` 일 때만 통과
-translation_of: en        # en·ko 원문에는 쓰지 않음
+title: 땅을 읽고 진군하기
+description: 강과 산과 바닷길이 진군에 미치는 영향을 한 문장으로.
+date: 2026-10-30
+slug: my-slug
+lang: ko
+copy_review: iris 2026-12-22
 ---
-본문: 문단 · ## / ### 제목 · - 목록 · 1. 목록 · > 인용 · **굵게** · *기울임* · [글](/사이트내/경로) · ![설명](/assets/blog/파일.webp)
+본문 첫 문단 …
 ```
+번역 파일(예: `ja.md`)은 `lang: ja` 로 바꾸고 `translation_of: ko`(또는 `en`) 한 줄을 더한다.
+- `description` — 한 문장.
+- `date` — `YYYY-MM-DD`. 대기열에서는 아무 날짜나 — 발행 때 오늘(KST)로 덮어쓴다.
+- `slug` — 영문 kebab, 모든 언어 같게 · 폴더 이름의 `<slug>` 와 같게.
+- `lang` — 파일 이름과 같게.
+- `copy_review` — 카피 검수 표기. `<이름> YYYY-MM-DD` 꼴일 때만 통과(검수자가 넣는다).
+- `translation_of` — 번역 파일에만(`en` 또는 `ko`). 원문 en·ko 에 쓰면 오류.
+
+본문 문법: 문단 · `##`/`###` 제목 · `-` 목록 · `1.` 목록 · `>` 인용 · `**굵게**` · `*기울임*` · `[글](/사이트내/경로)` · `![설명](/assets/blog/파일.webp)`.
 외부 링크·코드·표는 쓸 수 없다(`/assets/blog/` 그림은 파일을 같이 커밋). 원문(en/ko) 본문 길이: 300단어(CJK 500자) 미만은 오류, 400단어(800자) 미만은 경고(`scripts/blog.py` 의 `MIN_BODY`).
 
 **대기열에 넣는 법 (작성 → 카피 검수 끝난 글만)**
@@ -107,7 +115,7 @@ translation_of: en        # en·ko 원문에는 쓰지 않음
 2. `python3 scripts/blog.py`로 front matter, 본문 문법, 안전 린트를 검사한 뒤 커밋한다. 12개 파일과 언어별 `copy_review` 는 발행기가 확인한다.
 3. 대기열 폴더는 **발행 스크립트만 비운다**(사람은 더하기만). 이미 올라간 글을 고치려면 `content/blog/posts/<slug>/` 파일을 직접 고치고(`updated: …+09:00` 추가) 빌드.
 
-**발행**은 `python3 scripts/publish_blog.py`. `pull --ff-only` 이후 대기열을 순서대로 훑어 12개 언어 파일과 `copy_review` 를 모두 갖춘 **첫 글**을 발행한다. 미완인 앞 글은 건너뛰고(이유는 stderr) 뒤 글을 본다. 종료코드: 빈 대기열 75(EX_TEMPFAIL) · 발행 가능한 글 없음 66(EX_NOINPUT) · 사용 오류 2. 통과하면 `posts/`로 옮기고 KST `date`·`published` 를 붙인 뒤 빌드 → `--check` → 테스트 → 커밋 → `push origin HEAD:main`. push 가 거절되면 발행 커밋을 되돌리고 다음 슬롯에서 다시 본다. 옵션: `--dry-run` · `--no-push` · `--slug` · `--force`(같은 날 추가 발행).
+**발행**은 `python3 scripts/publish_blog.py`. `pull --ff-only` 이후 대기열을 순서대로 훑어 12개 언어 파일과 `copy_review` 를 모두 갖춘 **첫 글**을 발행한다. 미완인 앞 글은 건너뛰고(이유는 stderr) 뒤 글을 본다. 종료코드: 빈 대기열 75(EX_TEMPFAIL) · 발행 가능한 글 없음 66(EX_NOINPUT) · 사용 오류 2. 통과하면 `posts/`로 옮기고 KST `date`·`published` 를 붙인 뒤 빌드 → `--check` → 테스트 → 커밋 → `push origin HEAD:main`. push 가 거절되면 발행 커밋을 되돌리고 다음 슬롯에서 다시 본다. 옵션: `--dry-run`(pull·파일 쓰기·커밋 없이 무엇을 올릴지만 출력) · `--no-push` · `--slug` · `--force`(같은 날 추가 발행).
 
 ## 테스트·품질 (Tests)
 

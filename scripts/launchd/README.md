@@ -22,6 +22,6 @@ launchctl print gui/$(id -u)/rest.ipe.iltonggi-blog-publish | head
 `git push` 가 되는 자격(키체인/gh 로그인)이 필요하다. plist 템플릿은 `ops/` 에 있다(15분 간격 28개 슬롯). 내리기: `launchctl bootout gui/$(id -u)/rest.ipe.iltonggi-blog-publish`.
 
 ## 확인
-`python3 ops/slot_gate.py --dry-run --now 2026-11-14T15:00:00+09:00 --state /tmp/s.json` — 게이트 한 틱(아무것도 안 씀). `ILTONGGI_BLOG_ANYTIME=1 ~/.ipe/bin/iltonggi_blog_publish.sh --dry-run` — 아무것도 쓰지 않고 무엇을 올릴지만 출력. 래퍼가 바뀌면 위 `cp` 를 다시(래퍼 파일 이름·경로는 그대로라 `cp` 줄은 안 바뀐다). 알림 명령은 `ILTONGGI_NOTIFY_CMD` 로 바꿀 수 있다(기본 `osascript` — 테스트가 이 변수로 가짜 알림을 끼운다).
+`python3 ops/slot_gate.py --dry-run --now 2026-11-14T15:00:00+09:00 --state /tmp/s.json` — 게이트 한 틱(상태 파일은 쓰지 않는다 · 단 슬롯 시각이 지났으면 설치 래퍼를 `--dry-run` 으로 부르므로 아래 래퍼의 클론 동기화가 일어난다). `ILTONGGI_BLOG_ANYTIME=1 ~/.ipe/bin/iltonggi_blog_publish.sh --dry-run` — 발행기는 아무것도 쓰지 않고 무엇을 올릴지만 출력한다. 다만 래퍼는 그 전에 전용 클론(`ILTONGGI_BLOG_CLONE`, 기본 `~/.ipe/iltonggi-rest-publish`)을 없으면 clone, 있으면 `fetch` → `checkout main` → `reset --hard origin/main` 으로 맞추고, 킷이 없거나 lock 과 다르면 `sync` 한다 — 그 클론의 로컬 변경은 사라진다. 발행 내용만 미리 보려면 레포에서 `python3 scripts/publish_blog.py --dry-run`. 래퍼가 바뀌면 위 `cp` 를 다시(래퍼 파일 이름·경로는 그대로라 `cp` 줄은 안 바뀐다). 알림 명령은 `ILTONGGI_NOTIFY_CMD` 로 바꿀 수 있다(기본 `osascript` — 테스트가 이 변수로 가짜 알림을 끼운다).
 
 킷: 래퍼가 매 틱 `scripts/kit_lock.py check` 를 하고, 킷(vendor/ipe_web_kit/, gitignore·비공개)이 없거나 lock 과 다르면 `~/Developer/ipe_web_kit`(또는 `ILTONGGI_WEB_KIT`)에서 자동 `sync` 한다. sync 실패·클론 실패도 ALERT(+`.ALERT.history` 누적). 2026-11-07 미발행 사고(킷 없음 → exit 1) 재발 방지.

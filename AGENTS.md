@@ -22,8 +22,8 @@ python3 scripts/blog.py                      # 저널 원고 린트(대기열 + 
 python3 -m http.server 8000
 
 # 발행(보통은 맥미니 launchd 가 돌린다 — 손으로 돌릴 땐 dry-run 먼저)
-python3 scripts/publish_blog.py --dry-run
-python3 ops/slot_gate.py --dry-run --now 2026-11-14T15:00:00+09:00 --state /tmp/s.json
+python3 scripts/publish_blog.py --dry-run      # 발행기 단독: pull·쓰기·커밋 없이 무엇을 올릴지만 출력
+# ops/slot_gate.py·설치 래퍼는 --dry-run 이어도 전용 클론을 reset --hard 한다 — 로컬 확인에 쓰지 않는다
 
 # 배포 = main 에 push → .github/workflows/deploy.yml
 ```
