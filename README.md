@@ -133,7 +133,7 @@ python3 scripts/build_site.py --check          # 생성물 최신 여부만
 
 - **배포 = `main` 에 push**. Actions `deploy.yml`: 킷 설치 → `bash scripts/check.sh` → 레포 파일(`.git .github content scripts tests vendor README.md AGENTS.md CLAUDE.md`)을 뺀 루트를 rsync → `weather.json` 수집 → Pages 업로드·배포 → IndexNow·실서버 점검(스케줄 실행 때는 생략).
 - 생성물은 커밋한다 — `content/` 를 고치면 `python3 scripts/build_site.py` 로 다시 만든 결과를 같은 커밋에 넣어야 CI 가 통과한다.
-- 버전 번호는 없다(웹). 앱 버전은 앱 레포 `foundry-f018` 의 `pubspec.yaml`, 릴리즈 노트 정본은 앱 `assets/release_notes/`(`releases.json` + `<버전>-<빌드>.json`, 결정 0143 — 웹에는 릴리즈 노트 페이지가 없다). `_ipe/foundry/F-018_iltonggi/release-notes/` 는 과거 기록이다.
+- 버전 번호는 없다(웹). 앱 버전은 `pubspec.yaml`, 릴리즈 노트 정본은 앱 `assets/release_notes/`입니다(결정 0143). `_ipe/foundry/F-018_iltonggi/release-notes/`는 과거 기록입니다.
 - 발행 자동화 설치·확인: `scripts/launchd/README.md`.
 
 ## 설정·비밀 (Config)
