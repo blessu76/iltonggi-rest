@@ -4,8 +4,8 @@
     python3 scripts/check_blog_live.py            # newest post in sitemap.xml (by lastmod)
     python3 scripts/check_blog_live.py SLUG
 
-Per URL: HTTP 200, canonical == URL, exactly one <h1>, BlogPosting JSON-LD parses with datePublished/dateModified/inLanguage,
-12 hreflang + x-default, URL listed in the live sitemap. Retries for a few minutes (Pages may still be publishing). Exit 1 on any miss.
+Per URL: HTTP 200, canonical == the canonical address (English: the root /blog/<slug>/), exactly one <h1>, BlogPosting JSON-LD parses with datePublished/dateModified/inLanguage,
+12 hreflang + x-default (en and x-default = root), canonical address listed in the live sitemap. Retries for a few minutes (Pages may still be publishing). Exit 1 on any miss.
 """
 import json
 import re
@@ -45,12 +45,16 @@ def check(slug, sitemap_text):
     blog = build_site.blog
     source = ROOT / "content" / "blog" / "posts" / slug
     files = blog.check_post_files(source, slug)
+    key = "blog:" + slug
+    build_site.PATH.setdefault(key, blog.post_path(slug))
+    # English is canonical at the root: hreflang en and x-default = /blog/<slug>/, /en/blog/<slug>/ is a copy (not in the sitemap)
     expected_alternates = sorted(
-        [(lang, "%s/%s/blog/%s/" % (SITE, lang, slug)) for lang in LANGS]
-        + [("x-default", "%s/blog/%s/" % (SITE, slug))]
+        [(lang, build_site.canonical_url(lang, key)) for lang in LANGS]
+        + [("x-default", build_site.canonical_url("en", key))]
     )
     for l in LANGS:
         url = "%s/%s/blog/%s/" % (SITE, l, slug)
+        can = build_site.canonical_url(l, key)
         try:
             st, h = get(url)
         except Exception as ex:  # noqa: BLE001
@@ -59,15 +63,15 @@ def check(slug, sitemap_text):
         if st != 200:
             bad.append("%s: HTTP %d" % (url, st))
             continue
-        if '<link rel="canonical" href="%s">' % url not in h:
+        if '<link rel="canonical" href="%s">' % can not in h:
             bad.append("%s: canonical mismatch" % url)
         if len(re.findall(r"<h1[ >]", h)) != 1:
             bad.append("%s: h1 count != 1" % url)
         alternates = re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', h)
         if sorted(alternates) != expected_alternates:
             bad.append("%s: hreflang mismatch (expected 12 site languages and x-default)" % url)
-        if "<loc>%s</loc>" % url not in sitemap_text:
-            bad.append("%s: not in live sitemap" % url)
+        if "<loc>%s</loc>" % can not in sitemap_text:
+            bad.append("%s: not in live sitemap" % can)
         expected_language = blog.post_language(l, files)
         ok = False
         for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', h, flags=re.S):

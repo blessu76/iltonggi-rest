@@ -42,6 +42,7 @@ python3 scripts/publish_blog.py --dry-run      # 발행기 단독: pull·쓰기�
 
 ## 규칙 (Rules)
 
+- 영어 정본은 루트: `/en/` 은 canonical → 루트 · sitemap 제외, hreflang `en`·`x-default` = 루트(`tests/test_canonical.py`). geocheck 규칙은 끄지 않고 생성기를 고친다.
 - 사실만 쓴다. 게임 수치·기능은 `content/*.json` 과 발행글에 있는 것만, 확정 안 된 값은 「개발 중인 값」.
 - 문구를 바꾸면 12개 언어 모두. zh-Hant 은 您(你 금지). 루트 `/` 는 영어.
 - 저널 본문: 외부 링크·코드·표 금지, 사이트 안 링크와 `/assets/blog/*.webp` 그림만. 원문 en/ko 300단어(CJK 500자) 미만 오류.
@@ -62,7 +63,7 @@ python3 scripts/publish_blog.py --dry-run      # 발행기 단독: pull·쓰기�
 
 ## 완료 기준 (Definition of done)
 
-- `bash scripts/check.sh` 마지막 줄 `GREEN`(kit OK · 테스트 통과 · 생성물 최신).
+- `bash scripts/check.sh` 마지막 줄 `GREEN`(kit OK · 테스트 통과 · 생성물 최신 · geocheck 0 문제).
 - 저널 원고면 `python3 scripts/blog.py` 오류 0.
 - 바뀐 동작은 README·이 파일에 같은 커밋으로 반영.
 - `git diff --stat` 로 의도하지 않은 삭제 0 확인 · 근거(명령 출력·커밋 해시·스크린샷 경로)를 보고에 붙인다.
