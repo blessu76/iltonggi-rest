@@ -4,8 +4,9 @@ description: Como as linhas e as rotas marítimas que ligam as cidades decidem u
 slug: reading-the-land-before-you-march
 lang: pt
 translation_of: ko
-date: 2026-12-25
 copy_review: Iris 2026-12-22
+date: 2026-12-25
+published: 2026-12-25T17:56:00+09:00
 ---
 
 No mapa de Iltonggi, a regra é a linha que liga uma cidade a outra. Aonde você pode ir e quantas ações custa, são essas linhas que decidem, e o que você vê e o que fica escondido depende de quanto uma cidade toca as suas. Os rios e montanhas desenhados no mapa mostram o clima do terreno; não são regras que bloqueiam ou atrasam uma rota. Esta nota trata do que olhar primeiro no mapa antes de partir. Os valores vêm do desenvolvimento e podem mudar.

@@ -4,8 +4,9 @@ description: Cómo las líneas y las rutas marítimas que unen las ciudades deci
 slug: reading-the-land-before-you-march
 lang: es
 translation_of: ko
-date: 2026-12-25
 copy_review: Iris 2026-12-22
+date: 2026-12-25
+published: 2026-12-25T17:56:00+09:00
 ---
 
 En el mapa de Iltonggi, la regla es la línea que une una ciudad con otra. A dónde puedes ir y cuántas acciones cuesta lo deciden esas líneas, y lo que ves y lo que queda oculto lo decide cuánto toca una ciudad a las tuyas. Los ríos y montañas dibujados en el mapa muestran el carácter del terreno; no son reglas que bloqueen o frenen una ruta. Esta nota trata de qué mirar primero en el mapa antes de salir. Los valores son de desarrollo y pueden cambiar.

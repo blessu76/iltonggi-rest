@@ -4,8 +4,9 @@ description: Những đường nối và đường biển giữa các thành quy
 slug: reading-the-land-before-you-march
 lang: vi
 translation_of: ko
-date: 2026-12-25
 copy_review: Iris 2026-12-22
+date: 2026-12-25
+published: 2026-12-25T17:56:00+09:00
 ---
 
 Trên bản đồ Iltonggi, luật là đường nối một thành với thành khác. Bạn đi được tới đâu và tốn bao nhiêu hành động là do những đường này quyết định; còn thấy được gì và cái gì bị che thì tùy vào thành đó tiếp giáp với thành của bạn đến đâu. Sông núi vẽ trên bản đồ cho thấy không khí của vùng đất; chúng không phải luật chặn hay làm chậm một con đường. Ghi chú này bàn về việc nên nhìn gì trên bản đồ trước khi xuất phát. Các con số lấy từ giai đoạn phát triển và có thể thay đổi.

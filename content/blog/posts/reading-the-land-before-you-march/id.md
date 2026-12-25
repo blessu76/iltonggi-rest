@@ -4,8 +4,9 @@ description: Bagaimana garis dan jalur laut yang menghubungkan kota menentukan b
 slug: reading-the-land-before-you-march
 lang: id
 translation_of: ko
-date: 2026-12-25
 copy_review: Iris 2026-12-22
+date: 2026-12-25
+published: 2026-12-25T17:56:00+09:00
 ---
 
 Di peta Iltonggi, yang menjadi aturan adalah garis yang menghubungkan satu kota dengan kota lain. Ke mana kita bisa pergi dan berapa aksi yang terpakai ditentukan oleh garis itu, dan apa yang terlihat serta apa yang tersembunyi ditentukan oleh seberapa dekat sebuah kota bersentuhan dengan kota kita. Sungai dan gunung yang tergambar di peta menunjukkan suasana tanahnya; keduanya bukan aturan yang menghalangi atau memperlambat jalur. Tulisan ini tentang apa yang dilihat dulu di peta sebelum berangkat. Angka-angkanya nilai pengembangan dan bisa berubah.

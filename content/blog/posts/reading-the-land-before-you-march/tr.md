@@ -4,8 +4,9 @@ description: Iltonggi'de şehirleri bağlayan çizgilerin ve deniz yollarının 
 slug: reading-the-land-before-you-march
 lang: tr
 translation_of: ko
-date: 2026-12-25
 copy_review: Iris 2026-12-22
+date: 2026-12-25
+published: 2026-12-25T17:56:00+09:00
 ---
 
 Iltonggi haritasında kural, bir şehri ötekine bağlayan çizgidir. Nereye gidebileceğini ve kaç eylem tutacağını bu çizgiler belirler; neyin görünüp neyin gizli kalacağı da bir şehrin seninkilere ne kadar değdiğine bağlıdır. Haritada çizili nehirler ve dağlar arazinin havasını gösterir; bir yolu kapatan ya da yavaşlatan kurallar değildir. Bu not, yola çıkmadan önce haritada ilk neye bakılacağını ele alıyor. Değerler geliştirme aşamasındandır ve değişebilir.

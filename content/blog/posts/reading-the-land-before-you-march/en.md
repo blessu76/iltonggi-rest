@@ -3,8 +3,9 @@ title: Reading the Land Before You March: Lines and Sea Routes
 description: How the lines and sea routes joining towns shape a march in Iltonggi, and what to look at on the map before setting out.
 slug: reading-the-land-before-you-march
 lang: en
-date: 2026-12-25
 copy_review: Iris 2026-12-22
+date: 2026-12-25
+published: 2026-12-25T17:56:00+09:00
 ---
 
 On the map in Iltonggi, the rule is the line that joins one town to another. Where you can go and how many actions it takes is set by those lines, and what you see and what stays hidden is set by how closely a town touches yours. The rivers and mountains drawn on the map show the feel of the land; they are not rules that block or slow a route. This note is about what to look at on the map before setting out. Values come from development and may change.

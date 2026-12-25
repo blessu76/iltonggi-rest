@@ -4,8 +4,9 @@ description: Comment les lignes et les routes maritimes qui relient les villes d
 slug: reading-the-land-before-you-march
 lang: fr
 translation_of: ko
-date: 2026-12-25
 copy_review: Iris 2026-12-22
+date: 2026-12-25
+published: 2026-12-25T17:56:00+09:00
 ---
 
 Sur la carte d'Iltonggi, la règle, c'est la ligne qui relie une ville à une autre. Où tu peux aller et combien d'actions cela coûte, ce sont ces lignes qui le décident, et ce que tu vois et ce qui reste caché dépend de la façon dont une ville touche les tiennes. Les rivières et les montagnes dessinées sur la carte montrent l'allure du terrain ; ce ne sont pas des règles qui bloquent ou ralentissent une route. Cette note porte sur ce qu'il faut regarder d'abord sur la carte avant de partir. Les valeurs viennent du développement et peuvent changer.
