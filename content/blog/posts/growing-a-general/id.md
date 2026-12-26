@@ -4,8 +4,9 @@ description: Bagaimana kartu jenderal tumbuh di Iltonggi, dan mengapa di awal le
 slug: growing-a-general
 lang: id
 translation_of: ko
-date: 2026-12-26
 copy_review: Iris 2026-12-22
+date: 2026-12-26
+published: 2026-12-26T14:12:00+09:00
 ---
 
 Di Iltonggi pasukan adalah angka, tetapi yang menggerakkan angka itu adalah jenderal. Setiap jenderal di papan punya bonus serang dan bertahan yang tetap, dan tidak tumbuh di dalam satu pertandingan. Yang tumbuh dari pertandingan ke pertandingan adalah kartu jenderal. Tulisan ini tentang urutan tumbuhnya kartu jenderal, dan mengapa di awal lebih baik fokus pada satu kartu daripada membaginya ke beberapa. Angka-angkanya nilai pengembangan dan bisa berubah.

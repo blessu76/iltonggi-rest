@@ -4,8 +4,17 @@
   <link href="https://iltonggi.ipe.rest/journal/"/>
   <link rel="self" type="application/atom+xml" href="https://iltonggi.ipe.rest/blog/atom.xml"/>
   <id>https://iltonggi.ipe.rest/journal/</id>
-  <updated>2026-12-25T17:56:00+09:00</updated>
+  <updated>2026-12-26T14:12:00+09:00</updated>
   <subtitle>How Iltonggi is being made — one short note a day.</subtitle>
+  <entry>
+    <title>How One General Card Grows: Why We Focus on a Single Card First</title>
+    <link href="https://iltonggi.ipe.rest/blog/growing-a-general/"/>
+    <id>https://iltonggi.ipe.rest/blog/growing-a-general/</id>
+    <published>2026-12-26T14:12:00+09:00</published>
+    <updated>2026-12-26T14:12:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>How general cards grow in Iltonggi, and why it is better early on to build up one card than to spread experience across several.</summary>
+  </entry>
   <entry>
     <title>Reading the Land Before You March: Lines and Sea Routes</title>
     <link href="https://iltonggi.ipe.rest/blog/reading-the-land-before-you-march/"/>
@@ -176,14 +185,5 @@
     <updated>2026-11-21T16:30:00+09:00</updated>
     <author><name>ipe Studio</name></author>
     <summary>Every art check gets one of three labels. Here is what each label lets us do, and which findings we leave for a person to decide.</summary>
-  </entry>
-  <entry>
-    <title>Six New Towns and a Harder Normal Game</title>
-    <link href="https://iltonggi.ipe.rest/blog/six-new-towns-and-normal-odds/"/>
-    <id>https://iltonggi.ipe.rest/blog/six-new-towns-and-normal-odds/</id>
-    <published>2026-11-20T12:45:00+09:00</published>
-    <updated>2026-11-20T12:45:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>Six neutral towns in Act 3 pushed Normal win rates down to 14 percent. We changed only their troops, and this is how we picked the numbers.</summary>
   </entry>
 </feed>

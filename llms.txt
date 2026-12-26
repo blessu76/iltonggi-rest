@@ -12,6 +12,7 @@
 - [Journal index](https://iltonggi.ipe.rest/journal/)
 - [RSS feed](https://iltonggi.ipe.rest/blog/feed.xml)
 - [Atom feed](https://iltonggi.ipe.rest/blog/atom.xml)
+- [How One General Card Grows: Why We Focus on a Single Card First](https://iltonggi.ipe.rest/blog/growing-a-general/): How general cards grow in Iltonggi, and why it is better early on to build up one card than to spread experience across several.
 - [Reading the Land Before You March: Lines and Sea Routes](https://iltonggi.ipe.rest/blog/reading-the-land-before-you-march/): How the lines and sea routes joining towns shape a march in Iltonggi, and what to look at on the map before setting out.
 - [One Note a Day, Why We Write the Making-of Every Day](https://iltonggi.ipe.rest/blog/a-note-a-day/): The rules of the journal that records how Iltonggi is made, one short note a day, and how each note goes out in many languages.
 - [Troops and Wealth, Running a Campaign on Two Numbers](https://iltonggi.ipe.rest/blog/troops-and-wealth/): How troops and wealth move through Iltonggi, where each is spent, and why you have to read the two together.

@@ -4,8 +4,9 @@ description: Wie Generalskarten in Iltonggi wachsen und warum es früh besser is
 slug: growing-a-general
 lang: de
 translation_of: ko
-date: 2026-12-26
 copy_review: Iris 2026-12-22
+date: 2026-12-26
+published: 2026-12-26T14:12:00+09:00
 ---
 
 In Iltonggi sind Truppen eine Zahl, doch was diese Zahl bewegt, ist ein General. Jeder General auf einem Brett hat feste Angriffs- und Verteidigungsboni und wächst innerhalb einer Partie nicht. Was über Partien hinweg wächst, ist die Generalskarte. Diese Notiz handelt davon, in welcher Reihenfolge eine Generalskarte wächst und warum es früh besser ist, sich auf eine Karte zu stützen, als auf viele zu verteilen. Die Werte stammen aus der Entwicklung und können sich ändern.

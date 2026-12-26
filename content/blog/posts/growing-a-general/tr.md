@@ -4,8 +4,9 @@ description: Iltonggi'de general kartlarının nasıl büyüdüğü ve başta de
 slug: growing-a-general
 lang: tr
 translation_of: ko
-date: 2026-12-26
 copy_review: Iris 2026-12-22
+date: 2026-12-26
+published: 2026-12-26T14:12:00+09:00
 ---
 
 Iltonggi'de askerler bir sayıdır, ama o sayıyı hareket ettiren bir generaldir. Bir tahtadaki her generalin sabit saldırı ve savunma bonusları vardır ve bir parti içinde büyümez. Partiden partiye büyüyen şey general kartıdır. Bu not, bir general kartının hangi sırayla büyüdüğünü ve başta neden birkaç karta bölmek yerine tek karta yüklenmenin daha iyi olduğunu ele alıyor. Değerler geliştirme aşamasındandır ve değişebilir.
