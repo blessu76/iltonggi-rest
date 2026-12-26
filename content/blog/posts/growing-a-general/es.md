@@ -4,8 +4,9 @@ description: Cómo crecen las cartas de general en Iltonggi, y por qué al princ
 slug: growing-a-general
 lang: es
 translation_of: ko
-date: 2026-12-26
 copy_review: Iris 2026-12-22
+date: 2026-12-26
+published: 2026-12-26T14:12:00+09:00
 ---
 
 En Iltonggi las tropas son un número, pero lo que mueve ese número es un general. Cada general de un tablero tiene bonificaciones fijas de ataque y defensa y no crece dentro de una partida. Lo que crece de partida en partida es la carta de general. Esta nota trata del orden en que crece una carta de general y de por qué al principio es mejor concentrarse en una carta que repartir entre varias. Los valores son de desarrollo y pueden cambiar.

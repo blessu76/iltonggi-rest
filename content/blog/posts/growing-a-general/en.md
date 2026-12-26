@@ -3,8 +3,9 @@ title: How One General Card Grows: Why We Focus on a Single Card First
 description: How general cards grow in Iltonggi, and why it is better early on to build up one card than to spread experience across several.
 slug: growing-a-general
 lang: en
-date: 2026-12-26
 copy_review: Iris 2026-12-22
+date: 2026-12-26
+published: 2026-12-26T14:12:00+09:00
 ---
 
 In Iltonggi troops are a number, but what moves that number is a general. Each general on a board has set attack and defence bonuses and does not grow within a match. What grows across matches is the general card. This note is about the order in which a general card grows, and why early on it is better to focus on one card than to share among several. Values come from development and may change.

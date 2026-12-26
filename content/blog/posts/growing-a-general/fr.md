@@ -4,8 +4,9 @@ description: Comment grandissent les cartes de général dans Iltonggi, et pourq
 slug: growing-a-general
 lang: fr
 translation_of: ko
-date: 2026-12-26
 copy_review: Iris 2026-12-22
+date: 2026-12-26
+published: 2026-12-26T14:12:00+09:00
 ---
 
 Dans Iltonggi, les troupes sont un nombre, mais ce qui fait bouger ce nombre, c'est un général. Chaque général d'un plateau a des bonus d'attaque et de défense fixes et ne grandit pas au cours d'une partie. Ce qui grandit d'une partie à l'autre, c'est la carte de général. Cette note porte sur l'ordre dans lequel une carte de général grandit, et sur pourquoi il vaut mieux, au début, se concentrer sur une carte plutôt que répartir entre plusieurs. Les valeurs viennent du développement et peuvent changer.

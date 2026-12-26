@@ -4,8 +4,9 @@ description: Thẻ tướng lớn lên thế nào trong Iltonggi, và vì sao đ
 slug: growing-a-general
 lang: vi
 translation_of: ko
-date: 2026-12-26
 copy_review: Iris 2026-12-22
+date: 2026-12-26
+published: 2026-12-26T14:12:00+09:00
 ---
 
 Trong Iltonggi quân là một con số, nhưng người làm con số ấy chuyển động là tướng. Mỗi tướng trên một ván có điểm cộng công và thủ cố định, và không lớn lên trong một ván. Thứ lớn lên qua từng ván là thẻ tướng. Ghi chú này bàn về thứ tự một thẻ tướng lớn lên, và vì sao lúc đầu dồn vào một thẻ tốt hơn chia cho nhiều thẻ. Các con số lấy từ giai đoạn phát triển và có thể thay đổi.
