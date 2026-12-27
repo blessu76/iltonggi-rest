@@ -4,8 +4,9 @@ description: Iltonggi'de ilk turda neye ve hangi sırayla bakılır ve keşif il
 slug: the-first-turn-checklist
 lang: tr
 translation_of: ko
-date: 2026-12-27
 copy_review: Iris 2026-12-22
+date: 2026-12-27
+published: 2026-12-27T15:58:00+09:00
 ---
 
 İlk tur, tahtadaki en önemli turdur. Henüz hiçbir şey belirlenmemiştir ve burada önce ne yaptığın sonraki on turun biçimini değiştirir. Iltonggi'deki ilk tahta 20 turla kısa tutulur ve ilk iki raunt saldırıdan güvendedir. Bu not, bu kısa nefes payının nasıl kullanılacağı ve ilk turda neye hangi sırayla bakılacağı üzerinedir. Değerler geliştirme aşamasındandır ve değişebilir.

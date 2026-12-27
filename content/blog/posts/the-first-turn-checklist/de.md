@@ -4,8 +4,9 @@ description: Worauf man im ersten Zug in Iltonggi blickt und in welcher Reihenfo
 slug: the-first-turn-checklist
 lang: de
 translation_of: ko
-date: 2026-12-27
 copy_review: Iris 2026-12-22
+date: 2026-12-27
+published: 2026-12-27T15:58:00+09:00
 ---
 
 Der erste Zug ist der wichtigste Zug auf dem Brett. Noch ist nichts entschieden, und was du hier zuerst tust, formt die nächsten zehn Züge um. Das erste Brett in Iltonggi ist mit 20 Zügen kurz gehalten, und die ersten beiden Runden sind sicher vor Angriffen. Diese Notiz handelt davon, wie man diesen kurzen Spielraum nutzt, und davon, was man im ersten Zug in welcher Reihenfolge betrachtet. Die Werte stammen aus der Entwicklung und können sich ändern.

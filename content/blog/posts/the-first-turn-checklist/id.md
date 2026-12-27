@@ -4,8 +4,9 @@ description: Apa yang dilihat di giliran pertama di Iltonggi dan dalam urutan ap
 slug: the-first-turn-checklist
 lang: id
 translation_of: ko
-date: 2026-12-27
 copy_review: Iris 2026-12-22
+date: 2026-12-27
+published: 2026-12-27T15:58:00+09:00
 ---
 
 Giliran pertama adalah giliran terpenting di papan. Belum ada yang ditentukan, dan apa yang dilakukan lebih dulu di sini mengubah bentuk sepuluh giliran berikutnya. Papan pertama di Iltonggi dijaga pendek, 20 giliran, dan dua ronde pertama aman dari serangan. Tulisan ini tentang cara memakai kelonggaran singkat itu, dan apa yang dilihat di giliran pertama dalam urutan apa. Angkanya dari tahap pengembangan dan bisa berubah.

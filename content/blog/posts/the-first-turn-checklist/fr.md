@@ -4,8 +4,9 @@ description: Quoi regarder à un premier tour dans Iltonggi et dans quel ordre, 
 slug: the-first-turn-checklist
 lang: fr
 translation_of: ko
-date: 2026-12-27
 copy_review: Iris 2026-12-22
+date: 2026-12-27
+published: 2026-12-27T15:58:00+09:00
 ---
 
 Le premier tour est le tour le plus important du plateau. Rien n'est encore décidé, et ce que tu fais d'abord ici remodèle les dix tours suivants. Le premier plateau d'Iltonggi est gardé court, en 20 tours, et les deux premières manches sont à l'abri des attaques. Cette note porte sur la façon d'employer ce bref répit et sur ce qu'il faut regarder à un premier tour, dans quel ordre. Les valeurs viennent du développement et peuvent changer.

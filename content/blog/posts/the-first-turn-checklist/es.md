@@ -4,8 +4,9 @@ description: Qué mirar en un primer turno en Iltonggi y en qué orden, y por qu
 slug: the-first-turn-checklist
 lang: es
 translation_of: ko
-date: 2026-12-27
 copy_review: Iris 2026-12-22
+date: 2026-12-27
+published: 2026-12-27T15:58:00+09:00
 ---
 
 El primer turno es el más importante del tablero. Nada está decidido aún, y lo que hagas primero aquí cambia la forma de los diez turnos siguientes. El primer tablero de Iltonggi se mantiene corto, en 20 turnos, y las dos primeras rondas están a salvo de ataques. Esta nota trata de cómo usar ese breve margen y de qué mirar en un primer turno y en qué orden. Los valores son de desarrollo y pueden cambiar.

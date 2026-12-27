@@ -4,8 +4,9 @@ description: Ở lượt đầu trong Iltonggi nên xem gì và theo thứ tự 
 slug: the-first-turn-checklist
 lang: vi
 translation_of: ko
-date: 2026-12-27
 copy_review: Iris 2026-12-22
+date: 2026-12-27
+published: 2026-12-27T15:58:00+09:00
 ---
 
 Lượt đầu là lượt quan trọng nhất trên ván. Chưa có gì được định, và việc bạn làm trước ở đây đổi hình dạng mười lượt sau. Ván đầu trong Iltonggi được giữ ngắn ở 20 lượt, và hai vòng đầu không bị tấn công. Bài này nói về cách dùng khoảng dư ngắn ấy, và ở lượt đầu nên xem gì theo thứ tự nào. Các con số là giá trị đang phát triển và có thể thay đổi.

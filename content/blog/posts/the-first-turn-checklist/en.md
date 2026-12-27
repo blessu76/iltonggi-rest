@@ -3,8 +3,9 @@ title: What to Do on Your First Turn: Why We Fix the Order
 description: What to look at on a first turn in Iltonggi and in what order, and why scouting and recruiting come first.
 slug: the-first-turn-checklist
 lang: en
-date: 2026-12-27
 copy_review: Iris 2026-12-22
+date: 2026-12-27
+published: 2026-12-27T15:58:00+09:00
 ---
 
 The first turn is the most important turn on the board. Nothing is decided yet, and what you do first here reshapes the next ten turns. The first board in Iltonggi is kept short at 20 turns, and the first two rounds are safe from attack. This note is about how to use that brief slack, and what to look at on a first turn in what order. Values come from development and may change.
