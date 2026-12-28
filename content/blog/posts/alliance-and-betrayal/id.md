@@ -4,8 +4,9 @@ description: Bagaimana aliansi terbentuk dan berakhir di Iltonggi, bagaimana koo
 slug: alliance-and-betrayal
 lang: id
 translation_of: ko
-date: 2026-12-28
 copy_review: Iris 2026-12-22
+date: 2026-12-28
+published: 2026-12-28T16:44:00+09:00
 ---
 
 Perhitungan tersulit dalam perebutan wilayah adalah tidak melawan beberapa pihak sekaligus. Iltonggi punya diplomasi untuk meringankan beban itu. Kita bisa memberi upeti kepada tetangga untuk mengumpulkan kerukunan, dan bila cukup tinggi bisa membentuk aliansi. Aliansi itu kekuatan, tetapi tidak gratis. Tulisan ini tentang bagaimana aliansi terbentuk dan berakhir, bagaimana koordinasi membantu, dan apa yang tersisa saat kita melanggar aliansi. Angkanya dari tahap pengembangan dan bisa berubah.

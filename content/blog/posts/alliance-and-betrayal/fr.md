@@ -4,8 +4,9 @@ description: Comment les alliances se forment et se terminent dans Iltonggi, en 
 slug: alliance-and-betrayal
 lang: fr
 translation_of: ko
-date: 2026-12-28
 copy_review: Iris 2026-12-22
+date: 2026-12-28
+published: 2026-12-28T16:44:00+09:00
 ---
 
 Le calcul le plus difficile dans un jeu de conquête est de ne pas combattre plusieurs rivaux à la fois. Iltonggi dispose de la diplomatie pour alléger cette charge. Tu peux offrir un tribut à un voisin pour gagner sa bienveillance, et quand elle monte assez tu peux former une alliance. Une alliance est une force, mais elle n'est pas gratuite. Cette note porte sur la façon dont les alliances se forment et se terminent, sur l'aide qu'apporte la coordination, et sur ce qui reste quand on rompt une alliance. Les valeurs viennent du développement et peuvent changer.

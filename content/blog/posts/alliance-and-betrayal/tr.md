@@ -4,8 +4,9 @@ description: Iltonggi'de ittifaklar nasıl kurulup biter, eşgüdüm nasıl yard
 slug: alliance-and-betrayal
 lang: tr
 translation_of: ko
-date: 2026-12-28
 copy_review: Iris 2026-12-22
+date: 2026-12-28
+published: 2026-12-28T16:44:00+09:00
 ---
 
 Bir toprak kapma oyununda en zor hesap, birkaç rakiple aynı anda savaşmamaktır. Iltonggi'de bu yükü hafifleten diplomasi var. Bir komşuya haraç sunup iyi niyet biriktirebilirsin ve yeterince yükselince ittifak kurabilirsin. İttifak güçtür, ama bedava değildir. Bu not, ittifakların nasıl kurulup bittiği, eşgüdümün nasıl yardımcı olduğu ve ittifak bozulunca geriye ne kaldığı üzerinedir. Değerler geliştirme aşamasındandır ve değişebilir.

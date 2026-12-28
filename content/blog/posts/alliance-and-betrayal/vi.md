@@ -4,8 +4,9 @@ description: Đồng minh hình thành và kết thúc thế nào trong Iltonggi
 slug: alliance-and-betrayal
 lang: vi
 translation_of: ko
-date: 2026-12-28
 copy_review: Iris 2026-12-22
+date: 2026-12-28
+published: 2026-12-28T16:44:00+09:00
 ---
 
 Tính toán khó nhất trong một ván tranh đất là đừng đánh nhiều đối thủ cùng lúc. Iltonggi có ngoại giao để nhẹ bớt gánh nặng ấy. Bạn có thể dâng cống phẩm cho hàng xóm để tích thiện chí, và khi lên đủ cao thì có thể lập đồng minh. Đồng minh là sức mạnh, nhưng không miễn phí. Bài này nói về cách đồng minh hình thành và kết thúc, cách phối hợp giúp ích, và còn lại gì khi bạn phá bỏ đồng minh. Các con số là giá trị đang phát triển và có thể thay đổi.

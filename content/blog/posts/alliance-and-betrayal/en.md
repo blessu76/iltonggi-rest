@@ -3,8 +3,9 @@ title: Alliance and Betrayal: What a Broken Promise Leaves Behind
 description: How alliances form and end in Iltonggi, how coordination helps, and what remains when you break an alliance.
 slug: alliance-and-betrayal
 lang: en
-date: 2026-12-28
 copy_review: Iris 2026-12-22
+date: 2026-12-28
+published: 2026-12-28T16:44:00+09:00
 ---
 
 The hardest calculation in a land grab is not to fight several rivals at once. Iltonggi has diplomacy to ease that load. You can offer tribute to a neighbour to build goodwill, and once it rises enough you can form an alliance. An alliance is strength, but it is not free. This note is about how alliances form and end, how coordination helps, and what remains when you break an alliance. Values come from development and may change.

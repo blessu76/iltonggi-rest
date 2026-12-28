@@ -4,8 +4,9 @@ description: Cómo se forman y acaban las alianzas en Iltonggi, cómo ayuda la c
 slug: alliance-and-betrayal
 lang: es
 translation_of: ko
-date: 2026-12-28
 copy_review: Iris 2026-12-22
+date: 2026-12-28
+published: 2026-12-28T16:44:00+09:00
 ---
 
 El cálculo más difícil en un juego de conquista es no pelear contra varios rivales a la vez. Iltonggi tiene diplomacia para aliviar esa carga. Puedes ofrecer tributo a un vecino para ganar buena voluntad, y cuando sube lo suficiente puedes formar una alianza. Una alianza es fuerza, pero no es gratis. Esta nota trata de cómo se forman y acaban las alianzas, de cómo ayuda la coordinación y de qué queda al romper una alianza. Los valores son de desarrollo y pueden cambiar.

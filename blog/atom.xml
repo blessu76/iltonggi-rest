@@ -4,8 +4,17 @@
   <link href="https://iltonggi.ipe.rest/journal/"/>
   <link rel="self" type="application/atom+xml" href="https://iltonggi.ipe.rest/blog/atom.xml"/>
   <id>https://iltonggi.ipe.rest/journal/</id>
-  <updated>2026-12-27T15:58:00+09:00</updated>
+  <updated>2026-12-28T16:44:00+09:00</updated>
   <subtitle>How Iltonggi is being made — one short note a day.</subtitle>
+  <entry>
+    <title>Alliance and Betrayal: What a Broken Promise Leaves Behind</title>
+    <link href="https://iltonggi.ipe.rest/blog/alliance-and-betrayal/"/>
+    <id>https://iltonggi.ipe.rest/blog/alliance-and-betrayal/</id>
+    <published>2026-12-28T16:44:00+09:00</published>
+    <updated>2026-12-28T16:44:00+09:00</updated>
+    <author><name>ipe Studio</name></author>
+    <summary>How alliances form and end in Iltonggi, how coordination helps, and what remains when you break an alliance.</summary>
+  </entry>
   <entry>
     <title>What to Do on Your First Turn: Why We Fix the Order</title>
     <link href="https://iltonggi.ipe.rest/blog/the-first-turn-checklist/"/>
@@ -176,14 +185,5 @@
     <updated>2026-11-23T14:00:00+09:00</updated>
     <author><name>ipe Studio</name></author>
     <summary>When the screen is covered or the app goes to the background, the game engine stops. Here is the rule we set while moving to a shared engine kit, and what we have not measured yet.</summary>
-  </entry>
-  <entry>
-    <title>One Thumb, One Region: Designing Touch Controls for a Map Game</title>
-    <link href="https://iltonggi.ipe.rest/blog/one-thumb-touch-controls/"/>
-    <id>https://iltonggi.ipe.rest/blog/one-thumb-touch-controls/</id>
-    <published>2026-11-22T16:00:00+09:00</published>
-    <updated>2026-11-22T16:00:00+09:00</updated>
-    <author><name>ipe Studio</name></author>
-    <summary>A land-grab map has to work with one thumb on a small screen. Here is how we think about taps, drags and the mistakes we are guarding against.</summary>
   </entry>
 </feed>

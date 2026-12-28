@@ -4,8 +4,9 @@ description: Wie Bündnisse in Iltonggi entstehen und enden, wie Koordination hi
 slug: alliance-and-betrayal
 lang: de
 translation_of: ko
-date: 2026-12-28
 copy_review: Iris 2026-12-22
+date: 2026-12-28
+published: 2026-12-28T16:44:00+09:00
 ---
 
 Die schwierigste Rechnung in einem Landgewinn ist, nicht gegen mehrere Rivalen zugleich zu kämpfen. Iltonggi hat die Diplomatie, um diese Last zu mildern. Du kannst einem Nachbarn Tribut anbieten, um Wohlwollen aufzubauen, und steigt es hoch genug, kannst du ein Bündnis schließen. Ein Bündnis ist Stärke, aber nicht kostenlos. Diese Notiz handelt davon, wie Bündnisse entstehen und enden, wie die Koordination hilft und was bleibt, wenn man ein Bündnis bricht. Die Werte stammen aus der Entwicklung und können sich ändern.
