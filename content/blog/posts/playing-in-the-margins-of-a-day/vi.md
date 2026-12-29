@@ -4,8 +4,9 @@ description: Trên xe buýt, khi xếp hàng, vài phút trước khi ngủ. Ilt
 slug: playing-in-the-margins-of-a-day
 lang: vi
 translation_of: ko
-date: 2026-12-29
 copy_review: Iris 2026-12-22
+date: 2026-12-29
+published: 2026-12-29T17:15:00+09:00
 ---
 
 Iltonggi không phải trò chơi ngồi lâu, mà là trò chơi lấy ra trong những khoảng trống của một ngày. Trên xe buýt, khi xếp hàng, vài phút trước khi ngủ. Những lúc ấy hay bị ngắt. Có cuộc gọi đến, đến bến, chuyển sang ứng dụng khác. Bài này nói về việc một ván được canh ngắn đến đâu, với giả định rằng nó sẽ bị cắt. Các con số là giá trị đang phát triển và có thể thay đổi.

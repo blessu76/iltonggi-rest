@@ -3,8 +3,9 @@ title: A game for the gaps in a day
 description: On the bus, in a line, a few minutes before sleep. How Iltonggi sizes a match for short, interrupted stretches of time.
 slug: playing-in-the-margins-of-a-day
 lang: en
-date: 2026-12-29
 copy_review: Iris 2026-12-22
+date: 2026-12-29
+published: 2026-12-29T17:15:00+09:00
 ---
 
 Iltonggi is not a game you sit down with for a long stretch; it is a game you take out in the gaps of a day. On the bus, standing in a line, in the few minutes before sleep. Those times get interrupted. A call comes in, your stop arrives, you switch to another app. This note is about how short a match is kept, on the assumption that it will be cut off. Values come from development and may change.

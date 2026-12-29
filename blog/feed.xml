@@ -6,7 +6,15 @@
   <atom:link href="https://iltonggi.ipe.rest/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>How Iltonggi is being made — one short note a day.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 28 Dec 2026 16:44:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 17:15:00 +0900</lastBuildDate>
+  <item>
+    <title>A game for the gaps in a day</title>
+    <link>https://iltonggi.ipe.rest/blog/playing-in-the-margins-of-a-day/</link>
+    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/playing-in-the-margins-of-a-day/</guid>
+    <pubDate>Tue, 29 Dec 2026 17:15:00 +0900</pubDate>
+    <dc:creator>ipe Studio</dc:creator>
+    <description>On the bus, in a line, a few minutes before sleep. How Iltonggi sizes a match for short, interrupted stretches of time.</description>
+  </item>
   <item>
     <title>Alliance and Betrayal: What a Broken Promise Leaves Behind</title>
     <link>https://iltonggi.ipe.rest/blog/alliance-and-betrayal/</link>
@@ -158,14 +166,6 @@
     <pubDate>Tue, 24 Nov 2026 12:15:00 +0900</pubDate>
     <dc:creator>ipe Studio</dc:creator>
     <description>We cut the village name tags on the map from four looks to two. Our villages get ink-dark tags with gold troop numbers, and the others get paper tags with ink lettering.</description>
-  </item>
-  <item>
-    <title>Stop the Engine When No One Is Looking</title>
-    <link>https://iltonggi.ipe.rest/blog/stop-engine-when-hidden/</link>
-    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/stop-engine-when-hidden/</guid>
-    <pubDate>Mon, 23 Nov 2026 14:00:00 +0900</pubDate>
-    <dc:creator>ipe Studio</dc:creator>
-    <description>When the screen is covered or the app goes to the background, the game engine stops. Here is the rule we set while moving to a shared engine kit, and what we have not measured yet.</description>
   </item>
 </channel>
 </rss>

@@ -4,8 +4,9 @@ description: No ônibus, numa fila, alguns minutos antes de dormir. Como o Ilton
 slug: playing-in-the-margins-of-a-day
 lang: pt
 translation_of: ko
-date: 2026-12-29
 copy_review: Iris 2026-12-22
+date: 2026-12-29
+published: 2026-12-29T17:15:00+09:00
 ---
 
 O Iltonggi não é um jogo para sentar por muito tempo, mas um jogo que se tira nos intervalos do dia. No ônibus, numa fila, nos minutos antes de dormir. Esses momentos são interrompidos. Chega uma ligação, chega sua parada, você troca de aplicativo. Esta nota é sobre o quão curta uma partida é mantida, supondo que vai ser cortada. Os valores vêm do desenvolvimento e podem mudar.

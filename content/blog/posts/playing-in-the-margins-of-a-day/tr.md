@@ -4,8 +4,9 @@ description: Otobüste, kuyrukta, uyumadan önceki birkaç dakikada. Iltonggi bi
 slug: playing-in-the-margins-of-a-day
 lang: tr
 translation_of: ko
-date: 2026-12-29
 copy_review: Iris 2026-12-22
+date: 2026-12-29
+published: 2026-12-29T17:15:00+09:00
 ---
 
 Iltonggi uzun süre oturulan bir oyun değil, günün boşluklarında çıkarılan bir oyundur. Otobüste, kuyrukta, uyumadan önceki birkaç dakikada. Öyle zamanlar kesilir. Bir arama gelir, durağınız gelir, başka bir uygulamaya geçersiniz. Bu not, bir partinin ne kadar kısa tutulduğu üzerinedir; kesileceği varsayımıyla. Değerler geliştirme aşamasındandır ve değişebilir.

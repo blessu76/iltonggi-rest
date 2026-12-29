@@ -4,8 +4,9 @@ description: Di bus, saat mengantre, beberapa menit sebelum tidur. Bagaimana Ilt
 slug: playing-in-the-margins-of-a-day
 lang: id
 translation_of: ko
-date: 2026-12-29
 copy_review: Iris 2026-12-22
+date: 2026-12-29
+published: 2026-12-29T17:15:00+09:00
 ---
 
 Iltonggi bukan permainan yang dimainkan sambil duduk lama, melainkan permainan yang dikeluarkan di sela-sela hari. Di bus, saat mengantre, beberapa menit sebelum tidur. Waktu seperti itu terputus. Ada telepon masuk, halte tiba, kita berpindah aplikasi. Tulisan ini tentang seberapa singkat satu pertandingan dijaga, dengan asumsi akan terpotong. Angkanya dari tahap pengembangan dan bisa berubah.

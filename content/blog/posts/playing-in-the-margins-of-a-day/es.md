@@ -4,8 +4,9 @@ description: En el bus, en una fila, unos minutos antes de dormir. Cómo Iltongg
 slug: playing-in-the-margins-of-a-day
 lang: es
 translation_of: ko
-date: 2026-12-29
 copy_review: Iris 2026-12-22
+date: 2026-12-29
+published: 2026-12-29T17:15:00+09:00
 ---
 
 Iltonggi no es un juego para sentarse mucho rato, sino un juego que se saca en los huecos del día. En el bus, en una fila, en los minutos antes de dormir. Esos ratos se interrumpen. Llega una llamada, arriba tu parada, cambias de aplicación. Esta nota trata de lo corta que se mantiene una partida, suponiendo que se va a cortar. Los valores vienen del desarrollo y pueden cambiar.
