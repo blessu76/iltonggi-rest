@@ -277,7 +277,7 @@ def about_game(bs, t, lang, root_):
     """The game a post is about, for `BlogPosting.about` (platform = what is really out: iOS, same as the home page)."""
     return {"@type": "VideoGame", "name": t["name"], "alternateName": ["Iltonggi", "일통기", "一統記"],
             "genre": ["Strategy", "Turn-based strategy", "Historical"], "gamePlatform": "iOS", "applicationCategory": "Game",
-            "url": bs.url(lang, "home", root_), "publisher": {"@id": "https://ipe.rest/#organization"}}
+            "url": bs.canonical_url(lang, "home"), "publisher": {"@id": "https://ipe.rest/#organization"}}
 
 
 def body_size(body, lang):
@@ -455,8 +455,8 @@ def list_page(bs, t, ui, lang, root_, pre, chunk, n, pages, has_posts, legacy=Fa
     title = "%s — %s" % (ui["nav"], t["name"]) if n == 1 else "%s · %s %d — %s" % (ui["nav"], ui["page"], n, t["name"])
     ld = json.dumps({
         "@context": "https://schema.org", "@type": "Blog", "name": ui["title"], "description": ui["lead"], "inLanguage": lang,
-        "url": bs.url(lang, key, root_), "publisher": org(bs),
-        "blogPost": [{"@type": "BlogPosting", "headline": p["files"][post_language(lang, p["files"])][0]["title"], "url": bs.url(lang, "blog:" + p["slug"], root_),
+        "url": bs.canonical_url(lang, key), "publisher": org(bs),
+        "blogPost": [{"@type": "BlogPosting", "headline": p["files"][post_language(lang, p["files"])][0]["title"], "url": bs.canonical_url(lang, "blog:" + p["slug"]),
                       "datePublished": p["published"].isoformat(timespec="seconds"), "dateModified": p["modified"].isoformat(timespec="seconds")}
                      for p in chunk],
     }, ensure_ascii=False)
@@ -505,7 +505,7 @@ def post_page(bs, data, t, ui, lang, root_, pre, p, posts_all):
     meta, body = p["files"][content_lang]
     iso = p["published"].isoformat(timespec="seconds")
     modified = p["modified"].isoformat(timespec="seconds")
-    can = bs.url(lang, key, root_)
+    can = bs.canonical_url(lang, key)
     n_words, _unit = body_size(body, content_lang)
     hero = bs.asset("blog/" + hero_file(p["slug"]))
     posting = {
@@ -513,7 +513,7 @@ def post_page(bs, data, t, ui, lang, root_, pre, p, posts_all):
         "datePublished": iso, "dateModified": modified, "inLanguage": content_lang, "url": can,
         "mainEntityOfPage": {"@type": "WebPage", "@id": can},
         "image": [{"@type": "ImageObject", "url": bs.SITE + hero, "width": HERO_SIZE[0], "height": HERO_SIZE[1]}], "author": {"@type": "Organization", "@id": "https://ipe.rest/#organization", "name": "ipe()", "url": "https://ipe.rest/"},
-        "publisher": org(bs), "isPartOf": {"@type": "Blog", "name": ui["title"], "url": bs.url(lang, "blog:p1", root_)},
+        "publisher": org(bs), "isPartOf": {"@type": "Blog", "name": ui["title"], "url": bs.canonical_url(lang, "blog:p1")},
         "about": about_game(bs, t, lang, root_), "articleSection": ui["nav"], "wordCount": n_words,
     }
     ld = json.dumps(posting, ensure_ascii=False)
@@ -522,8 +522,8 @@ def post_page(bs, data, t, ui, lang, root_, pre, p, posts_all):
                          "mainEntity": [{"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}}
                                         for q, a in faq]}, ensure_ascii=False) if faq else ""
     crumbs = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": t["name"], "item": bs.url(lang, "home", root_)},
-        {"@type": "ListItem", "position": 2, "name": ui["nav"], "item": bs.url(lang, "blog:p1", root_)},
+        {"@type": "ListItem", "position": 1, "name": t["name"], "item": bs.canonical_url(lang, "home")},
+        {"@type": "ListItem", "position": 2, "name": ui["nav"], "item": bs.canonical_url(lang, "blog:p1")},
         {"@type": "ListItem", "position": 3, "name": meta["title"], "item": can}]}, ensure_ascii=False)
     extra = (feed_link(ui, lang)
              + '<meta property="article:published_time" content="%s">\n' % iso

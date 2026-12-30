@@ -5,8 +5,9 @@
     python3 scripts/build_site.py --check  # fail if the committed pages differ from a fresh build
 
 Sources: content/<tag>.json (all copy), CSS in assets/site.css. The language list, order and names come from ipe_web_kit.languages (vendor/, locked).
-Layout follows still.ipe.rest: root (/) = English = x-default, plus /<tag>/ for every language
-(en included, own canonical); content pages have hreflang and x-default. Unprefixed content pages
+Layout: root (/) = English = the canonical English page and x-default, plus /<tag>/ for every language.
+/en/ copies stay reachable but their canonical is the root address and they are left out of the sitemap;
+hreflang en and x-default both point at the root address. Unprefixed content pages
 pick their language (see scripts/lang_resolve.js). Legal routes link to ipe.rest. Stdlib only, Python 3.8+.
 """
 import hashlib
@@ -103,16 +104,21 @@ def url(lang, page, root):
     return SITE + prefix(lang, root) + PATH[page]
 
 
+def canonical_url(lang, page):
+    """The one indexable address of a page: English lives at the root (/en/ is a copy), other languages under /<tag>/."""
+    return url(lang, page, lang == "en")
+
+
 def legal_url(page, lang):
     return "https://ipe.rest%s/legal/%s/" % ("/ko" if lang == "ko" else "", page)
 
 
 def head(t, lang, page, root, title, desc, extra="", robots="index,follow", canonical=None, alt=True, ga=True):
-    can = canonical or url(lang, page, root)
+    can = canonical or canonical_url(lang, page)
     alts = ""
     if alt:
-        alts = "".join('<link rel="alternate" hreflang="%s" href="%s">\n' % (l, url(l, page, False)) for l in LANGS)
-        alts += '<link rel="alternate" hreflang="x-default" href="%s">\n' % url("en", page, True)
+        alts = "".join('<link rel="alternate" hreflang="%s" href="%s">\n' % (l, canonical_url(l, page)) for l in LANGS)
+        alts += '<link rel="alternate" hreflang="x-default" href="%s">\n' % canonical_url("en", page)
     return f'''<!doctype html>
 <html lang="{lang}" dir="{direction(lang)}">
 <head>
@@ -257,7 +263,7 @@ def home(t, lang, root):
         for i, f in enumerate(t["features"]))
     ld = json.dumps({
         "@context": "https://schema.org", "@type": "VideoGame", "name": t["name"], "alternateName": ["Iltonggi", "일통기", "一統記"],
-        "description": t["ld_desc"], "url": url(lang, "home", root), "image": SITE + asset("icon-512.png"),
+        "description": t["ld_desc"], "url": canonical_url(lang, "home"), "image": SITE + asset("icon-512.png"),
         "inLanguage": lang, "gamePlatform": "iOS", "publisher": {"@type": "Organization", "name": "ipe Studio", "url": "https://ipe.rest/"},
     }, ensure_ascii=False)
     extra = '<script type="application/ld+json">%s</script>\n' % ld
@@ -448,22 +454,24 @@ def pt_redirects(blog_extra):
 
 
 def sitemap(extra=()):
+    """Canonical addresses only (English = root, no /en/ copies); hreflang en and x-default = the root address."""
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    entries = [("en", True)] + [(l, False) for l in LANGS]
+
+    def alternates(page):
+        for l2 in LANGS:
+            out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l2, canonical_url(l2, page)))
+        out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % canonical_url("en", page))
+
     for page in PAGES:
-        for l, root in entries:
-            out.append("  <url>\n    <loc>%s</loc>" % url(l, page, root))
-            for l2 in LANGS:
-                out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l2, url(l2, page, False)))
-            out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % url("en", page, True))
-            out.append("    <changefreq>monthly</changefreq>\n    <priority>%s</priority>\n  </url>" % ("1.0" if page == "home" and root else "0.6"))
+        for l in LANGS:
+            out.append("  <url>\n    <loc>%s</loc>" % canonical_url(l, page))
+            alternates(page)
+            out.append("    <changefreq>monthly</changefreq>\n    <priority>%s</priority>\n  </url>" % ("1.0" if page == "home" and l == "en" else "0.6"))
     for key, lastmod, freq, prio in extra:
-        for l, root in entries:
-            out.append("  <url>\n    <loc>%s</loc>" % url(l, key, root))
-            for l2 in LANGS:
-                out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l2, url(l2, key, False)))
-            out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % url("en", key, True))
+        for l in LANGS:
+            out.append("  <url>\n    <loc>%s</loc>" % canonical_url(l, key))
+            alternates(key)
             if lastmod:
                 out.append("    <lastmod>%s</lastmod>" % lastmod)
             out.append("  </url>")

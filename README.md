@@ -38,7 +38,7 @@ python3 scripts/build_site.py
 # 3) 로컬에서 보기
 python3 -m http.server 8000      # http://localhost:8000/ · /ko/ · /journal/
 
-# 4) 그린 게이트(커밋 전 필수) — kit check → 단위 테스트 → 생성물 최신 여부
+# 4) 그린 게이트(커밋 전 필수) — kit check → 단위 테스트 → 생성물 최신 여부 → geocheck
 bash scripts/check.sh
 ```
 
@@ -77,7 +77,7 @@ robots.txt · CNAME · .nojekyll · <32 hex>.txt(IndexNow 키 파일 — 공개 
 
 - **정적 생성**: `build_site.build()` 가 파일 이름 → 내용 사전을 만들고 디스크에 쓴다. `--check` 는 새로 만든 결과와 커밋된 파일을 비교해 다르면 실패한다(CI 그린 게이트). 저널에서 사라진 글의 남은 파일(orphan)도 잡는다.
 - **언어**: 언어 목록·순서·이름은 킷 `ipe_web_kit.languages` 가 정본. 루트 `/` 는 영어이며, 언어 없는 주소는 `lang_resolve.js` 가 `?lang=` > 저장한 선택(localStorage) > 브라우저 언어 > 영어 순으로 고른다. 옛 `/pt/` 주소는 `/pt-BR/` 로 넘긴다. 저널 원고 파일 `pt.md` 는 `/pt-BR/` 에 빌드된다.
-- **SEO/GEO**: 페이지마다 canonical·hreflang 12개 + x-default, 글마다 JSON-LD BlogPosting, `sitemap.xml`·RSS·`llms.txt` 생성. 게시 시각은 킷의 `ipe-localtime` 스크립트로 방문자 현지 시각 표시.
+- **SEO/GEO**: 영어 정본은 루트(`/`, `/blog/<slug>/` …). `/en/` 페이지는 남아 있지만 canonical 이 루트 주소를 가리키고 `sitemap.xml` 에서 빠진다. 모든 언어 페이지의 hreflang `en` 과 `x-default` 는 루트 주소(`build_site.canonical_url`). 페이지마다 canonical·hreflang 12개 + x-default, 글마다 JSON-LD BlogPosting, `sitemap.xml`·RSS·`llms.txt` 생성. 게시 시각은 킷의 `ipe-localtime` 스크립트로 방문자 현지 시각 표시.
 - **분석**: GA4 는 ipe.rest 속성 공유(측정 ID 는 `scripts/build_site.py` 의 `GA_MEASUREMENT_ID` — 공개 값). 내용 페이지에만 넣고 넘김 페이지·404 에는 넣지 않는다(`tests/test_ga4.py`).
 - **날씨**: 배포 때마다 `fetch_weather.py` 가 실패한 지역은 이전 라이브 값을 유지하고, 전부 실패해도 이전 파일을 다시 낸다(배포를 막지 않음).
 - **발행 흐름**: launchd(12:00~18:45 KST, 15분) → `ops/slot_gate.py`(오늘 랜덤 시각, 어제와 같은 시 제외) → 래퍼 `iltonggi_blog_publish.sh`(전용 클론 `~/.ipe/iltonggi-rest-publish` 를 origin/main 으로 맞춤) → `publish_blog.py` → `push origin HEAD:main` → Actions 배포. 자세히는 `scripts/launchd/README.md`.
@@ -125,6 +125,7 @@ python3 -m unittest discover -s tests -q       # 테스트만
 python3 -m unittest tests.test_blog -q         # 한 파일만
 python3 scripts/blog.py                        # 저널 원고 린트
 python3 scripts/build_site.py --check          # 생성물 최신 여부만
+PYTHONPATH=vendor python3 -m ipe_web_kit.geocheck . --host iltonggi.ipe.rest   # 킷 geocheck(페이지가 레포 루트에 있어 폴더는 .)
 ```
 - 테스트 위치: `tests/` (2026-12-25 기준 153개, 1분 안팎).
 - 수동 확인: UI·CSS 를 바꾸면 배포 전 375px·320px(+768/1280) 실제 렌더 확인 · 새 글은 배포 뒤 `python3 scripts/check_blog_live.py <slug>`.
