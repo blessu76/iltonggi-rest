@@ -4,8 +4,9 @@ description: Os nomes das cidades no mapa de Iltonggi são os da sua época. Por
 slug: two-names-on-the-map
 lang: pt
 translation_of: ko
-date: 2026-12-30
 copy_review: Iris 2026-12-22
+date: 2026-12-30
+published: 2026-12-30T16:31:00+09:00
 ---
 
 Ao desenhar um mapa dos Três Reinos, o problema dos nomes surge na hora. Os nomes que as pessoas usavam então diferem dos que usamos hoje para aquela terra. No mapa de Iltonggi, cada cidade leva um só nome, o da sua época: Gungnae, Hanseong, Pyeongyang. Esta nota registra por que escolhemos os nomes antigos, como os nomes atuais são tratados e como os nomes são levados a cada idioma. A grafia dos nomes está em desenvolvimento e pode mudar.

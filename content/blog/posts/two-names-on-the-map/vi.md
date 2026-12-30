@@ -4,8 +4,9 @@ description: Tên các thành trên bản đồ Iltonggi là tên của thời �
 slug: two-names-on-the-map
 lang: vi
 translation_of: ko
-date: 2026-12-30
 copy_review: Iris 2026-12-22
+date: 2026-12-30
+published: 2026-12-30T16:31:00+09:00
 ---
 
 Khi vẽ bản đồ Tam Quốc, chuyện tên gọi nảy ra ngay. Tên người thời ấy dùng khác với tên ngày nay ta gọi vùng đất đó. Trên bản đồ Iltonggi, mỗi thành chỉ mang một tên, tên của thời ấy: Gungnae, Hanseong, Pyeongyang. Ghi chú này ghi lại vì sao chúng tôi chọn tên xưa, tên ngày nay được xử lý thế nào, và tên được đưa vào từng ngôn ngữ ra sao. Cách viết tên đang trong giai đoạn phát triển và có thể thay đổi.

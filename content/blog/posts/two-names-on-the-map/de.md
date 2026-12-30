@@ -4,8 +4,9 @@ description: Die Ortsnamen auf der Karte von Iltonggi sind die Namen ihrer Zeit.
 slug: two-names-on-the-map
 lang: de
 translation_of: ko
-date: 2026-12-30
 copy_review: Iris 2026-12-22
+date: 2026-12-30
+published: 2026-12-30T16:31:00+09:00
 ---
 
 Zeichnet man eine Karte der Drei Reiche, kommt sofort die Frage der Namen auf. Die Namen, die Menschen damals benutzten, unterscheiden sich von denen, mit denen wir dieses Land heute nennen. Auf der Karte von Iltonggi trägt jeder Ort nur einen Namen, den Namen seiner Zeit: Gungnae, Hanseong, Pyeongyang. Diese Notiz hält fest, warum wir die alten Namen gewählt haben, wie heutige Namen behandelt werden und wie Namen in jede Sprache übertragen werden. Die Schreibweise der Namen ist in Entwicklung und kann sich ändern.

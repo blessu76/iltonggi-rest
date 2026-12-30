@@ -4,8 +4,9 @@ description: Iltonggi haritasındaki şehir adları kendi çağlarının adları
 slug: two-names-on-the-map
 lang: tr
 translation_of: ko
-date: 2026-12-30
 copy_review: Iris 2026-12-22
+date: 2026-12-30
+published: 2026-12-30T16:31:00+09:00
 ---
 
 Üç Krallık'ın haritasını çizerken ad sorunu hemen çıkar. O zaman insanların kullandığı adlar, bugün aynı topraklar için kullandığımız adlardan farklıdır. Iltonggi haritasında her şehir yalnızca bir ad taşır, kendi çağının adını: Gungnae, Hanseong, Pyeongyang. Bu not, eski adları neden seçtiğimizi, bugünkü adların nasıl ele alındığını ve adların her dile nasıl aktarıldığını kayda geçiriyor. Adların yazımı geliştirme aşamasındadır ve değişebilir.

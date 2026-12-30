@@ -4,8 +4,9 @@ description: Nama kota di peta Iltonggi adalah nama zamannya. Mengapa nama tempa
 slug: two-names-on-the-map
 lang: id
 translation_of: ko
-date: 2026-12-30
 copy_review: Iris 2026-12-22
+date: 2026-12-30
+published: 2026-12-30T16:31:00+09:00
 ---
 
 Begitu menggambar peta Tiga Kerajaan, soal nama langsung muncul. Nama yang dipakai orang dulu berbeda dengan nama yang kita pakai sekarang untuk tanah itu. Di peta Iltonggi, tiap kota hanya membawa satu nama, nama zamannya: Gungnae, Hanseong, Pyeongyang. Tulisan ini mencatat mengapa kami memilih nama lama, bagaimana nama masa kini ditangani, dan bagaimana nama dialihkan ke tiap bahasa. Penulisan nama masih dalam pengembangan dan bisa berubah.

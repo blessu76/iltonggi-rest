@@ -3,8 +3,9 @@ title: Two names on the map: why only the old name is on it
 description: Town names on the Iltonggi map are the names of their era. Why the present-day place names are not written beside them, and how names are carried into each language.
 slug: two-names-on-the-map
 lang: en
-date: 2026-12-30
 copy_review: Iris 2026-12-22
+date: 2026-12-30
+published: 2026-12-30T16:31:00+09:00
 ---
 
 Draw a map of the Three Kingdoms and the problem of names comes up at once. The names people used then differ from the names we use for that land now. On the Iltonggi map, each town carries only one name, the name of its era: Gungnae, Hanseong, Pyeongyang. This note records why we chose the old names, how present-day names are handled, and how names are carried into each language. Name spellings are in development and may change.

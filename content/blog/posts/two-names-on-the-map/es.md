@@ -4,8 +4,9 @@ description: Los nombres de las villas del mapa de Iltonggi son los de su época
 slug: two-names-on-the-map
 lang: es
 translation_of: ko
-date: 2026-12-30
 copy_review: Iris 2026-12-22
+date: 2026-12-30
+published: 2026-12-30T16:31:00+09:00
 ---
 
 Al dibujar un mapa de los Tres Reinos, el problema de los nombres aparece enseguida. Los nombres que usaba la gente de entonces difieren de los que usamos hoy para esa tierra. En el mapa de Iltonggi, cada villa lleva un solo nombre, el de su época: Gungnae, Hanseong, Pyeongyang. Esta nota recoge por qué elegimos los nombres antiguos, cómo se tratan los nombres actuales y cómo se llevan los nombres a cada idioma. La grafía de los nombres está en desarrollo y puede cambiar.

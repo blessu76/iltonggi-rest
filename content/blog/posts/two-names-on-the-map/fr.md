@@ -4,8 +4,9 @@ description: Les noms des bourgs sur la carte d'Iltonggi sont ceux de leur époq
 slug: two-names-on-the-map
 lang: fr
 translation_of: ko
-date: 2026-12-30
 copy_review: Iris 2026-12-22
+date: 2026-12-30
+published: 2026-12-30T16:31:00+09:00
 ---
 
 Dès qu'on dessine une carte des Trois Royaumes, la question des noms se pose. Les noms qu'employaient les gens d'alors diffèrent de ceux que nous donnons aujourd'hui à cette terre. Sur la carte d'Iltonggi, chaque bourg ne porte qu'un nom, celui de son époque : Gungnae, Hanseong, Pyeongyang. Cette note consigne pourquoi nous avons choisi les noms anciens, comment les noms actuels sont traités, et comment les noms sont portés dans chaque langue. La graphie des noms est en développement et peut changer.
