@@ -4,8 +4,9 @@ description: So sánh chi phí, tầm hoạt động và nguy cơ bị phát hi�
 slug: spies-and-a-worthwhile-look
 lang: vi
 translation_of: ko
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 Khi bật sương mù trong Iltonggi, bạn không thấy thông tin chi tiết về các thành ở xa. Vậy nếu đã thấy quân số của thành bên cạnh thì có đáng phái gián điệp đến đó không? Điều này tùy thuộc vào thông tin bạn cần để quyết định nước đi tiếp theo. Các con số có thể thay đổi trong quá trình phát triển.

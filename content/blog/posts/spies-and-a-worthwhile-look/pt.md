@@ -4,8 +4,9 @@ description: Veja quanto custa treinar e manter um espião em Iltonggi, o que el
 slug: spies-and-a-worthwhile-look
 lang: pt
 translation_of: ko
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 Em Iltonggi, a névoa esconde os detalhes das cidades distantes. Mas por que mandar um espião à cidade vizinha se você já sabe quantos soldados a defendem? Depende do que falta saber para decidir a próxima jogada. Os valores ainda podem mudar durante o desenvolvimento.

@@ -6,7 +6,15 @@
   <atom:link href="https://iltonggi.ipe.rest/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>How Iltonggi is being made — one short note a day.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 16:31:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 13:32:00 +0900</lastBuildDate>
+  <item>
+    <title>When is a spy worth the gold?</title>
+    <link>https://iltonggi.ipe.rest/blog/spies-and-a-worthwhile-look/</link>
+    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/spies-and-a-worthwhile-look/</guid>
+    <pubDate>Thu, 31 Dec 2026 13:32:00 +0900</pubDate>
+    <dc:creator>ipe Studio</dc:creator>
+    <description>Compare the cost, range and risks of Iltonggi’s two kinds of spies and see what a spy can tell you about a neighboring town.</description>
+  </item>
   <item>
     <title>Two names on the map: why only the old name is on it</title>
     <link>https://iltonggi.ipe.rest/blog/two-names-on-the-map/</link>
@@ -158,14 +166,6 @@
     <pubDate>Mon, 07 Dec 2026 13:22:00 +0900</pubDate>
     <dc:creator>ipe Studio</dc:creator>
     <description>Find all five Settings tabs, turn down the music during a turn, and check your nickname or game version in Info.</description>
-  </item>
-  <item>
-    <title>Why a Phone Game Looks Cheap: Too Much Decoration, Not Too Little</title>
-    <link>https://iltonggi.ipe.rest/blog/why-a-phone-game-looks-cheap/</link>
-    <guid isPermaLink="true">https://iltonggi.ipe.rest/blog/why-a-phone-game-looks-cheap/</guid>
-    <pubDate>Wed, 25 Nov 2026 13:15:00 +0900</pubDate>
-    <dc:creator>ipe Studio</dc:creator>
-    <description>We went through the Iltonggi screens one by one. The materials were already there, but every box had the same frame, and several materials and accent colors were fighting each other. Here is the diagnosis, the direction we chose, and what is not done.</description>
   </item>
 </channel>
 </rss>

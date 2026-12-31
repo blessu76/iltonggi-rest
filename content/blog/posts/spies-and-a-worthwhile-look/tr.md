@@ -4,8 +4,9 @@ description: Iltonggi’de iki casus türünün masraflarını, menzilini ve yak
 slug: spies-and-a-worthwhile-look
 lang: tr
 translation_of: ko
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 Iltonggi’de sis açıkken uzaktaki kasabaların ayrıntıları gizlenir. Peki asker sayısını zaten gördüğünüz komşu kasabaya casus göndermeye değer mi? Bu, bir sonraki hamleniz için hangi bilgilere ihtiyaç duyduğunuza bağlı. Oyun geliştirilirken buradaki sayılar değişebilir.

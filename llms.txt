@@ -12,6 +12,7 @@
 - [Journal index](https://iltonggi.ipe.rest/journal/)
 - [RSS feed](https://iltonggi.ipe.rest/blog/feed.xml)
 - [Atom feed](https://iltonggi.ipe.rest/blog/atom.xml)
+- [When is a spy worth the gold?](https://iltonggi.ipe.rest/blog/spies-and-a-worthwhile-look/): Compare the cost, range and risks of Iltonggi’s two kinds of spies and see what a spy can tell you about a neighboring town.
 - [Two names on the map: why only the old name is on it](https://iltonggi.ipe.rest/blog/two-names-on-the-map/): Town names on the Iltonggi map are the names of their era. Why the present-day place names are not written beside them, and how names are carried into each language.
 - [A game for the gaps in a day](https://iltonggi.ipe.rest/blog/playing-in-the-margins-of-a-day/): On the bus, in a line, a few minutes before sleep. How Iltonggi sizes a match for short, interrupted stretches of time.
 - [Alliance and Betrayal: What a Broken Promise Leaves Behind](https://iltonggi.ipe.rest/blog/alliance-and-betrayal/): How alliances form and end in Iltonggi, how coordination helps, and what remains when you break an alliance.

@@ -4,8 +4,9 @@ description: Bandingkan biaya, jangkauan, dan risiko dua jenis mata-mata di Ilto
 slug: spies-and-a-worthwhile-look
 lang: id
 translation_of: ko
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 Saat kabut aktif di Iltonggi, rincian kota yang jauh tersembunyi. Lalu, apa gunanya mengirim mata-mata ke kota tetangga jika jumlah pasukannya sudah terlihat? Jawabannya bergantung pada informasi yang Anda butuhkan untuk menentukan langkah berikutnya. Angka di sini masih bisa berubah selama pengembangan.

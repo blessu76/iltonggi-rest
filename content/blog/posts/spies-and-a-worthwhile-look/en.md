@@ -3,8 +3,9 @@ title: When is a spy worth the gold?
 description: Compare the cost, range and risks of Iltonggi’s two kinds of spies and see what a spy can tell you about a neighboring town.
 slug: spies-and-a-worthwhile-look
 lang: en
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 With fog on in Iltonggi, the details of distant towns are hidden. But what about the town just across your border, where you can already see the troops? Whether it’s worth sending a spy depends on what you want to know before your next move. The figures below are still in development and may change.

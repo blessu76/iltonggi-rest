@@ -4,8 +4,9 @@ description: Le coût des espions dans Iltonggi, le risque de se faire repérer 
 slug: spies-and-a-worthwhile-look
 lang: fr
 translation_of: ko
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 Dans Iltonggi, le brouillard masque les détails des villes lointaines. Mais à quoi bon envoyer un espion dans une ville voisine si vous voyez déjà ses troupes ? Tout dépend de ce que vous voulez savoir avant de jouer. Les chiffres peuvent encore évoluer au cours du développement.

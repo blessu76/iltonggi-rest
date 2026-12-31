@@ -4,8 +4,9 @@ description: Was Ausbildung und Unterhalt in Iltonggi kosten, wie hoch das Risik
 slug: spies-and-a-worthwhile-look
 lang: de
 translation_of: ko
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 Ist der Nebel in Iltonggi aktiv, bleiben Einzelheiten über weit entfernte Städte verborgen. Aber lohnt sich ein Spion auch in der Nachbarstadt, deren Truppenstärke du schon kennst? Das hängt davon ab, was du vor deinem nächsten Zug wissen möchtest. Die Zahlen können sich im Laufe der Entwicklung noch ändern.

@@ -4,8 +4,9 @@ description: 比較一統記兩種間諜的培育費用、派遣範圍與被發�
 slug: spies-and-a-worthwhile-look
 lang: zh-Hant
 translation_of: ko
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 在一統記中開啟迷霧後，遠方城鎮的資訊就會隱藏起來。既然看得見鄰城的兵力，還值得派間諜去嗎？這得看您下一步打算怎麼走。以下數值仍在開發中，日後可能調整。

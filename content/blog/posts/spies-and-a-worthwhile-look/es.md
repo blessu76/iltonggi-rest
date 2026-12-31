@@ -4,8 +4,9 @@ description: Cuánto cuesta formar y mantener a un espía en Iltonggi, qué pued
 slug: spies-and-a-worthwhile-look
 lang: es
 translation_of: ko
-date: 2026-12-31
 copy_review: Iris 2026-12-30
+date: 2026-12-31
+published: 2026-12-31T13:32:00+09:00
 ---
 
 En Iltonggi, la niebla oculta los detalles de las ciudades lejanas. Pero ¿para qué enviar a un espía a una ciudad vecina si ya puede ver cuántos soldados la defienden? Depende de lo que necesite saber para decidir su próxima jugada. Las cifras aún pueden cambiar durante el desarrollo.
