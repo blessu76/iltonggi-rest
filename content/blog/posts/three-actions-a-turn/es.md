@@ -4,8 +4,9 @@ description: En Fácil tiene 4 acciones por turno y en Normal y Difícil tiene 3
 slug: three-actions-a-turn
 lang: es
 translation_of: ko
-date: 2027-01-01
 copy_review: Iris 2026-12-30
+date: 2027-01-01
+published: 2027-01-01T13:03:00+09:00
 ---
 
 En Fácil tiene 4 acciones por turno y en Normal y Difícil tiene 3. Los sellos indican cuántas le quedan. Al mover tropas entre dos ciudades suyas por territorio propio, una casilla cuesta 1 acción. Un solo movimiento de dos o tres casillas dentro del alcance permitido cuesta 2 acciones en total. Las acciones sin usar no pasan al turno siguiente.

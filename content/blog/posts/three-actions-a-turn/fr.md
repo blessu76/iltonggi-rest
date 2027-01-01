@@ -4,8 +4,9 @@ description: Vous avez 4 actions par tour en Facile et 3 en Normal ou en Diffici
 slug: three-actions-a-turn
 lang: fr
 translation_of: ko
-date: 2027-01-01
 copy_review: Iris 2026-12-30
+date: 2027-01-01
+published: 2027-01-01T13:03:00+09:00
 ---
 
 Vous avez 4 actions par tour en Facile et 3 en Normal ou en Difficile. Les sceaux indiquent combien il vous en reste. Pour déplacer des troupes entre deux de vos villes en passant par votre territoire, comptez 1 action pour une case. Un seul déplacement de deux ou trois cases à portée coûte 2 actions au total. Les actions inutilisées ne sont pas reportées au tour suivant.

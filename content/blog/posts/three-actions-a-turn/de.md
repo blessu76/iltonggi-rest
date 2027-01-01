@@ -4,8 +4,9 @@ description: Auf Leicht hast du pro Runde 4 Aktionen, auf Normal und Schwer jewe
 slug: three-actions-a-turn
 lang: de
 translation_of: ko
-date: 2027-01-01
 copy_review: Iris 2026-12-30
+date: 2027-01-01
+published: 2027-01-01T13:03:00+09:00
 ---
 
 Auf Leicht hast du pro Runde 4 Aktionen, auf Normal und Schwer jeweils 3. Die Siegel zeigen die verbleibenden Aktionen an. Wenn du Truppen durch eigenes Gebiet zwischen deinen Städten bewegst, kostet ein Feld 1 Aktion. Ein Zug über zwei oder drei Felder innerhalb deiner Reichweite kostet insgesamt 2 Aktionen. Ungenutzte Aktionen verfallen am Ende der Runde.

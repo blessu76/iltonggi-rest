@@ -4,8 +4,9 @@ description: Anda mendapat 4 aksi per giliran pada tingkat Mudah dan 3 pada ting
 slug: three-actions-a-turn
 lang: id
 translation_of: ko
-date: 2027-01-01
 copy_review: Iris 2026-12-30
+date: 2027-01-01
+published: 2027-01-01T13:03:00+09:00
 ---
 
 Anda mendapat 4 aksi per giliran pada tingkat Mudah dan 3 pada tingkat Normal atau Sulit. Cap menunjukkan sisa aksi Anda. Saat memindahkan pasukan antarkota milik Anda melalui wilayah sendiri, satu petak memerlukan 1 aksi. Sekali bergerak sejauh dua atau tiga petak dalam jangkauan memerlukan total 2 aksi. Sisa aksi tidak terbawa ke giliran berikutnya.

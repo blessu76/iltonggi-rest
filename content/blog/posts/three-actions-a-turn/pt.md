@@ -4,8 +4,9 @@ description: Você tem 4 ações por turno no Fácil e 3 no Normal ou no Difíci
 slug: three-actions-a-turn
 lang: pt
 translation_of: ko
-date: 2027-01-01
 copy_review: Iris 2026-12-30
+date: 2027-01-01
+published: 2027-01-01T13:03:00+09:00
 ---
 
 Você tem 4 ações por turno no Fácil e 3 no Normal ou no Difícil. Os selos mostram quantas ações restam. Ao mover tropas entre duas cidades suas por território próprio, uma casa custa 1 ação. Um único movimento de duas ou três casas dentro do alcance permitido custa 2 ações no total. As ações que sobrarem não passam para o turno seguinte.

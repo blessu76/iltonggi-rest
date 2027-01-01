@@ -4,8 +4,9 @@ description: Mỗi lượt bạn có 4 hành động ở mức Dễ và 3 ở m�
 slug: three-actions-a-turn
 lang: vi
 translation_of: ko
-date: 2027-01-01
 copy_review: Iris 2026-12-30
+date: 2027-01-01
+published: 2027-01-01T13:03:00+09:00
 ---
 
 Mỗi lượt bạn có 4 hành động ở mức Dễ và 3 ở mức Thường hoặc Khó. Các dấu ấn cho biết số hành động còn lại. Khi chuyển quân giữa hai thành của mình qua lãnh thổ của mình, đi một ô tốn 1 hành động. Đi hai hoặc ba ô trong phạm vi cho phép trong một lần di chuyển tốn tổng cộng 2 hành động. Hành động chưa dùng không được cộng dồn sang lượt sau.

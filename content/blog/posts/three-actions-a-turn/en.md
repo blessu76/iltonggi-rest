@@ -3,8 +3,9 @@ title: How many actions do you have left this turn?
 description: How the action budget works in Iltonggi, what each move costs, and why limiting what fits in one turn makes each turn a decision.
 slug: three-actions-a-turn
 lang: en
-date: 2027-01-01
 copy_review: Iris 2026-12-30
+date: 2027-01-01
+published: 2027-01-01T13:03:00+09:00
 ---
 
 You get 4 actions per turn on Easy and 3 on Normal or Hard. The seals show how many actions you have left. When you move troops between your own towns through your own territory, one space costs 1 action. A single move of two or three spaces within range costs 2 actions in total. Unused actions do not carry over to the next turn.

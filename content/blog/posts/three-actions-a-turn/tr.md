@@ -4,8 +4,9 @@ description: Her turda Kolay seviyesinde 4, Normal ve Zor seviyelerinde 3 hamlen
 slug: three-actions-a-turn
 lang: tr
 translation_of: ko
-date: 2027-01-01
 copy_review: Iris 2026-12-30
+date: 2027-01-01
+published: 2027-01-01T13:03:00+09:00
 ---
 
 Her turda Kolay seviyesinde 4, Normal ve Zor seviyelerinde 3 hamleniz vardır. Mühürler kaç hamleniz kaldığını gösterir. Kendi topraklarınızdan geçerek iki şehriniz arasında asker taşırken bir kare için 1 hamle harcarsınız. Menzil içinde tek seferde iki veya üç kare ilerlemek toplam 2 hamleye mal olur. Kullanılmayan hamleler sonraki tura devretmez.
