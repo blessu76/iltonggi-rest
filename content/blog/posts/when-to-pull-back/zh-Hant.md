@@ -4,8 +4,9 @@ description: 只有在直接指揮、為這一合選招時，進攻方才能選�
 slug: when-to-pull-back
 lang: zh-Hant
 translation_of: ko
-date: 2027-01-02
 copy_review: Iris 2026-12-30
+date: 2027-01-02
+published: 2027-01-02T16:34:00+09:00
 ---
 
 只有在直接指揮、為這一合選招時，進攻方才能選「撤退」，防守方則要有相鄰的己方城鎮才能選「棄城」。

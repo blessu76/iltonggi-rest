@@ -4,8 +4,9 @@ description: Dalam mode manual, Mundur saat menyerang dan Tinggalkan saat bertah
 slug: when-to-pull-back
 lang: id
 translation_of: ko
-date: 2027-01-02
 copy_review: Iris 2026-12-30
+date: 2027-01-02
+published: 2027-01-02T16:34:00+09:00
 ---
 
 Dalam mode manual, Mundur saat menyerang dan Tinggalkan saat bertahan hanya tersedia saat memilih langkah. Tinggalkan perlu kota tetangga milik Anda.

@@ -3,8 +3,9 @@ title: Retreat or Abandon in manual combat?
 description: In manual combat, choose Retreat on attack or Abandon on defence only when picking a move for the round. Abandon requires a neighbouring town of yours.
 slug: when-to-pull-back
 lang: en
-date: 2027-01-02
 copy_review: Iris 2026-12-30
+date: 2027-01-02
+published: 2027-01-02T16:34:00+09:00
 ---
 
 In manual combat, choose Retreat on attack or Abandon on defence only when picking a move for the round. Abandon requires a neighbouring town of yours.

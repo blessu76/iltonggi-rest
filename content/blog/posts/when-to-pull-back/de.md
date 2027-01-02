@@ -4,8 +4,9 @@ description: Nur bei der Zugwahl in einer manuell geführten Kampfrunde gibt es 
 slug: when-to-pull-back
 lang: de
 translation_of: ko
-date: 2027-01-02
 copy_review: Iris 2026-12-30
+date: 2027-01-02
+published: 2027-01-02T16:34:00+09:00
 ---
 
 Nur bei der Zugwahl in einer manuell geführten Kampfrunde gibt es im Angriff „Rückzug“ und in der Verteidigung mit eigener Nachbarstadt „Aufgeben“.

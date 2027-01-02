@@ -4,8 +4,9 @@ description: 直接指揮で次の手を選ぶときだけ、攻撃側は「退�
 slug: when-to-pull-back
 lang: ja
 translation_of: ko
-date: 2027-01-02
 copy_review: Iris 2026-12-30
+date: 2027-01-02
+published: 2027-01-02T16:34:00+09:00
 ---
 
 直接指揮で次の手を選ぶときだけ、攻撃側は「退却」、守備側は隣に自分の町があれば「城を明け渡す」を選べます。

@@ -4,8 +4,9 @@ description: En combat manuel, « Retraite » en attaque et « Abandonner » en 
 slug: when-to-pull-back
 lang: fr
 translation_of: ko
-date: 2027-01-02
 copy_review: Iris 2026-12-30
+date: 2027-01-02
+published: 2027-01-02T16:34:00+09:00
 ---
 
 En combat manuel, « Retraite » en attaque et « Abandonner » en défense ne sont possibles qu’au choix du coup. Pour abandonner, il faut une ville voisine à vous.

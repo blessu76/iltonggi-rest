@@ -4,8 +4,9 @@ description: Khi chỉ huy trực tiếp, chỉ lúc chọn chiêu mới có “
 slug: when-to-pull-back
 lang: vi
 translation_of: ko
-date: 2027-01-02
 copy_review: Iris 2026-12-30
+date: 2027-01-02
+published: 2027-01-02T16:34:00+09:00
 ---
 
 Khi chỉ huy trực tiếp, chỉ lúc chọn chiêu mới có “Rút lui” khi tấn công và “Bỏ thành” khi phòng thủ. Để bỏ thành, bạn cần có thành liền kề của mình.

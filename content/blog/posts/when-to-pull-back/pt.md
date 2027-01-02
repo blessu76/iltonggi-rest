@@ -4,8 +4,9 @@ description: No combate manual, só ao escolher a jogada você pode usar “Recu
 slug: when-to-pull-back
 lang: pt
 translation_of: ko
-date: 2027-01-02
 copy_review: Iris 2026-12-30
+date: 2027-01-02
+published: 2027-01-02T16:34:00+09:00
 ---
 
 No combate manual, só ao escolher a jogada você pode usar “Recuar” no ataque ou “Abandonar” na defesa. Para abandonar, precisa de uma cidade vizinha sua.
